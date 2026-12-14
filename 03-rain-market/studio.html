@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>怪奇博物馆 · 分层制作台</title>
+  <link rel="icon" href="art/curator.svg">
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="ink.js"></script>
+  <script defer src="motion.js"></script>
+  <script defer src="gallery.js"></script>
+  <script defer src="museum.js"></script>
+  <script defer src="studio.js"></script>
+</head>
+<body id="studio">
+  <main>
+    <header>
+      <img src="art/curator.svg" alt="" width="54" height="54">
+      <h1>怪奇博物馆</h1><span>分层制作台</span>
+      <a href="./?level=3">进入游戏 <b aria-hidden="true">↗</b></a>
+    </header>
+    <div class="layout">
+      <figure>
+        <div class="frame">
+          <div id="stack">
+            <img id="map" src="art/museum.png" alt="博物馆空景">
+            <canvas id="ink" width="3172" height="1984" aria-hidden="true"></canvas>
+            <img id="model" src="art/museum-block.png" alt="带展位编号的等距白模" hidden>
+            <svg id="zones" aria-hidden="true" hidden></svg>
+          </div>
+        </div>
+        <figcaption aria-live="polite"><b id="plate">图 05</b><span id="caption">正在布展……</span></figcaption>
+      </figure>
+      <aside>
+        <nav aria-label="查看制作环节" id="plates">
+          <button>白模</button><button>空馆</button><button>展台</button>
+          <button>活动层</button><button>合成</button><button>热区</button>
+        </nav>
+        <section>
+          <div class="line"><label for="subject">动作预览</label><button id="zoom" aria-pressed="false">放大看</button></div>
+          <select id="subject" aria-label="选择要查看的展品"></select>
+          <div class="line">
+            <input id="scrub" type="range" min="0" max="100" value="0" aria-label="动作进度">
+            <output for="scrub" id="value">0%</output>
+          </div>
+          <div class="actions"><button id="play">播放动作</button><button id="reset">复位</button></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

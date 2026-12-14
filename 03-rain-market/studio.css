@@ -1,0 +1,60 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{color:#111;background:white;--book:"Songti SC","Noto Serif CJK SC","SimSun",serif;font:15px/1.5 system-ui,sans-serif}
+body,h1,figure{margin:0}
+body{min-height:100svh;display:grid;place-items:center;padding:18px}
+main{width:min(100%,max(1060px,calc((100svh - 166px)*1.599 + 246px)),1780px)}
+header,.line,.actions,figcaption{display:flex;align-items:center}
+header{border-bottom:4px double;padding:0 0 10px;gap:14px;margin-bottom:16px}
+h1{font:900 clamp(23px,2vw,32px)/1.18 var(--book);letter-spacing:.045em}
+header span,figcaption b{font:700 14px var(--book);white-space:nowrap;border:1px solid;padding:3px 8px}
+header a{margin-left:auto;color:inherit;font-weight:600;text-underline-offset:4px;white-space:nowrap}
+header b{margin-left:4px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 218px;gap:28px}
+.frame{aspect-ratio:1586/992;overflow:hidden;outline:1.5px solid #111;background-color:#fff;background-image:repeating-conic-gradient(#eee 0% 25%,#fff 0% 50%);background-size:20px 20px}
+#stack,#stack>*{position:relative;display:block;width:100%;height:100%}
+#stack>*{position:absolute;inset:0;pointer-events:none}
+figcaption{gap:12px;font-size:14px;min-height:30px;margin-top:12px}
+figcaption b{color:white;background:#111;border-color:#111;letter-spacing:.04em}
+button,select{margin:0;border:0;color:inherit;background:white;font:inherit;cursor:pointer}
+button,select,a{touch-action:manipulation}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px dashed #222;outline-offset:3px}
+aside{display:flex;flex-direction:column;gap:25px}
+nav{counter-reset:plate}
+nav button{display:flex;align-items:center;gap:21px;width:100%;padding:0 12px;min-height:clamp(40px,5.8vh,68px);border-bottom:1px solid #777;font:700 19px var(--book);letter-spacing:.1em}
+nav button::before{counter-increment:plate;content:counter(plate,decimal-leading-zero);font:italic 16px Georgia,serif;letter-spacing:0}
+nav button[aria-pressed=true],.actions button:first-child{background:#111;color:white}
+nav button[aria-pressed=true]::after{content:"●";margin-left:auto;font:10px serif}
+@media(hover:hover){button:hover{box-shadow:inset 0 -3px #777}header a:hover{background:#111;color:white}}
+section{border-top:3px solid;padding-top:12px;display:grid;gap:14px}
+.line,.actions{justify-content:space-between;gap:12px}
+label{font:900 18px var(--book)}
+#zoom{font-size:14px;text-decoration:underline;text-underline-offset:4px}
+select{border:1.5px solid;border-radius:0;width:100%;padding:8px 5px;font-size:16px}
+input{width:100%;min-width:0;margin:0;height:28px;accent-color:#111;cursor:ew-resize}
+output{width:49px;text-align:right;font:15px monospace}
+.actions button{border:1.5px solid #111;min-width:30%;padding:8px 12px;font-weight:600}
+.actions button:first-child{flex:1}
+#zones ellipse,#zones path{fill:#fff;fill-opacity:.13;stroke:#111;stroke-width:2;stroke-dasharray:7 4}
+#zones .halo{stroke:white;stroke-width:4.5;stroke-dasharray:none}
+#zones circle{fill:#111;stroke:white;stroke-width:2}
+#zones text{font:bold 18px Georgia,serif;text-anchor:middle;fill:white}
+@media(max-width:980px){
+  body{display:block;padding:16px}
+  .layout{display:block}aside{gap:18px;margin-top:20px}
+  nav{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid}
+  nav button{justify-content:center;gap:7px;min-height:44px;font-size:16px;padding:0;border:0}
+  nav button[aria-pressed=true]::after{display:none}
+  section{display:grid;grid-template-columns:minmax(180px,1fr) 1.1fr;align-items:center;column-gap:24px}
+  select{grid-row:2;grid-column:1}
+}
+@media(max-width:660px){
+  body{padding:14px 12px}
+  header{gap:7px;margin-bottom:12px;padding-bottom:8px}
+  header img{width:36px;height:36px}h1{font-size:20px}
+  header span,header a,figcaption b{font-size:12px}header span{padding:2px 4px}
+  figcaption{font-size:13px;align-items:baseline;min-height:44px;gap:8px}
+  nav button::before{display:none}nav button{font-size:15px;letter-spacing:0}
+  aside{margin-top:9px}section{display:flex;flex-direction:column;align-items:stretch;gap:12px}
+}
+@media(max-width:355px){header span{display:none}}

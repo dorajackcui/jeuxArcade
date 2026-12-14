@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>街角放映室 · 动图集</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{--book:"Songti SC","STSong","Noto Serif CJK SC",serif;--sans:system-ui,"PingFang SC",sans-serif;font:15px/1.5 var(--sans);color:#101010;background:#fff}
+body,h1,h2,figure{margin:0}
+body{display:grid;min-height:100svh;place-items:center;padding:20px}
+main{width:min(100%,1210px)}
+header,.nav,.controls,.caption,.row,.types{display:flex;align-items:center}
+header{gap:14px;border-bottom:4px double;padding-bottom:13px;margin-bottom:18px}
+header svg{width:58px;height:44px;flex-shrink:0}
+h1,h2{font-family:var(--book);letter-spacing:.05em;font-weight:900}
+h1{font-size:28px}
+.types{margin-left:auto;gap:5px}
+button,select,a{border:1.5px solid #111;border-radius:0;background:#fff;color:inherit;font:inherit;cursor:pointer;touch-action:manipulation;min-height:40px;text-decoration:none;padding:5px 14px}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:2px dashed;outline-offset:3px}
+[aria-pressed=true],.file{color:#fff;background:#111;border-color:#111}
+.layout{display:grid;grid-template-columns:minmax(0,866px) minmax(235px,1fr);gap:30px;align-items:start}
+.stage{display:grid;place-items:center;position:relative;background:radial-gradient(#c1c1c1 .65px,transparent .9px) 0 0 / 5px 5px;aspect-ratio:866/698;outline:1px solid #111}
+#gif{display:block;width:100%;height:auto;background:white}
+.single #gif{width:min(100%,525px);box-shadow:0 0 0 2px white,0 0 0 4px #111}
+.nav{gap:9px;justify-content:space-between;margin-top:13px}
+.controls{gap:6px}
+.file{margin-left:auto;white-space:nowrap}
+output{font:italic 18px Georgia,serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+aside{padding-top:4px}
+.row{justify-content:space-between;gap:8px}
+#code{font:bold italic 28px Georgia,serif;white-space:nowrap}
+#info{font:13px/1.4 var(--sans);color:#454545}
+h2{font-size:24px;margin:12px 0 17px;line-height:1.35}
+select{padding:6px 8px;width:100%;font-size:16px;margin-bottom:18px}
+.parts{border-top:3px solid}
+.parts button{display:flex;gap:12px;text-align:left;align-items:center;width:100%;border:0;border-bottom:1px solid #aaa;padding:15px 3px;line-height:1.4}
+.parts b{font:italic 17px Georgia;min-width:32px}
+.parts span{font:500 15px/1.4 var(--book)}
+.parts small{color:#666;display:block;font:12px/1.4 var(--sans);margin-top:3px}
+.parts button:disabled{cursor:default;opacity:1}
+.parts [aria-current=true]{background:#111;color:white;padding-left:8px}
+.parts [aria-current=true] small{color:#ddd}
+.tip{font:13px/1.65 var(--sans);color:#484848;margin-top:18px}
+@media(hover:hover){button:not(:disabled):hover,.file:hover{box-shadow:inset 0 -3px #919191}}
+@media(max-width:840px){
+ body{display:block;padding:15px}
+ header{gap:6px;margin-bottom:12px;padding-bottom:9px}
+ header svg{width:32px;height:32px}
+ h1,h2{font-size:20px}h2{margin:6px 0 12px}
+ .layout{display:block}aside{margin-top:15px;padding-top:12px;border-top:1px solid}
+ button,a{padding:5px 9px;font-size:14px;min-height:38px}
+ .single #gif{max-width:84%}
+ .nav{margin-top:10px}#code{font-size:23px}
+ output{font-size:14px}
+ .parts{display:grid;grid-template-columns:1fr 1fr}
+ .parts button{gap:4px;padding:11px 2px}
+ .parts span{font-size:14px}
+ .tip{display:none}
+}
+@media(max-width:360px){header svg{display:none}h1{font-size:18px}.nav{gap:4px}button,a{font-size:13px;padding:4px 6px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg viewBox="0 0 62 46" aria-hidden="true" stroke="#111" stroke-width="2" fill="#fff" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="17" cy="12" r="10"/><circle cx="39" cy="12" r="10"/>
+<path d="M7 20H47V39H7ZM47 25L59 19V40L47 34Z" fill="#111"/>
+<path d="M17 40L11 45M35 40L42 45M13 25H41" /><path d="M18 27V33M32 27V33" stroke="white" stroke-width="3"/>
+<g fill="#111" stroke="none"><circle cx="17" cy="7" r="2.3"/><circle cx="13" cy="15" r="2.3"/><circle cx="21" cy="15" r="2.3"/><circle cx="39" cy="7" r="2.3"/><circle cx="35" cy="15" r="2.3"/><circle cx="43" cy="15" r="2.3"/></g>
+</svg>
+<h1>街角放映室</h1>
+<div class="types"><button id="four">四宫格</button><button id="one">单张</button></div>
+</header>
+<div class="layout">
+<figure>
+<div class="stage"><img id="gif" alt=""></div>
+<div class="nav"><div class="controls"><button id="prev" aria-label="上一张">← 上一张</button><button id="next" aria-label="下一张">下一张 →</button></div><output id="counter"></output><a class="file" id="save" download>保存 GIF</a></div>
+</figure>
+<aside>
+<div class="row"><b id="code"></b><span id="info"></span></div>
+<h2 id="title" aria-live="polite"></h2>
+<select aria-label="选择任意一张动图" id="pick"></select>
+<div class="parts" id="list"></div>
+<p class="tip" id="tip"></p>
+</aside>
+</div>
+</main>
+<script>
+const {albums,mode}={"albums":[{"no":"01","title":"夜读","file":"四格/01-夜读.gif","shots":[{"no":"01a","title":"屋顶的睡猫","scene":"暗店街","file":"单格/01a-屋顶的睡猫.gif"},{"no":"01b","title":"书里飞出一只鸟","scene":"雨停旧货市","file":"单格/01b-书里飞出一只鸟.gif"},{"no":"01c","title":"买票的长耳朵","scene":"暗店街","file":"单格/01c-买票的长耳朵.gif"},{"no":"01d","title":"礼帽先生","scene":"暗店街","file":"单格/01d-礼帽先生.gif"}]},{"no":"02","title":"雨停后，谁在那儿","file":"四格/02-雨停后，谁在那儿.gif","shots":[{"no":"02a","title":"树叶后的小人","scene":"雨停旧货市","file":"单格/02a-树叶后的小人.gif"},{"no":"02b","title":"井盖下的小怪兽","scene":"雨停旧货市","file":"单格/02b-井盖下的小怪兽.gif"},{"no":"02c","title":"雪花兔","scene":"雨停旧货市","file":"单格/02c-雪花兔.gif"},{"no":"02d","title":"雨靴鱼","scene":"雨停旧货市","file":"单格/02d-雨靴鱼.gif"}]},{"no":"03","title":"再翻一页","file":"四格/03-再翻一页.gif","shots":[{"no":"03a","title":"读报的兔子","scene":"雨停旧货市","file":"单格/03a-读报的兔子.gif"},{"no":"03b","title":"捧书的鸭子","scene":"雨停旧货市","file":"单格/03b-捧书的鸭子.gif"},{"no":"03c","title":"眼镜后面的目光","scene":"雨停旧货市","file":"单格/03c-眼镜后面的目光.gif"},{"no":"03d","title":"皮箱里的袜子","scene":"雨停旧货市","file":"单格/03d-皮箱里的袜子.gif"}]},{"no":"04","title":"旧货铺四重奏","file":"四格/04-旧货铺四重奏.gif","shots":[{"no":"04a","title":"留声机的歌","scene":"雨停旧货市","file":"单格/04a-留声机的歌.gif"},{"no":"04b","title":"电扇吹走的叶子","scene":"雨停旧货市","file":"单格/04b-电扇吹走的叶子.gif"},{"no":"04c","title":"转盘电话","scene":"雨停旧货市","file":"单格/04c-转盘电话.gif"},{"no":"04d","title":"弯头路灯","scene":"雨停旧货市","file":"单格/04d-弯头路灯.gif"}]},{"no":"05","title":"屋顶来信","file":"四格/05-屋顶来信.gif","shots":[{"no":"05a","title":"大鱼转了转眼睛","scene":"雨停旧货市","file":"单格/05a-大鱼转了转眼睛.gif"},{"no":"05b","title":"漏水的水塔","scene":"雨停旧货市","file":"单格/05b-漏水的水塔.gif"},{"no":"05c","title":"天线上的鸟","scene":"雨停旧货市","file":"单格/05c-天线上的鸟.gif"},{"no":"05d","title":"屋上的午睡","scene":"雨停旧货市","file":"单格/05d-屋上的午睡.gif"}]},{"no":"06","title":"冰摊的天气","file":"四格/06-冰摊的天气.gif","shots":[{"no":"06a","title":"伞边的雨滴","scene":"雨停旧货市","file":"单格/06a-伞边的雨滴.gif"},{"no":"06b","title":"蹦起来的冰淇淋","scene":"雨停旧货市","file":"单格/06b-蹦起来的冰淇淋.gif"},{"no":"06c","title":"推车的大轮子","scene":"雨停旧货市","file":"单格/06c-推车的大轮子.gif"},{"no":"06d","title":"长翅膀的信","scene":"雨停旧货市","file":"单格/06d-长翅膀的信.gif"}]},{"no":"07","title":"今天的菜单","file":"四格/07-今天的菜单.gif","shots":[{"no":"07a","title":"谁掀开了锅盖","scene":"雨停旧货市","file":"单格/07a-谁掀开了锅盖.gif"},{"no":"07b","title":"鱼缸里的跳高比赛","scene":"雨停旧货市","file":"单格/07b-鱼缸里的跳高比赛.gif"},{"no":"07c","title":"鱼头客人的气泡","scene":"雨停旧货市","file":"单格/07c-鱼头客人的气泡.gif"},{"no":"07d","title":"屋顶长出番茄","scene":"雨停旧货市","file":"单格/07d-屋顶长出番茄.gif"}]},{"no":"08","title":"赶车的人","file":"四格/08-赶车的人.gif","shots":[{"no":"08a","title":"书报摊的小睡","scene":"雨停旧货市","file":"单格/08a-书报摊的小睡.gif"},{"no":"08b","title":"洒水壶的阵雨","scene":"雨停旧货市","file":"单格/08b-洒水壶的阵雨.gif"},{"no":"08c","title":"公文包和猫","scene":"雨停旧货市","file":"单格/08c-公文包和猫.gif"},{"no":"08d","title":"车顶的三道闪电","scene":"雨停旧货市","file":"单格/08d-车顶的三道闪电.gif"}]},{"no":"09","title":"通往下一层","file":"四格/09-通往下一层.gif","shots":[{"no":"09a","title":"快照亭的照片","scene":"暗店街","file":"单格/09a-快照亭的照片.gif"},{"no":"09b","title":"抓到一只棉花蟹","scene":"暗店街","file":"单格/09b-抓到一只棉花蟹.gif"},{"no":"09c","title":"拖鞋犬坐扶梯","scene":"暗店街","file":"单格/09c-拖鞋犬坐扶梯.gif"},{"no":"09d","title":"拱门里的雨点","scene":"暗店街","file":"单格/09d-拱门里的雨点.gif"}]},{"no":"10","title":"一碗午夜拉面","file":"四格/10-一碗午夜拉面.gif","shots":[{"no":"10a","title":"门口的灯笼","scene":"暗店街","file":"单格/10a-门口的灯笼.gif"},{"no":"10b","title":"面条人出锅","scene":"暗店街","file":"单格/10b-面条人出锅.gif"},{"no":"10c","title":"长嘴鸟吃面","scene":"暗店街","file":"单格/10c-长嘴鸟吃面.gif"},{"no":"10d","title":"橱窗里的小菜","scene":"暗店街","file":"单格/10d-橱窗里的小菜.gif"}]},{"no":"11","title":"寄存柜旁","file":"四格/11-寄存柜旁.gif","shots":[{"no":"11a","title":"柜门后的眼睛","scene":"暗店街","file":"单格/11a-柜门后的眼睛.gif"},{"no":"11b","title":"摇摇晃晃的达摩","scene":"暗店街","file":"单格/11b-摇摇晃晃的达摩.gif"},{"no":"11c","title":"自动撑开的伞","scene":"暗店街","file":"单格/11c-自动撑开的伞.gif"},{"no":"11d","title":"地下的公用电话","scene":"暗店街","file":"单格/11d-地下的公用电话.gif"}]},{"no":"12","title":"开场前一分钟","file":"四格/12-开场前一分钟.gif","shots":[{"no":"12a","title":"售票员手里的票","scene":"暗店街","file":"单格/12a-售票员手里的票.gif"},{"no":"12b","title":"旋转的胶片盘","scene":"暗店街","file":"单格/12b-旋转的胶片盘.gif"},{"no":"12c","title":"海报的灯光","scene":"暗店街","file":"单格/12c-海报的灯光.gif"},{"no":"12d","title":"帘子后面的观众","scene":"暗店街","file":"单格/12d-帘子后面的观众.gif"}]},{"no":"13","title":"还剩一枚硬币","file":"四格/13-还剩一枚硬币.gif","shots":[{"no":"13a","title":"屏幕里的小怪物","scene":"暗店街","file":"单格/13a-屏幕里的小怪物.gif"},{"no":"13b","title":"纸飞机起飞","scene":"暗店街","file":"单格/13b-纸飞机起飞.gif"},{"no":"13c","title":"掉出来的饮料","scene":"暗店街","file":"单格/13c-掉出来的饮料.gif"},{"no":"13d","title":"滚走的扭蛋","scene":"暗店街","file":"单格/13d-滚走的扭蛋.gif"}]},{"no":"14","title":"等下一班","file":"四格/14-等下一班.gif","shots":[{"no":"14a","title":"站钟快走了几圈","scene":"暗店街","file":"单格/14a-站钟快走了几圈.gif"},{"no":"14b","title":"墙上的换气扇","scene":"暗店街","file":"单格/14b-墙上的换气扇.gif"},{"no":"14c","title":"带箱子的旅客","scene":"暗店街","file":"单格/14c-带箱子的旅客.gif"},{"no":"14d","title":"长椅上的三个空位","scene":"暗店街","file":"单格/14d-长椅上的三个空位.gif"}]},{"no":"15","title":"地下街打烊","file":"四格/15-地下街打烊.gif","shots":[{"no":"15a","title":"拖把溅起的水","scene":"暗店街","file":"单格/15a-拖把溅起的水.gif"},{"no":"15b","title":"一张废纸","scene":"暗店街","file":"单格/15b-一张废纸.gif"},{"no":"15c","title":"地砖上的灯影","scene":"暗店街","file":"单格/15c-地砖上的灯影.gif"},{"no":"15d","title":"地漏里的眼睛","scene":"暗店街","file":"单格/15d-地漏里的眼睛.gif"}]},{"no":"16","title":"怪奇博物馆","file":"四格/16-怪奇博物馆.gif","shots":[{"no":"16a","title":"留声机里的回声螺","scene":"怪奇博物馆","file":"单格/16a-留声机里的回声螺.gif"},{"no":"16b","title":"浮空鸟笼和钥匙鸟","scene":"怪奇博物馆","file":"单格/16b-浮空鸟笼和钥匙鸟.gif"},{"no":"16c","title":"鲸鱼茶壶开了","scene":"怪奇博物馆","file":"单格/16c-鲸鱼茶壶开了.gif"},{"no":"16d","title":"鞋子里长出蘑菇","scene":"怪奇博物馆","file":"单格/16d-鞋子里长出蘑菇.gif"}]},{"no":"17","title":"海水退去以后","file":"四格/17-海水退去以后.gif","shots":[{"no":"17a","title":"头盔里的水母","scene":"怪奇博物馆","file":"单格/17a-头盔里的水母.gif"},{"no":"17b","title":"浴缸轮船","scene":"怪奇博物馆","file":"单格/17b-浴缸轮船.gif"},{"no":"17c","title":"独轮鱼骨","scene":"怪奇博物馆","file":"单格/17c-独轮鱼骨.gif"},{"no":"17d","title":"鲸骨间的小鱼","scene":"怪奇博物馆","file":"单格/17d-鲸骨间的小鱼.gif"}]},{"no":"18","title":"不太寻常的器物","file":"四格/18-不太寻常的器物.gif","shots":[{"no":"18a","title":"甲虫相机吐出照片","scene":"怪奇博物馆","file":"单格/18a-甲虫相机吐出照片.gif"},{"no":"18b","title":"会响的钟楼","scene":"怪奇博物馆","file":"单格/18b-会响的钟楼.gif"},{"no":"18c","title":"晶洞里的村庄","scene":"怪奇博物馆","file":"单格/18c-晶洞里的村庄.gif"},{"no":"18d","title":"长出蘑菇的打字机","scene":"怪奇博物馆","file":"单格/18d-长出蘑菇的打字机.gif"}]},{"no":"19","title":"今天的访客","file":"四格/19-今天的访客.gif","shots":[{"no":"19a","title":"馆长的放大镜","scene":"怪奇博物馆","file":"单格/19a-馆长的放大镜.gif"},{"no":"19b","title":"读地图的访客","scene":"怪奇博物馆","file":"单格/19b-读地图的访客.gif"},{"no":"19c","title":"气球牵着小孩","scene":"怪奇博物馆","file":"单格/19c-气球牵着小孩.gif"},{"no":"19d","title":"搬箱子的人","scene":"怪奇博物馆","file":"单格/19d-搬箱子的人.gif"}]},{"no":"20","title":"醒着还是睡着","file":"四格/20-醒着还是睡着.gif","shots":[{"no":"20a","title":"起飞的望远镜猫头鹰","scene":"怪奇博物馆","file":"单格/20a-起飞的望远镜猫头鹰.gif"},{"no":"20b","title":"被单下的客人","scene":"怪奇博物馆","file":"单格/20b-被单下的客人.gif"},{"no":"20c","title":"长椅上的猫","scene":"怪奇博物馆","file":"单格/20c-长椅上的猫.gif"},{"no":"20d","title":"楼梯上有脚步声","scene":"怪奇博物馆","file":"单格/20d-楼梯上有脚步声.gif"}]},{"no":"21","title":"修复室的工作","file":"四格/21-修复室的工作.gif","shots":[{"no":"21a","title":"抽屉里的帮手","scene":"怪奇博物馆","file":"单格/21a-抽屉里的帮手.gif"},{"no":"21b","title":"查图鉴的小虫","scene":"怪奇博物馆","file":"单格/21b-查图鉴的小虫.gif"},{"no":"21c","title":"横行的清扫车","scene":"怪奇博物馆","file":"单格/21c-横行的清扫车.gif"},{"no":"21d","title":"纪念章落下","scene":"怪奇博物馆","file":"单格/21d-纪念章落下.gif"}]},{"no":"22","title":"请往这边走","file":"四格/22-请往这边走.gif","shots":[{"no":"22a","title":"转向的导览牌","scene":"怪奇博物馆","file":"单格/22a-转向的导览牌.gif"},{"no":"22b","title":"阅读灯亮了","scene":"怪奇博物馆","file":"单格/22b-阅读灯亮了.gif"},{"no":"22c","title":"投币望远镜","scene":"怪奇博物馆","file":"单格/22c-投币望远镜.gif"},{"no":"22d","title":"有尾巴的导览员","scene":"怪奇博物馆","file":"单格/22d-有尾巴的导览员.gif"}]},{"no":"23","title":"穿过回廊","file":"四格/23-穿过回廊.gif","shots":[{"no":"23a","title":"回廊的飞蛾","scene":"怪奇博物馆","file":"单格/23a-回廊的飞蛾.gif"},{"no":"23b","title":"门里面还有谁","scene":"怪奇博物馆","file":"单格/23b-门里面还有谁.gif"},{"no":"23c","title":"鲸鱼饮水台","scene":"怪奇博物馆","file":"单格/23c-鲸鱼饮水台.gif"},{"no":"23d","title":"传送口的小怪兽","scene":"怪奇博物馆","file":"单格/23d-传送口的小怪兽.gif"}]},{"no":"24","title":"全员到齐","file":"四格/24-全员到齐.gif","shots":[{"no":"24a","title":"五位演员回到银幕","scene":"暗店街","file":"单格/24a-五位演员回到银幕.gif"},{"no":"24b","title":"标本柜点名","scene":"怪奇博物馆","file":"单格/24b-标本柜点名.gif"},{"no":"24c","title":"五位乘客上车","scene":"雨停旧货市","file":"单格/24c-五位乘客上车.gif"},{"no":"24d","title":"等最后一滴雨","scene":"雨停旧货市","file":"单格/24d-等最后一滴雨.gif"}]}],"mode":"one"};
+const $=id=>document.getElementById(id);
+const singles=albums.flatMap(a=>a.shots);
+const directions=['左上','右上','左下','右下'];
+let four=mode!=='one',index=0;
+$('four').hidden=mode==='one';$('one').hidden=mode==='four';
+function show(){
+  const album=albums[Math.floor(index/4)],cur=four?album:singles[index];
+  const items=four?albums:singles;
+  const pos=four?Math.floor(index/4):index;
+  const src=mode==='all'?cur.file:cur.file.split('/').pop();
+  $('gif').alt=cur.title;$('gif').src=src;
+  $('save').href=src;$('save').download=src.split('/').pop();
+  $('counter').value=String(pos+1).padStart(2,'0')+' / '+items.length;
+  $('title').textContent=cur.title;$('code').textContent='Nº '+cur.no;
+  $('info').textContent=(four?'866 × 698':'420 × 336')+'　·　20 fps';
+  $('one').setAttribute('aria-pressed',!four);$('four').setAttribute('aria-pressed',four);
+  document.body.classList.toggle('single',!four);
+  $('pick').replaceChildren(...items.map((item,i)=>new Option(item.no+'　'+item.title,i)));
+  $('pick').value=pos;
+  $('list').replaceChildren(...album.shots.map((item,i)=>{
+    const btn=document.createElement('button');btn.disabled=mode==='four';
+    const b=document.createElement('b');b.textContent=item.no;
+    const span=document.createElement('span');span.textContent=item.title;
+    const small=document.createElement('small');small.textContent=directions[i]+' · '+item.scene;
+    span.append(small);btn.append(b,span);
+    btn.setAttribute('aria-current',!four&&i===index%4);
+    btn.onclick=()=>{index=index-index%4+i;four=false;show()};
+    return btn;
+  }));
+  $('tip').textContent='用键盘方向键翻页。'+(mode==='all'?'点片名可以单看一个镜头，切回四宫格就能找到它原来的位置。':'文件名前的数字是组号，字母按左上、右上、左下、右下排列。');
+}
+function go(dir){index=(index+singles.length+dir*(four?4:1))%singles.length;show()}
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+$('one').onclick=()=>{four=false;show()};$('four').onclick=()=>{four=true;show()};
+$('pick').onchange=()=>{index=+$('pick').value*(four?4:1);show()};
+document.addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT'||e.altKey||e.metaKey||e.ctrlKey)return;
+ if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1);
+});
+show();
+</script>
+</body></html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>街角放映室 · 动图集</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{--book:"Songti SC","STSong","Noto Serif CJK SC",serif;--sans:system-ui,"PingFang SC",sans-serif;font:15px/1.5 var(--sans);color:#101010;background:#fff}
+body,h1,h2,figure{margin:0}
+body{display:grid;min-height:100svh;place-items:center;padding:20px}
+main{width:min(100%,1210px)}
+header,.nav,.controls,.caption,.row,.types{display:flex;align-items:center}
+header{gap:14px;border-bottom:4px double;padding-bottom:13px;margin-bottom:18px}
+header svg{width:58px;height:44px;flex-shrink:0}
+h1,h2{font-family:var(--book);letter-spacing:.05em;font-weight:900}
+h1{font-size:28px}
+.types{margin-left:auto;gap:5px}
+button,select,a{border:1.5px solid #111;border-radius:0;background:#fff;color:inherit;font:inherit;cursor:pointer;touch-action:manipulation;min-height:40px;text-decoration:none;padding:5px 14px}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:2px dashed;outline-offset:3px}
+[aria-pressed=true],.file{color:#fff;background:#111;border-color:#111}
+.layout{display:grid;grid-template-columns:minmax(0,866px) minmax(235px,1fr);gap:30px;align-items:start}
+.stage{display:grid;place-items:center;position:relative;background:radial-gradient(#c1c1c1 .65px,transparent .9px) 0 0 / 5px 5px;aspect-ratio:866/698;outline:1px solid #111}
+#gif{display:block;width:100%;height:auto;background:white}
+.single #gif{width:min(100%,525px);box-shadow:0 0 0 2px white,0 0 0 4px #111}
+.nav{gap:9px;justify-content:space-between;margin-top:13px}
+.controls{gap:6px}
+.file{margin-left:auto;white-space:nowrap}
+output{font:italic 18px Georgia,serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+aside{padding-top:4px}
+.row{justify-content:space-between;gap:8px}
+#code{font:bold italic 28px Georgia,serif;white-space:nowrap}
+#info{font:13px/1.4 var(--sans);color:#454545}
+h2{font-size:24px;margin:12px 0 17px;line-height:1.35}
+select{padding:6px 8px;width:100%;font-size:16px;margin-bottom:18px}
+.parts{border-top:3px solid}
+.parts button{display:flex;gap:12px;text-align:left;align-items:center;width:100%;border:0;border-bottom:1px solid #aaa;padding:15px 3px;line-height:1.4}
+.parts b{font:italic 17px Georgia;min-width:32px}
+.parts span{font:500 15px/1.4 var(--book)}
+.parts small{color:#666;display:block;font:12px/1.4 var(--sans);margin-top:3px}
+.parts button:disabled{cursor:default;opacity:1}
+.parts [aria-current=true]{background:#111;color:white;padding-left:8px}
+.parts [aria-current=true] small{color:#ddd}
+.tip{font:13px/1.65 var(--sans);color:#484848;margin-top:18px}
+@media(hover:hover){button:not(:disabled):hover,.file:hover{box-shadow:inset 0 -3px #919191}}
+@media(max-width:840px){
+ body{display:block;padding:15px}
+ header{gap:6px;margin-bottom:12px;padding-bottom:9px}
+ header svg{width:32px;height:32px}
+ h1,h2{font-size:20px}h2{margin:6px 0 12px}
+ .layout{display:block}aside{margin-top:15px;padding-top:12px;border-top:1px solid}
+ button,a{padding:5px 9px;font-size:14px;min-height:38px}
+ .single #gif{max-width:84%}
+ .nav{margin-top:10px}#code{font-size:23px}
+ output{font-size:14px}
+ .parts{display:grid;grid-template-columns:1fr 1fr}
+ .parts button{gap:4px;padding:11px 2px}
+ .parts span{font-size:14px}
+ .tip{display:none}
+}
+@media(max-width:360px){header svg{display:none}h1{font-size:18px}.nav{gap:4px}button,a{font-size:13px;padding:4px 6px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg viewBox="0 0 62 46" aria-hidden="true" stroke="#111" stroke-width="2" fill="#fff" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="17" cy="12" r="10"/><circle cx="39" cy="12" r="10"/>
+<path d="M7 20H47V39H7ZM47 25L59 19V40L47 34Z" fill="#111"/>
+<path d="M17 40L11 45M35 40L42 45M13 25H41" /><path d="M18 27V33M32 27V33" stroke="white" stroke-width="3"/>
+<g fill="#111" stroke="none"><circle cx="17" cy="7" r="2.3"/><circle cx="13" cy="15" r="2.3"/><circle cx="21" cy="15" r="2.3"/><circle cx="39" cy="7" r="2.3"/><circle cx="35" cy="15" r="2.3"/><circle cx="43" cy="15" r="2.3"/></g>
+</svg>
+<h1>街角放映室</h1>
+<div class="types"><button id="four">四宫格</button><button id="one">单张</button></div>
+</header>
+<div class="layout">
+<figure>
+<div class="stage"><img id="gif" alt=""></div>
+<div class="nav"><div class="controls"><button id="prev" aria-label="上一张">← 上一张</button><button id="next" aria-label="下一张">下一张 →</button></div><output id="counter"></output><a class="file" id="save" download>保存 GIF</a></div>
+</figure>
+<aside>
+<div class="row"><b id="code"></b><span id="info"></span></div>
+<h2 id="title" aria-live="polite"></h2>
+<select aria-label="选择任意一张动图" id="pick"></select>
+<div class="parts" id="list"></div>
+<p class="tip" id="tip"></p>
+</aside>
+</div>
+</main>
+<script>
+const {albums,mode}=/*CONFIG*/null;
+const $=id=>document.getElementById(id);
+const singles=albums.flatMap(a=>a.shots);
+const directions=['左上','右上','左下','右下'];
+let four=mode!=='one',index=0;
+$('four').hidden=mode==='one';$('one').hidden=mode==='four';
+function show(){
+  const album=albums[Math.floor(index/4)],cur=four?album:singles[index];
+  const items=four?albums:singles;
+  const pos=four?Math.floor(index/4):index;
+  const src=mode==='all'?cur.file:cur.file.split('/').pop();
+  $('gif').alt=cur.title;$('gif').src=src;
+  $('save').href=src;$('save').download=src.split('/').pop();
+  $('counter').value=String(pos+1).padStart(2,'0')+' / '+items.length;
+  $('title').textContent=cur.title;$('code').textContent='Nº '+cur.no;
+  $('info').textContent=(four?'866 × 698':'420 × 336')+'　·　20 fps';
+  $('one').setAttribute('aria-pressed',!four);$('four').setAttribute('aria-pressed',four);
+  document.body.classList.toggle('single',!four);
+  $('pick').replaceChildren(...items.map((item,i)=>new Option(item.no+'　'+item.title,i)));
+  $('pick').value=pos;
+  $('list').replaceChildren(...album.shots.map((item,i)=>{
+    const btn=document.createElement('button');btn.disabled=mode==='four';
+    const b=document.createElement('b');b.textContent=item.no;
+    const span=document.createElement('span');span.textContent=item.title;
+    const small=document.createElement('small');small.textContent=directions[i]+' · '+item.scene;
+    span.append(small);btn.append(b,span);
+    btn.setAttribute('aria-current',!four&&i===index%4);
+    btn.onclick=()=>{index=index-index%4+i;four=false;show()};
+    return btn;
+  }));
+  $('tip').textContent='用键盘方向键翻页。'+(mode==='all'?'点片名可以单看一个镜头，切回四宫格就能找到它原来的位置。':'文件名前的数字是组号，字母按左上、右上、左下、右下排列。');
+}
+function go(dir){index=(index+singles.length+dir*(four?4:1))%singles.length;show()}
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+$('one').onclick=()=>{four=false;show()};$('four').onclick=()=>{four=true;show()};
+$('pick').onchange=()=>{index=+$('pick').value*(four?4:1);show()};
+document.addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT'||e.altKey||e.metaKey||e.ctrlKey)return;
+ if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1);
+});
+show();
+</script>
+</body></html>

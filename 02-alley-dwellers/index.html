@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f4f4">
+  <meta name="description" content="拨开鱼骨巷的树叶，碰响象鼻公园的滑梯踏板，在两幅黑白等距漫画里寻找九位住民。">
+  <link rel="icon" href="data:,">
+  <title>街角住民 · jeux arcade</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="illustrations.js"></script>
+  <script defer src="street.js"></script>
+  <script defer src="park-world.js?v=ink2"></script>
+  <script defer src="park-props.js?v=ink2"></script>
+  <script defer src="park.js?v=ink2"></script>
+  <script defer src="game.js?v=ink2"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead">
+      <div>
+        <a class="back" href="../index.html"><canvas data-icon="back" width="32" height="32" aria-hidden="true"></canvas>jeux arcade</a>
+        <div class="wordmark">
+          <canvas id="emblem" width="124" height="108" aria-hidden="true"></canvas>
+          <h1>街角住民</h1>
+        </div>
+      </div>
+      <nav class="tools" aria-label="游戏设置">
+        <button id="sound" type="button" aria-pressed="false"><canvas data-icon="mute" width="36" height="36" aria-hidden="true"></canvas><span id="sound-label">声音关</span></button>
+        <button id="help-open" type="button"><canvas data-icon="help" width="36" height="36" aria-hidden="true"></canvas>玩法</button>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <section class="map-panel" aria-labelledby="street-name">
+        <div class="map-bar">
+          <h2 id="street-name" class="visually-hidden">鱼骨巷</h2>
+          <nav class="level-nav" aria-label="选择关卡">
+            <a href="?level=1" data-level="1" aria-label="第一关 鱼骨巷"><small>01</small>鱼骨巷</a>
+            <a href="?level=2" data-level="2" aria-label="第二关 象鼻公园"><small>02</small>象鼻公园</a>
+          </nav>
+          <div class="explored"><span>已探索</span><b id="explored">00 / 18</b></div>
+        </div>
+        <div class="viewport" id="viewport" aria-label="可探索的等距街区">
+          <div class="world" id="world">
+            <img id="street-image" width="1536" height="1024" draggable="false" alt="鱼骨巷的等距鸟瞰图。低矮的商铺沿水渠排开，屋顶晾着衣服，斜巷里挤着许多日常物件。">
+            <canvas id="action-layer" width="1536" height="1024" aria-hidden="true"></canvas>
+            <div id="hotspots" role="group" aria-label="街巷里的物件"></div>
+            <div id="direction-ring" hidden aria-hidden="true"></div>
+          </div>
+          <span id="echo" aria-hidden="true" hidden></span>
+        </div>
+        <div class="map-rail">
+          <div class="field-note" role="status" aria-live="polite" aria-atomic="true">
+            <canvas data-icon="hand" width="40" height="40" aria-hidden="true"></canvas><span id="field-note">拨动物件，再点一下露面的住民。</span>
+          </div>
+          <div class="zoom" role="group" aria-label="地图缩放">
+            <button type="button" id="zoom-out" aria-label="缩小地图" title="缩小">−</button>
+            <button type="button" id="zoom-reset" aria-label="还原全图" title="还原全图">100%</button>
+            <button type="button" id="zoom-in" aria-label="放大地图" title="放大">+</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="journal" aria-labelledby="journal-title">
+        <div class="journal-top">
+          <div class="journal-heading"><h2 id="journal-title">寻访手册</h2><canvas data-icon="book" width="50" height="50" aria-hidden="true"></canvas></div>
+          <div class="tally"><span id="tally-label">已遇见</span><span class="tally-number"><strong id="found-count">0</strong> / <span id="found-total">4</span></span></div>
+          <div class="marks" id="marks" aria-hidden="true"></div>
+        </div>
+        <ul id="portraits" class="portraits" aria-label="住民画像，点选可读线索"></ul>
+        <div class="margin-note">
+          <h3><canvas data-icon="pencil" width="32" height="32" aria-hidden="true"></canvas><span id="margin-title">页边手记</span></h3>
+          <p id="margin-text" aria-live="polite">翻一张住民画像，读读它留下的线索。</p>
+          <button type="button" id="direction" hidden>指个方向 <span aria-hidden="true">↗</span></button>
+          <a id="next-level" href="?level=2" hidden>去第二关 · 象鼻公园</a>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <dialog id="help-dialog" aria-labelledby="help-title">
+    <div class="dialog-top"><h2 id="help-title">寻访须知</h2><button type="button" id="help-close" class="icon-button" aria-label="关闭玩法"><canvas data-icon="close" width="40" height="40" aria-hidden="true"></canvas></button></div>
+    <div id="help-body">
+      <p id="help-intro">鱼骨巷里住着四位邻居。拨开遮住他们的东西，再点一下露面的住民，就能在手册上记下一笔。</p>
+      <dl class="instructions">
+        <dt>摸一摸</dt><dd id="help-touch">点街上的物件，看看会发生什么。全巷有 18 处回应。</dd>
+        <dt>凑近看</dt><dd>用 ＋、− 或滚轮缩放，放大后拖动地图。点倍率回到全图。</dd>
+        <dt>问个路</dt><dd>点手册里的画像读线索，需要时可以让它指个方向。</dd>
+      </dl>
+      <p class="keyboard-note">键盘可用 Tab 选中物件，Enter 或空格互动。</p>
+      <div class="dialog-actions"><button type="button" id="restart-ask" class="text-button">重新寻访本关</button><button type="button" id="help-done" class="solid-button">继续寻访</button></div>
+    </div>
+    <div id="restart-body" hidden>
+      <p>重新寻访会清空当前关卡的住民和物件记录。</p>
+      <div class="dialog-actions"><button type="button" id="restart-cancel" class="text-button">保留记录</button><button type="button" id="restart" class="solid-button">重新开始</button></div>
+    </div>
+  </dialog>
+  <noscript>请启用 JavaScript 来拨动街景里的物件。</noscript>
+</body>
+</html>

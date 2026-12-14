@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5e8c9">
   <title>jeux arcade</title>
-  <meta name="description" content="jeux arcade 是一组可以在浏览器里玩的纸墨风小游戏。每个原型只试一个玩法，看看它能不能让人想再来一局。">
+  <meta name="description" content="可以在浏览器里玩的小游戏。去雨停旧货市找末班车的乘客，在街角拜访住民，或搭上夜巡环线。">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="visual/paper-ink/paper.css">
   <style>
@@ -21,12 +21,47 @@
     .choices a { text-decoration: none; }
     .preview { display: block; width: min(100%, 620px); }
     .preview img { display: block; width: 100%; height: auto; margin: 12px 0 6px; }
+    .alley-entry { display: grid; grid-template-columns: minmax(130px, 1.3fr) minmax(165px, 1fr); align-items: stretch; max-width: 620px; margin-top: 10px; border: 2px solid #191919; background: #fff; color: #191919; text-decoration: none; }
+    .alley-entry img { display: block; width: 100%; height: 146px; object-fit: cover; object-position: 45% 59%; border-right: 2px solid #191919; }
+    .alley-entry span { align-self: center; padding: 12px 15px; }
+    .alley-entry b, .alley-entry small { display: block; }
+    .alley-entry b { margin-top: 7px; text-decoration: underline; text-underline-offset: 4px; }
+    .alley-entry:hover b { text-decoration-thickness: 2px; }
+    @media (max-width: 400px) { .alley-entry { grid-template-columns: 1fr 1fr; } .alley-entry span { padding: 8px; } }
     a:focus-visible { outline: 3px solid var(--pi-ink); outline-offset: 4px; }
   </style>
 </head>
 <body>
   <main>
     <header><h1>jeux arcade</h1></header>
+    <section aria-labelledby="market"><h2 id="market">03 · 雨停旧货市、暗店街与怪奇博物馆</h2>
+      <a class="alley-entry" href="03-rain-market/index.html?level=3">
+        <img src="03-rain-market/art/museum.png" width="3172" height="1984" alt="悬挂着巨大鲸骨的博物馆展厅">
+        <span><small>第三关 · 怪奇博物馆<br>5 件标本 · 33 处互动</small><b>闭馆后去找标本</b></span>
+      </a>
+      <a class="alley-entry" href="03-rain-market/index.html?level=2">
+        <img src="03-rain-market/art/passage.png" width="3172" height="1984" alt="地下通道里的午夜电影院和睡在风管上的猫">
+        <span><small>第二关 · 暗店街<br>5 名演员 · 32 处互动</small><b>去看午夜场</b></span>
+      </a>
+      <a class="alley-entry" href="03-rain-market/index.html">
+        <img src="03-rain-market/art/market.png" width="3172" height="1984" alt="鱼招牌下的电器铺、树下长椅和有轨电车">
+        <span><small>第一关 · 雨停旧货市<br>5 位乘客 · 30 处互动</small><b>赶上末班电车</b></span>
+      </a>
+      <div class="choices">
+        <a class="pi-action" href="03-rain-market/studio.html">分层制作台</a>
+        <a class="pi-action" href="03-rain-market/motion-set/index.html">街角放映室 · 两套 GIF</a>
+      </div>
+    </section>
+    <section aria-labelledby="alley"><h2 id="alley">02 · 街角住民</h2>
+      <a class="alley-entry" href="02-alley-dwellers/index.html?level=2">
+        <img src="02-alley-dwellers/art/elephant-park.png" width="1536" height="1024" alt="藏在街区里的大象滑梯">
+        <span><small>第二关 · 象鼻公园<br>5 位住民 · 18 处互动</small><b>去坐大象滑梯</b></span>
+      </a>
+      <a class="alley-entry" href="02-alley-dwellers/index.html">
+        <img src="02-alley-dwellers/art/fishbone-lane.png" width="1536" height="1024" alt="鱼骨巷的树冠、楼房和街边小铺">
+        <span><small>第一关 · 鱼骨巷<br>4 位住民 · 18 处互动</small><b>拨开树叶找住民</b></span>
+      </a>
+    </section>
     <section aria-labelledby="game"><h2 id="game">01 · 夜巡环线</h2>
       <div class="choices">
         <a class="pi-action primary" href="01-dead-circuit/index.html?mode=bag&amp;seed=23">B · 明袋与押线</a>

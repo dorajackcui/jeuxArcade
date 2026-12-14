@@ -1,6 +1,20 @@
 # jeux arcade
 
-jeux arcade 是一组可以在浏览器里玩的纸墨风小游戏。每个原型只试一个玩法，看看它能不能让人想再来一局。
+jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试一个玩法，看看它能不能让人想再来一局。
+
+## 第二期探索 · 黑白等距寻物
+
+![猫打盹、翻书、售票和赶路的四格动图](03-rain-market/motion.gif)
+
+**街角住民**　[鱼骨巷](https://fishbone-lane.dorajackcui.chatgpt.site/)里，拨开树叶、推开井盖，就能发现躲起来的住民。到了[象鼻公园](https://fishbone-lane.dorajackcui.chatgpt.site/?level=2)，试着让乘客爬上象背，等它从象鼻滑下来，再去落点打招呼。两关各有 18 处互动。
+
+**雨停旧货市**　每关找五位主角。在[旧货市](https://fishbone-lane.dorajackcui.chatgpt.site/market/)送乘客上末班电车，去[暗店街](https://fishbone-lane.dorajackcui.chatgpt.site/market/?level=2)找回跑出胶片的演员，再到[怪奇博物馆](https://fishbone-lane.dorajackcui.chatgpt.site/market/?level=3)把走失的标本送回展柜。
+
+这次把等距构图、1 位黑白制版和动作分层串成了一套制作流程。博物馆从白模阶段就把空馆和展品分开，展品位置、动作和点击范围共用一份清单。在[分层制作台](https://fishbone-lane.dorajackcui.chatgpt.site/market/studio.html)选「浮空鸟笼」，拖动进度条，就能看到笼子提起时露出的钥匙鸟。
+
+[制作笔记](03-rain-market/MUSEUM.md) · [24 张四宫格](03-rain-market/motion-set/四格/) · [96 张单图](03-rain-market/motion-set/单格/)
+
+## 夜巡环线
 
 ![夜巡环线实际游戏画面：第六回合，押线前查看袋中余数](01-dead-circuit/preview.png)
 
@@ -22,6 +36,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 | 目录 | 内容 |
 | --- | --- |
+| [03-rain-market](03-rain-market/) | **雨停旧货市、暗店街与怪奇博物馆** · 三关共 95 处互动。[玩法与画稿](03-rain-market/README.md) · [分层制作](03-rain-market/MUSEUM.md) · [动图集](03-rain-market/motion-set/) |
+| [02-alley-dwellers](02-alley-dwellers/) | **街角住民** · 在 1 位黑白鸟瞰图里拨动物件、寻找住民。[直接试玩](02-alley-dwellers/index.html) · [玩法与美术](02-alley-dwellers/README.md) |
 | [01-dead-circuit](01-dead-circuit/) | **夜巡环线**：十格环线上的骰子生存构筑。[构筑试玩](01-dead-circuit/PLAYTEST.md) · [明袋与押线对照](01-dead-circuit/PLAYTEST-AB.md) |
 | [visual/paper-ink](visual/paper-ink/) | **纸墨 0.1**：六色基础色、原创剪影、纸纹和可选 WebGL2 shader。[设计规范与接入](visual/paper-ink/README.md) |
 

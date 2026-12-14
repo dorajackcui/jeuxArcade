@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>雨停旧货市 · 末班电车</title>
+  <meta name="description" content="雨停了，末班电车在旧货市场还差五位乘客。拨开树叶，挪开井盖，在这幅会动的黑白漫画里找找他们。">
+  <link rel="icon" href="art/walker.svg">
+  <link rel="stylesheet" href="paper.css?v=gallery1">
+  <script src="survey.js?v=gallery1" defer></script>
+  <script src="passage-survey.js?v=gallery1" defer></script>
+  <script src="ink.js?v=gallery1" defer></script>
+  <script src="motion.js?v=gallery1" defer></script>
+  <script src="market.js?v=gallery1" defer></script>
+  <script src="passage.js?v=gallery1" defer></script>
+  <script src="gallery.js?v=gallery1" defer></script>
+  <script src="museum.js?v=gallery1" defer></script>
+  <script src="game.js?v=gallery1" defer></script>
+</head>
+<body>
+  <main id="game">
+    <section id="window" tabindex="0" aria-label="雨停旧货市。拖动画面四处看看，拨动街上的东西。方向键移动，Tab 选物，回车互动。">
+      <div id="world">
+        <img id="map" width="3172" height="1984" alt="雨后，旧电车停在挂着大鱼招牌的杂货铺前，路两边摆满了旧书和家什。" draggable="false">
+        <canvas id="ink" width="3172" height="1984" aria-hidden="true"></canvas>
+        <div id="places"></div>
+      </div>
+      <div id="loading"><img src="art/walker.svg" width="78" height="78" alt=""><span>等一等，雨就要停了。</span></div>
+      <div id="post" role="status" aria-live="polite" hidden></div>
+    </section>
+    <footer>
+      <div class="sign">
+        <img src="art/walker.svg" alt="" draggable="false">
+        <div><h1>雨停旧货市</h1>
+          <div class="counter"><span id="verb">找乘客</span><strong id="count">0</strong><span class="slash">/</span>5</div>
+          <nav id="routes" aria-label="其他关卡"><a id="other" href="?level=2">02 暗店街</a><a id="extra" href="?level=3">03 怪奇博物馆</a></nav>
+        </div>
+      </div>
+      <nav id="portraits" aria-label="找出五位乘客，点画像看线索"></nav>
+      <div id="tools">
+        <div class="glass" aria-label="缩放">
+          <button id="out" title="缩小" aria-label="缩小"><svg viewBox="0 0 28 28"><path d="M5 14L23 14"/></svg></button>
+          <button id="fit" title="全图 / 恢复视野" aria-label="全图或恢复视野"><svg viewBox="0 0 28 28"><path d="M4 11V5H11M17 5H24V11M24 17V23H17M11 23H4V17"/></svg></button>
+          <button id="in" title="放大" aria-label="放大"><svg viewBox="0 0 28 28"><path d="M5 14L23 14M14 5V23"/></svg></button>
+        </div>
+        <button id="sound" class="round" title="声音" aria-label="声音" aria-pressed="false"><svg viewBox="0 0 28 28"><path d="M3 11L8 11L14 5Q15 4 15 6L15 22Q15 24 14 23L8 17H3Z" fill="currentColor"/><path class="loud" d="M19 10Q22 14 19 18M22 6Q29 14 22 22"/><path class="mute" d="M19 11L25 17M19 17L25 11"/></svg></button>
+        <button id="copy" class="round" title="复制试玩链接" aria-label="复制试玩链接"><svg viewBox="0 0 28 28"><path d="M9 12L19 7M9 16L19 21"/><circle cx="6" cy="14" r="3.5"/><circle cx="21" cy="5.5" r="3.5"/><circle cx="21" cy="22.5" r="3.5"/></svg></button>
+        <button id="guide" class="round" title="玩法、分享和重新开始" aria-label="玩法、分享和重新开始"><svg viewBox="0 0 28 28"><path stroke-width="3" d="M8.5 10C8 2 21 2 20 10C19.5 14 14 13 14 17"/><circle cx="14" cy="22" r="1.8" stroke="none" fill="currentColor"/></svg></button>
+      </div>
+      <aside id="clue" hidden>
+        <div><b id="who"></b><p id="words"></p></div>
+        <button id="point" class="small">指个方向</button>
+        <button class="cross" id="shut" aria-label="收起线索"></button>
+      </aside>
+    </footer>
+  </main>
+  <dialog id="note">
+    <button class="cross" id="close" aria-label="关闭"></button>
+    <section id="how">
+      <img class="mascot" src="art/walker.svg" alt="">
+      <h2>电车还在等谁？</h2>
+      <p>雨停了，末班车还差五位乘客。点一点街上的物件，或者用手拨开它们。看见露面的乘客，再点一下，请他上车。</p>
+      <p>点画像可以读线索。拖动画面四处逛，用滚轮或双指缩放。键盘可以用方向键、加减号、Tab 和回车。</p>
+      <p class="meter" id="meter"></p>
+      <div class="actions"><button id="again" class="small">重新开始</button><button id="share" class="solid">复制试玩链接</button></div>
+    </section>
+    <section id="ask" hidden>
+      <h2>再逛一次？</h2><p>乘客会回到藏身处，市集里的机关也会复原。</p>
+      <div class="actions"><button class="small" id="stay">保留进度</button><button class="solid" id="restart">重新开始</button></div>
+    </section>
+    <section id="finish" hidden>
+      <canvas id="car" width="660" height="240" aria-label="坐满五位乘客的末班车"></canvas>
+      <h2>五位都上车了。</h2><p>门要关的时候，天上掉下来最后一滴雨。<br>司机又把门打开，等它也上了车。</p>
+      <a id="next" href="?level=2">下一站　暗店街</a>
+      <div class="actions"><button id="wander" class="small">留在市集</button><button class="solid" id="replay">再玩一次</button></div>
+    </section>
+  </dialog>
+  <noscript>请启用 JavaScript 来逛这座旧货市。</noscript>
+</body>
+</html>
