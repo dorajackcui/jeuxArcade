@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一颗泡泡的手感 · jeux arcade 第三期</title>
+  <meta name="theme-color" content="#fff8e8">
+  <link rel="icon" href="art/box.svg">
+  <link rel="stylesheet" href="process/studio.css">
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="https://github.com/dorajackcui/jeuxArcade"><img src="art/box.svg" width="34" height="34" alt="">jeux arcade</a>
+    <nav aria-label="本期目录">
+      <a href="#motion">起伏</a><a href="#listen">声音</a><a href="#edits">旧稿</a><a href="#sources">资产</a>
+    </nav>
+  </header>
+  <main>
+    <section class="wrap intro" aria-labelledby="title">
+      <div class="lead">
+        <p class="kicker">制作手记　/　第三期</p>
+        <h1 id="title">一颗泡泡<br>的<em>手感</em>。</h1>
+        <p>POP! 解压气泡膜</p>
+        <p>慢慢按下一颗，或一口气划过一整排。做一件数字玩具，怎样让隔着屏幕的手指感觉到里面鼓着空气？</p>
+        <p class="links"><a href="index.html">戳一张膜 ↗</a><a href="index.html?mode=peek">玩 4×4 ↗</a></p>
+      </div>
+      <figure class="hero">
+        <div class="shots">
+          <img src="process/day.webp" alt="青绿色气泡与珊瑚色桌面，窗影贯穿整张膜">
+          <img hidden src="process/night.webp" alt="夜间蓝紫工位，泡顶映出圆形吊灯">
+          <video hidden src="process/inflate.mp4" poster="process/four.webp" controls muted playsinline preload="none" aria-label="4×4 泡泡鼓起和回落的静音录屏"></video>
+        </div>
+        <figcaption>
+          <div class="choices" id="scene" role="group" aria-label="切换试玩画面">
+            <button aria-pressed="true">日光</button>
+            <button aria-pressed="false">夜班</button>
+            <button aria-pressed="false">4×4 录屏</button>
+          </div>
+          <small>POP!　/　V7</small>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="wrap light">
+      <div>
+        <h2>先把光摆好</h2>
+        <p>看 <a href="https://aggrocrab.com/Going-Under">Going Under</a> 的办公室时，最吸引我们的是一整片斜切进来的阳光。到了这张桌上，窗影从杯罐旁边一直穿过底膜。亮处的泡顶映出两扇小窗，夜里换成一盏圆灯。</p>
+      </div>
+      <div id="swatches" aria-label="工位和泡泡的源色"></div>
+    </section>
+    <section id="motion">
+      <div class="wrap experiment">
+        <div>
+          <p class="kicker">01　/　膜面的起伏</p>
+          <h2>空气从中间顶起来。</h2>
+          <p>封边留在桌上。指尖戳中时，中心先凹一下。错过它，褶皱会慢慢回到原处。拖动滑杆，看看 16 档起伏里高光是怎么移动的。</p>
+          <div class="timing">
+            <span><b>465</b> 鼓起</span><span><b>620</b> 回落</span><span><b>146</b> 按瘪</span>
+          </div>
+          <small>单位为毫秒，按通常动态设置展示。</small>
+        </div>
+        <div class="specimen">
+          <div class="frames" aria-hidden="true">
+            <canvas width="152" height="152"></canvas>
+            <canvas width="152" height="152"></canvas>
+            <canvas width="152" height="152"></canvas>
+          </div>
+          <div class="track"><span>瘪</span><input type="range" id="lift" min="0" max="15" value="9" aria-label="中间泡泡的充气程度"><span>鼓</span></div>
+          <div class="actions">
+            <button id="rise">鼓起来</button>
+            <button id="rest">慢慢回落</button>
+            <button id="hit">戳一下</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap" id="listen">
+      <p class="kicker">02　/　录音样本</p>
+      <div class="sectionhead">
+        <h2>七张膜，七种回声。</h2>
+        <p>点任意一颗试听。13 声实录轮流打头，软木塞、水滴和吸盘接在后面。连按几次，留意尾音怎么让开。</p>
+      </div>
+      <div id="bank" role="group" aria-label="七种气泡膜试听"></div>
+      <p id="hearing" role="status">试着交替点巨型和迷你，听同一种录音怎样有了不同的重量。</p>
+    </section>
+    <section class="wrap" id="edits">
+      <p class="kicker">03　/　旧稿对照</p>
+      <div class="sectionhead">
+        <h2>我们删掉了什么？</h2>
+        <div class="choices" id="compare" role="group" aria-label="选择前后对照">
+          <button aria-pressed="true">平面描边</button><button aria-pressed="false">火焰</button><button aria-pressed="false">换肤</button><button aria-pressed="false">空位</button>
+        </div>
+      </div>
+      <div class="pairs">
+        <figure><img src="process/flat.webp" alt="最初的格纸平面稿"><figcaption>最初的格纸桌面</figcaption></figure>
+        <figure><img src="process/volume.webp" alt="第一版立体工位"><figcaption>第一轮立体光影</figcaption></figure>
+        <figure hidden><img src="process/fire.webp" alt="顶部的火焰和连击数字"><figcaption>顶部火焰和连击数</figcaption></figure>
+        <figure hidden><img src="process/wave.webp" alt="反光和同事的反应"><figcaption>膜面反光和同事的舞步</figcaption></figure>
+        <figure hidden><img src="process/skins.webp" alt="早期的九种材质收藏"><figcaption>早期的材质收藏</figcaption></figure>
+        <figure hidden><img src="process/tray.webp" alt="七种可玩的膜"><figcaption>七种能直接戳的膜</figcaption></figure>
+        <figure hidden><img src="process/six.webp" alt="旧版 24 个浅凹痕"><figcaption>旧版 6×4 浅凹痕</figcaption></figure>
+        <figure hidden><img src="process/four.webp" alt="4×4 折叠与鼓起的泡泡"><figcaption>固定 4×4，瘪泡仍在</figcaption></figure>
+      </div>
+      <p id="decision" aria-live="polite"></p>
+    </section>
+    <footer id="sources">
+      <div class="wrap">
+        <p class="kicker">04　/　接着做</p>
+        <h2>打开这一期的工作文件</h2>
+        <p class="links"><a href="MAKING.md">制作手记 ↗</a><a href="ASSETS.md">资产清单 ↗</a><a href="AUDIO.md">录音出处 ↗</a><a href="RELEASE.md">发行前检查 ↗</a></p>
+      </div>
+    </footer>
+  </main>
+  <img hidden id="poses" src="art/peek.webp" alt="">
+  <img hidden id="domes" src="art/domes.webp" alt="">
+  <script src="recordings.js"></script>
+  <script src="sound.js"></script>
+  <script src="process/studio.js"></script>
+</body>
+</html>

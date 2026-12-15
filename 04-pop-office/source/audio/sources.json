@@ -1,0 +1,133 @@
+{
+  "evidence": {
+    "bubblepop": "https://github.com/Maxma1104/BubblePop/blob/ce0da6f9f132f3fbca11cd929240c41a94ba7417/README.md",
+    "duo": "https://github.com/seichris/duo-sound/blob/1ee0d439697a821c1eb8f7e3d3698e25c398adc8/Sources/DuoSoundCore/Resources/RecordedSounds/manifest.json",
+    "kenney": "https://github.com/mge372585-png/kenney-audio-packs/tree/72299517d40a4b0f04e2bb9cfc425ad4f9203813"
+  },
+  "archives": {
+    "impact-sounds.zip": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8",
+    "interface-sounds.zip": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+  },
+  "inputs": [
+    {
+      "file": "dan.mp3",
+      "original_title": "Bubble Wrap Pop",
+      "creator": "thedapperdan",
+      "source_url": "https://freesound.org/people/thedapperdan/sounds/199924/",
+      "license_spdx": "CC0-1.0",
+      "sha256": "57fab9d57da655b32226fd3bd928e48990a50b502fe9242476979b00adb30db1",
+      "source_kind": "hq-mp3-preview",
+      "evidence": "bubblepop"
+    },
+    {
+      "file": "canTab.wav",
+      "original_title": "Opening Can",
+      "creator": "tripjazz",
+      "source_url": "https://freesound.org/people/tripjazz/sounds/509247/",
+      "license_spdx": "CC0-1.0",
+      "sha256": "89bf3023db5d916539940a5ab9cc34d6808e6ee19f311c3aac289f61e68e3abc",
+      "source_kind": "official-public-mp3-preview",
+      "evidence": "duo"
+    },
+    {
+      "file": "corkPop.wav",
+      "original_title": "Cork pop",
+      "creator": "dr19",
+      "source_url": "https://freesound.org/people/dr19/sounds/575527/",
+      "license_spdx": "CC0-1.0",
+      "sha256": "d66bb39c6d0cc115c768f9a21744ae5f64a6e2e7a331f744804f6fe42caa57a5",
+      "source_kind": "official-public-mp3-preview",
+      "evidence": "duo"
+    },
+    {
+      "file": "waterPlip.wav",
+      "original_title": "Water drop (splash)",
+      "creator": "bolkmar",
+      "source_url": "https://freesound.org/people/bolkmar/sounds/451126/",
+      "license_spdx": "CC0-1.0",
+      "sha256": "58051f7e4c5301120e7b5f50b48a37527c0168d1684df8f8676d7f7c1d7cc60c",
+      "source_kind": "official-public-mp3-preview",
+      "evidence": "duo"
+    },
+    {
+      "file": "bubblePop.wav",
+      "original_title": "plastic - bubble wrap - single pop.wav",
+      "creator": "Anthousai",
+      "source_url": "https://freesound.org/people/Anthousai/sounds/399334/",
+      "license_spdx": "CC0-1.0",
+      "sha256": "a99a1758bfa2f3672c4ce6d3231141b925dc02f52239904dc9f93fb8f854f749",
+      "source_kind": "official-public-mp3-preview",
+      "evidence": "duo"
+    },
+    {
+      "file": "suctionPlop.wav",
+      "original_title": "Suction Cup",
+      "creator": "michorvath",
+      "source_url": "https://freesound.org/people/michorvath/sounds/386885/",
+      "license_spdx": "CC0-1.0",
+      "sha256": "43d90dbb8fe65f4fc6feec7c107e2dafc835a31f62e5622a731b9ea1a8baef07",
+      "source_kind": "official-public-mp3-preview",
+      "evidence": "duo"
+    },
+    {
+      "file": "pageFlick.wav",
+      "original_title": "turn_page.wav",
+      "creator": "laleksic",
+      "source_url": "https://opengameart.org/node/143670",
+      "license_spdx": "CC0-1.0",
+      "sha256": "60d4eccd1537b6fd681f15901cc915c5e7bcde8510adfb0523db19a6e4478d75",
+      "source_kind": "original-archive-member",
+      "evidence": "duo"
+    },
+    {
+      "file": "impactSoft_medium_000.ogg",
+      "original_title": "Impact Sounds 1.0",
+      "creator": "Kenney",
+      "source_url": "https://kenney.nl/assets/impact-sounds",
+      "license_spdx": "CC0-1.0",
+      "sha256": "7d3ba0bb5e60a11b5d3e558c141303dcf494256675fbf753c0d252d2cf0481e3",
+      "archive": "impact-sounds.zip",
+      "evidence": "kenney"
+    },
+    {
+      "file": "impactGlass_light_001.ogg",
+      "original_title": "Impact Sounds 1.0",
+      "creator": "Kenney",
+      "source_url": "https://kenney.nl/assets/impact-sounds",
+      "license_spdx": "CC0-1.0",
+      "sha256": "05e513fbd42829060eb37855f8c3866722ec5c39a8937c9bfde518cc609effa2",
+      "archive": "impact-sounds.zip",
+      "evidence": "kenney"
+    },
+    {
+      "file": "impactBell_heavy_000.ogg",
+      "original_title": "Impact Sounds 1.0",
+      "creator": "Kenney",
+      "source_url": "https://kenney.nl/assets/impact-sounds",
+      "license_spdx": "CC0-1.0",
+      "sha256": "94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f",
+      "archive": "impact-sounds.zip",
+      "evidence": "kenney"
+    },
+    {
+      "file": "drop_003.ogg",
+      "original_title": "Interface Sounds 1.0",
+      "creator": "Kenney",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "license_spdx": "CC0-1.0",
+      "sha256": "43d086d50f90493a98cd2e09aa6dbf150d164f1578e1ec768d21cb185571ad87",
+      "archive": "interface-sounds.zip",
+      "evidence": "kenney"
+    },
+    {
+      "file": "confirmation_004.ogg",
+      "original_title": "Interface Sounds 1.0",
+      "creator": "Kenney",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "license_spdx": "CC0-1.0",
+      "sha256": "568967a3d9f8a8f6af54ea01729c4882284308f2a27d78c07ffd7ee0d6951661",
+      "archive": "interface-sounds.zip",
+      "evidence": "kenney"
+    }
+  ]
+}

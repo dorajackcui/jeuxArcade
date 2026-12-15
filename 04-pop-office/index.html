@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#403482">
+  <title>POP! 解压气泡膜</title>
+  <meta name="description" content="纸箱同事给你寄来了一叠气泡膜。点一下，或按住滑过去，听听有多脆。">
+  <link rel="icon" href="art/box.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="recordings.js"></script>
+  <script defer src="sound.js"></script>
+  <script defer src="effects.js"></script>
+  <script defer src="album.js"></script>
+  <script defer src="light.js"></script>
+  <script defer src="film.js"></script>
+  <script defer src="surface.js"></script>
+  <script defer src="peek.js"></script>
+  <script defer src="desk.js"></script>
+  <script defer src="keys.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <g id="star">
+        <path d="M47 28Q50 22 53 28L59 40L72 42Q78 43 73 48L64 57L66 69Q67 75 61 72L50 66L39 72Q33 75 34 69L36 57L27 48Q22 43 28 42L41 40Z"/>
+      </g>
+      <linearGradient id="enamel" x1=".2" y1="0" x2=".75" y2="1">
+        <stop stop-color="#fff"/><stop offset=".54" stop-color="#fffbd5"/>
+        <stop offset=".55" stop-color="#fff6dd"/><stop offset="1" stop-color="#fff1cc"/>
+      </linearGradient>
+      <g id="lucky" transform="translate(1 0)">
+        <use href="#star" fill="#b65d38" stroke="#b65d38" stroke-width="3" y="3"/>
+        <use href="#star" fill="url(#enamel)" stroke="#fff9c6" stroke-width="2"/>
+        <path d="M38 45L44 44L50 32" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <path id="flash" d="M47 22L71 22L54 44L72 44L33 79L45 54L28 54Z" stroke-linejoin="round" stroke-width="3"/>
+      <g id="bolt">
+        <use href="#flash" y="4" fill="#b65d38" stroke="#b65d38"/>
+        <use href="#flash" fill="url(#enamel)" stroke="#fffbc2"/>
+      </g>
+      <g id="sound-waves" stroke="currentColor" stroke-width="3.2" fill="none" stroke-linecap="round">
+        <path d="M20 11Q24 16 20 21M24 6Q33 16 24 26"/>
+      </g>
+      <g id="sparkle"><path d="M50 1Q55 45 94 50Q55 55 50 99Q45 55 6 50Q45 45 50 1Z"/></g>
+    </defs>
+  </svg>
+  <img hidden id="domes" src="art/domes.webp" alt="">
+  <img hidden id="peek-poses" src="art/peek.webp" alt="">
+  <main>
+    <div class="worktop" aria-hidden="true">
+      <div id="parcel" class="model"></div>
+      <div class="model pencils"></div>
+      <div class="fizz"></div>
+      <div class="keys"></div>
+    </div>
+    <div class="motes" aria-hidden="true"></div>
+    <header class="marque">
+      <h1><img src="art/pop.svg" alt="Pop!" draggable="false"><span class="sr">解压气泡膜</span></h1>
+    </header>
+    <div class="board">
+      <div class="film">
+        <canvas id="paper" aria-hidden="true"></canvas>
+        <canvas id="window-light" aria-hidden="true"></canvas>
+        <div id="grid" role="group" aria-label="气泡膜，点击或按住滑动。方向键选气泡，空格或回车戳破。">
+          <canvas id="surface" aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="sound" aria-label="音效" aria-pressed="true">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M3 11H8L15 5Q17 3 17 6V26Q17 29 15 27L8 21H3Q2 21 2 19V13Q2 11 3 11Z" fill="currentColor"/>
+          <use class="on" href="#sound-waves"/>
+          <path class="off" d="M22 13L29 20M29 13L22 20" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <button id="book" aria-haspopup="dialog" aria-label="打开泡泡盒">
+        <span class="cluster" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+      <button id="peek" aria-label="打地鼠，戳冒出来的泡泡" aria-pressed="false">
+        <svg viewBox="0 0 36 36" aria-hidden="true" stroke="currentColor" stroke-width="3.1" fill="none" stroke-linecap="round">
+          <path d="M8 25C-1 27 4 33 18 33S37 27 28 25" stroke-width="2.7"/>
+          <circle cx="18" cy="18" r="9.7" fill="#91e3dc"/>
+          <path stroke="#fffef0" d="M12.7 16Q13.7 13.4 16 13"/>
+          <path d="M4 7L7.2 10M17.8 1.5V4.7M31.8 7L28.7 10"/>
+        </svg>
+      </button>
+      <button id="fresh" aria-label="换一张膜">
+        <svg viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M29 14A12.5 12.5 0 1 0 28 23M29 6V15H20"/>
+        </svg>
+      </button>
+    </div>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <span class="sr" role="status" id="readout"></span>
+    <div hidden><span id="completed"></span><span id="best"></span><span id="film-name"></span><b id="count">0</b><b id="total">54</b></div>
+  </main>
+  <dialog id="album" aria-label="泡泡盒">
+    <div id="options"></div>
+    <div class="summary">
+
+      <button class="close" aria-label="收起泡泡盒">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 8L24 24M24 8L8 24" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg>
+      </button>
+
+    </div>
+  </dialog>
+  <noscript>请启用 JavaScript 来戳气泡。</noscript>
+</body>
+</html>

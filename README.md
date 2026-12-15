@@ -2,6 +2,18 @@
 
 jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试一个玩法，看看它能不能让人想再来一局。
 
+## 第三期探索 · POP! 解压气泡膜
+
+[![POP! 工位上的气泡膜](04-pop-office/process/day.webp)](https://pop-office.dorajackcui.chatgpt.site/)
+
+[戳一张膜](https://pop-office.dorajackcui.chatgpt.site/) · [玩 4×4 打地鼠](https://pop-office.dorajackcui.chatgpt.site/?mode=peek) · [约 6 秒的起伏录屏](04-pop-office/process/inflate.mp4)
+
+这一期做了一件没有分数和过关压力的数字玩具。可以慢慢戳，也可以一口气划过一整排。换到 4×4，等瘪下去的泡泡重新探头。没赶上，它会安静地蔫回去。
+
+从平面稿到有窗影的工位，我们试过贴纸、换肤和连戳火焰。最后把反馈留在指尖、纸箱同事和一声真实的脆响里。下载后打开 `04-pop-office/studio.html`，可以对比旧稿、逐帧看薄膜起伏、试听七种膜。
+
+[制作手记](04-pop-office/MAKING.md) · [交互制作台](04-pop-office/studio.html) · [资产清单](04-pop-office/ASSETS.md) · [采样来源](04-pop-office/AUDIO.md) · [发行前检查](04-pop-office/RELEASE.md)
+
 ## 第二期探索 · 黑白等距寻物
 
 ![猫打盹、翻书、售票和赶路的四格动图](03-rain-market/motion.gif)
@@ -36,6 +48,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 | 目录 | 内容 |
 | --- | --- |
+| [04-pop-office](04-pop-office/) | **第三期 · POP! 解压气泡膜** · [玩法与测试](04-pop-office/README.md) · [美术与音效](04-pop-office/ASSETS.md) |
 | [03-rain-market](03-rain-market/) | **雨停旧货市、暗店街与怪奇博物馆** · 三关共 95 处互动。[玩法与画稿](03-rain-market/README.md) · [分层制作](03-rain-market/MUSEUM.md) · [动图集](03-rain-market/motion-set/) |
 | [02-alley-dwellers](02-alley-dwellers/) | **街角住民** · 在 1 位黑白鸟瞰图里拨动物件、寻找住民。[直接试玩](02-alley-dwellers/index.html) · [玩法与美术](02-alley-dwellers/README.md) |
 | [01-dead-circuit](01-dead-circuit/) | **夜巡环线**：十格环线上的骰子生存构筑。[构筑试玩](01-dead-circuit/PLAYTEST.md) · [明袋与押线对照](01-dead-circuit/PLAYTEST-AB.md) |
