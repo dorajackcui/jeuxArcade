@@ -1,10 +1,14 @@
 // Write one offline copy to stdout. The normal index.html needs no build.
 const { readFileSync } = require('node:fs');
 const { resolve } = require('node:path');
-const read = file => readFileSync(resolve(__dirname, '..', file), 'utf8');
+// The earlier material and silhouette studies still use the V12 mesh and grid.
+const study = process.argv[2]==='--study';
+const read = file => readFileSync(resolve(__dirname, '..',
+  study && ['surface.js','game.js'].includes(file) ? 'materials/v12' : '.',file),'utf8');
 function data(file) {
   const type = file.endsWith('.webp') ? 'webp' : 'svg+xml';
-  const bytes = readFileSync(resolve(__dirname,'..',file));
+  const archived = study && process.argv[3] && /^art\/(domes|press|peek|refill)\.webp$/.test(file);
+  const bytes = readFileSync(archived ? resolve(process.argv[3],'0-'+file.slice(4)) : resolve(__dirname,'..',file));
   return 'data:image/' + type + ';base64,' + bytes.toString('base64');
 }
 const scripts = [];

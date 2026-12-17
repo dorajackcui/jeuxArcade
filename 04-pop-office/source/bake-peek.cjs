@@ -8,20 +8,22 @@ const { resolve } = require('node:path');
   try {
     const page = await browser.newPage();
     await page.addScriptTag({path:resolve(__dirname,'../surface.js')});
-    const image = await page.evaluate(() => {
+    const refill=process.argv.includes('--refill');
+    const image = await page.evaluate(refill => {
       const canvas = document.createElement('canvas');
       const atlas = document.createElement('canvas');
-      const cols = peekFrames, rows = 2*peekFolds, unit = 152;
+      const cols = peekFrames, rows = 2*peekFolds, unit = refill ? 104 : 152;
       canvas.width = atlas.width = cols*unit;
       canvas.height = rows*unit;
       atlas.height = 2*canvas.height;
       const g = atlas.getContext('2d');
       const render = createDomeMesh(canvas,true);
-      const data = new Float32Array(rows*cols*7);
+      const data = new Float32Array(rows*cols*domeStride);
       for (let i=0; i<cols*rows; i++) {
-        const col=i%cols, row=Math.floor(i/cols), k=7*i;
+        const col=i%cols, row=Math.floor(i/cols), k=domeStride*i;
         const press = col-peekLevels;
-        data[k+1] = press<0 ? col/(peekLevels-1) : [1,.82,.49,.17][press];
+        data[k] = domeNames.indexOf(refill ? 'overtime' : 'peek');
+        data[k+1] = press<0 ? col/(peekLevels-1) : pressAir[press];
         data[k+2] = press<0 ? 0 : [.56,.96,.96,.61][press];
         data[k+4] = .41+(row%peekFolds)*1.819;
         data[k+6] = Number(row>=peekFolds);
@@ -31,7 +33,8 @@ const { resolve } = require('node:path');
         g.drawImage(canvas,0,n*canvas.height);
       }
       return atlas.toDataURL('image/webp',.91).split(',')[1];
-    });
-    writeFileSync(resolve(__dirname,'../art/peek.webp'), Buffer.from(image,'base64'));
+    },refill);
+    const output=refill?'refill.webp':'peek.webp';
+    writeFileSync(resolve(__dirname,'../art',output), Buffer.from(image,'base64'));
   } finally { await browser.close(); }
 })();

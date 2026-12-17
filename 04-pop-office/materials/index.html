@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POP! · 泡泡材质对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#211d39;color:#fff1dc;font-family:system-ui,sans-serif}
+main{max-width:min(1428px,calc(108dvh - 4px));margin:auto}
+img{display:block;width:100%;height:auto}
+button{display:block;padding:0;border:0;background:transparent;cursor:pointer;color:inherit;font:inherit}
+button:focus-visible{outline:3px solid #ffd25e;outline-offset:-3px}
+nav{position:relative}
+#materials{position:absolute;inset:0 2.94%;display:grid;grid-template-columns:repeat(4,1fr)}
+#materials button{position:relative}
+#materials button:before{position:absolute;content:'';top:9.12%;height:max(3px,.78%);left:26%;right:26%;border-radius:10px 10px 0 0}
+#materials button[aria-pressed=true]:before{background:#c83a57}
+#materials button:not([aria-pressed=true]):hover:before{background:#f4a598}
+section{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-top:3px}
+section button{cursor:zoom-in}
+dialog{padding:0;border:0;width:min(100vw,160vh);max-width:100vw;max-height:100vh;background:transparent}
+dialog::backdrop{background:#161329ef}
+dialog img{cursor:zoom-out}
+@media(max-aspect-ratio:4/5){section{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <nav aria-label="选择一列，查看昼夜整板效果">
+    <img src="compare.webp" width="1428" height="870" alt="每列上方是日间青色泡泡，下方是夜间蜜桃色泡泡。从左到右为原版、水膜、软冻和汽水冻。">
+    <div id="materials">
+      <button aria-label="V12 原版" title="V12 原版"></button>
+      <button aria-label="A 水膜" title="A 水膜"></button>
+      <button aria-label="B 软冻" title="B 软冻"></button>
+      <button aria-label="C 汽水冻" title="C 汽水冻"></button>
+    </div>
+  </nav>
+  <section aria-label="整板效果">
+    <button><img width="1280" height="800" alt="日间"></button>
+    <button><img width="1280" height="800" alt="夜间"></button>
+  </section>
+</main>
+<dialog aria-label="放大查看，按左右方向键切换材质">
+  <button aria-label="收起"><img width="1280" height="800" alt=""></button>
+</dialog>
+<script>
+const samples=[...document.querySelectorAll('nav button')];
+const boards=[...document.querySelectorAll('section img')];
+const zoom=document.querySelector('dialog');
+const full=zoom.querySelector('img');
+let selected=2,which=0;
+function show(v){
+  selected=v;
+  samples.forEach((el,i)=>el.setAttribute('aria-pressed',v===i));
+  boards.forEach((img,i)=>{
+    img.src=(i?'night':'day')+v+'.webp';
+    img.alt=samples[v].title+(i?' · 蜜桃夜景':' · 日景');
+  });
+  full.src=boards[which].src;
+  full.alt=boards[which].alt;
+}
+samples.forEach((el,i)=>el.onclick=()=>show(i));
+boards.forEach((img,i)=>img.parentElement.onclick=()=>{
+  which=i;
+  show(selected);
+  zoom.showModal();
+});
+zoom.onclick=()=>zoom.close();
+window.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  if(/^[0-3]$/.test(e.key))show(Number(e.key));
+  if(e.key==='ArrowRight')show((selected+1)%4);
+  if(e.key==='ArrowLeft')show((selected+3)%4);
+  if(zoom.open&&['ArrowUp','ArrowDown'].includes(e.key)){
+    e.preventDefault();
+    which=1-which;
+    show(selected);
+  }
+});
+show(selected);
+</script>
+</body>
+</html>

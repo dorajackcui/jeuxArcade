@@ -10,7 +10,9 @@ function makeAlbum(read, save, films, choose) {
     jelly: '<path d="M50 29C46 38 35 46 35 56A15 15 0 1 0 65 56C65 46 54 38 50 29Z" fill="currentColor"/><path d="M42 56Q43 62 48 63" stroke="#a598df" stroke-width="3.8"/>',
     gold: '<circle cx="50" cy="50" r="6" fill="currentColor"/><circle cx="50" cy="50" r="16" stroke-width="4.5"/><circle cx="50" cy="50" r="26" stroke-width="3"/>',
     overtime: '<path d="M50 51C43 43 39 39 34 39A12 12 0 1 0 34 63C39 63 43 59 50 51C57 43 61 39 66 39A12 12 0 1 1 66 63C61 63 57 59 50 51Z"/>',
-    finale: '<circle cx="50" cy="51" r="21" stroke-width="5.5"/><path d="M50 39V51L60 57" stroke-width="5.5"/>'
+    peek: '<g transform="translate(19 21) scale(1.72)" stroke-width="3.2">' +
+      '<path d="M6 23C-4 31 40 31 30 23M4.9 9.1L7.1 11.1M18 3V5.8M31 9.1L28.9 11.1"/>' +
+      '<path stroke="none" fill="currentColor" fill-rule="evenodd" d="M9.2 21C9.2 8.8 26.8 8.8 26.8 21Q26.7 24 18 24Q9.3 24 9.2 21M12.5 18.8C12 20.4 13.9 21 15 19.4C15.7 18.3 16.2 18 17 17.6C18.6 16.5 17.6 14.6 15.6 15.4C14 16 12.9 17.4 12.5 18.8Z"/></g>'
   };
   const samples = Object.entries(films).map(([key,[title,detail,material]]) => {
     const button = document.createElement('button');
@@ -40,7 +42,8 @@ function makeAlbum(read, save, films, choose) {
     $('completed').textContent=completed;
     for (const {key,button,title,detail,amount} of samples) {
       button.setAttribute('aria-pressed',key===current);
-      button.setAttribute('aria-label',title+'，'+detail+'，已完成 '+amount+' 张');
+      const history=key==='peek' ? '' : '，已完成 '+amount+' 张';
+      button.setAttribute('aria-label',title+'，'+detail+history);
     }
   }
   $('book').addEventListener('click',() => {

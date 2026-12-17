@@ -1,0 +1,17 @@
+/* Milk scatters the edge of the shadow. The darker contact patch moves
+   closer to the seal as the crown flattens. */
+.air-sheet .bubble:not(.spent)::before,
+[data-film=overtime] .air-sheet .bubble.spent::before {
+  box-shadow:
+    calc(.23rem * var(--lift,1))
+    calc((.64rem - .29rem * var(--pressure,0)) * var(--lift,1))
+    .45rem -.1rem #24386a82,
+    calc(.27rem * var(--lift,1)) calc(.41rem * var(--lift,1))
+    .82rem -.08rem #384b8352;
+}
+.air-sheet #grid .bubble:not(.rising)::after {
+  opacity:calc((.18 + .12 * var(--pressure,0)) * var(--lift,1));
+}
+.air-sheet .bubble:is(.star,.bolt) > svg {
+  filter:drop-shadow(.06rem .15rem .16rem #33507380);
+}

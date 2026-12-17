@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 46 46">
+  <defs>
+    <linearGradient id="rubber" x2="0" y2="1">
+      <stop stop-color="#ffbe8b"/><stop offset=".29" stop-color="#ff8173"/>
+      <stop offset=".58" stop-color="#f85466"/><stop offset=".82" stop-color="#d6365c"/><stop offset="1" stop-color="#b52b50"/>
+    </linearGradient>
+    <linearGradient id="band" x2="0" y2="1">
+      <stop stop-color="#c39196"/><stop offset=".24" stop-color="#fff9db"/>
+      <stop offset=".4" stop-color="#ffd7b4"/><stop offset=".46" stop-color="#c491ac"/>
+      <stop offset=".78" stop-color="#7e586f"/><stop offset="1" stop-color="#cb8b91"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(6 40) rotate(-48)" stroke-linejoin="round">
+    <path d="M0 0Q0-6.4 3.6-6.4H16L35 -6.2 47 0 35 6.2 16 6.4H3.6Q0 6.4 0 0Z" fill="#ffbd41" stroke="#74304e" stroke-width="1.7"/>
+    <path d="M13-6.4H34.8L42-1H14Z" fill="#ffeb91"/>
+    <path d="M14 2.2H37L35 6.2H14Z" fill="#e26a37"/>
+    <path d="M34-6.3Q36-4.1 33.7-2.7Q36.5 0 34 2.4Q36 4.4 34 6.3L46.6 0Z" fill="#ffedd1"/>
+    <path d="M34 6.3Q36 4.4 34 2.4L45 .4Z" fill="#eea47b"/>
+    <path d="M41.8-2.57Q44 0 41.8 2.57L47.2.55Q48 0 47-.55Z" fill="#493551"/>
+    <path d="M10-6.5H3.5C-1.2-6.5-1.2 6.5 3.5 6.5H10Z" fill="url(#rubber)"/>
+    <path d="M3-4.1Q4.1-5.1 7-4.8" fill="none" stroke="#ffdeae" stroke-width="1.65" stroke-linecap="round"/>
+    <path d="M9-7H16.3Q17.8 0 16.3 7H9Q10 0 9-7Z" fill="url(#band)" stroke="#70405e" stroke-width=".9"/>
+    <path d="M11-6.5Q12 0 11 6.5M14.2-6.5Q15.2 0 14.2 6.5" fill="none" stroke="#6c4862" stroke-width=".82" opacity=".85"/>
+    <path d="M18-4.8H31.4" stroke="#fffbca" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+</svg>

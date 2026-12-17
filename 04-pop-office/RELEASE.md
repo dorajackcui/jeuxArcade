@@ -1,42 +1,54 @@
-# 继续打磨 POP!
+# POP! · V18 美术阶段存档
 
-第三期留档于 2026-12-15。**当前阶段为可分享试玩原型。** 下一轮从这个画面、节奏和声音开始对照，发行平台、定价、名称与许可策略仍待定。
+2026-12-17 留档。第三期仍处在可分享试玩阶段。当前版本保留俯视错排、柔光泡顶、透色底膜、回气、彩色水花与左上指向的白手套。六张膜和 4×4 冒泡都支持昼夜切换。下一轮可以在同一视角下对照画面，再单独改一个变量。
 
-[试玩](https://pop-office.dorajackcui.chatgpt.site/) · [4×4](https://pop-office.dorajackcui.chatgpt.site/?mode=peek) · [手感与取舍](MAKING.md) · [资产](ASSETS.md)
+[在线试玩](https://pop-office.dorajackcui.chatgpt.site/) · [当前画面](process/v18/) · [制作手记](MAKING.md) · [资产清单](ASSETS.md) · [音效来源](AUDIO.md)
 
-## 如何找回这版
+## 找回这一版
 
-现有站点第 7 版的源码提交为 `c1448d10a73c57a860f33c6da032462cd8247691`，它属于 Sites 的独立历史。GitHub 上以 `04-pop-office/source/v7.sha256` 首次加入的提交为准。站点以后可以继续更新。
+| 存档 | GitHub | Sites 源码 | 静态文件 |
+| --- | --- | --- | --- |
+| V18 · 当前美术基准 | [`pop-office-v18`](https://github.com/dorajackcui/jeuxArcade/tree/pop-office-v18/04-pop-office) | `566aceea9ca536027b5ec53ba4b3aa8eee93eabf` | [33 项](source/v18.sha256) · 6,518,762 字节 |
+| V7 · 第三期初版 | [`49aeed5`](https://github.com/dorajackcui/jeuxArcade/tree/49aeed559811ebeb06ab3459f05369eb8b23758e/04-pop-office) | `c1448d10a73c57a860f33c6da032462cd8247691` | [28 项](source/v7.sha256) · 4,281,856 字节 |
 
-在仓库根目录运行下列命令，先检查已有文件，再生成单页试玩包。单页包会把图、脚本和声音嵌入 HTML。发行时不要把开发资料夹整体复制到站点。
+试玩地址会跟随站点更新。GitHub 和 Sites 各自保留提交历史。要在将来导出这版，可在含标签的仓库根目录执行以下命令。解压后直接用浏览器打开 `04-pop-office/index.html`。开发资料、原始音频和试稿一起保存在压缩包内。
+
+```sh
+git archive --format=zip -o POP-Office-V18.zip pop-office-v18 04-pop-office
+```
+
+## 验证和打包
+
+在 V18 目录中校验已发布文件，再生成单页游戏和历史制作台。下面从仓库根目录开始。macOS 可用 `shasum -a 256 -c`。导出只需 Node.js，玩家不需要安装工具。
 
 ```sh
 cd 04-pop-office
-sha256sum -c source/v7.sha256
-node source/standalone.cjs > /tmp/POP-Office.html
+sha256sum -c source/v18.sha256
+mkdir -p out
+node source/standalone.cjs > out/POP-Office-V18.html
+node source/studio.cjs > out/POP-Studio-V7.html
+```
+
+单页游戏的 SHA-256 是 `5cec10faf66c1f108d1041b7c40db0ad944f58c3b0f24e5d46b4f579fab72846`。校验时保留仓库的 LF 换行。`source/v7.sha256` 用于 V7 目录。后续发布只打包入口实际需要的资源，保留历史清单供逐项对照。
+
+以下检查在同一目录执行。前两项需要 Playwright 和 Chromium，可用 `CHROMIUM_PATH` 指定浏览器。采样复核的依赖见[剪辑说明](AUDIO.md)。
+
+```sh
 node source/check.cjs --offline
+node source/studio-check.cjs
 python3 source/cut-audio.py --check
 ```
 
-校验清单只覆盖当时的 28 份站点文件，共 4,281,856 字节。画稿、音频来源、制作台及文档可以独立更新。后续改游戏会让校验出现预期差异，保留旧清单就可以看出动过哪些文件。要从后续提交单独导出第三期，可在仓库根目录用下面的命令。
+## 本次核对
 
-```sh
-base=$(git log --diff-filter=A --format=%H -- 04-pop-office/source/v7.sha256 | tail -1)
-git archive --format=zip -o /tmp/POP-Office-E03.zip "$base" 04-pop-office
-```
-
-需要含这条记录的 Git 历史。`sha256sum` 在 macOS 上可换成 `shasum -a 256`。Node 脚本依赖 Playwright 和 Chromium，截帧另用 sharp。已有浏览器可通过 `CHROMIUM_PATH` 指定。音频依赖参见[剪辑说明](AUDIO.md)。
-
-## 已有证据
-
-| 核对项 | 这一期做到了什么 |
+| 范围 | 结果 |
 | --- | --- |
-| 版本与资源 | 本地文件与 Sites V7 的静态目录逐字节比对。游戏核心可打包为一个 HTML。 |
-| 操作与布局 | [离线测试](source/check.cjs) 覆盖七种膜、4×4 开合、停留、触控、键盘、转屏、减少动态效果和 11 种窗口尺寸。 |
-| 音频 | 归档的 12 份输入可重建 26 段采样，已比对整个样本库。测试还检查 13 个破裂声、声像、峰值与静音。 |
-| 渲染 | [截帧](process/) 可用于比较日夜、起伏和按压。自动化以 Chromium 模拟为主，软件渲染图集与真机 GPU 仍要对照。 |
+| 站点 | 仓库中的 33 个静态文件与 Sites V18 的 `dist/` 逐字节一致。校验范围含三个已停用文件，详见[资产清单](ASSETS.md)。 |
+| 游戏 | [离线回归](source/check.cjs)通过 12 组检查，覆盖日夜、14 种窗口、4×4、悬停与回弹、点按和连滑、回气、选择器、触控、键盘、减少动态效果及音频。 |
+| 声音 | 12 份录音原料可重建 26 段采样。音效开启时，首次戳泡前就已准备好播放缓冲区。模拟松手才允许出声的浏览器，首次按下不会重复播放。混音检查覆盖 13 段破裂声、声像、峰值和静音。 |
+| 对照 | [V7 制作台](studio.html)通过 5 种宽度、媒体播放、起伏拖动和试听测试。[V12 盲玩报告](process/blind-v12.html)只记录当时的 AI 试玩观察。V18 另存[实机截帧](process/v18/)。 |
 
-留档时使用 Node 24.22.3、Playwright 1.62.1、Chromium 156、sharp 0.35.5、Blender 4.3.2、NumPy 2.3.5、SciPy 1.17.0 和 FFmpeg 7.1.5。它们记录复现环境，浏览器玩家无需安装工具。
+本次核对使用 Node.js 24.22.3、Playwright 1.62.1、Chromium 156 和 sharp 0.35.5。游戏回归在浏览器模拟环境完成，真机出声时间、触摸延迟和 GPU 表现仍待实测。
 
 ## 下一轮先验证手感
 
@@ -53,4 +65,4 @@ git archive --format=zip -o /tmp/POP-Office-E03.zip "$base" 04-pop-office
 - [ ] **兼容**　用实际 HTTP 地址运行 [完整测试](source/check.cjs)，补测刷新和旧存档迁移。检查系统减少动态效果、键盘焦点、读屏名称和静音持久化。
 - [ ] **权益**　复核每份采样的原始发布页并保留凭据，尤其留意通过镜像获得的预览录音。确认游戏名和商店图标可用，整理署名与项目许可范围。商店图使用自己的实机画面。
 - [ ] **平台**　选定 Web 或原生容器后，再按目标平台准备签名、隐私说明、内容评级、商店素材和回退包。当前进度与音量偏好依赖浏览器本地存储。
-- [ ] **打包**　复查 `streak.js` 的旧依赖、未用图集和加载开销。保留本期样本，在发布候选包上重跑检查。
+- [ ] **打包**　确认移除三项停用文件后的加载开销和旧缓存行为。保留本期样本，在发布候选包上重跑检查。

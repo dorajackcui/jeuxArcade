@@ -51,21 +51,20 @@ function makeDesk(room, still) {
     if (!still.matches) snooze=setTimeout(() => act('nap'),16000);
   }
   function calm() {
-    room.classList.remove('soda','charged','party','last-call');
+    room.classList.remove('soda','charged','party');
     act('idle');
   }
   function reset() {
     calm();
     awake();
   }
-  function react(chain, complete, last) {
+  function react(chain, complete) {
     if (still.matches) return;
     awake();
     if (chain>=30 || complete) room.classList.add('soda');
     if (chain>=50 || complete) room.classList.add('charged');
     if (complete) {
       room.classList.add('party');
-      room.classList.toggle('last-call',last);
       act('cheer');
     } else if (chain>=10) act('dance');
     else if (chain===1 || chain%3===0) act('hop');

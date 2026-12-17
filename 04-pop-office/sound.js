@@ -1,5 +1,5 @@
-// Every voice plays a recording from recordings.js. No network, codecs or
-// delayed decoding on the first tap, including when opened from a local file.
+// All clips are embedded PCM. Prepare the graph and sample buffers before
+// input, but only request playback from a user gesture.
 function makePopSound() {
   const Audio = window.AudioContext || window.webkitAudioContext;
   const layers = {
@@ -10,8 +10,7 @@ function makePopSound() {
     mini:     [1.15, .85, 'cork', .15,1.13, .13],
     jelly:    [ .89, .73, 'drop', .48, .81, .15],
     gold:     [1.02, .88, 'drop', .30,1.06, .14],
-    overtime: [ .97, .94, 'cup',  .30, .86, .24],
-    finale:   [ .92, .94, 'cork', .32, .93, .26]
+    overtime: [ .97, .94, 'cup',  .30, .86, .24]
   };
   const buffers = new Map();
   const snaps = Object.keys(popRecordings).filter(id => id.startsWith('snap'));
@@ -19,29 +18,24 @@ function makePopSound() {
   let context, output, lastSnap, lastAccent = -1, tail = 0, lastHit = -1, film = 0;
   let bag = [];
 
-  function prime() {
-    if (!Audio) return;
-    if (!context) {
-      try { context = new Audio({latencyHint:'interactive'}); } catch { return; }
-      // Leave room for overlapping hits when several bubbles pop on one frame.
-      output = context.createDynamicsCompressor();
-      output.threshold.value = -5;
-      output.ratio.value = 12;
-      output.knee.value = 4;
-      output.attack.value = .001;
-      output.release.value = .065;
-      const master = context.createGain();
-      master.gain.value = .77;
-      output.connect(master).connect(context.destination);
-    }
-    if (context.state === 'suspended' || context.state === 'interrupted') {
-      context.resume().catch(() => {});
-    }
-  }
+  function prepare() {
+    if (!Audio || context) return;
+    // Some browsers require the constructor itself to run in a gesture.
+    // In that case prime() retries on the first press.
+    try { context = new Audio({latencyHint:'interactive'}); } catch { return; }
+    // Leave room for overlapping hits when several bubbles pop on one frame.
+    output = context.createDynamicsCompressor();
+    output.threshold.value = -5;
+    output.ratio.value = 12;
+    output.knee.value = 4;
+    output.attack.value = .001;
+    output.release.value = .065;
+    const master = context.createGain();
+    master.gain.value = .77;
+    output.connect(master).connect(context.destination);
 
-  function recording(id) {
-    if (!buffers.has(id)) {
-      const bytes = atob(popRecordings[id]);
+    for (const [id, data] of Object.entries(popRecordings)) {
+      const bytes = atob(data);
       const clip = context.createBuffer(1, bytes.length / 2, 44100);
       const pcm = clip.getChannelData(0);
       for (let i = 0; i < pcm.length; i++) {
@@ -50,7 +44,15 @@ function makePopSound() {
       }
       buffers.set(id, clip);
     }
-    return buffers.get(id);
+  }
+
+  function prime() {
+    if (!context) prepare();
+    if (context?.state === 'suspended' || context?.state === 'interrupted') {
+      // Sources can be scheduled immediately on the paused audio clock.
+      // A later trusted event can resume it without replaying the same hit.
+      context.resume().catch(() => {});
+    }
   }
 
   function nextSnap() {
@@ -68,7 +70,7 @@ function makePopSound() {
 
   function playClip(id, when, level, rate = 1, pan = 0) {
     const source = context.createBufferSource();
-    source.buffer = recording(id);
+    source.buffer = buffers.get(id);
     source.playbackRate.value = rate;
     const gain = context.createGain();
     gain.gain.value = level;
@@ -108,8 +110,7 @@ function makePopSound() {
       tail = when + (type === 'giant' ? .031 : .017) + Math.random()*.009;
     }
     if (complete) {
-      if (type === 'finale') playClip('bell',when+.028,.48,1.34);
-      playClip('clear',when+.068,.29,type === 'finale' ? 1.1 : 1);
+      playClip('clear',when+.068,.29,1);
     } else if (streak === 30) {
       playClip('can',when+.012,.33,.97,.44);
     } else if (streak === 10 || streak === 50) {
@@ -142,5 +143,5 @@ function makePopSound() {
     playClip(nextSnap(),now,.50,1.10);
     playClip('drop',now+.003,.26,.94);
   }
-  return {prime, play, mute, change, tap};
+  return {prepare, prime, play, mute, change, tap};
 }

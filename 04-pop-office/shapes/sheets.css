@@ -1,0 +1,35 @@
+/* Narrow underside shadow, then the weld itself. No block under the film. */
+.board.welded::before {box-shadow:none}
+.welded #paper {filter:drop-shadow(.11rem .26rem .08rem #2b214853) drop-shadow(.12rem .38rem .55rem #7f31523d)}
+.welded #grid .bubble::before {
+  inset:5.8%;background:transparent;
+  box-shadow: .11rem calc(.33rem * var(--lift,1)) .16rem #1a41644f;
+}
+.welded #grid .bubble.spent::before{
+  box-shadow:inset .05rem .12rem .14rem #27728753;
+}
+.welded #grid .bubble:not(.rising)::after {
+  width:48%;height:12%;left:38%;bottom:5%;
+  opacity:calc(.44 * var(--lift,1));
+}
+.welded #grid .bubble svg {translate:0 -5%}
+.marque {z-index:5}
+.marque h1 {display:none}
+#profiles {
+  position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);
+  display:flex;gap:2px;padding:4px;border-radius:32px;
+  font-size:clamp(12px,min(3.6vw,2.02dvh),20px);
+  white-space:nowrap;pointer-events:auto;
+  background:#fff1ddf4;box-shadow:0 .14em #da7d7c90,0 .2em .55em #61154530,inset 0 .1em white;
+}
+#profiles button {
+  padding:.58em 1.12em;line-height:1.26;min-height:30px;border-radius:32px;color:#5c2c4b;
+}
+#profiles button[aria-pressed=true] {background:#a63759;color:#fff7e9}
+.night #profiles {background:#e7eefff4;box-shadow:0 .15em #514683,0 .23em .52em #20124455}
+.night #profiles button[aria-pressed=true] {background:#47458b;color:#fff3fd}
+#profiles button:focus-visible {outline-color:#2a7f80;outline-offset:-1px}
+@media(max-height:460px){
+  #profiles {padding:2px;font-size:11px}
+  #profiles button {padding:.33em .9em;min-height:23px}
+}

@@ -4,15 +4,15 @@ jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试�
 
 ## 第三期探索 · POP! 解压气泡膜
 
-[![POP! 工位上的气泡膜](04-pop-office/process/day.webp)](https://pop-office.dorajackcui.chatgpt.site/)
+[![POP! 白手套轻轻压下窗边的一颗气泡](04-pop-office/preview.png)](https://pop-office.dorajackcui.chatgpt.site/)
 
-[戳一张膜](https://pop-office.dorajackcui.chatgpt.site/) · [玩 4×4 打地鼠](https://pop-office.dorajackcui.chatgpt.site/?mode=peek) · [约 6 秒的起伏录屏](04-pop-office/process/inflate.mp4)
+[戳一张膜](https://pop-office.dorajackcui.chatgpt.site/) · [蜜桃夜景](https://pop-office.dorajackcui.chatgpt.site/?mode=overtime&time=night) · [玩 4×4 打地鼠](https://pop-office.dorajackcui.chatgpt.site/?mode=peek) · [V18 阶段存档](04-pop-office/RELEASE.md)
 
 这一期做了一件没有分数和过关压力的数字玩具。可以慢慢戳，也可以一口气划过一整排。换到 4×4，等瘪下去的泡泡重新探头。没赶上，它会安静地蔫回去。
 
-从平面稿到有窗影的工位，我们试过贴纸、换肤和连戳火焰。最后把反馈留在指尖、纸箱同事和一声真实的脆响里。下载后打开 `04-pop-office/studio.html`，可以对比旧稿、逐帧看薄膜起伏、试听七种膜。
+**V18 美术存档**　白手套停在泡顶，窗格倒影会沿着指腹微微下陷。划过一排，彩色水滴在相邻泡泡之间跳过去。六种膜和 4×4 冒泡都能切换昼夜。可以看[六版材质对照](04-pop-office/studies/Six.webp)，或下载后打开 `04-pop-office/studio.html`，回看 V7 的薄膜起伏和混音。
 
-[制作手记](04-pop-office/MAKING.md) · [交互制作台](04-pop-office/studio.html) · [资产清单](04-pop-office/ASSETS.md) · [采样来源](04-pop-office/AUDIO.md) · [发行前检查](04-pop-office/RELEASE.md)
+[制作手记](04-pop-office/MAKING.md) · [玩法和代码](04-pop-office/README.md) · [资产清单](04-pop-office/ASSETS.md) · [采样来源](04-pop-office/AUDIO.md) · [发行前检查](04-pop-office/RELEASE.md)
 
 ## 第二期探索 · 黑白等距寻物
 

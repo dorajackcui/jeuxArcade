@@ -1,5 +1,5 @@
 // A short wake of reflected window light, drawn in the sheet's perspective.
-// Only the little air pockets that escape from the film rise in screen space.
+// Droplets leave the plane of the film as the pocket opens.
 function makeEffects(canvas, still) {
   const ctx = canvas.getContext('2d');
   const cream = '#fffde8';
@@ -7,6 +7,9 @@ function makeEffects(canvas, still) {
   const particles = [];
   const turn = Math.PI*2;
   let frame = 0;
+  let lastBurst = 0, density = 0;
+  let lastHit = null;
+  still.addEventListener('change',clear);
 
   function resize() {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -19,6 +22,8 @@ function makeEffects(canvas, still) {
   function clear() {
     ctx.clearRect(0,0,innerWidth,innerHeight);
     particles.length = 0;
+    density = 0;
+    lastHit = null;
   }
 
   // Bake an airy, see-through version of a dome once. The double reflection
@@ -56,6 +61,147 @@ function makeEffects(canvas, still) {
   }
   const bead = makeBead();
 
+  // The colour lives in the liquid, under a reflection of the window.
+  // Share the small shaded discs and their glow across the whole sheet.
+  const inks = ['#ff477e','#ffb525','#17ebd2','#b189ff','#ff805b'].map(color=>{
+    const img=document.createElement('canvas');
+    img.width=img.height=80;
+    const c=img.getContext('2d');
+    const body=c.createRadialGradient(50,55,1,40,40,39);
+    body.addColorStop(0,'#fff9c9');
+    body.addColorStop(.39,color+'da');
+    body.addColorStop(1,color);
+    c.fillStyle=body;
+    c.beginPath();
+    c.arc(40,40,39,0,turn);
+    c.fill();
+    c.fillStyle=cream;
+    c.beginPath();
+    c.ellipse(26,21,14,8,-.58,0,turn);
+    c.fill();
+    c.beginPath();
+    c.arc(40,40,34,.28,1.28);
+    c.lineCap='round';
+    c.lineWidth=5;
+    c.strokeStyle='#fffbd7da';
+    c.stroke();
+    const halo=document.createElement('canvas');
+    halo.width=halo.height=48;
+    const g=halo.getContext('2d');
+    const light=g.createRadialGradient(24,24,0,24,24,24);
+    light.addColorStop(0,color);
+    light.addColorStop(.3,color+'90');
+    light.addColorStop(1,color+'00');
+    g.fillStyle=light;
+    g.fillRect(0,0,48,48);
+    return {color,img,halo};
+  });
+  const nightInks=[[0,1,2],[1,3,4],[2,0,4]];
+  const dayInks=[[2,1,0],[0,2,3]];
+  const room=canvas.closest('main');
+  // A short meniscus between the opening seam and the drop. Its neck
+  // pinches off early, leaving just the round head to fall back down.
+  const neck=new Path2D('M0 -.93 C-1.12 -1 -1.41 .08 -2.78 .17 Q-3.24 .28 -2.73 .39 C-1.32 .34 -1.13 1.12 0 .96Z');
+
+  function drop(ink,x,y,r,angle,stretch,pull,night) {
+    ctx.save();
+    ctx.translate(x,y);
+    ctx.rotate(angle);
+    ctx.scale(r,r);
+    if(night)ctx.drawImage(ink.halo,-3.1,-3.1,6.2,6.2);
+    if(pull>0) {
+      ctx.save();
+      ctx.scale(pull,1);
+      ctx.fillStyle=ink.color;
+      ctx.fill(neck);
+      ctx.restore();
+    }
+    ctx.drawImage(ink.img,-stretch,-1,stretch*2,2);
+    ctx.restore();
+  }
+
+  function scatter(hit,angle,bonus,crowded) {
+    const {spot:{x,y,step,depth},open,night,palette,index}=hit;
+    const count=crowded ? 3 : bonus ? 6 : 4;
+    const jets=[];
+    for(let i=0;i<count;i++) {
+      // Unequal lobes, with one lobe continuing the direction of the swipe.
+      const a=(hit.direction ?? angle)+turn*(i+.42*(Math.random()-.5))/count;
+      const reach=(crowded ? .58 : .70)+.21*Math.random();
+      const ink=inks[palette[(index+i)%3]];
+      const size=(.069+.029*Math.random())*(crowded ? .78 : 1);
+      const delay=Math.random()*.065;
+      const lift=.13+Math.random()*.21;
+      const add=(dir,distance,height,r,wait,life)=>jets.push({
+        x:Math.cos(dir)*distance,y:Math.sin(dir)*distance*depth/step,
+        height,ink,size:r,delay:wait,life
+      });
+      add(a,reach,lift,size,delay,.77+Math.random()*.15);
+      // A smaller bead tears away from the same lobe at a different speed.
+      if(!crowded || i===0) add(a+(i%2 ? .32 : -.29),reach*.78,lift*1.24,
+        size*.47,delay+.075,.60+Math.random()*.19);
+    }
+    particles.push({kind:'splash',x,y,start:open,unit:step,jets,night,
+      duration:crowded?320:bonus?530:460});
+  }
+
+  function drawSplash(p,t) {
+    for(const jet of p.jets) {
+      const u=(t-jet.delay)/jet.life;
+      if(u<=0 || u>=1)continue;
+      // The head slows horizontally while it rises, then tips down.
+      const reach=1-.78*(1-u)**3;
+      const speed=2.34*(1-u)**2;
+      const x=jet.x*reach;
+      const y=jet.y*reach-4*jet.height*u*(1-u)+.23*u*u;
+      const dir=Math.atan2(jet.y*speed-4*jet.height*(1-2*u)+.46*u,jet.x*speed);
+      const r=jet.size*Math.min(1,.46+9*u)*(1-.78*u*u);
+      const pull=Math.max(0,1-u/.37);
+      ctx.globalAlpha=Math.min(1,16*u,(1-u)*3.1);
+      drop(jet.ink,x,y,r,dir,1+.61*pull+.26*u*u,1.43*pull,p.night);
+    }
+  }
+
+  // Only direct hits hand a coloured drop to the next pop. Several hits
+  // sampled together each get a short hop, without queuing the actual pops.
+  function link(hit,type) {
+    const prev=lastHit;
+    lastHit=hit;
+    const peek=type==='peek';
+    if(!prev || hit.night!==prev.night || hit.at-prev.at>(peek ? 680 : 460))return;
+    const {x,y,step}=prev.spot;
+    const dx=hit.spot.x-x,dy=hit.spot.y-y;
+    const unit=(step+hit.spot.step)*.5;
+    const length=Math.hypot(dx,dy)/unit;
+    if(length<.35 || length>(peek ? 4.6 : 2.4))return;
+    const start=Math.min(hit.at+64,Math.max(hit.at,prev.open-18));
+    hit.open=start+55;
+    hit.palette=prev.palette;
+    hit.index=prev.index+1;
+    hit.direction=Math.atan2(dy,dx);
+    particles.push({
+      kind:'hop',x,y,unit,start,dx:dx/unit,dy:dy/unit,night:hit.night,
+      duration:128+Math.min(62,Math.max(0,length-1)*28),
+      ink:inks[hit.palette[hit.index%3]]
+    });
+  }
+
+  function drawHop(p,t) {
+    // A pair of droplets follow a ballistic path. Never draw the path itself.
+    const lift=p.auto ? .11 : .21;
+    const lead=p.auto ? .069 : .091;
+    const hop=(u,r)=>{
+      if(u<=0 || u>=1)return;
+      const k=.15+.74*u;
+      const x=p.dx*k,y=p.dy*k-4*lift*u*(1-u);
+      const angle=Math.atan2(.74*p.dy-4*lift*(1-2*u),.74*p.dx);
+      ctx.globalAlpha=Math.min(1,8*u,4*(1-u));
+      drop(p.ink,x,y,r,angle,1.36,.76,p.night);
+    };
+    if(!p.auto)hop(t-.18,lead*.48);
+    hop(t,lead);
+  }
+
   function arc(r,from,to,color,width) {
     ctx.strokeStyle = color;
     ctx.lineWidth = width;
@@ -78,27 +224,18 @@ function makeEffects(canvas, still) {
       ctx.save();
       ctx.translate(p.x, p.y);
       ctx.scale(p.unit, p.unit);
-      if (p.kind === 'wake') {
-        // A travelling reflection clings to the circular heat seal. Its
-        // centre stays transparent so the collapsed facets remain visible.
+      if (p.kind === 'splash') {
+        drawSplash(p,t);
+      } else if (p.kind === 'hop') {
+        drawHop(p,t);
+      } else if (p.kind === 'wake') {
+        // Light skims the weld instead of circling the spent pocket.
         ctx.scale(1,p.aspect);
-        ctx.globalAlpha = Math.min(1,t*14)*(1-t*t);
-        ctx.rotate(-.24+p.angle+t*1.45);
-        const gloss = ctx.createConicGradient?.(0,0,0) || ctx.createLinearGradient(-.4,-.3,.4,.3);
-        gloss.addColorStop(0,'#fffab4');
-        gloss.addColorStop(.18,'#ffce97');
-        gloss.addColorStop(.36,'#fff0cf');
-        gloss.addColorStop(.52,'#a3fbf8');
-        gloss.addColorStop(.74,'#a4ffe5');
-        gloss.addColorStop(.94,'#fffedf');
-        gloss.addColorStop(1,'#fffab4');
-        const thickness = .053*(1-.68*t);
-        arc(.401,0,turn,gloss,thickness);
-        ctx.lineCap = 'round';
-        arc(.378,3.42,4.12,cream,thickness*.62);
-        arc(.416,.68,1.18,'#fffcea',thickness*.58);
-        ctx.globalAlpha *= .22;
-        arc(.369,0,turn,gloss,.12);
+        ctx.globalAlpha=.83*Math.sin(Math.PI*t);
+        ctx.rotate(p.angle+t*.92);
+        ctx.lineCap='round';
+        arc(.408,.4,1.62,cream,.032*(1-.6*t));
+        arc(.398,3.3,3.93,'#cdfffa',.023);
       } else if (p.kind === 'shimmer') {
         ctx.scale(1,p.aspect);
         ctx.globalAlpha = .72*Math.sin(t*Math.PI);
@@ -112,38 +249,14 @@ function makeEffects(canvas, still) {
           ctx.fillStyle=cream;
           ctx.fill(star);
         }
-      } else if (p.kind === 'arc') {
-        // A bright crease springs from one special pocket to the next.
-        const head = Math.min(1,t*3);
-        const tail = Math.max(0,(3*t-1)/2);
-        const length = head-tail;
-        ctx.rotate(p.angle);
-        ctx.translate(p.distance*tail,0);
-        ctx.scale(p.distance*length,length);
-        ctx.globalAlpha = Math.min(1,1.6*(1-t));
-        ctx.strokeStyle = p.color;
-        ctx.lineCap = 'round';
-        ctx.lineJoin = 'round';
-        ctx.beginPath();
-        ctx.moveTo(0,0);
-        ctx.lineTo(.42,.054);
-        ctx.lineTo(.58,-.065);
-        ctx.lineTo(1,0);
-        ctx.lineWidth = .116;
-        ctx.stroke();
-        ctx.lineWidth = .054;
-        ctx.strokeStyle = cream;
-        ctx.stroke();
-        ctx.translate(1,0);
-        ctx.scale(.14,.16);
-        ctx.fillStyle = '#fff';
-        ctx.fill(star);
       } else if (p.kind === 'snap') {
         ctx.scale(1,p.aspect);
-        ctx.rotate(p.angle);
         ctx.lineCap = 'round';
         ctx.globalAlpha = 1 - t;
-        const r=.26+.34*travel;
+        // The light compressed into the lower lip escapes as the seam opens.
+        const r=.16+.337*travel;
+        arc(r,.53,1.56,cream,.085*(1-t)**3);
+        ctx.rotate(p.angle);
         arc(r,.16,2.4,cream,.052*(1-t));
         arc(r,2.8,3.23,'#edffff',.031*(1-t));
         arc(r,3.82,5.96,'#edffff',.044*(1-t));
@@ -166,21 +279,33 @@ function makeEffects(canvas, still) {
     frame = particles.length ? requestAnimationFrame(draw) : 0;
   }
 
-  function burst({x,y,step,depth}, streak, bonus, type) {
+  function burst(spot, streak, bonus, type, direct=true) {
     if (still.matches) return;
+    const {x,y,step,depth}=spot;
     const start = performance.now();
     const level = streak>=50 ? 4 : streak>=30 ? 3 : streak>=10 ? 2 : streak>=3 ? 1 : 0;
     const unit = Math.min(step,innerHeight*.145);
-    const n = type==='gold' ? 2 : bonus ? 9 : type==='giant' ? 7 : 2+level;
+    // Stay legible through fast drags, a full gold wave or multi-touch.
+    density=1+density*Math.exp(-(start-lastBurst)/120);
+    lastBurst=start;
+    const crowded=density>2.65 || (type==='gold' && streak>1);
+    const n=crowded ? 0 : bonus || type==='giant' ? 2 : 1;
     const angle = Math.random()*turn;
-    particles.push({x,y,unit:step,start,angle,aspect:depth/step,kind:'snap',duration:172});
-    if (level) particles.push({x,y,unit:step,start:start+58,angle:angle*.24,
-      aspect:depth/step,kind:'wake',duration:350+level*184});
+    const open = start+(type==='mini' ? 19 : type==='giant' || type==='jelly' ? 37 : 28);
+    const night=room.classList.contains('night');
+    const groups=night?nightInks:dayInks;
+    const palette=type==='gold'?[1,4,0]:groups[Math.floor(Math.random()*groups.length)];
+    const hit={spot,at:start,open,night,palette,index:0};
+    if(direct) link(hit,type);
+    scatter(hit,angle,bonus,crowded);
+    particles.push({x,y,unit:step,start:open,angle,aspect:depth/step,kind:'snap',duration:162});
+    if (level && !(crowded && hit.index)) particles.push({x,y,unit:step,start:start+58,angle:angle*.24,
+      aspect:depth/step,kind:'wake',duration:208+level*32});
     for (let i=0;i<n;i++) {
       const a=angle+i*turn/n;
       const speed = (bonus ? .76 : .36) + Math.random()*.22;
       particles.push({
-        x,y,start,unit,angle:a,kind:i%3===2 ? 'star' : 'mist',
+        x,y,start:open,unit,angle:a,kind:'mist',
         dx:Math.cos(a)*speed,dy:Math.sin(a)*speed*.68-.14,
         duration:295+Math.random()*238+level*34,size:.035+Math.random()*.061
       });
@@ -197,27 +322,27 @@ function makeEffects(canvas, still) {
     if (still.matches) return;
     const dx = to.x - from.x, dy = to.y - from.y;
     particles.push({
-      kind:'arc', start:performance.now()+delay, duration:interval*3,
-      x:from.x, y:from.y, unit:from.step, angle:Math.atan2(dy,dx),
-      distance:Math.hypot(dx,dy)/from.step, color:bolt ? '#f69853' : '#ffc36d'
+      kind:'hop',auto:true,start:performance.now()+delay,duration:interval+22,
+      x:from.x,y:from.y,unit:from.step,dx:dx/from.step,dy:dy/from.step,
+      ink:inks[bolt?4:1],night:room.classList.contains('night')
     });
     if (!frame) frame = requestAnimationFrame(draw);
   }
 
-  function celebrate(last) {
+  function celebrate() {
     if (still.matches) return;
     const unit = Math.min(innerHeight, innerWidth)/8;
     const start = performance.now();
-    for (let i=0;i<(last?86:36);i++) {
+    for (let i=0;i<36;i++) {
       const side = i%2 ? -1 : 1;
       particles.push({
         kind:i%4===0 ? 'star' : 'mist',x:innerWidth*(.5-side*.46), y:innerHeight*.80,
-        unit, start:start+Math.random()*(last ? 880 : 340),duration:896+Math.random()*482,
+        unit, start:start+Math.random()*340,duration:896+Math.random()*482,
         dx:side*(.1+Math.random()*3),dy:-1-Math.random()*4.7,
         angle:Math.random()*turn,size:.045+Math.random()*.13
       });
     }
     if (!frame) frame = requestAnimationFrame(draw);
   }
-  return {burst,trace,shimmer,clear,resize,celebrate};
+  return {burst,trace,shimmer,clear,resize,celebrate,unlink(){lastHit=null}};
 }

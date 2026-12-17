@@ -15,7 +15,7 @@ rng = random.Random(66)
 b.ops.wm.read_factory_settings(use_empty=True)
 scene = b.context.scene
 scene.render.engine='CYCLES'
-scene.cycles.samples=8 if actors or width>1600 else 5
+scene.cycles.samples=8 if width>1600 else 5
 scene.cycles.max_bounces=1
 scene.cycles.diffuse_bounces=0
 scene.cycles.use_denoising=False
@@ -23,7 +23,7 @@ scene.render.resolution_x=round(width*.55) if phone else width
 scene.render.resolution_y=round(width*.55)
 scene.render.resolution_percentage=100
 scene.render.image_settings.file_format='WEBP'
-scene.render.image_settings.quality=94
+scene.render.image_settings.quality=93
 scene.render.filepath=out
 scene.view_settings.view_transform='Standard'
 scene.world=b.data.worlds.new('Overtime' if night else 'Daylight')
@@ -71,7 +71,7 @@ scene.camera=b.context.object
 scene.camera.data.type='ORTHO'
 scene.camera.data.ortho_scale=11 if phone else 20
 sun=(-.82,.26,1.05) if night else (-.72,.64,1.)
-light('SUN',sun,2.24 if night else 3.59,'9bcdff' if night else 'ffe0c9',1.02)
+light('SUN',sun,2.24 if night else 3.4,'9bcdff' if night else 'ffe0c9',1.02)
 
 
 # Three values per material: the sunlit surface, the blue-violet ambient
@@ -124,44 +124,42 @@ def material(code):
     grain=node('TexNoise')
     feed(grain,0,geo.outputs['Position']);feed(grain,'Scale',8.2)
     broken=op('ADD',op('MULTIPLY',noise.outputs[0],1.05),op('MULTIPLY',grain.outputs[0],.42))
-    noisy=op('ADD',ndl,op('SUBTRACT',broken,.735))
-    band=op('GREATER_THAN',noisy,.39)
-    brightness=op('ADD',op('MULTIPLY',ndl,.52),.4)
-    wash=[lit[0]*.29,lit[1]*.46,lit[2]*.64,1] if night else [
-        lit[0]*.34+.046,lit[1]*.34+.016,lit[2]*.45+.04,1]
-    color=mix(brightness,shade,wash)
-    color=mix(op('MULTIPLY',band,.275),color,lit)
-    if night:
-        # Magenta bounce around the keyboard and cold light off the window.
-        dist=node('VectorMath',operation='DISTANCE')
-        feed(dist,0,geo.outputs['Position'])
-        feed(dist,1,(5.5,-2.,1.3))
-        halo=op('MAXIMUM',op('SUBTRACT',1.,op('MULTIPLY',dist.outputs[1],.179)),0.)
-        color=mix(op('MULTIPLY',halo,.073),color,rgb('ad97ff'))
-    # Reflected sky on grazing edges of the ceramic and aluminium.
-    if main in ('4fb6a2','e25d53','269ba0','f4b671','fca366','c79694'):
+    # The room's shadow family is tuned per material. The cel break
+    # sits on the turning edge, with stipple only where the two meet.
+    noisy=op('ADD',ndl,op('MULTIPLY',op('SUBTRACT',broken,.735),.76))
+    band=op('GREATER_THAN',noisy,.18)
+    brightness=op('ADD',op('MULTIPLY',ndl,.43),.38)
+    color=mix(op('MULTIPLY',brightness,.35),shade,lit)
+    color=mix(op('MULTIPLY',band,.63),color,lit)
+    lit=[c*.44 for c in lit[:3]]+[1]
+    if main in ('28cc98','62efa3','29d6a5','48b5e7','59d4fc'):
+        lime='7cfaee' if night else 'd3f35a'
+        color=mix(op('MULTIPLY',op('GREATER_THAN',noisy,.74),.86),color,rgb(lime))
+    if main in ('fff4cf','ccdbff','fc6061','ff725b','6770e7','4a41b5'):
         edge=node('VectorMath',operation='DOT_PRODUCT')
         feed(edge,0,normal);feed(edge,1,geo.outputs['Incoming'])
-        rim=op('GREATER_THAN',op('ADD',.28,op('MULTIPLY',.18,op('SUBTRACT',broken,.735))),edge.outputs[1])
-        tint='66effe' if night else ('9febbe' if main=='4fb6a2' else 'ffc885')
-        color=mix(op('MULTIPLY',rim,.22),color,rgb(tint))
+        rim=op('GREATER_THAN',op('ADD',.245,op('MULTIPLY',.27,op('SUBTRACT',broken,.735))),edge.outputs[1])
+        color=mix(op('MULTIPLY',rim,.54),color,rgb('a1e4fe' if night else 'ffdfa1'))
     if extra:
-        # Stretched ripples in the desktop veneer.
+        # Sparse broken lines along the grain; leave the large desktop calm.
         v=node('VectorMath',operation='MULTIPLY')
-        feed(v,0,geo.outputs['Position']);feed(v,1,(.22,1.3,1))
-        grain=node('TexNoise')
-        feed(grain,0,v.outputs[0]);feed(grain,'Scale',1.3);feed(grain,'Detail',1.35)
-        contour=op('SINE',op('MULTIPLY',grain.outputs[0],35))
-        amount=op('MULTIPLY',op('GREATER_THAN',contour,.48),.33)
-        # Large flat planes use a single coloured fill on the shadow side.
-        # The veneer appears in the sun patch, not as a screen texture.
-        color=rgb(ambient)
-        lit=mix(amount,lit,rgb(extra[0]))
+        feed(v,0,geo.outputs['Position']);feed(v,1,(.17,1.65,1))
+        pulp=node('TexNoise')
+        feed(pulp,0,v.outputs[0]);feed(pulp,'Scale',.89);feed(pulp,'Detail',.9)
+        contour=op('SINE',op('MULTIPLY',pulp.outputs[0],36))
+        amount=op('MULTIPLY',op('GREATER_THAN',contour,.58),.28)
+        color=mix(op('MULTIPLY',amount,.23),rgb(ambient),rgb('36206c' if night else 'ac294f'))
+        lit=mix(amount,rgb(main),rgb(extra[0]))
+        # The high edge of the desk catches light reflected from the windows.
+        xyz=node('SeparateXYZ');feed(xyz,0,geo.outputs['Position'])
+        y=xyz.outputs[1]
+        edge=op('ADD',op('MULTIPLY',op('SUBTRACT',y,1.45),.126),0.)
+        color=mix(edge,color,rgb('7459c5' if night else 'ff9569'))
     diffuse=node('BsdfDiffuse')
     feed(diffuse,0,lit)
     occlusion=node('AmbientOcclusion', samples=4)
-    feed(occlusion,'Distance',.65)
-    color=mix(occlusion.outputs['AO'],mix(.56,color,rgb('19133f' if night else '832948')),color)
+    feed(occlusion,'Distance',.37)
+    color=mix(occlusion.outputs['AO'],mix(.44,color,rgb('211342' if night else '4b1e56')),color)
     feed(emissive,0,color)
     add=node('AddShader')
     feed(add,0,diffuse.outputs[0]);feed(add,1,emissive.outputs[0])
@@ -216,43 +214,114 @@ def poly(verts,mat,parent=None):
 
 # The ink in shadow belongs to the room. The plastic film is the only
 # highly saturated cool surface at sunset, and the lightest one at night.
-peach='ffae89/bc4a5c'
-pink='e45c5a/982c49'
-red='cf4746/852241'
-cream='ffdfb4/ba635d'
-white='ffeccd/986074'
-melon='ffae59/d15c44'
-ice='ffdebe/9d5860'
-blue='a24656/66223e'
-dark='4d263d/291733'
-navy='6c334e/461d3e'
-purple='6867b7/373065'
-lilac='e99783/af495e'
-wood='5954bb/373272/474397' if night else 'ecab6e/d66266/e78154'
-metal='c79694/75526b'
+# Screen-print palette in the cel terminators
+peach='ff9c71/c84463'
+pink='fc4362/b4194a'
+red='ec2b48/9a1749'
+cream='ffedb7/f69e81'
+white='fff4cf/cc8b9b'
+melon='ffbd34/e85a38'
+ice='fff5d5/eab3a0'
+blue='6741a8/312154'
+dark='361943/281439'
+navy='69356b/311d50'
+purple='5132ae/29165e'
+lilac='ff9674/b6436a'
+wood='665dcb/373176/4a4797' if night else 'fdb355/d95970/fc8b43'
+metal='fff4cf/a4658c'
 if night:
-    peach=pink='ae749b/4c396e'
-    red='ba6b82/461c5d'
-    white=cream='b5b7ea/4a4282'
+    peach=pink='ae749b/463475'
+    red='ce4482/581c5d'
+    white=cream='b5b7ea/6757a2'
     ice='90bbe3/504b95'
     blue='5769be/292069'
     lilac='7777be/373779'
     melon='ae8aac/583469'
     dark='292250/151039'
     navy='3d3173/251957'
-    metal='7878b5/343668'
+    metal='ccdbff/574f9d'
 def front(points,mat,parent,depth=0):
     poly([(x,depth,z) for x,z in points],mat,parent)
+def outlook():
+    # A miniature city stage behind the tabletop. Heights measured on screen,
+    # so the mobile composition keeps the same silhouettes.
+    street=place('Above the street',(0,sin(rad(angle))*5,-cos(rad(angle))*5),(angle,0,0))
+    def color(am,pm,p=1):
+        return '!'+(pm if night else am)+str(p)
+    def face(ps,layer,ink):
+        return poly([(x,y,layer) for x,y in ps],ink,street)
+    def quad(x,y,w,h,z,ink):
+        return face([(x,y),(x+w,y),(x+w,y+h),(x,y+h)],z,ink)
+    quad(-11,2,22,5,0,color('ffcf80','4a53a1',1.38))
+    # Clouds and distant roofline
+    for x,y,r in [(-7,4.6,.7),(-6.2,4.4,.6),(-3.1,4.37,.56),(-2.7,4.19,.56),(2.95,4.2,.52),(3.55,4.32,.68),(4.2,4.05,.7),(7.5,4.31,.65),(8.2,4.41,.47)]:
+        cyl((x,y,.028),r,.012,color('fff3aa','7479ca'),street)
+    for i in range(31):
+        x=-11+i*.73
+        quad(x,2,.46+rng.random()*.47,rng.uniform(1.92,2.27),.055+i*.002,color('ffb697','6767bb'))
+    # Uneven silhouettes and deliberately oversize windows.
+    def tower(x,y,w,cols,style,tilt=.2):
+        inks=[('ff926f','ed6470','ffe9a8'),('ee839f','a55989','ffca90'),('ffbf62','fa6560','fffbad'),('ffa5a2','e25977','ffeaa4')]
+        late=[('393985','282884','7ca7ff'),('4842ad','34238c','67e2f8'),('322671','232559','ffad82'),('413392','2d2369','c884d8')]
+        a,b,c=(late if night else inks)[style]
+        dy=-.6*tilt
+        face([(x,2),(x+w,2),(x+w,y+dy),(x,y)],.17,'!'+a+'1')
+        face([(x+w,2),(x+w+tilt,2),(x+w+tilt,y),(x+w,y+dy)],.18,'!'+b+'1')
+        for j in range(cols):
+            for k in range(3):
+                if rng.random() < .38:continue
+                sx=x+w*(j+.29)/cols
+                sy=y-.32+dy*(j+.3)/cols-.38*k
+                if sy<3.48: continue
+                quad(sx,sy,.38*w/cols,.217,.2,'!'+c+'1.15')
+    for specs in [(-8.6,5.38,1.34,3,1),(-6.99,4.68,.76,2,0),(-5.9,4.23,.99,2,1),(-4.58,5.23,1.0,3,2),(-2.86,4.45,.84,2,3),(-1.96,4.02,.81,2,0),(1.75,4.37,.65,2,0),(2.64,4.1,.7,2,3),(3.76,5.21,.96,2,1),(5.19,4.4,1.44,3,2),(7.25,4.67,.67,2,1),(8.13,5.31,1.42,3,0)]:
+        tower(*specs)
+    sill=color('ff8e88','7c6ad0')
+    frame=color('f76778','524399')
+    for x in (-7.28,-3.08,3.21,6.94):
+        quad(x-.054,3,.108,4,.27,frame)
+        quad(x-.05,3,.037,4,.28,sill)
+    quad(-11,4.87,22,.083,.3,sill)
+    quad(-11,3.47,22,.31,.36,sill)
+    quad(-11,3.738,22,.044,.37,color('ffd888','b19dee',1.22))
+    # Solid pillars break up the backlight. The middle pier carries the brand.
+    for x,w in [(-8.98,1.1),(-5.51,1.22),(0,2.86),(5.34,.76),(8.8,1.24)]:
+        col='5d46a5/262059' if night else 'c5395c/832549'
+        box((x,4.73,.5),(w,2.62,.22),col,street)
+        quad(x+w*.5-.058,3.51,.058,2.52,.62,frame)
+        quad(x-w*.5,3.49,.085,2.56,.623,color('9e274c','30266f'))
+        # Subtle staggered breaks in the paint instead of uniform grain.
+        for j in range(18):
+            xx=x+rng.uniform(-.4,.4)*w
+            yy=rng.uniform(3.69,5.56)
+            quad(xx,yy,.012,rng.uniform(.08,.32),.65,color('ab345a','412e78'))
+    # The clock and pendant lights occupy different planes.
+    def clock(x,y,r):
+        chassis=color('35183e','19124a')
+        cyl((x+.045,y-.048,.71),r+.014,.035,color('841640','181248'),street,n=64)
+        cyl((x,y,.81),r,.085,chassis,street,n=64)
+        cyl((x,y,.858),r*.78,.023,color('fff8a2','86ccff',1.06),street,n=64)
+        cyl((x,y,.91),r*.085,.049,chassis,street,n=20)
+        for alpha,prop in [(0,.708),(150,.507)]:
+            a=rad(alpha)
+            box((x+.48*prop*r*sin(a),y+.48*prop*r*cos(a),.894),(.042,prop*r,.023),chassis,street,.011,(0,0,-alpha))
+    if not phone: clock(-5.51,4.29,.398)
+    lamps=[(-3.8,4.23,.19),(-3.3,4.52,.114),(4.24,4.35,.203)] if not phone else [(-1.08,4.56,.112),(1.11,4.62,.125)]
+    for x,y,r in lamps:
+        cord([(x,y,1.1),(x+.023,6.45,1.1)],dark,.026,street)
+        ball((x,y,1.13),r,color('fff8c9','bafaff',7.6),street)
+        # Truncated shade with a flat lower edge over the globe
+        hood=color('68234a','261947')
+        ball((x,y+r*.428,1.29),(r*1.029,.53*r,.43*r),hood,street)
+        quad(x-1.033*r,y-.004,r*2.07,.052,1.4,hood)
+        cyl((x,y+r*.74,1.16),r*.2,r*.51,navy,street,(90,0,0))
+
 def desk():
-    # Camera-facing edge of an office beyond the workstation.
-    box((0,6.4,.2),(21,.1,7),'!4654a61.06' if night else '!ffce921.28')
-    for i in range(-8,9):
-        x=i*1.76+.21
-        box((x,5.9,.5),(.098,.15,6),purple if night else peach)
-        if i%4==2:
-            box((x,5.8,.5),(.44,.48,5),navy if night else 'df7968/b9425e')
-    box((0,5.9,-.71),(21,.2,.12),purple if night else peach)
-    box((0,-1.35,-.17),(21,11.28,.32),wood,None,.055)
+    outlook()
+    # Leave the front of the desk clear for the larger portrait sheet.
+    extra=.79 if phone else 0
+    box((0,-1.35+extra/2,-.17),(21,11.28+extra,.32),wood,None,.055)
+    box((0,4.263+extra,.022),(21,.097,.059),lilac,None,.025)
     # The same two window jambs and one mullion light the raised film
     # (see light.js). q is measured at z=0 along x + slope * projected y.
     limits=(-2.73,-2.19,-1.83,2.18) if phone else (-4.25,-3.41,-2.85,3.05)
@@ -264,80 +333,114 @@ def desk():
         center=((lo+hi)/2+z*sun[0]/sun[2],z*sun[1]/sun[2],z)
         shade=box(center,((hi-lo)*cos(theta),32,.025),navy,None,0,(0,0,m.degrees(theta)))
         shade.visible_camera=False
-    # The skyline is an emissive miniature behind the glass.
-    walls = (['!3339821','!2831741','!4950951','!252d741'] if night else
-             ['!ff9b821.18','!ff8a761.14','!ffa4741.44','!ffab991.03'])
-    for i in range(21):
-        x=i-10.5+rng.uniform(-.2,.2)
-        y=6.29-rng.random()*.13
-        z=rng.uniform(-2.28,-.98)
-        w=rng.uniform(.44,1.16)
-        wall=rng.choice(walls)
-        box((x,y,z-1.4),(w,.06,2.8),wall)
-        for j in range(3):
-            for k in range(2):
-                if rng.random()>.76:
-                    box((x+w*(k*.39-.195),y-.038,z-.36-j*.56),(w*.183,.02,.26),'!8aa7ed1.48' if night else '!ffdeab1.22')
-    for x,z,r in [(-4.35,4.36,.213),(-3.82,4.72,.109),(4.73,4.5,.196)]:
-        y=4.81
-        h=(z-cos(rad(angle))*y)/sin(rad(angle))
-        cyl((x,y,h+1.46),.025,2.89,dark)
-        ball((x,y,h),(r,r,r),'!b3edff6.4' if night else '!fff3d45.2')
-        cyl((x,y,h+r*.57),r*1.02,r*.89,navy,end=r*.49)
-        cyl((x,y,h+r*1.09),r*.22,r*.43,dark)
-    # A ceramic flowerpot with a two-colour harlequin print and rounded,
-    # blue-shaded foliage. Each diamond follows the wall of the pot.
-    planter=place('Cloud plant',(-6.63,1.65,.02),(0,0,-5))
-    planter.scale=(.9,)*3
-    pot=pink
-    cyl((0,0,.535),.65,1.05,pot,planter,end=.875)
-    ring((0,0,.095),.641,.048,pink,planter)
-    ring((0,0,1.052),.837,.083,peach,planter)
-    cyl((0,0,1.054),.8,.045,navy,planter)
-    for i in range(12):
-        pts=[]
-        for j,z in [(0,.13),(-.5,.56),(0,.998),(.5,.56)]:
-            a=(i+j)*pi/6
-            r=.678+z*.205
-            pts.append((r*cos(a),r*sin(a),z))
-        poly(pts[:3],melon,planter)
-        poly([pts[2],pts[3],pts[0]],melon,planter)
-    leaf='269ba0/26396b' if night else '4fb6a2/1c505c'
-    for x,y,h,s,rx,ry in [(-.19,.27,2.13,.54,-18,-10),(.34,.28,1.97,.505,-16,24),(-.48,.02,1.75,.55,-7,-44),(.1,0,1.93,.52,0,7),(.49,-.18,1.58,.5,26,55),(-.21,-.37,1.62,.47,41,-21)]:
-        ball((x,y,h),(s,s*.89,s*1.83),leaf,planter,(rx,ry,0))
-    # Can, rolled lip, drink opening, ring pull, and the citrus bolt decal.
-    coaster=place('Fizz',(6.55,1.85,.015),(0,0,-14))
+    # A tapered ceramic pot, with a continuous print conformed to the clay.
+    planter=place('Rubber plant',(-6.63,1.57,.03))
+    planter.scale=(.947,)*3
+    pot=place('Clay',parent=planter)
+    pot.scale.y=.785
+    clay=purple if night else 'ff7357/b32050'
+    cyl((0,0,.55),.613,1.04,clay,pot,end=.775,n=64)
+    ring((0,0,.1),.575,.058,clay,pot)
+    ring((0,0,1.084),.742,.071,lilac,pot)
+    cyl((0,0,1.064),.709,.039,'39295f/221b48' if night else '88404c/532141',pot,n=52)
+    def band(a,z):
+        r=.623+.158*(z-.03)
+        return (r*sin(a),-r*cos(a),z)
+    enamel='!999cd11' if night else '!ffbc851'
+    for i in range(80):
+        a=(i-40)*pi/40
+        b=a+pi/40
+        h1,h2=[.444+.267*abs(1-2*(j%10)/10) for j in (i,i+1)]
+        poly([band(a,h1-.114),band(b,h2-.114),band(b,h2+.114),band(a,h1+.114)],enamel,pot)
+    for sx,sy,sz in ((-.36,-.06,.071),(.39,.14,.092),(.215,-.31,.053),(-.42,.196,.045)):
+        ball((sx,sy,1.095),(sz,sz*.76,sz*.6),'894357/634262' if night else 'bd6c5a/84324d',pot,cuts=2)
+    # Leaf geometry is built along an arched midrib. Separate the five tips
+    # in camera space, then fold each blade in depth around its central vein.
+    bush=place('Foliage',rot=(angle,0,0),parent=planter)
+    stems='4270ba/253671' if night else '559a41/185948'
+    bark='!4887ae1' if night else '!2e714c1'
+    vein='!6dcad61' if night else '!a3df761'
+    faceA='59d4fc/34418a' if night else '3fbe69/055d60'
+    faceB='418ccc/292967' if night else '15976c/013e53'
+    high='65d2e6/3942a0' if night else '95d84c/258451'
+    cord([(0,.48,.92),(-.05,.83,1.04),(.02,1.42,1.13)],bark,.056,bush)
+    def blade(start,tip,span,curve,warm,shade,depth,turn):
+        ax,ay=start
+        dx,dy=tip[0]-ax,tip[1]-ay
+        arc=m.hypot(dx,dy);px=-dy/arc;py=dx/arc
+        def point(u,t,level=0.):
+            puff=sin(u*pi)
+            size=span*(puff**.74)*(1.29-.58*u)
+            k=t*size+curve*puff
+            return (ax+dx*u+px*k,ay+dy*u+py*k,
+                    depth+(.21+turn*u)*u+.18*puff+size*(.27*t*t+.16*t)+level)
+        cord([(-.022,max(.53,ay-.34),.984), (ax*.58,ay-.049,depth-.058), point(.13,0)],stems,.042,bush)
+        rib=[]
+        for j in range(16):
+            u,v=j/16,(j+1)/16
+            for k in range(-3,3):
+                p,q=k/3,(k+1)/3
+                coords=[point(u,p),point(v,p),point(v,q),point(u,q)]
+                mat=warm if k<0 else shade
+                if dx>.17:mat=shade if k<0 else warm
+                poly(coords,mat,bush)
+            if j<=12:rib.append(point(u,0,.018))
+        cord(rib,vein if warm==high else '!5fb9851' if not night else '!559ac51',.013,bush)
+    blade((-.273,1.11),(-1.148,1.693),.312,-.117,faceA,faceB,1.11,-.18)
+    blade((.054,1.27),(-.165,2.119),.302,-.047,high,faceA,1.19,-.16)
+    blade((.257,1.137),(1.008,1.958),.343,.029,faceA,faceB,1.32,.02)
+    blade((-.251,.823),(-1.104,.422),.317,-.174,faceA,faceB,1.39,.065)
+    blade((.235,.89),(1.206,.54),.346,.124,faceA,faceB,1.53,.028)
+    # The can's front and the pull-tab share the same axis.
+    coaster=place('Fizz',(6.55,1.85,.015))
     coaster.scale=(.91,)*3
-    cyl((0,0,.06),1.04,.095,pink,coaster,n=48)
-    cyl((0,0,.115),1.03,.04,purple if night else lilac,coaster,n=48)
-    ring((0,0,.14),.94,.017,ice if night else peach,coaster)
+    bottom=purple if night else 'd33561/8d2252'
+    paper=ice if night else 'ffc690/ed7f6b'
+    cyl((0,0,.06),.993,.092,bottom,coaster,n=64)
+    cyl((0,0,.115),.984,.039,paper,coaster,n=64)
+    ring((0,0,.14),.859,.016,lilac,coaster)
     can=place('Can',(0,0,.15),parent=coaster)
-    cyl((0,0,.10),.55,.19,metal,can,end=.64)
-    cyl((0,0,1.04),.64,1.78,'8766b3/30245c' if night else 'e25d53/ac2147',can)
-    cyl((0,0,.21),.645,.13,melon,can)
-    cyl((0,0,1.995),.64,.14,pink,can,end=.56)
-    cyl((0,0,2.068),.558,.04,metal,can)
-    ring((0,0,2.093),.54,.044,white,can)
-    ring((0,0,2.093),.47,.015,ice,can)
-    ball((.04,.204,2.094),(.176,.153,.018),dark,can)
-    pull=ring((-.004,-.12,2.127),.112,.043,white,can)
-    pull.scale.y=1.42
-    cyl((.006,.029,2.126),.06,.046,metal,can)
-    stamp=place('Label',(0,-.626,1.12),(0,0,0),can)
-    ball((0,.012,0),(.459,.09,.72),purple if night else red,stamp,(0,23,0))
-    front([(.07,.54),(-.32,-.08),(-.047,-.08),(-.18,-.58),(.32,.13),(.06,.13),(.27,.54)],ice if night else cream,stamp,-.112)
-    # A slim overhead reflection on the curved can wall.
-    for a,low,high in [(-1.067,.56,1.23),(-1.067,1.35,1.52),(-1.086,1.61,1.67)]:
-        sx,sy=.64*sin(a),-.64*cos(a)
-        cord([(sx,sy,low),(sx,sy,high)],ice if night else peach,.025,can)
-    for i in range(36):
-        a=rng.uniform(-pi*.7,pi*.7)
-        z=rng.uniform(.3,1.89)
-        if abs(a)<.86:continue
-        ring((.642*sin(a),-.642*cos(a),z),rng.uniform(.022,.076),.014,peach,can,(90,0,m.degrees(a)))
+    syrup='4a41b5/30245c' if night else 'fa464c/a81652'
+    lightedge='!a4ceff1' if night else '!ffeac61'
+    aluminum='a2b0e7/594f9d' if night else 'ffdda9/b86a8a'
+    cyl((0,0,.078),.552,.121,aluminum,can,end=.608,n=64)
+    cyl((0,0,.161),.605,.072,syrup,can,end=.64,n=64)
+    cyl((0,0,1.054),.64,1.731,syrup,can,n=80)
+    cyl((0,0,1.977),.64,.133,syrup,can,end=.557,n=64)
+    cyl((0,0,2.044),.559,.039,aluminum,can,n=64)
+    ring((0,0,2.075),.545,.043,white,can)
+    ring((0,0,2.093),.55,.022,lightedge,can)
+    ring((0,0,2.063),.459,.015,ice,can)
+    ball((0,.197,2.071),(.183,.151,.018),dark,can)
+    pull=ring((0,-.122,2.119),.106,.042,white,can)
+    pull.scale.y=1.395
+    cyl((0,.027,2.12),.056,.037,metal,can)
+    # Wrap a roundel and its bolt back around the cylinder from the camera's
+    # projection. A flat disc would lean and float above the shoulder.
+    def label(x,y,delta=.006):
+        r=.64+delta
+        t=-sqrt(r*r-x*x)
+        return x,t,1.091+(y-(t+.64)*cos(rad(angle)))/sin(rad(angle))
+    mark='!3a215e1' if night else '!8619471'
+    flash='!c5fafe1' if night else '!ffe6b21'
+    for i in range(42):
+        u,v=[pi*(j/42-.5) for j in (i,i+1)]
+        pts=[label(.368*sin(a),s*.37*cos(a)) for a,s in [(u,1),(v,1),(v,-1),(u,-1)]]
+        poly(pts,mark,can)
+    # Horizontal strips keep opposite edges on the curved red foil.
+    for top,bottomrow in [((-.044,.179,.257),(-.204,.012,.022)),((-.204,.207,.022),(-.204,.135,-.033)),((-.017,.135,-.033),(-.147,-.146,-.274))]:
+        for j in range(18):
+            def strip(u,v):
+                a,c,z=[s*(1-v)+t*v for s,t in zip(top,bottomrow)]
+                return label(a+(c-a)*u,z,.023)
+            poly([strip(j/18,0),strip((j+1)/18,0),strip((j+1)/18,1),strip(j/18,1)],flash,can)
+    for x,y,n in ((-.562,.031,.116),(-.562,.213,.04),(-.505,.188,.059)):
+        cord([label(x,y),label(x,y+n)],lightedge if night else '!ffae851',.017,can)
+    for x,y,rad0 in ((.495,.191,.044),(.541,.042,.025),(-.46,-.194,.029)):
+        ring(label(x,y,.026),rad0,.011,peach,can,(angle,0,0))
     # Keyboard on the extreme right edge of the desk, with a looping cable.
     keyb=place('Keyboard',(8.73,-4.82,.115),(0,0,23))
-    cord([(-1.42,1.15,.11),(-1.49,2.04,.2),(.03,2.22,.075),(.87,2.78,.075),(1.08,3.55,.045),(1.51,4.05,.052),(3,4.25,-.04)],lilac,.066,keyb)
+    cord([(-1.42,1.15,.11),(-1.49,2.04,.2),(.03,2.22,.075),(.87,2.78,.075),(1.08,3.55,.045),(1.51,4.05,.052),(3.9,4.31,.074)],lilac,.066,keyb)
     box((0,0,.118),(5.67,2.64,.23),navy,keyb,.114)
     box((0,0,.24),(5.67,2.64,.19),lilac,keyb,.094)
     box((0,0,.32),(5.38,2.36,.075),navy,keyb,.033)
@@ -350,9 +453,9 @@ def desk():
             c=cream if row<4 and col else lilac
             if (row,col) in [(4,0),(2,7),(1,2)] or size>1:c=pink
             if row==4 and col>2:c=ice
-            box((x,y,.45),(.44*size-.046,.394,.255),c,keyb,.06)
+            box((x,y,.45),(.44*size-.036,.415,.237),c,keyb,.06)
             if size==1:
-                box((x-.081,y+.075,.58),(.08,.069,.007),lilac,keyb,.003)
+                box((x-.081,y+.075,.58),(.137,.064,.007),lilac,keyb,.003)
     # Small paper clips on the mat. Move the main objects into a tighter
     # composition for the second camera crop.
     def clip(p,rot,mat):
@@ -362,12 +465,41 @@ def desk():
     clip((-3.88,-5.15,.037),-14,peach)
     clip((4.59,-4.85,.035),49,peach)
     if phone:
-        planter.location=(-2.25,3.60,.09)
-        planter.scale=(.52,)*3
-        coaster.location=(2.26,3.65,.09)
-        coaster.scale=(.53,)*3
+        planter.location=(-1.672,4.831,.01)
+        planter.scale=(.314,)*3
+        coaster.location=(1.682,4.844,.01)
+        coaster.scale=(.322,)*3
         keyb.location=(4.66,-5.42,.09)
         keyb.scale=(.84,)*3
+    # Separate geometric contact footprints from the large window cast.
+    # Their hue ties the cel shadows to the same room as the tabletop.
+    ink='!2d1c601' if night else '!ac35601'
+    tight='!231a561' if night else '!8e28501'
+    # The narrower camera already puts the leaves in the direct beam.
+    for ob in ((coaster,) if phone else (planter,coaster)):
+        base=place('Cast shadow',(ob.location.x,ob.location.y,-.003))
+        base.scale=(ob.scale[0],)*3
+        if ob==planter:
+            ball((.273,-.217,.0),(.779,.64,.002),ink,base)
+            # Project the five blades as pointed shadows with a central stalk.
+            def blade_shadow(tip,half,sw):
+                sx,sy=.804,-.808
+                dx,dy=tip[0]-sx,tip[1]-sy
+                length=m.hypot(dx,dy)
+                def point(i,side):
+                    u=i/12
+                    g=sin(pi*u)**.86*(sw+side*half)
+                    return sx+u*dx-dy*g/length,sy+u*dy+dx*g/length,0.
+                poly([point(i,1) for i in range(12)]+[point(i,-1) for i in range(12,0,-1)],ink,base)
+            for tip,span,bend in [((.15,-1.32),.18,.035),((.7,-1.69),.19,-.03),((1.45,-1.53),.229,-.054),((1.85,-.878),.257,-.055),((1.56,-.314),.212,.013)]:
+                blade_shadow(tip,span,bend)
+            poly([(.272,-.44,0),(.441,-.346,0),(.94,-.92,0),(.721,-.94,0)],ink,base)
+            ball((.106,-.096,.004),(.696,.535,.002),tight,base)
+        else:
+            ball((.135,-.114,0.),(1.075,1.003,.002),ink,base)
+            ball((.745,-.578,0.),(1.087,.635,.002),ink,base,(0,0,-36))
+            ball((.08,-.072,.004),(1.014,1.018,.002),tight,base)
+
 
 # Stationery.
 def pencil(p,r,color):

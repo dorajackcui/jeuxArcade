@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 46 46">
+  <defs>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="#6263a2"/><stop offset=".32" stop-color="#fffdea"/>
+      <stop offset=".57" stop-color="#fffcdb"/><stop offset=".59" stop-color="#807aba"/><stop offset="1" stop-color="#44366c"/>
+    </linearGradient>
+    <linearGradient id="stem" x2="0" y2="1">
+      <stop stop-color="#ff9f7b"/><stop offset=".26" stop-color="#ff5f54"/>
+      <stop offset=".52" stop-color="#fa355f"/><stop offset=".56" stop-color="#db1c5c"/>
+      <stop offset=".9" stop-color="#a91952"/><stop offset="1" stop-color="#f14265"/>
+    </linearGradient>
+    <linearGradient id="plate" x2=".24" y2="1">
+      <stop stop-color="#ffbc91"/><stop offset=".32" stop-color="#ff5c60"/>
+      <stop offset=".76" stop-color="#e32558"/><stop offset="1" stop-color="#921e52"/>
+    </linearGradient>
+    <radialGradient id="face" cx=".4" cy=".33" r=".78">
+      <stop stop-color="#ff9673"/><stop offset=".66" stop-color="#ff5264"/>
+      <stop offset=".88" stop-color="#ed245e"/><stop offset="1" stop-color="#ff815f"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(4 42) rotate(-49)" stroke-linejoin="round">
+    <path d="M0 0 6-1.9 18-2V2L6 1.9Z" fill="url(#metal)" stroke="#503659" stroke-width=".85"/>
+    <path d="m1.9-.35 4.1-1h8v1.1H5.7Z" fill="#fffff0"/>
+    <path d="M13.5 0C13.5-7 14.3-12.1 17.4-12.1H20V12.1H17.4C14.3 12.1 13.5 7 13.5 0Z" fill="url(#stem)" stroke="#94244b" stroke-width=".9"/>
+    <ellipse cx="20" rx="4.9" ry="12.1" fill="url(#plate)" stroke="#d02d50" stroke-width=".65"/>
+    <path d="M18.4-8Q18.4-5 31.8-6.9V7Q24.2 5.1 20.5 9.7C17 9.4 15.6-4.7 18.4-8Z" fill="url(#stem)"/>
+    <path d="M20 9.3Q23 5.9 31.8 7" fill="none" stroke="#931e4d" stroke-width="1.45"/>
+    <path d="M32-10.2H36.6V10.2H31.7C26.7 10.2 26.4-10.2 32-10.2Z" fill="url(#stem)" stroke="#9d1d4c" stroke-width=".85"/>
+    <ellipse cx="36.4" rx="5.8" ry="10.2" fill="url(#face)" stroke="#c8374d" stroke-width=".8"/>
+    <path d="M14.9-5.8Q15.4-11.4 18.8-11.5M20.8-5.45Q24.9-4.55 28-5.65M29.9-7.7Q31-10 34-9.5" fill="none" stroke="#fff2cb" stroke-linecap="round" stroke-width="1.7"/>
+    <ellipse cx="36.9" cy="-6.4" rx="2.75" ry="1.55" transform="rotate(24 36.9 -6.4)" fill="#fffae6"/>
+    <circle cx="40" cy="-2.6" r=".98" fill="#fffae6"/>
+  </g>
+</svg>

@@ -14,7 +14,8 @@ const captures=process.argv[2];
     page.on('pageerror',error=>errors.push(error.message));
     page.on('request',request=>errors.push('External request '+request.url().slice(0,120)));
     page.setDefaultTimeout(5000);
-    await page.setContent(html);
+    // Decode the embedded V7 atlases and stills before timing interactions.
+    await page.setContent(html,{timeout:20000});
     await page.locator('img').evaluateAll(images=>Promise.all(images.map(i=>i.decode())));
     assert.equal(await page.locator('#bank button').count(),7);
     assert.equal(await page.locator('#swatches span').count(),5);

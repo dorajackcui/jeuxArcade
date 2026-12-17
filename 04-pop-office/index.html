@@ -18,35 +18,37 @@
   <script defer src="peek.js"></script>
   <script defer src="desk.js"></script>
   <script defer src="keys.js"></script>
+  <script defer src="glove.js"></script>
   <script defer src="game.js"></script>
 </head>
 <body>
   <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <defs>
-      <g id="star">
-        <path d="M47 28Q50 22 53 28L59 40L72 42Q78 43 73 48L64 57L66 69Q67 75 61 72L50 66L39 72Q33 75 34 69L36 57L27 48Q22 43 28 42L41 40Z"/>
-      </g>
-      <linearGradient id="enamel" x1=".2" y1="0" x2=".75" y2="1">
-        <stop stop-color="#fff"/><stop offset=".54" stop-color="#fffbd5"/>
-        <stop offset=".55" stop-color="#fff6dd"/><stop offset="1" stop-color="#fff1cc"/>
+      <!-- Matte stamp under the clear cap. One print, with a small edge
+           on the underside following the same light as the window. -->
+      <path id="star" d="M47 28Q50 22 53 28L59 40L72 42Q78 43 73 48L64 57L66 69Q67 75 61 72L50 66L39 72Q33 75 34 69L36 57L27 48Q22 43 28 42L41 40Z"/>
+      <path id="flash" d="M46 22L69 22L53 45L70 45L32 79L44 55L28 55Z" stroke-linejoin="round" stroke-width="3"/>
+      <linearGradient id="frost" x1=".4" y1="0" x2=".65" y2="1">
+        <stop stop-color="#e7fffa" stop-opacity=".85"/>
+        <stop offset=".69" stop-color="#e1fffb" stop-opacity=".72"/>
+        <stop offset="1" stop-color="#fffee1" stop-opacity=".88"/>
       </linearGradient>
-      <g id="lucky" transform="translate(1 0)">
-        <use href="#star" fill="#b65d38" stroke="#b65d38" stroke-width="3" y="3"/>
-        <use href="#star" fill="url(#enamel)" stroke="#fff9c6" stroke-width="2"/>
-        <path d="M38 45L44 44L50 32" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+      <g id="lucky" transform="translate(50 49) scale(.74) translate(-50 -50)" stroke-linejoin="round">
+        <use href="#star" y="-1.55" fill="currentColor" stroke="currentColor" stroke-width="2.6" opacity=".62"/>
+        <use href="#star" y="1.4" fill="#fff9e0" stroke="#fff9e0" stroke-width="1.4" opacity=".27"/>
+        <use href="#star" fill="url(#frost)"/>
       </g>
-      <path id="flash" d="M47 22L71 22L54 44L72 44L33 79L45 54L28 54Z" stroke-linejoin="round" stroke-width="3"/>
-      <g id="bolt">
-        <use href="#flash" y="4" fill="#b65d38" stroke="#b65d38"/>
-        <use href="#flash" fill="url(#enamel)" stroke="#fffbc2"/>
+      <g id="bolt" transform="translate(50 49) scale(.72) translate(-50 -50)">
+        <use href="#flash" y="-1.55" fill="currentColor" stroke="currentColor" opacity=".55"/>
+        <use href="#flash" y="1.4" fill="#fff9e0" stroke="#fff9e0" opacity=".27"/>
+        <use href="#flash" fill="url(#frost)"/>
       </g>
-      <g id="sound-waves" stroke="currentColor" stroke-width="3.2" fill="none" stroke-linecap="round">
-        <path d="M20 11Q24 16 20 21M24 6Q33 16 24 26"/>
-      </g>
-      <g id="sparkle"><path d="M50 1Q55 45 94 50Q55 55 50 99Q45 55 6 50Q45 45 50 1Z"/></g>
     </defs>
   </svg>
+  <img hidden id="glove-art" src="art/index-glove.webp" alt="">
   <img hidden id="domes" src="art/domes.webp" alt="">
+  <img hidden id="press-poses" src="art/press.webp" alt="">
+  <img hidden id="refill-poses" src="art/refill.webp" alt="">
   <img hidden id="peek-poses" src="art/peek.webp" alt="">
   <main>
     <div class="worktop" aria-hidden="true">
@@ -70,34 +72,46 @@
     </div>
     <div class="actions">
       <button id="sound" aria-label="音效" aria-pressed="true">
-        <svg viewBox="0 0 32 32" aria-hidden="true">
-          <path d="M3 11H8L15 5Q17 3 17 6V26Q17 29 15 27L8 21H3Q2 21 2 19V13Q2 11 3 11Z" fill="currentColor"/>
-          <use class="on" href="#sound-waves"/>
-          <path class="off" d="M22 13L29 20M29 13L22 20" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+        <svg viewBox="0 0 36 36" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="3.5" stroke-linecap="round">
+          <path stroke="none" fill="currentColor" d="M3 15Q3 12 6 12H9L15 7Q18.4 4.4 18.4 9V27C18.4 30.8 16.9 30.7 14.5 28.7L9 24H6Q3 24 3 21Z"/>
+          <path class="on" d="M23.3 13.2Q26.6 18 23.3 22.8M28 8.5Q35.7 18 28 27.5"/>
+          <path class="off" d="M24 14.5L31 21.5M31 14.5L24 21.5"/>
         </svg>
       </button>
-      <button id="book" aria-haspopup="dialog" aria-label="打开泡泡盒">
-        <span class="cluster" aria-hidden="true"><i></i><i></i><i></i></span>
+      <button id="book" aria-haspopup="dialog" aria-controls="album" aria-label="打开泡泡盒，选膜或打地鼠">
+        <svg viewBox="0 0 36 36" aria-hidden="true">
+          <g fill="currentColor">
+            <circle cx="9" cy="22.8" r="6.4"/>
+            <circle cx="15.8" cy="9" r="5.5"/>
+            <path fill-rule="evenodd" d="M34 22a8.3 8.3 0 1 1-16.6 0A8.3 8.3 0 1 1 34 22M20.9 20.2C20.3 21.9 22 22.9 23.2 21.1C23.8 20.1 24.3 19.8 25 19.4C27 18 25.8 16.6 24 17C22.4 17.5 21.3 18.9 20.9 20.2Z"/>
+          </g>
+        </svg>
       </button>
-      <button id="peek" aria-label="打地鼠，戳冒出来的泡泡" aria-pressed="false">
-        <svg viewBox="0 0 36 36" aria-hidden="true" stroke="currentColor" stroke-width="3.1" fill="none" stroke-linecap="round">
-          <path d="M8 25C-1 27 4 33 18 33S37 27 28 25" stroke-width="2.7"/>
-          <circle cx="18" cy="18" r="9.7" fill="#91e3dc"/>
-          <path stroke="#fffef0" d="M12.7 16Q13.7 13.4 16 13"/>
-          <path d="M4 7L7.2 10M17.8 1.5V4.7M31.8 7L28.7 10"/>
+      <button id="night" aria-label="夜晚模式" aria-pressed="false">
+        <svg viewBox="0 0 36 36" fill="currentColor" aria-hidden="true">
+          <g class="moon">
+            <path d="M16.7 4C8.3 4.5 2.6 11.7 3.6 20.1A14.7 14.7 0 0 0 31.9 23Q32.6 20.7 30.5 21.2C20.7 23.5 14.8 15 18 6Q18.9 3.9 16.7 4Z"/>
+            <circle cx="26" cy="11" r="3.3"/>
+          </g>
+          <g class="sun">
+            <circle cx="18" cy="18" r="8.3"/>
+            <path stroke="currentColor" stroke-width="3.4" stroke-linecap="round" d="M18 2.6V5.4M18 30.6V33.4M2.6 18H5.4M30.6 18H33.4M7.1 7.1L9.1 9.1M26.9 26.9L28.9 28.9M7.1 28.9L9.1 26.9M26.9 9.1L28.9 7.1"/>
+          </g>
         </svg>
       </button>
       <button id="fresh" aria-label="换一张膜">
-        <svg viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M29 14A12.5 12.5 0 1 0 28 23M29 6V15H20"/>
+        <svg viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M29.8 14A11.8 11.8 0 1 0 29 23.6M30 6V14.7H21.3"/>
         </svg>
       </button>
     </div>
     <canvas id="fx" aria-hidden="true"></canvas>
+    <canvas id="glove" hidden aria-hidden="true"></canvas>
     <span class="sr" role="status" id="readout"></span>
     <div hidden><span id="completed"></span><span id="best"></span><span id="film-name"></span><b id="count">0</b><b id="total">54</b></div>
   </main>
   <dialog id="album" aria-label="泡泡盒">
+    <div class="packet" aria-hidden="true"><img src="art/pop.svg" alt=""></div>
     <div id="options"></div>
     <div class="summary">
 

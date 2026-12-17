@@ -6,3 +6,5 @@ test-results/
 .env
 .env.*
 !.env.example
+# Selected game art is kept with its sources under each project.
+/generated_images/exec-*.png

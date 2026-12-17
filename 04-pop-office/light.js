@@ -1,7 +1,7 @@
 // Project the same window stops used by source/office.py onto the tilted
-// sheet. The shadow belongs to the room; it does not move as cells pop.
+// sheet. Popping a pocket only changes the arc inside its seal.
 // Both renderers use the exposure at the crown for the small specular pane.
-function castWindowLight(grid, centers) {
+function castWindowLight(grid, centers, layout, edgeAt) {
   const film = grid.parentElement;
   const mask = document.getElementById('window-light');
   const desk = document.querySelector('.worktop').getBoundingClientRect();
@@ -17,10 +17,19 @@ function castWindowLight(grid, centers) {
     return saturate(.5-shadow(q)*5);
   });
   const rect = film.getBoundingClientRect();
+  // Leave the entire projected sheet out of the atmospheric pass.
+  // Use the widest edge plus a 2px guard for the anti-aliased perimeter.
+  const room=film.closest('main');
+  room.style.setProperty('--horizon',Math.max(0,Math.floor(rect.top)-2)+'px');
+  room.style.setProperty('--near',Math.max(0,Math.floor(innerHeight-rect.bottom)-2)+'px');
+  room.style.setProperty('--side',Math.max(0,Math.floor(Math.min(rect.left,innerWidth-rect.right))-2)+'px');
   const pitch = new DOMMatrix(getComputedStyle(film.parentElement).transform);
   const p = -pitch.m24*film.clientHeight*.5;
-  const key = [rect.width,rect.height,rect.top,scaleX,scaleY,p,portrait].join('/');
-  if (mask.dataset.projection===key) return exposure;
+  const key = [rect.width,rect.height,rect.top,scaleX,scaleY,p,portrait,
+    devicePixelRatio,layout?.width,layout?.height,grid.offsetLeft].join('/');
+  if (mask.dataset.projection===key) {
+    return layout ? {exposure,update:mask.updateBands} : exposure;
+  }
   mask.dataset.projection = key;
   const resolution = Math.min(2,devicePixelRatio,1400/Math.max(rect.width,rect.height));
   const width = mask.width = Math.round(rect.width*resolution);
@@ -49,9 +58,55 @@ function castWindowLight(grid, centers) {
       rgba[i]=23;
       rgba[i+1]=44;
       rgba[i+2]=113;
-      rgba[i+3]=f*59;
+      // Keep the rectangular shadow buffer inside the die-cut film.
+      rgba[i+3]=f*(edgeAt ? 46*edgeAt((x+.5)/width,v) : 59);
     }
   }
   ctx.putImageData(image,0,0);
-  return exposure;
+  if (!layout) return exposure;
+  mask.updateBands=curveWindowBands(mask,grid,layout,image);
+  return {exposure,update:mask.updateBands};
+}
+
+// Bend a straight band of window shadow into a small arc where it crosses
+// an inflated bubble. Keep both ends fixed on the seam. Cache the few
+// pixels that change so the band can straighten again as the pocket pops.
+function curveWindowBands(mask,grid,layout,image) {
+  const {width,data}=image;
+  const ctx=mask.getContext('2d');
+  const border=grid.offsetLeft*width/grid.parentElement.clientWidth;
+  const pitch=(width-2*border)/layout.width;
+  const radius=.46*pitch;
+  const patches=[];
+  for(let j=0;j<layout.points.length;j+=2) {
+    const cx=border+layout.points[j]*pitch, cy=border+layout.points[j+1]*pitch;
+    const x0=Math.floor(cx-radius), y0=Math.floor(cy-radius);
+    const pixels=[];
+    for(let y=y0;y<=cy+radius;y++) {
+      const v=(y-cy)/radius;
+      for(let x=x0;x<=cx+radius;x++) {
+        const u=(x-cx)/radius, fall=1-u*u-v*v;
+        if(fall<=0)continue;
+        const sx=Math.round(x+radius*fall*(.15-.29*u));
+        const sy=Math.round(y+radius*fall*(-.08-.29*v));
+        const k=(y*width+x)*4;
+        const a=data[k+3], b=data[(sy*width+sx)*4+3];
+        if(a===b)continue;
+        if(!a){data[k]=23;data[k+1]=44;data[k+2]=113}
+        pixels.push(k+3,a,b-a);
+      }
+    }
+    if(pixels.length) patches.push({index:j/2,x0,y0,pixels:new Int32Array(pixels),last:0});
+  }
+  return (states,stride)=>{
+    for(const patch of patches){
+      const {index,x0,y0,pixels}=patch;
+      const amount=Math.round(states[index*stride+1]*10)/10;
+      if(amount===patch.last)continue;
+      patch.last=amount;
+      for(let k=0;k<pixels.length;k+=3) data[pixels[k]]=pixels[k+1]+pixels[k+2]*amount;
+      const side=Math.ceil(2*radius)+2;
+      ctx.putImageData(image,0,0,x0,y0,side,side);
+    }
+  };
 }

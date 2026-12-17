@@ -1,0 +1,8 @@
+/* A clear weld meets the sheet. Keep its shadow close to the contact. */
+.air-sheet .bubble:not(.spent)::before,
+[data-film=overtime] .air-sheet .bubble.spent::before {
+  inset:7.2%;
+  box-shadow:calc(.09rem * var(--lift,1))
+    calc((.16rem - .06rem * var(--pressure,0)) * var(--lift,1)) .15rem #11346b4f,
+    calc(.19rem * var(--lift,1)) calc(.32rem * var(--lift,1)) .44rem #324e7740;
+}

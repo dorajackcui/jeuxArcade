@@ -35,10 +35,10 @@ function bubbleKeys(still, tap) {
           {scale:'1',translate:'0 0'}
         ], {duration:300,easing:'ease-out'}));
       }
-      const r=Math.min(36,rect.height*.55);
+      const r=Math.min(32,rect.height*.40);
       const x=rect.left+rect.width/2,y=rect.top+rect.height/2;
-      for (let j=0;j<7;j++) {
-        const a=j/7*Math.PI*2+.21;
+      for (let j=0;j<5;j++) {
+        const a=j/5*Math.PI*2+.21;
         const f=document.createElement('i');
         f.className=j===0 ? 'release-ring' : 'release-drop';
         const size=j===0 ? 2*r : r*(.16+.2*Math.random());

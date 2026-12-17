@@ -98,40 +98,22 @@ h1 img { width:69%; margin-top:.42rem; filter:drop-shadow(.06rem .46rem .34rem #
 }
 .actions button svg { width:1.45em; }
 #sound[aria-pressed=false] .on, #sound[aria-pressed=true] .off { display:none; }
-#sound[aria-pressed=false]:not(.squash,:active) { --press:100%; }
 .cluster { position:relative; width:1.9em; height:1.61em; display:inline-block; margin-right:.06em; }
 .cluster i { width:1.25em; aspect-ratio:1; position:absolute; bottom:-.02em; left:-.10em; }
 .cluster i:nth-child(2) { left:.31em; bottom:.52em; width:1.12em; }
 .cluster i:last-child { left:.65em; width:1.44em; }
-/* Each cap has the same convex, dented and concave lighting as a film cell. */
-.cap:not(.choice) {
-  background:url("art/keys.webp") var(--press,0%) 0/300% 100% no-repeat;
-  border-radius:999px;
-  filter:drop-shadow(.1em .22em .04em #4521394d) drop-shadow(.04em .2em .14em #4521392e);
-  transition:scale .13s, translate .13s, filter .13s;
-}
-.night .cap:not(.choice) { filter:drop-shadow(.1em .24em .06em #201c5a80); }
-.cap.squash:not(.choice),.cap:not(.choice):active {
-  --press:50%; translate:0 .08em; scale:.92 .86;
-  filter:drop-shadow(0 .06em .04em #24155955);
-}
 .release-ring,.release-drop {
   position:fixed; z-index:9; pointer-events:none; display:block; aspect-ratio:1; border-radius:50%;
   background:radial-gradient(ellipse at 30% 25%,white 0 12%,#c6ffff88 18%,#92faff66 57%,#d2fffb 76%);
   border:1px solid #fffffed9; box-shadow:0 0 .28em #f9ffffa6;
 }
 .release-ring { background:transparent; border:2px solid #fffce9; }
-@media(hover:hover) {
-  .cap:enabled:hover:not(.choice,.squash) { translate:0 -.07em; scale:1.035; }
-  .choice:hover .sample { transform:scale(1.075); }
-  .choice:hover i { background-position-x:57.143%; }
-}
 .board {
   --pitch: 22deg;
   --lens: 275rem;
   --step: 11;
-  --columns: 9;
-  --rows: 6;
+  --columns: var(--wide-cells,9);
+  --rows: var(--tall-cells,6);
   position: absolute;
   top: calc(50% - 1.9rem);
   left: 50%;
@@ -154,29 +136,29 @@ h1 img { width:69%; margin-top:.42rem; filter:drop-shadow(.06rem .46rem .34rem #
     inset -.13rem -.17rem .1rem #e1fffdb3, 0 .12rem .09rem #efffff91;
 }
 .bubble:not(.spent)::before {
-  box-shadow:.32rem .68rem .115rem #1745696b,.18rem .47rem .44rem #17365850,0 .18rem .14rem #134d8d60;
+  box-shadow:.32rem calc(.63rem - .24rem * var(--pressure,0)) .14rem #17456956,
+    .18rem .37rem .49rem #17365842,0 .16rem .12rem #134d8d55;
+}
+/* Light leaving the lower wall pools on the film beyond the seam. */
+.bubble { --glow:#9bfff2; --core:#f0ffde; }
+.bubble[data-material=amber] { --glow:#ffd48b; --core:#fff5bf; }
+.bubble[data-material=jelly],.bubble[data-material=overtime] { --glow:#b3d6ff; --core:#fef7ff; }
+.bubble:not(.spent,.rising)::after, [data-film=overtime] .bubble.spent::after {
+  content:""; position:absolute; pointer-events:none;
+  width:56%; height:19%; left:37%; bottom:3.8%;
+  transform:rotate(-21deg) translateY(calc(-20% * var(--pressure,0))) scaleX(calc(1 + .14 * var(--pressure,0)));
+  background:radial-gradient(closest-side,var(--core),var(--glow) 36%,transparent 100%);
+  opacity:calc((.76 + .19 * var(--pressure,0)) * var(--lift,1));
 }
 /* The shadow follows height, independent of whether a pocket is tappable. */
-[data-film=peek] .bubble::before {
+:is([data-film=peek],[data-film=overtime]) .bubble::before {
   box-shadow:
     inset .1rem .15rem .14rem #22507958,
     inset -.15rem -.16rem .1rem #ddfffaad,0 .11rem .08rem #efffff80,
-    calc(.46rem * var(--lift,0)) calc(.16rem + .82rem * var(--lift,0))
-    calc(.09rem + .13rem * var(--lift,0)) #153d6872,
-    calc(.21rem * var(--lift,0)) calc(.54rem * var(--lift,0)) .38rem #18345144;
+    calc(.46rem * var(--lift,1)) calc(.16rem + .82rem * var(--lift,1) - .22rem * var(--pressure,0))
+    calc(.09rem + .13rem * var(--lift,1)) #153d6872,
+    calc(.21rem * var(--lift,1)) calc(.54rem * var(--lift,1)) .38rem #18345144;
 }
-#peek[aria-pressed=true]:not(.squash,:active) {
-  --press:100%;
-  color:#155474;
-}
-#peek[aria-pressed=true]::after {
-  content:"";
-  position:absolute;
-  inset:4%;
-  border-radius:50%;
-  box-shadow:inset 0 0 0 .115em #76e8d6,0 0 .26em #fffbd2;
-}
-#peek svg { width:1.56em; }
 #grid {
   position: absolute;
   display: grid;
@@ -200,11 +182,16 @@ h1 img { width:69%; margin-top:.42rem; filter:drop-shadow(.06rem .46rem .34rem #
   position: absolute;
   overflow: visible;
   z-index: 2;
-  transition: transform .13s;
+  transform:translateY(calc(4% * var(--pressure,0))) scale(calc(1 - .045 * var(--pressure,0)));
 }
 .bubble:focus-visible { outline-color: #fa375f; outline-offset: -.3rem; }
-#grid, .bubble { cursor: url("art/hand.svg") 14 2, pointer; }
-[data-film=peek] .bubble:not(.raised) { cursor:url("art/air.svg") 8 8,pointer; }
+#grid, .bubble { cursor: pointer; }
+[data-film=peek] .bubble:not(.raised), [data-film=overtime] .bubble.spent { cursor:url("art/air.svg") 8 8,pointer; }
+#grid.gloved, #grid.gloved .bubble { cursor:none; }
+#glove {
+  position:fixed; left:0; top:0; z-index:10;
+  pointer-events:none; will-change:transform;
+}
 .rising::after {
   content:""; position:absolute; pointer-events:none;
   width:30%;height:30%;top:-9%;left:14%;z-index:2;
@@ -222,26 +209,12 @@ h1 img { width:69%; margin-top:.42rem; filter:drop-shadow(.06rem .46rem .34rem #
   65% { transform: scale(1.05); }
   to { transform: scale(1); opacity: 1; }
 }
-@media (hover:hover) {
-  .bubble:not(.spent):hover > svg { transform: scale(1.085); }
-}
 #fx {
   position: fixed;
   inset: 0;
   width: 100%;
   height: 100%;
   pointer-events: none;
-}
-.pulse {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: twinkle 2.35s infinite ease-in-out;
-
-}
-.bolt .pulse { animation-delay: -1.15s; }
-@keyframes twinkle {
-  0%, 70%, 100% { transform: scale(.66); }
-  84% { transform: rotate(15deg) scale(1.28); }
 }
 .sample i, .cluster i {
   flex-shrink:0; aspect-ratio:1; display:block;
@@ -251,7 +224,7 @@ h1 img { width:69%; margin-top:.42rem; filter:drop-shadow(.06rem .46rem .34rem #
 dialog {
   color:var(--ink); font-size:clamp(14px,min(2.45rem,2.26dvh),23px);
   background:var(--cellophane),var(--tray);
-  width:min(91vw,26.6em); max-height:92dvh; padding:1.32em 1.18em 1em;
+  width:min(94vw,27.65em); max-height:92dvh; padding:1.32em 1.18em 1em;
   border:none; border-radius:1.65em;
   box-shadow:inset .06em .11em .09em #fffbee,inset 0 -.2em .15em #6699ad,
     inset 0 0 0 .32em #ffffff38, inset 0 0 0 .4em #faffffa6, 0 .09em #ecfbff,
@@ -263,13 +236,15 @@ dialog button:focus-visible { outline-color:#147182; outline-offset:1px; }
 .summary { margin-top:1em; gap:1.2em; }
 .close { width:2.83em; height:2.83em; }
 .close svg { width:1.68em; }
-#options { display:grid; grid-template-columns:repeat(8,1fr); row-gap:.42em; }
+/* Stagger the second row like a cut piece of bubble wrap. */
+#options { display:grid; grid-template-columns:repeat(8,1fr); justify-items:center; }
 .choice {
-  --size:min(5.88em,20vw,21dvh);
-  position:relative; display:grid; grid-column:span 2; place-items:center;
+  grid-column:span 2;
+  --size:min(5.88em,19.5vw,21dvh);
+  position:relative; display:grid; place-items:center;
   border-radius:50%; height:var(--size);
 }
-.choice:nth-child(5) { grid-column:2/span 2; }
+.choice:nth-child(5) { grid-column:2 / span 2; }
 .choice .sample {
   position:relative; display:grid; place-items:center; width:var(--size); aspect-ratio:1;
   transition:transform .12s;
@@ -282,8 +257,9 @@ dialog button:focus-visible { outline-color:#147182; outline-offset:1px; }
   width:100%; height:100%; position:absolute; inset:0; color:#fff9e3;
   filter:drop-shadow(0 .145em .035em #49326066);
 }
+.choice[data-type=classic] i { transform:scale(.84); }
 .choice[data-type=jelly] i { transform:scale(1,.9); }
-.choice[data-type=giant] i { transform:scale(1.15); }
+.choice[data-type=giant] i { transform:scale(1.18); }
 .choice[data-type=mini] .sample {
   grid-template-columns:1fr 1fr;
   transform:rotate(-8deg);
@@ -403,8 +379,6 @@ main::before, main::after { z-index:-2; }
   mix-blend-mode:screen;
 }
 .party .worktop::after { opacity:.78; }
-.last-call .worktop::after { opacity:1; animation: lights 1.8s ease-in-out infinite; }
-@keyframes lights { 50% {opacity:.45} }
 
 @media (min-aspect-ratio: 2/1) {
   main { --rw:100vw; --rh:110dvh; }
@@ -435,7 +409,7 @@ main::before, main::after { z-index:-2; }
     --desk:url("art/mobile.webp"); --evening:url("art/mobile-night.webp");
     --rw:110dvh; --rh:110dvh;
   }
-  .board { --columns:6; --rows:9; --pitch:13deg; --lens:460rem; top:calc(50% + 1rem); }
+  .board { --columns:var(--tall-cells,6); --rows:var(--wide-cells,9); --pitch:13deg; --lens:460rem; top:calc(50% + 1rem); }
   .marque { top:calc(50% - 76rem); width:50rem; height:22rem; }
   .actions { top:calc(50% + 60.5rem); left:calc(50% + 4rem); gap:1.9rem; font-size:3.64rem; }
   #parcel { left:calc(50% - 26.5rem); width:24rem; top:86.8%; }
@@ -465,4 +439,289 @@ main::before, main::after { z-index:-2; }
 }
 @media (prefers-reduced-motion:reduce) {
   *, *::before, *::after { animation:none !important; transition:none !important; }
+}
+/* Five o'clock. Two inks for printed controls,  the same coral seal on the pack and on the wall. */
+:root{--ink:#382251;--stamp:#e83159;--paper:#ffefd9}
+h1 img{
+  width:65%;margin-top:-1.25rem;
+  filter:drop-shadow(.16rem .26rem #752049aa) drop-shadow(0 0 .65rem #ffb66f70)
+}
+@media(max-aspect-ratio:1/1) {
+  .marque,[data-film=peek] .marque {top:calc(50% - 47.9dvh);height:9dvh;width:min(51vw,24dvh)}
+  h1 img {width:97%;margin-top:-.25dvh}
+}
+@media(min-aspect-ratio:13/10) and (max-aspect-ratio:3/2) {
+  .marque {top:calc(50% - 45dvh - 5rem)}
+}
+#parcel:after{background:#85205285;transform:skewX(-10deg) scaleX(1.1);left:31%;top:59%;box-shadow:none}
+.night #parcel:after{background:#21115099}
+.pencils{filter:drop-shadow(.63rem .75rem .04rem #871b508c)}
+.night .pencils{filter:drop-shadow(.63rem .75rem .04rem #20175691)}
+/* A tear-off sampler. Shape and the ink below the selected sample agree. */
+dialog{
+  background:var(--paper);border-radius:1.41em;
+  padding:0 1.18em 1.46em;
+  box-shadow:0 .21em #ee9c85,.39em .65em #2c113c54;
+}
+dialog::backdrop{background:#29143764;backdrop-filter:blur(3px)}
+.packet{
+  display:grid;place-items:center;
+  margin:0 -1.18em 1.13em;
+  background:var(--stamp);
+  height:3.7em;
+}
+.packet img{width:6.65em}
+.summary{position:absolute;top:.5em;right:.78em;margin:0}
+.summary .close{width:2.57em;height:2.57em}
+.summary .close svg{width:1.35em}
+.choice[aria-pressed=true]::before{
+  width:95%;height:95%;background:#ffbbc0;
+  box-shadow:0 0 0 .15em var(--stamp)
+}
+.choice[aria-pressed=true]::after{
+  content:"";width:.7em;height:.7em;
+  position:absolute;bottom:-.19em;background:var(--stamp);
+  transform:rotate(45deg);border-bottom-right-radius:20%;
+}
+#options{row-gap:.88em}
+.sample i{filter:drop-shadow(.09em .185em .03em #6e2d5569)}
+@media(max-width:420px){
+  dialog{padding:0 .75em 1.3em}
+  .packet{margin-left:-.75em;margin-right:-.75em}
+}
+@media(max-height:520px){
+  dialog{padding:0 .74em 1em}
+  .packet{margin:0 -.74em .56em}
+  #options{row-gap:.41em}
+}
+
+@media (max-aspect-ratio:1/1){
+  .fizz {left:65.3%;top:8.6%;width:2.9%}
+}
+.bubble[data-material=apricot]{--glow:#ffc98b;--core:#fff5bf;color:#963454}
+.bubble[data-material=aqua]{color:#075e71}
+.bubble[data-material=amber]{color:#9a3150}
+.bubble:is(.star,.bolt) svg{opacity:.94}
+
+[data-film="mini"] .bubble:is(.star,.bolt) svg {scale:1.15}
+@media(max-width:460px) {
+  .bubble:is(.star,.bolt) svg{scale:1.09}
+}
+@media (max-aspect-ratio:1/1){
+  #parcel{width:21rem;top:88.7%;left:calc(50% - 28.3rem)}
+}
+@media (min-aspect-ratio:7/10) and (max-aspect-ratio:1/1){
+  #parcel{top:88.7%;left:calc(50% - 29rem)}
+}
+
+/* No post-processing on the board. The backdrop is sampled below the
+   motes, controls and sheet, and fades to zero outside the projected corners. */
+.motes::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  --depth-filter:blur(clamp(1.1px,.27rem,3.2px)) contrast(.84) saturate(.91);
+  --depth-mask:
+    linear-gradient(to bottom,#000e 0%,#000b calc(var(--horizon)*.66),transparent var(--horizon),
+      transparent calc(100% - var(--near)),#0002 calc(100% - var(--near)*.54),#0008 100%),
+    linear-gradient(to right,#000a,#0008 calc(var(--side)*.47),transparent var(--side),
+      transparent calc(100% - var(--side)),#0008 calc(100% - var(--side)*.47),#000a);
+  -webkit-backdrop-filter:var(--depth-filter);
+  backdrop-filter:var(--depth-filter);
+  -webkit-mask-image:var(--depth-mask);
+  mask-image:var(--depth-mask);
+  background:linear-gradient(#ff968e21,#d4385d29 42%,#b6316810);
+}
+.night .motes::before{
+  background:linear-gradient(#40278831,#32207446 42%,#2405532a);
+}
+/* Only the desk outside the soft seam receives the contact shadow. */
+.board::before{
+  content:"";position:absolute;pointer-events:none;inset:.33rem;border-radius:1.52rem;
+  box-shadow:.16rem .3rem .11rem #75134443, .34rem .64rem .75rem #6513403c;
+}
+.night .board::before{
+  box-shadow:.16rem .3rem .11rem #21105265, .34rem .64rem .75rem #1e105063;
+}
+@media (max-aspect-ratio:1/1) {
+  .motes::before{
+    --depth-filter:blur(clamp(.95px,.26rem,2.3px)) contrast(.86) saturate(.93);
+    --depth-mask: linear-gradient(to bottom,#000e,#000b calc(var(--horizon)*.65),transparent var(--horizon),
+      transparent calc(100% - var(--near)),#0002 calc(100% - var(--near)*.54),#0005);
+  }
+}
+
+/* Shallow seals on the wood. Idle buttons leave the light and grain of
+   the desk visible, and the symbols stay full size while the film flexes. */
+.actions {
+  --print:#852245; --bounce:#ffcc9ca1;
+  --key-row:0%;
+  gap:2.42rem;
+}
+.night .actions {
+  --print:#bec9ff; --bounce:#1a1454bf;
+  --key-row:100%;
+}
+.cap:not(.choice) {
+  border-radius:50%;
+  isolation:isolate;
+  color:var(--print);
+  transition:scale .16s, translate .16s, color .19s;
+}
+.cap:not(.choice)::before {
+  content:""; position:absolute; inset:6%; border-radius:50%; z-index:-1;
+  background:url("art/keys.webp") var(--press,0%) var(--key-row) / 300% 200% no-repeat;
+  transform:scaleY(.943);
+  opacity:var(--rest,.56);
+  transition:transform .16s, opacity .155s, box-shadow .2s;
+}
+.actions button svg {
+  width:1.46em; filter:drop-shadow(0 .06em .015em var(--bounce));
+  transform:scaleY(.974);
+}
+.actions button#book svg { width:1.55em; }
+.actions button#night svg { width:1.5em; }
+#night[aria-pressed=false] .sun, #night[aria-pressed=true] .moon { display:none; }
+#sound[aria-pressed=false] { --press:100%; }
+.cap:not(.choice):is(:active,.squash) {
+  --press:50%; translate:0 .075em; scale:.91 .83;
+}
+.cap:not(.choice):is(:active,.squash,:focus-visible)::before {
+  opacity:1;transform:scale(1.02,.96);
+}
+@media (hover:hover) {
+  .cap:not(.choice):enabled:hover:not(:active,.squash)::before {
+    opacity:1;transform:scale(1.055,1.01);
+  }
+  .cap:not(.choice):enabled:hover:not(:active,.squash) { translate:0 -.05em; }
+  .night .actions .cap:hover { color:#ecfaff; }
+  .choice:hover .sample { transform:scale(1.075); }
+  .choice:hover i { background-position-x:57.143%; }
+}
+.summary .close { --print:#ffefd7; --key-row:0%; }
+body:has(.night) dialog {
+  --stamp:#474384; --paper:#a5bbee;
+  box-shadow:0 .18em #717bc8,.32em .56em #21175169;
+}
+body:has(.night) .summary .close { --print:#dce7ff; --key-row:100%; }
+body:has(.night) .choice[aria-pressed=true]::before { background:#7288c9; }
+body:has(.night) .sample i {
+  background-position-y:var(--night-row);
+  filter:drop-shadow(.08em .15em .03em #21175766);
+}
+.night h1 img { filter:drop-shadow(.06rem .18rem #241354cc) drop-shadow(0 0 .42rem #94aeff88);opacity:.88; }
+@media(max-height:540px) and (orientation:landscape) {
+  .actions {top:calc(50% + 38rem);font-size:3.22rem;}
+}
+
+/* At night only the nearest seam catches the extra light. */
+.night .bubble { --glow:#88bcd8; --core:#b4e2e6; }
+.night .bubble[data-material=amber] { --glow:#dc9784; --core:#edd6a2; }
+.night .bubble:not(.spent,.rising)::after,
+.night[data-film=overtime] .bubble.spent::after {
+  opacity:calc((.5 + .32 * var(--pressure,0)) * var(--lift,1));
+}
+.night .bubble:is(.star,.bolt) svg { opacity:.69; }
+.night #fx { opacity:.74; }
+.night .rising::after { filter:opacity(.68); }
+
+/* Switch axes as soon as the viewport turns, before the resize callback. */
+.board.air-sheet {
+  --across:var(--long-span);
+  --down:var(--short-span);
+  --spacing:var(--cell);
+  width:calc(var(--across)*var(--spacing) + 4rem);
+  height:calc(var(--down)*var(--spacing) + 4rem);
+}
+@media (max-aspect-ratio:1/1) {
+  .board.air-sheet { --across:var(--short-span); --down:var(--long-span); }
+}
+
+/* Fit the actual staggered pattern, including the half-cell at the edge.
+   The wider projected lip, the logo and the controls each need clearance. */
+@media (max-width:1100px), (max-height:680px) {
+  main {
+    --safe-side:max(env(safe-area-inset-left),env(safe-area-inset-right));
+    --key-size:clamp(44px,9.2dvh,66px);
+    --head:max(11.5dvh,calc(env(safe-area-inset-top) + 8.6dvh));
+    --foot:max(12.3dvh,calc(var(--key-size) + 3.6dvh + env(safe-area-inset-bottom)));
+    --field-w:calc(95vw - 2*var(--safe-side));
+    --field-h:calc(100dvh - var(--head) - var(--foot));
+  }
+  main .board.air-sheet {
+    --pitch:13deg;
+    --lens:410dvh;
+    --spacing:min(calc((var(--field-w) - 4rem)/var(--across)),calc((var(--field-h) - 4rem)/var(--down)));
+    top:calc(var(--head) + var(--field-h)*.49);
+  }
+  @media (min-aspect-ratio:11/20) and (max-aspect-ratio:23/20) {
+    .board { --turn-stagger:1; }
+  }
+  main .marque, main[data-film=peek] .marque {
+    top:env(safe-area-inset-top);
+    height:calc(var(--head) - env(safe-area-inset-top));
+    width:min(46vw,18dvh);
+  }
+  h1 img { width:100%; margin:0; }
+  main .actions, main[data-film=peek] .actions {
+    top:calc(100% - (var(--foot) + env(safe-area-inset-bottom) + var(--key-size))*.5);
+    left:50%;
+    gap:min(3vw,2.5dvh);
+    font-size:calc(var(--key-size)/2.89);
+  }
+  @media (aspect-ratio > 1/1) {
+    main { --rw:max(222dvh,100vw); --rh:122dvh; }
+    #parcel {
+      width:15dvh;
+      top:calc(50% + 43dvh - env(safe-area-inset-bottom)*.5);
+      left:calc(50% - min(41vw,59dvh));
+    }
+  }
+  @media (min-aspect-ratio:9/5) {
+    #parcel { width:25dvh; left:calc(50% - 78dvh); top:75%; }
+  }
+  @media (max-aspect-ratio:1/1) {
+    main { --key-size:clamp(44px,min(14vw,7.4dvh),70px); }
+    main .marque, main[data-film=peek] .marque { width:min(44vw,15.8dvh); height:8dvh; }
+    main .actions, main[data-film=peek] .actions { left:54%; }
+    #parcel { width:min(26vw,13dvh); left:calc(50% - min(37vw,24dvh)); top:89%; }
+  }
+}
+/* A small directional shadow under the seal makes the pocket stand off
+   the sheet. Its reach shortens as the finger sinks into the light. */
+.board.air-sheet::before { box-shadow:none; }
+.air-sheet #paper { filter:drop-shadow(.12rem .32rem .26rem #4a164c71) drop-shadow(.23rem .62rem .72rem #7d164944); }
+.night .air-sheet #paper { filter:drop-shadow(.12rem .32rem .26rem #21114c82) drop-shadow(.23rem .62rem .72rem #13185355); }
+.air-sheet .bubble::before {
+  inset:6.1%;
+  background:transparent;
+  box-shadow:inset .05rem .1rem .15rem #2145753b,0 .08rem .09rem #e2fffda3;
+}
+.air-sheet .bubble:not(.spent)::before,
+[data-film=overtime] .air-sheet .bubble.spent::before {
+  box-shadow:calc(.24rem * var(--lift,1))
+    calc((.47rem - .18rem * var(--pressure,0)) * var(--lift,1)) .13rem #1438694f,
+    calc(.15rem * var(--lift,1)) calc(.28rem * var(--lift,1)) .35rem #152f6333;
+}
+.air-sheet #grid .bubble::after {
+  opacity:calc((.46 + .12 * var(--pressure,0)) * var(--lift,1));
+}
+.air-sheet .bubble > svg { translate:0 -5%; }
+/* The window pattern sits behind the painted highlights. */
+.air-sheet #window-light { z-index:0; }
+
+/* Milk scatters the edge of the shadow. The darker contact patch moves
+   closer to the seal as the crown flattens. */
+.air-sheet .bubble:not(.spent)::before,
+[data-film=overtime] .air-sheet .bubble.spent::before {
+  box-shadow:
+    calc(.23rem * var(--lift,1))
+    calc((.64rem - .29rem * var(--pressure,0)) * var(--lift,1))
+    .45rem -.1rem #24386a82,
+    calc(.27rem * var(--lift,1)) calc(.41rem * var(--lift,1))
+    .82rem -.08rem #384b8352;
+}
+.air-sheet #grid .bubble:not(.rising)::after {
+  opacity:calc((.18 + .12 * var(--pressure,0)) * var(--lift,1));
+}
+.air-sheet .bubble:is(.star,.bolt) > svg {
+  filter:drop-shadow(.06rem .15rem .16rem #33507380);
 }

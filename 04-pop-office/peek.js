@@ -1,5 +1,29 @@
 // Only the air moves. Every seal has a resting shape, even during a miss.
 const peekSide = 4;
+// The seal takes up slack while the dent holds, releases quickly and
+// settles. Both curves meet at half height, when a refill can be tapped.
+function inflatedHeight(t) {
+  if (t<=0 || t>=1) return t<=0 ? 0 : 1;
+  if (t<.38) {
+    const u=t/.38;
+    return u*(.35+.15*u);
+  }
+  if (t<.68) {
+    const u=(t-.38)/.30;
+    return .5+u*(.513+u*(.474-.487*u));
+  }
+  const u=(t-.68)/.32;
+  return 1-.057*(1-.55*u)*Math.sin(Math.PI*u)**2;
+}
+
+function collapsePocket(level, t) {
+  const ease = v => v*v*(3-2*v);
+  return {
+    air:level*(1-ease(Math.max(0,(t-.12)/.88))),
+    dent:(.59+.41*Math.sin(t*Math.PI))*(1-ease(Math.max(0,(t-.56)/.44)))
+  };
+}
+
 function makePeek(cells, surface, still) {
   const tray = document.getElementById('album');
   const rise = 465, retreat = 620, press = 146;
@@ -63,8 +87,7 @@ function makePeek(cells, surface, still) {
         // Lift the collapsed crown first, then stretch past the shoulder
         // and settle. Neither motion changes the size of the welded foot.
         const t=Math.min(1,(time-c.at)/rise);
-        c.air=ease(Math.min(1,t/.76));
-        if(t>.76) c.air-=.056*Math.sin((t-.76)/.24*Math.PI)**2;
+        c.air=inflatedHeight(t);
         if (t>=1) {c.air=1;c.phase='full';c.el.classList.remove('rising')}
         changed=true;
       }
@@ -77,8 +100,9 @@ function makePeek(cells, surface, still) {
       }
       if (c.phase==='pop') {
         const t=Math.min(1,(time-c.at)/press);
-        c.air=c.level*(1-ease(Math.max(0,(t-.12)/.88)));
-        c.dent=(.59+.41*Math.sin(t*Math.PI))*(1-ease(Math.max(0,(t-.56)/.44)));
+        const shape=collapsePocket(c.level,t);
+        c.air=shape.air;
+        c.dent=shape.dent;
         if (t>=1) relax(c);
         changed=true;
       }

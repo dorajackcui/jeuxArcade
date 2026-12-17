@@ -1,4 +1,4 @@
-// Only needed after changing dome geometry, lighting or colours.
+// Export normal, popped and loaded views from a single mesh and light rig.
 const { chromium } = require(process.env.PLAYWRIGHT_DIR || 'playwright');
 const { writeFileSync } = require('node:fs');
 const { resolve } = require('node:path');
@@ -8,22 +8,29 @@ const { resolve } = require('node:path');
   try {
     const page = await browser.newPage();
     await page.addScriptTag({path:resolve(__dirname,'../surface.js')});
-    const image = await page.evaluate(() => {
+    const images = await page.evaluate(() => {
       const canvas = document.createElement('canvas');
-      const cols = 8, colors = Object.keys(materials).length, rows = 2*colors;
-      canvas.width = cols*160;
-      canvas.height = rows*160;
       const render = createDomeMesh(canvas, true);
-      const data = new Float32Array(rows*cols*7);
-      for (let i=0; i<cols*rows; i++) {
-        const col = i%cols;
-        data[7*i] = Math.floor(i/cols)%colors;
-        data[7*i+1] = col===7 ? 0 : col===6 ? .54 : 1;
-        data[7*i+2] = col===5 ? .72 : col===6 ? .84 : 0;
+      function bake(press) {
+        const cols = press ? 4 : 8, rows = 2*domeCount;
+        const unit=press ? 144 : 160;
+        canvas.width = cols*unit;
+        canvas.height = rows*unit;
+        const data = new Float32Array(rows*cols*domeStride);
+        for (let i=0; i<cols*rows; i++) {
+          const col=i%cols, k=i*domeStride;
+          data[k]=Math.floor(i/cols)%domeCount;
+          data[k+1]=col===7 ? 0 : col===6 ? .54 : 1;
+          data[k+2]=col===5 ? .72 : col===6 ? .84 : 0;
+          if(press) data[k+7]=(1+col%2)*.5;
+        }
+        render(data,cols,rows,.38,[-10,-10]);
+        return canvas.toDataURL('image/webp',press ? .92 : .96).split(',')[1];
       }
-      render(data, cols, rows, .38, [-10,-10]);
-      return canvas.toDataURL('image/webp',.96).split(',')[1];
+      return {domes:bake(false),press:bake(true)};
     });
-    writeFileSync(resolve(__dirname,'../art/domes.webp'), Buffer.from(image,'base64'));
+    for (const [name,image] of Object.entries(images)) {
+      writeFileSync(resolve(__dirname,'../art/'+name+'.webp'),Buffer.from(image,'base64'));
+    }
   } finally { await browser.close(); }
 })();
