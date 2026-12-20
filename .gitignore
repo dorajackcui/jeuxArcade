@@ -8,3 +8,14 @@ test-results/
 !.env.example
 # Selected game art is kept with its sources under each project.
 /generated_images/exec-*.png
+
+# 05-rewind is the archive. Keep the original render workspace and reference frames local.
+/visual/cut-study/
+/visual/material-study/
+/visual/look-tests/
+/visual/lunar-tide/
+/visual/moth-save/
+/visual/rewind/
+/visual/rewind-v[2-7]/
+/visual/rewind-forms/
+/visual/rewind-forms-0[23]/
