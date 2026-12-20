@@ -1,0 +1,58 @@
+--- a/geometry.js
++++ b/geometry.js
+@@ -166,7 +166,24 @@
+  }
+  return centre(i,m)
+ }
++const thirdCut=283/60;
+ function pieceAt(i,t){
++ if(t>=262/60&&t<311/60){
++   const k=t<thirdCut?3:4;
++   let [x,y,r]=place(i,k,t),lift=0;
++   if(k===3){
++     if(i===2||i===3){
++       let start=i===2?4.457:4.521;
++       [x,y,r]=centre(i,hinge(fish[i],[2*rt,0],(i===2?-1:1)*16*smooth(start,4.712,t)))
++     }
++     if(i===5)[x,y,r]=centre(i,hinge(fish[i],[rt,0],9*smooth(4.408,4.688,t)));
++   }else{
++     const [dx,dy,dr,d]=[[0,-.13,-1,.116],[-.16,-.041,-3,.15],[.19,.21,-6,.219],[.015,.059,3,.135],[.28,-.14,7,.203],[.105,-.05,1,.135],[-.079,.166,1,.161]][i];
++     let p=(t-thirdCut)/d,v=p>=1?0:(1-p)**2*(1+1.25*p);
++     x+=v*dx;y+=v*dy;r+=v*dr;lift=.25*v
++   }
++   return {i,k,x,y,r,lift,u:0}
++ }
+  let k=0;
+  while(k<5&&t>=cues[k][i][1])k++;
+  const A=place(i,k,t);
+@@ -181,6 +198,11 @@
+ }
+ // All seven parts share an orthographic camera. Its zoom is applied once.
+ function camera(t){
++ if(t>=262/60&&t<thirdCut) {
++    let p=smooth(4.35,4.717,t);
++    return [216+6*sin(t*13)-24*p,466+6*cos(t*10)+4*p,(-3.5+2.45*sin(t*11)+3*p)*D,1.004]
++ }
++ if(t>=thirdCut&&t<311/60) return [360,470,0,1.54*(1-.024*(1-smooth(thirdCut,4.899,t))+.012*pulse(t,5.247,.071))]
+  const beats=[smooth(.704,1.515,t),smooth(2.014,2.487,t),smooth(2.976,3.53,t),smooth(4.4,5.113,t),smooth(5.595,6.13,t),smooth(6.83,7.653,t)];
+  function v(...vals){return beats.reduce((s,u,i)=>mix(s,vals[i+1],u),vals[0])}
+  const live=beats[2]*(1-beats[3]);
+--- a/paint.js
++++ b/paint.js
+@@ -239,7 +239,7 @@
+    end()
+  }
+  local(0,0,0,.607);
+- record(-.42+3.1*(t-5.16),1+.65*pulse(t,5.204,.043)+.82*pulse(t,5.29,.051));end()
++ record(-.42+3.1*(t-5.16)+1.04*Math.pow(1-clamp((t-thirdCut)/.44),1.23),1+.65*pulse(t,5.204,.043)+.82*pulse(t,5.29,.051));end()
+ }
+ const faces=[treasures,watch,lyre,swimming,shellDisc,lamp,waterGlass];
+ // Stamps run later than the motion, with the longest delay on the fish.
+@@ -272,6 +272,7 @@
+    if(t>=at+order[i]+d){face++;continue}
+    wipe=smooth(at+order[i],at+order[i]+d,t);break
+  }
++ if(t>=262/60&&t<311/60){face=t<thirdCut?3:4;wipe=0}
+  ctx.fillStyle='#772834';ctx.fill(plate);stamp(i,face,t);
+  if(wipe>0){
+    ctx.save();inkMask(i,wipe);stamp(i,face+1,t);end()
