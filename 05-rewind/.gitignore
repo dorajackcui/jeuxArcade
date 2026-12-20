@@ -1,0 +1,9 @@
+# Local renders and regenerated single-frame exports
+.render/
+*.zip
+rewind-forms*/plates/
+rewind-forms*/ink/
+rewind-v4/stills/
+rewind-v5/stills/
+look-tests/png/
+look-tests/paper-motion/

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>纸上夜航 · 印刷质感研究</title>
+<style>
+:root{color-scheme:dark;--paper:#f8e7c5;--dim:#b9b5a5;--red:#ff6440;--sun:#ffca6d;--line:#343735;--bg:#101213}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--paper);font:15px/1.68 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;letter-spacing:.01em}
+main{max-width:1210px;margin:auto;padding:0 clamp(18px,4.2vw,57px)}
+header,footer,.row,.bar,.playbar,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:23px 0 20px;border-bottom:1px solid var(--line);margin-bottom:24px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-family:'Noto Serif CJK SC','Songti SC',serif;font-size:clamp(22px,2.2vw,30px);letter-spacing:.1em;font-weight:600}
+header h1{display:flex;align-items:center;gap:14px}
+header svg{width:32px;height:36px}
+small,.mono,.label,output{font:12px/1.5 'SFMono-Regular',Consolas,monospace;letter-spacing:.035em;color:var(--dim)}
+.label{color:var(--sun);text-transform:uppercase;letter-spacing:.115em}
+button{background:none;border:none;color:var(--paper);font:inherit;font-size:14px;padding:7px 12px;cursor:pointer;border-radius:5px;line-height:1.55;display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}
+button[aria-pressed=true]{color:#101213;background:var(--paper)}
+button:hover{background:#2b2f2d;color:var(--sun)}button[aria-pressed=true]:hover{color:#101213;background:var(--sun)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--sun)}
+button.outline{border:1px solid #474641}
+#workbench{display:grid;grid-template-columns:1.025fr .975fr;gap:clamp(27px,4.8vw,68px);align-items:center}
+figure{min-width:0}#monitor{background:#080909;display:flex;justify-content:center;align-items:center;position:relative}
+canvas{width:100%;max-width:55vh;aspect-ratio:3/4;display:block;cursor:pointer;touch-action:manipulation}
+.playbar{padding:10px 0 0;font-size:13px}
+.playbar button{padding:5px 9px;font-size:13px}#bg{color:var(--dim)}#bg svg{width:16px}
+#play span{color:var(--sun);font-size:12px;display:inline-block;width:11px}
+#switchSky[aria-pressed=true]{color:#f3d8af;background:#2b3031}
+section{min-width:0}nav{justify-content:start;gap:0;border-bottom:1px solid var(--line);padding-bottom:11px}
+nav button{flex:1;font-weight:500}nav button i{font-style:normal;font-size:13px}
+h2{font-size:clamp(20px,1.98vw,26px);font-weight:550;letter-spacing:.035em;line-height:1.4;margin:9px 0}
+p{color:#c5c5ba;font-size:14px;line-height:1.78}
+#look{margin-top:18px}#inks{display:flex;gap:5px}#inks b{width:25px;height:12px;border-radius:1px}
+#stages{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:19px 0 11px}
+#stages button{display:block;text-align:left;border-radius:1px;border-top:2px solid #464944;color:#b8b9af;padding:7px 0 2px}
+#stages button[aria-pressed=true]{background:none;border-color:var(--red);color:#ff8b63}
+#stages button small{color:inherit;display:block;font-size:11px}
+#stages button:hover{color:var(--sun);background:none;border-color:var(--sun)}
+#info{min-height:3.6em;font-size:13px}
+fieldset{border:0;padding:0;margin:14px 0 0;min-inline-size:0}fieldset[disabled]{opacity:.37}fieldset[disabled] input{cursor:auto}
+#controls{border-top:1px solid var(--line);margin-top:16px;padding-top:12px}
+label{display:grid;grid-template-columns:73px minmax(0,1fr) 47px;align-items:center;margin:11px 0;gap:8px;font-size:13px}label:last-child{margin-bottom:0}
+input[type=range]{cursor:pointer;width:100%;height:4px;appearance:none;background:linear-gradient(90deg,var(--sun) var(--volume),#424743 var(--volume));margin:0;border-radius:6px}
+input::-webkit-slider-thumb{appearance:none;width:13px;height:13px;background:var(--paper);border-radius:100%;border:0}input::-moz-range-thumb{width:13px;height:13px;background:var(--paper);border:0;border-radius:100%}
+output{text-align:right;color:var(--paper)}#reset{color:var(--dim);font-size:12px;padding:1px 0}
+#reset:hover{color:var(--sun)}
+.bar{margin-top:23px;gap:8px;flex-wrap:wrap}.bar button{flex:1}.bar button.primary{background:var(--sun);color:#211a11}
+#observations{margin-top:22px;border-top:1px solid var(--line);padding:29px 0 32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+h3{font-size:16px;font-weight:500;margin:5px 0 7px}#observations p{font-size:13.5px}
+footer{color:#9b9e98;font-size:12px;padding:15px 0 26px;border-top:1px solid var(--line);align-items:start}
+footer button{font:12px 'SFMono-Regular',monospace;letter-spacing:.04em;color:var(--dim)}
+#nogl{padding:10px;color:#f18b6c}
+@media(max-width:850px){main{padding:0 22px}#workbench{gap:20px}.bar button{font-size:13px;padding:7px}#observations{gap:22px}label{grid-template-columns:56px minmax(0,1fr) 39px}nav button{padding:6px}}
+@media(max-width:705px){main{padding:0 15px}header{padding:13px 0;margin-bottom:13px}header h1{gap:9px}header svg{width:25px;height:31px}header .mono{font-size:10px}
+#workbench{display:flex;flex-direction:column;gap:14px}figure,section{width:100%}canvas{max-width:min(90vw,40vh)}nav{padding-bottom:7px}#look{margin-top:13px}#stages{margin-top:12px}
+#observations{grid-template-columns:1fr;gap:20px;padding:22px 0}footer{display:block}.playbar{padding:6px 0 0}#info{min-height:0}.bar{margin-top:20px}h2{margin:6px 0}
+label{margin:17px 0}#controls{margin-top:14px}.playbar .mono{font-size:11px}#inks b{width:21px}}
+</style>
+<main>
+<header><h1><svg viewBox="0 0 36 42" aria-hidden="true"><path fill="#ff5735" d="M16 1Q17 18 32 21Q17 24 16 41Q14 24 0 21Q15 18 16 1Z"/><circle fill="#ffca6d" cx="30" cy="6" r="3"/></svg>纸上夜航</h1><span class="mono">SHADER STUDY　/　01</span></header>
+<div id="workbench">
+<figure>
+<div id="monitor"><canvas id="screen" width="720" height="960" aria-label="印刷质感实时预览，点按暂停或播放"></canvas></div>
+<div class="playbar"><button id="play">定格</button><span class="mono">720 × 960</span><button id="switchSky" aria-pressed="false">纯黑背景</button></div>
+<p id="nogl" hidden>此浏览器未启用 WebGL 2，当前只显示基础色块与分色。</p>
+</figure>
+<section>
+<nav id="subjects" aria-label="选择造型"><button>纸鱼</button><button>红伞</button><button>水母</button></nav>
+<div id="look"><div class="row"><span id="number" class="label"></span><div id="inks" aria-label="造型主色"></div></div>
+<h2 id="heading"></h2><p id="caption"></p></div>
+<div id="stages" aria-label="处理步骤">
+<button><small>01</small>平涂</button><button><small>02</small>分色</button><button><small>03</small>纸边</button><button><small>04</small>印刷</button>
+</div>
+<p id="info"></p>
+<div id="controls"><div class="row"><span class="label">材质参数</span><button id="reset">恢复默认</button></div>
+<fieldset id="edgeSet"><label>边缘起伏<input id="edge" type="range" min="0" max="2.5" step=".01"><output></output></label>
+<label>套色偏移<input id="drift" type="range" min="0" max="2.5" step=".01"><output></output></label></fieldset>
+<fieldset id="inkSet"><label>纸张纤维<input id="paper" type="range" min="0" max="2.5" step=".01"><output></output></label>
+<label>墨色浓淡<input id="pigment" type="range" min="0" max="2.5" step=".01"><output></output></label></fieldset>
+</div>
+<div class="bar"><button class="outline" id="ab">对比平涂</button><button class="primary" id="save">保存当前画面 ↓</button></div>
+</section>
+</div>
+<div id="observations">
+<article><span class="label">01 / COLOR</span><h3>光影先由画笔决定</h3><p>参考图里的红椅子只有几块红，背光面依然饱和。这里给伞面预先选好亮红、朱红和酒红，阴影直接画成另一片形状。大范围渐变留给远景。</p></article>
+<article><span class="label">02 / EDGE</span><h3>切边很轻，折线很准</h3><p>参考图里器皿的边缘略软，星星的尖角却很利落。这里在原尺寸画面上把取样位置挪动约一个像素，稍微错开色版。关闭纸边，就能看出轮廓变化。</p></article>
+<article><span class="label">03 / GRAIN</span><h3>让纸静止，让墨跟着走</h3><p>黑边也能看到斑驳的纤维。小样把纸纹固定在画幅上，大块墨色随主体平移，细处留出透底的纸色。播放时，颗粒不会像逐帧随机的雪花一样跳动。</p></article>
+</div>
+<footer><div>基于所给画面做的原创着色实验。纹理与动画方式是本次试验的选择，原作的着色器与制作流程未知。</div><button id="glsl">ink.frag ↓</button></footer>
+</main>
+{{files}}
+</html>
