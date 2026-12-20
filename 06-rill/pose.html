@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>游线 · 水壶也会打盹吗？</title>
+<style>
+@font-face{font-family:Rill;src:url('Rill-Regular.ttf') format('truetype')}
+*{box-sizing:border-box}
+body{margin:0;background:#f8f6ee;color:#1c2225;font:15px/1.6 system-ui,"PingFang SC",sans-serif}
+main{width:min(1024px,91%);margin:4vh auto}
+header,.row,nav,label{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{margin-bottom:24px}
+h1{font-size:20px;margin:0;display:flex;align-items:center;gap:16px}
+h1 b{font:40px/1 Rill,sans-serif;letter-spacing:-.04em;-webkit-text-stroke:1px}
+button{color:inherit;background:none;padding:8px 16px;border:1px solid #1c222544;border-radius:24px;font:inherit;cursor:pointer}
+button:hover{border-color:currentColor}
+button[aria-pressed=true]{background:#1c2225;color:#fff}
+#pair{display:grid;grid-template-columns:1fr 1fr}
+svg{display:block;width:100%}
+.row{margin:21px 0}
+label{flex:1}
+input{margin:0;flex:1;min-width:0;accent-color:#1c2225;cursor:pointer}
+output{font:14px ui-monospace,monospace;width:4ch;text-align:right}
+p{margin:0;color:#565a55;font-size:14px}
+.sliders{gap:6%}
+@media(max-width:640px){
+  main{margin-top:18px}
+  h1{font-size:16px;gap:8px}h1 b{font-size:29px}
+  header{margin-bottom:16px}
+  button{padding:7px 12px;font-size:14px}
+  nav{gap:6px}
+  .sliders{display:grid;gap:16px}
+  #pair{grid-template-columns:1fr}
+  svg{max-height:29svh}
+  .row{margin:16px 0}
+}
+@media(max-width:390px){button{padding:6px 9px}h1 b{display:none}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1><b>Rill</b> 水壶也会打盹吗？</h1>
+    <button id="solid" aria-pressed="false">只看剪影</button>
+  </header>
+  <div id="pair" role="img" aria-label="同一个姿态下的水壶与海鹦"></div>
+  <div class="row">
+    <nav aria-label="姿态"><button>打盹</button><button>抬头</button><button>前探</button></nav>
+    <button id="save">下载 SVG</button>
+  </div>
+  <div class="row sliders">
+    <label>伸展 <input id="lift" type="range" min="0" max="100"><output for="lift"></output></label>
+    <label>前探 <input id="reach" type="range" min="0" max="100"><output for="reach"></output></label>
+  </div>
+  <p>先看剪影。让它们往前探，留意壶嘴和鸟喙的方向，再看看底座和脚的位置。</p>
+</main>
+<script src="rill.js"></script>
+<script src="pose.js"></script>
+<script>
+const buttons=document.querySelectorAll('nav button');
+const pair=document.querySelector('#pair'), solid=document.querySelector('#solid');
+const sliders=[...document.querySelectorAll('input')];
+let pending;
+function update(draft=false){
+  clearTimeout(pending);
+  const [lift,reach]=sliders.map(s=>{
+    s.nextElementSibling.value=s.value+'%';
+    return Number(s.value)/100;
+  });
+  buttons.forEach((b,i)=>{
+    const [a,r]=RillPose.poses[i];
+    b.setAttribute('aria-pressed',a===lift && r===reach);
+  });
+  const fill=solid.getAttribute('aria-pressed')==='true';
+  pair.innerHTML=['kettle','puffin'].map((subject,i)=>{
+    const paper=i ? '#b7d1d7':'#eebbac';
+    return `<svg viewBox="0 -18 400 360" style="background:${paper}"><rect x="0" y="-18" width="400" height="360" fill="${paper}"/>${RillPose.draw(subject,lift,reach,fill,paper,draft)}</svg>`;
+  }).join('');
+}
+buttons.forEach((b,i)=>b.onclick=()=>{
+  sliders.forEach((slider,j)=>slider.value=RillPose.poses[i][j]*100);
+  update();
+});
+sliders.forEach(s=>s.oninput=()=>{
+  // Keep the analytic curves while scrubbing. Apply the pen texture at rest.
+  update(true);
+  pending=setTimeout(update,160);
+});
+solid.onclick=()=>{
+  solid.setAttribute('aria-pressed',solid.getAttribute('aria-pressed')!=='true');
+  update();
+};
+document.querySelector('#save').onclick=()=>{
+  update();
+  const content=[...pair.children].map((s,i)=>`<g transform="translate(${i*400} 18)">${s.innerHTML}</g>`).join('');
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="1600" height="720">${content}</svg>`;
+  const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));
+  const a=document.createElement('a');
+  a.href=url;
+  a.download='rill-pose.svg';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),10000);
+};
+buttons[0].click();
+</script>
+</body>
+</html>

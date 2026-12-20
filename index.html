@@ -27,6 +27,7 @@
     .alley-entry b, .alley-entry small { display: block; }
     .alley-entry b { margin-top: 7px; text-decoration: underline; text-underline-offset: 4px; }
     .alley-entry:hover b { text-decoration-thickness: 2px; }
+    #rill + a img { object-fit: contain; background: #c2ddc5; }
     #pop + a img { object-position: center; }
     @media (max-width: 400px) { .alley-entry { grid-template-columns: 1fr 1fr; } .alley-entry span { padding: 8px; } }
     a:focus-visible { outline: 3px solid var(--pi-ink); outline-offset: 4px; }
@@ -35,6 +36,17 @@
 <body>
   <main>
     <header><h1>jeux arcade</h1></header>
+    <section aria-labelledby="rill"><h2 id="rill">06 · 游线 Rill</h2>
+      <a class="alley-entry" href="06-rill/figure.html">
+        <img src="06-rill/gallery/spider-comparison.png" width="1640" height="820" alt="圣诞节蜘蛛的 24 个和 48 个部件版本">
+        <span><small>程序化插画实验<br>一套规则画蜘蛛、猫和台灯</small><b>试试造型与动作</b></span>
+      </a>
+      <div class="choices">
+        <a class="pi-action" href="06-rill/pose.html">水壶与海鹦</a>
+        <a class="pi-action" href="06-rill/index.html">单线绘图与排字</a>
+        <a class="pi-action" href="06-rill/type.png">字体样张</a>
+      </div>
+    </section>
     <section aria-labelledby="pop"><h2 id="pop">04 · POP! 解压气泡膜</h2>
       <a class="alley-entry" href="04-pop-office/index.html">
         <img src="04-pop-office/preview.png" width="1280" height="800" alt="窗光照在错排的青色气泡膜上，白手套轻轻压下泡顶">

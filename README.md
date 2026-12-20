@@ -2,6 +2,14 @@
 
 jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试一个玩法，看看它能不能让人想再来一局。
 
+## 06 · 游线 Rill
+
+<img src="06-rill/gallery/spider.gif" width="30%" alt="圣诞节蜘蛛把自己也挂上了树"> <img src="06-rill/gallery/dance.gif" width="30%" alt="单脚支撑的猫跟着节拍跳舞"> <img src="06-rill/gallery/doze.gif" width="30%" alt="台灯困得直点头">
+
+让 AI 把一句话拆成部件和动作，再用同一套规则画成单线插画。打开造型实验，把线稿切成剪影，看看还能不能认出这三个角色在做什么。
+
+[实验记录与 GitHub 调研](06-rill/RESEARCH.md) · [作品与源码](06-rill/) · [离线页面](06-rill/offline/) · [字体样张](06-rill/type.png)
+
 ## 第三期探索 · POP! 解压气泡膜
 
 [![POP! 白手套轻轻压下窗边的一颗气泡](04-pop-office/preview.png)](https://pop-office.dorajackcui.chatgpt.site/)
@@ -48,6 +56,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 | 目录 | 内容 |
 | --- | --- |
+| [06-rill](06-rill/) | **游线 Rill** · [造型实验](06-rill/figure.html) · [绘图与排字](06-rill/index.html) · [研究笔记](06-rill/RESEARCH.md) · [字体](06-rill/Rill-Regular.ttf) |
 | [04-pop-office](04-pop-office/) | **第三期 · POP! 解压气泡膜** · [玩法与测试](04-pop-office/README.md) · [美术与音效](04-pop-office/ASSETS.md) |
 | [03-rain-market](03-rain-market/) | **雨停旧货市、暗店街与怪奇博物馆** · 三关共 95 处互动。[玩法与画稿](03-rain-market/README.md) · [分层制作](03-rain-market/MUSEUM.md) · [动图集](03-rain-market/motion-set/) |
 | [02-alley-dwellers](02-alley-dwellers/) | **街角住民** · 在 1 位黑白鸟瞰图里拨动物件、寻找住民。[直接试玩](02-alley-dwellers/index.html) · [玩法与美术](02-alley-dwellers/README.md) |

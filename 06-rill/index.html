@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f6ee">
+<title>游线 Rill · 单线绘图与排字</title>
+<link rel="icon" href="data:,">
+<style>
+  @font-face{font-family:Rill;src:url('Rill-Regular.ttf') format('truetype')}
+  :root{--ink:#202421;--light:#f8f6ee;--rule:#20242140;--sub:#585b55}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--light);color:var(--ink);font:14px/1.5 system-ui,"PingFang SC",sans-serif}
+  button,input,a{font:inherit;color:inherit}
+  button,a{display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;white-space:nowrap;
+    text-decoration:none;padding:8px 13px;border:0;background:none;border-radius:6px;min-height:38px}
+  button:disabled{opacity:.32;cursor:default}
+  button:hover:enabled,a:hover{background:#2024210c}
+  :focus-visible{outline:2px solid #1b5ca9;outline-offset:3px}
+  button svg,a svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .dark,.tools button[aria-pressed=true]{background:var(--ink);color:var(--light)}
+  .dark:hover:enabled,.tools button[aria-pressed=true]:hover{background:#363b37}
+  .outline{border:1px solid}
+  .row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .group{display:flex;align-items:center;gap:6px}
+  header,main{width:min(1160px,92vw);margin:auto}
+  header{height:86px;border-bottom:1px solid var(--rule)}
+  h1,h2,p{margin:0}
+  h1{font-size:16px;letter-spacing:.08em;font-weight:600;display:flex;align-items:center;gap:16px}
+  h1 b{font:42px/1 Rill, sans-serif;letter-spacing:-.04em;-webkit-text-stroke:1px}
+  header a{margin-right:12px}
+  main{display:grid;grid-template-columns:minmax(0,1fr) clamp(330px,31vw,386px);align-items:start;
+    gap:clamp(32px,5vw,80px);padding:32px 0}
+  .left{position:sticky;top:22px}
+  #board{position:relative;overflow:hidden;touch-action:none;cursor:crosshair;user-select:none;
+    width:min(100%,max(490px, 100svh - 215px));aspect-ratio:1;margin:auto}
+  #board svg,#art{display:block;width:100%;height:100%}
+  #overlay{position:absolute;inset:0;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .tools{margin:17px auto 0;width:min(100%,max(490px, 100svh - 215px))}
+  .tools button{min-height:36px;padding:7px 12px}
+  .tools .history button{padding-inline:8px}
+  #note{margin:12px 0 0;text-align:center;font-size:13px;color:var(--sub)}
+  section+section{margin-top:23px;padding-top:21px;border-top:1px solid var(--rule)}
+  h2{font-size:16px;font-weight:650;letter-spacing:.04em}
+  .link{min-height:30px;padding:0 2px;border-radius:0;font-size:13px;gap:5px}
+  .link svg{width:16px;height:16px}
+  #samples{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:14px}
+  #samples button{padding:0;aspect-ratio:1;position:relative;min-width:0;border-radius:4px;overflow:hidden}
+  #samples button[aria-pressed=true]{outline:1.7px solid;outline-offset:3px}
+  #samples button:hover{box-shadow:0 0 0 1px}
+  #samples svg{width:100%;height:100%}
+  #samples .blank{flex-direction:column;gap:3px;border:1px dashed #777a71;font-size:13px}
+  #samples .blank svg{width:23px;height:23px}
+  .caption{color:var(--sub);font-size:13px}
+  #title{border:1px solid #20242180;background:transparent;min-width:0;width:100%;margin:13px 0 16px;
+    height:46px;padding:4px 11px;font:21px/1.3 Rill,system-ui,sans-serif;border-radius:5px}
+  .dual{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  label{display:flex;align-items:center;gap:12px;cursor:pointer}
+  .dual label{display:grid;grid-template-columns:1fr auto;gap:3px 8px}
+  .dual input{grid-column:1/-1}
+  output{font:13px ui-monospace,monospace;color:var(--sub);min-width:3ch;text-align:right}
+  input[type=range]{appearance:none;margin:0;width:100%;height:24px;cursor:pointer;
+    background:linear-gradient(to right,var(--ink) var(--level),var(--rule) var(--level)) center/100% 2px no-repeat}
+  input[type=range]::-webkit-slider-thumb{appearance:none;border-radius:50%;background:var(--ink);width:14px;height:14px}
+  input[type=range]::-moz-range-thumb{border:0;border-radius:50%;background:var(--ink);width:14px;height:14px}
+  #pen label{margin-top:14px;white-space:nowrap;display:grid;grid-template-columns:4em 1fr 3em}
+  .colors{margin-top:21px;border-top:1px solid var(--rule);padding-top:21px}
+  input[type=color]{appearance:none;background:none;border:0;width:39px;height:32px;padding:0;cursor:pointer}
+  input[type=color]::-webkit-color-swatch-wrapper{padding:0}
+  input[type=color]::-webkit-color-swatch{border:1px solid var(--rule);border-radius:4px}
+  .colors label{gap:7px}
+  .colors .group{gap:12px}
+  #notice{display:none;position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);
+    color:var(--light);padding:9px 14px;border-radius:6px;text-align:center;min-width:60%;pointer-events:none}
+  #notice:not(:empty){display:block}
+  @media(max-width:900px){
+    main{grid-template-columns:minmax(0,1fr) 295px;gap:27px}
+    .tools,.tools .group{gap:2px}
+    .tools button{padding-inline:8px;gap:5px}
+    #samples{gap:10px}
+  }
+  @media(max-width:760px){
+    header,main{width:min(91vw,540px)}
+    header{height:70px}
+    header a{margin-right:0}
+    header button,header a{padding-inline:9px;font-size:13px;gap:4px}
+    h1{gap:0;font-size:0}
+    h1 b{font-size:34px}
+    main{display:block;padding:20px 0}
+    .left{position:static;margin-bottom:14px}
+    #board,.tools{width:100%}
+    .tools{margin-top:10px}
+    .tools button,.tools .history button{padding:7px 9px}
+    #note{font-size:12px;margin-top:7px}
+    #samples{gap:11px}
+    section+section,.colors{margin-top:17px;padding-top:15px}
+  }
+  @media(max-width:390px){
+    .tools button,.tools .history button{padding-inline:6px;font-size:13px}
+    header button,header a{padding-inline:7px}
+    .group{gap:3px}
+    header a svg{display:none}
+  }
+</style>
+</head>
+<body>
+<header class="row">
+  <h1><b>Rill</b> 游线</h1>
+  <div class="group">
+    <a href="Rill-Regular.ttf" download="Rill-Regular.ttf" title="Rill Regular · 英文、数字与标点">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 8 4l6 15M5 13h5"/><circle cx="18" cy="15" r="4"/><path d="M22 11v8"/></svg>下载字体</a>
+    <button id="svg" class="outline" aria-label="下载 SVG"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="down" d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>SVG</button>
+    <button id="png" class="dark" aria-label="下载 PNG"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg>PNG</button>
+  </div>
+</header>
+<main>
+  <div class="left">
+    <div id="board" aria-label="绘图区域">
+      <div id="art"></div>
+      <svg viewBox="0 0 800 800" id="overlay" aria-hidden="true"><polyline id="ghost"/></svg>
+      <p id="notice" role="alert"></p>
+    </div>
+    <div class="tools row">
+      <div class="group" role="group" aria-label="绘制工具">
+        <button data-tool="draw"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15 12-12 5 5L9 20l-6 1zM13 6l5 5"/></svg>画线</button>
+        <button data-tool="track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7V4h12v3M12 4v10M3 21q4-5 9-3t9-2"/></svg>写字路径</button>
+        <button data-tool="erase"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 15 12-12 7 7-10 10H8zM8 10l7 7M11 20h11"/></svg>擦除</button>
+      </div>
+      <div class="group history">
+        <button id="undo" aria-label="撤销" title="撤销"><svg viewBox="0 0 24 24"><path d="M8 5 3 10l5 5M3 10h12a5 5 0 0 1 0 10h-4"/></svg></button>
+        <button id="redo" aria-label="重做" title="重做"><svg viewBox="0 0 24 24"><path d="m16 5 5 5-5 5M21 10H9a5 5 0 0 0 0 10h4"/></svg></button>
+      </div>
+    </div>
+    <p id="note" role="status"></p>
+  </div>
+  <aside>
+    <section>
+      <div class="row">
+        <h2>画稿</h2>
+        <button id="import" class="link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3M7 8l5-5 5 5M4 16v4h16v-4"/></svg>导入 SVG</button>
+        <input type="file" id="file" hidden accept=".svg,image/svg+xml">
+      </div>
+      <div id="samples" role="group" aria-label="选择画稿">
+        <button class="blank" data-id="blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg>空白</button>
+      </div>
+    </section>
+    <section>
+      <div class="row"><h2>文字</h2>
+        <div class="group"><button id="native" class="link">原路径</button>·<button id="flat" class="link">横排</button></div>
+      </div>
+      <input type="text" id="title" maxlength="64" autocomplete="off" spellcheck="false" placeholder="输入文字，可留空" aria-label="画面文字">
+      <div class="dual">
+        <label>字号上限<output for="size"></output><input id="size" type="range" min="16" max="126"></label>
+        <label>字距<output for="tracking"></output><input id="tracking" type="range" min="12" max="80"></label>
+      </div>
+      <p class="caption" id="font-note"></p>
+    </section>
+    <section id="pen">
+      <div class="row"><h2>笔触</h2><button id="reset" class="link">恢复笔触</button></div>
+      <label>线宽<input type="range" id="weight" min="1.5" max="9" step=".1"><output for="weight"></output></label>
+      <label>起伏<input type="range" id="grain" min="0" max="4" step=".1"><output for="grain"></output></label>
+      <label>断笔<input type="range" id="gaps" min="0" max="40" step="1"><output for="gaps"></output></label>
+      <label>字边留白<input type="range" id="padding" min="0" max="28" step="1"><output for="padding"></output></label>
+    </section>
+    <div class="colors row">
+      <h2>配色</h2>
+      <div class="group">
+        <label>纸色<input type="color" id="paper"></label>
+        <label>墨色<input type="color" id="ink"></label>
+      </div>
+    </div>
+  </aside>
+</main>
+<script src="glyphs.js"></script>
+<script src="skeleton.js"></script>
+<script src="rill.js"></script>
+<script src="examples.js"></script>
+<script src="studio.js"></script>
+</body>
+</html>

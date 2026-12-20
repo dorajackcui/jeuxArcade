@@ -1,0 +1,389 @@
+{
+  "title": "跳舞的猫",
+  "idea": "右脚点地，左脚踢向拍子。抬起的爪子和甩向身后的尾巴，给倾斜的身体找回平衡。",
+  "paper": "#ffcd96",
+  "pose": {
+    "lift": 0.85,
+    "reach": 0.4,
+    "beat": 1
+  },
+  "parts": [
+    {
+      "name": "落地的脚掌",
+      "parent": -1,
+      "shape": "bun",
+      "size": [
+        68,
+        30
+      ],
+      "pin": "S"
+    },
+    {
+      "name": "支撑腿",
+      "parent": 0,
+      "at": [
+        -0.08,
+        0.15
+      ],
+      "pin": "S",
+      "shape": "tube",
+      "size": [
+        44,
+        117
+      ],
+      "turn": -7,
+      "swing": -7,
+      "bend": 0.025,
+      "lag": 1
+    },
+    {
+      "name": "身体",
+      "parent": 1,
+      "at": [
+        0,
+        -0.28
+      ],
+      "pin": [
+        0.22,
+        0.37
+      ],
+      "shape": "pear",
+      "size": [
+        136,
+        174
+      ],
+      "turn": 3,
+      "swing": -7,
+      "lean": -4,
+      "lag": -1.5
+    },
+    {
+      "name": "踢腿",
+      "parent": 2,
+      "at": [
+        -0.18,
+        0.23
+      ],
+      "pin": "S",
+      "shape": "tube",
+      "size": [
+        46,
+        142
+      ],
+      "turn": -107,
+      "swing": 30,
+      "nod": 0.14,
+      "bend": -0.04,
+      "lag": -8
+    },
+    {
+      "name": "抬起的脚掌",
+      "parent": 3,
+      "at": [
+        -0.015,
+        -0.33
+      ],
+      "shape": "bun",
+      "size": [
+        45,
+        72
+      ],
+      "turn": 64,
+      "detail": "ticks",
+      "lag": -7
+    },
+    {
+      "name": "尾巴",
+      "parent": 2,
+      "at": [
+        0.25,
+        0.26
+      ],
+      "pin": "S",
+      "shape": "wave",
+      "size": [
+        36,
+        200
+      ],
+      "world": true,
+      "turn": 93,
+      "swing": -10,
+      "bend": -0.155,
+      "detail": "rings",
+      "layer": -1,
+      "lag": 7
+    },
+    {
+      "name": "伸向左边的前爪",
+      "parent": 2,
+      "at": [
+        -0.23,
+        -0.11
+      ],
+      "pin": "S",
+      "shape": "tube",
+      "size": [
+        41,
+        160
+      ],
+      "turn": -75,
+      "swing": 11,
+      "bend": -0.07,
+      "detail": "ticks",
+      "lag": 1.25
+    },
+    {
+      "name": "高举的前爪",
+      "parent": 2,
+      "at": [
+        0.17,
+        -0.1
+      ],
+      "pin": "S",
+      "shape": "tube",
+      "size": [
+        42,
+        201
+      ],
+      "turn": 66,
+      "swing": 1,
+      "bend": 0.185,
+      "detail": "ticks",
+      "lag": 4
+    },
+    {
+      "name": "脸",
+      "parent": 2,
+      "at": [
+        0,
+        -0.445
+      ],
+      "pin": [
+        0,
+        0.32
+      ],
+      "shape": "bun",
+      "size": [
+        170,
+        135
+      ],
+      "turn": 2,
+      "swing": 2,
+      "nod": 0.04,
+      "layer": 2,
+      "lag": -3
+    },
+    {
+      "name": "左耳",
+      "parent": 8,
+      "at": [
+        -0.305,
+        -0.34
+      ],
+      "shape": "peak",
+      "size": [
+        78,
+        95
+      ],
+      "turn": -20,
+      "detail": "inset",
+      "layer": 2,
+      "lag": -3
+    },
+    {
+      "name": "右耳",
+      "parent": 8,
+      "at": [
+        0.32,
+        -0.32
+      ],
+      "shape": "peak",
+      "size": [
+        78,
+        95
+      ],
+      "turn": 23,
+      "detail": "inset",
+      "layer": 2,
+      "lag": -3
+    },
+    {
+      "name": "眯眼",
+      "parent": 8,
+      "at": [
+        -0.05,
+        0.04
+      ],
+      "shape": "eyes",
+      "size": [
+        98,
+        31
+      ],
+      "happy": true,
+      "layer": 3
+    },
+    {
+      "name": "鼻子",
+      "parent": 8,
+      "at": [
+        -0.04,
+        0.11
+      ],
+      "shape": "dot",
+      "size": [
+        11,
+        7
+      ],
+      "layer": 3
+    },
+    {
+      "name": "笑容",
+      "parent": 8,
+      "at": [
+        -0.04,
+        0.2
+      ],
+      "shape": "curl",
+      "size": [
+        46,
+        36
+      ],
+      "layer": 3
+    },
+    {
+      "name": "左胡须",
+      "parent": 8,
+      "at": [
+        -0.52,
+        0.085
+      ],
+      "shape": "fan",
+      "size": [
+        40,
+        26
+      ],
+      "turn": 181,
+      "layer": 3
+    },
+    {
+      "name": "右胡须",
+      "parent": 8,
+      "at": [
+        0.5,
+        0.105
+      ],
+      "shape": "fan",
+      "size": [
+        42,
+        25
+      ],
+      "turn": 1,
+      "layer": 3
+    },
+    {
+      "name": "额纹",
+      "parent": 8,
+      "at": [
+        -0.02,
+        -0.32
+      ],
+      "shape": "fleck",
+      "size": [
+        42,
+        34
+      ],
+      "layer": 3
+    },
+    {
+      "name": "节奏",
+      "parent": 8,
+      "at": [
+        -1.01,
+        -0.58
+      ],
+      "shape": "note",
+      "size": [
+        42,
+        61
+      ],
+      "turn": -14,
+      "swing": -5,
+      "world": true,
+      "lag": 9
+    },
+    {
+      "name": "旋律",
+      "parent": 8,
+      "at": [
+        0.79,
+        -1.02
+      ],
+      "shape": "pair",
+      "size": [
+        58,
+        65
+      ],
+      "turn": 15,
+      "swing": 10,
+      "world": true,
+      "lag": -6
+    },
+    {
+      "name": "踢脚的风",
+      "parent": 4,
+      "at": [
+        -1.27,
+        0.1
+      ],
+      "shape": "flutter",
+      "size": [
+        37,
+        48
+      ],
+      "turn": -16
+    },
+    {
+      "name": "拍子",
+      "parent": 7,
+      "at": [
+        -0.91,
+        -0.6
+      ],
+      "shape": "dash",
+      "size": [
+        34,
+        39
+      ],
+      "turn": -62
+    },
+    {
+      "name": "地面",
+      "parent": 0,
+      "at": [
+        -0.05,
+        0.5
+      ],
+      "shape": "line",
+      "size": [
+        160,
+        3
+      ],
+      "layer": -2
+    },
+    {
+      "name": "胸前的毛",
+      "parent": 2,
+      "at": [
+        0,
+        0.02
+      ],
+      "shape": "scallop",
+      "size": [
+        50,
+        43
+      ],
+      "turn": 0,
+      "layer": 1
+    }
+  ]
+}

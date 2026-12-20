@@ -1,0 +1,799 @@
+{
+  "title": "圣诞节蜘蛛",
+  "idea": "它把礼物和挂球系在脚尖，最后用一根蛛丝，把自己也挂上了圣诞树。",
+  "paper": "#c2ddc5",
+  "pose": {
+    "lift": 0.8,
+    "reach": 0.35,
+    "beat": 1
+  },
+  "parts": [
+    {
+      "name": "蛛丝",
+      "parent": -1,
+      "shape": "line",
+      "size": [
+        233,
+        3
+      ],
+      "pin": "W",
+      "turn": 90,
+      "swing": 4.5,
+      "layer": -3
+    },
+    {
+      "name": "圆肚子",
+      "parent": 0,
+      "at": "E",
+      "shape": "bun",
+      "size": [
+        178,
+        150
+      ],
+      "world": true,
+      "turn": -2,
+      "swing": -6,
+      "lag": 2,
+      "lean": 5,
+      "layer": 1
+    },
+    {
+      "name": "左一腿",
+      "parent": 1,
+      "at": [
+        -0.37,
+        -0.19
+      ],
+      "pin": [
+        0,
+        0.41
+      ],
+      "shape": "tube",
+      "size": [
+        16,
+        116
+      ],
+      "turn": -43,
+      "swing": -2,
+      "nod": -0.1
+    },
+    {
+      "name": "左一足",
+      "parent": 2,
+      "at": [
+        0,
+        -0.43
+      ],
+      "pin": [
+        0,
+        0.41
+      ],
+      "shape": "tube",
+      "size": [
+        15,
+        105
+      ],
+      "turn": -74,
+      "swing": 11,
+      "lag": -7,
+      "bend": 0.025
+    },
+    {
+      "name": "左二腿",
+      "parent": 1,
+      "at": [
+        -0.41,
+        -0.08
+      ],
+      "pin": [
+        0,
+        0.41
+      ],
+      "shape": "tube",
+      "size": [
+        16,
+        100
+      ],
+      "turn": -76,
+      "swing": -3,
+      "lag": -1,
+      "nod": -0.09
+    },
+    {
+      "name": "左二足",
+      "parent": 4,
+      "at": [
+        0,
+        -0.42
+      ],
+      "pin": [
+        0,
+        0.41
+      ],
+      "shape": "tube",
+      "size": [
+        15,
+        104
+      ],
+      "turn": -71,
+      "swing": 1,
+      "lag": -3,
+      "bend": 0.055
+    },
+    {
+      "name": "左三腿",
+      "parent": 1,
+      "at": [
+        -0.39,
+        0.1
+      ],
+      "pin": [
+        0,
+        0.41
+      ],
+      "shape": "tube",
+      "size": [
+        16,
+        85
+      ],
+      "turn": -99,
+      "swing": -2,
+      "lag": -1
+    },
+    {
+      "name": "左三足",
+      "parent": 6,
+      "at": [
+        0,
+        -0.41
+      ],
+      "pin": [
+        0,
+        0.4
+      ],
+      "shape": "tube",
+      "size": [
+        15,
+        96
+      ],
+      "turn": -61,
+      "swing": 1,
+      "bend": -0.06
+    },
+    {
+      "name": "左四腿",
+      "parent": 1,
+      "at": [
+        -0.25,
+        0.23
+      ],
+      "pin": [
+        0,
+        0.4
+      ],
+      "shape": "tube",
+      "size": [
+        16,
+        79
+      ],
+      "turn": -127,
+      "swing": -3,
+      "lag": -2
+    },
+    {
+      "name": "左四足",
+      "parent": 8,
+      "at": [
+        0,
+        -0.4
+      ],
+      "pin": [
+        0,
+        0.4
+      ],
+      "shape": "tube",
+      "size": [
+        15,
+        87
+      ],
+      "turn": -59,
+      "swing": -2,
+      "lag": 3,
+      "bend": -0.07
+    },
+    {
+      "name": "右一腿",
+      "parent": 1,
+      "at": [
+        0.37,
+        -0.19
+      ],
+      "pin": [
+        0,
+        0.41
+      ],
+      "shape": "tube",
+      "size": [
+        16,
+        116
+      ],
+      "turn": 50,
+      "swing": 1,
+      "nod": 0.1
+    },
+    {
+      "name": "右一足",
+      "parent": 10,
+      "at": [
+        0,
+        -0.43
+      ],
+      "pin": [
+        0,
+        0.41
+      ],
+      "shape": "tube",
+      "size": [
+        15,
+        104
+      ],
+      "turn": 62,
+      "swing": 9,
+      "lag": 8,
+      "bend": -0.025
+    },
+    {
+      "name": "右二腿",
+      "parent": 1,
+      "at": [
+        0.41,
+        -0.08
+      ],
+      "pin": [
+        0,
+        0.41
+      ],
+      "shape": "tube",
+      "size": [
+        16,
+        100
+      ],
+      "turn": 75,
+      "swing": -1,
+      "lag": 2,
+      "nod": 0.09
+    },
+    {
+      "name": "右二足",
+      "parent": 12,
+      "at": [
+        0,
+        -0.42
+      ],
+      "pin": [
+        0,
+        0.41
+      ],
+      "shape": "tube",
+      "size": [
+        15,
+        106
+      ],
+      "turn": 71,
+      "swing": -1,
+      "lag": 2,
+      "bend": -0.05
+    },
+    {
+      "name": "右三腿",
+      "parent": 1,
+      "at": [
+        0.39,
+        0.1
+      ],
+      "pin": [
+        0,
+        0.41
+      ],
+      "shape": "tube",
+      "size": [
+        16,
+        85
+      ],
+      "turn": 99,
+      "swing": 2,
+      "lag": 1
+    },
+    {
+      "name": "右三足",
+      "parent": 14,
+      "at": [
+        0,
+        -0.41
+      ],
+      "pin": [
+        0,
+        0.4
+      ],
+      "shape": "tube",
+      "size": [
+        15,
+        96
+      ],
+      "turn": 61,
+      "swing": 2,
+      "lag": 5,
+      "bend": 0.06
+    },
+    {
+      "name": "右四腿",
+      "parent": 1,
+      "at": [
+        0.25,
+        0.23
+      ],
+      "pin": [
+        0,
+        0.4
+      ],
+      "shape": "tube",
+      "size": [
+        16,
+        79
+      ],
+      "turn": 129,
+      "swing": 1,
+      "lag": 1
+    },
+    {
+      "name": "右四足",
+      "parent": 16,
+      "at": [
+        0,
+        -0.4
+      ],
+      "pin": [
+        0,
+        0.4
+      ],
+      "shape": "tube",
+      "size": [
+        15,
+        89
+      ],
+      "turn": 59,
+      "swing": -1,
+      "lag": 2,
+      "bend": 0.07
+    },
+    {
+      "name": "绒边",
+      "parent": 1,
+      "at": [
+        -0.035,
+        -0.37
+      ],
+      "shape": "tube",
+      "size": [
+        33,
+        157
+      ],
+      "turn": 83,
+      "lag": 1,
+      "layer": 4
+    },
+    {
+      "name": "帽身",
+      "parent": 18,
+      "pin": [
+        0,
+        0.45
+      ],
+      "shape": "peak",
+      "size": [
+        126,
+        115
+      ],
+      "turn": -79,
+      "layer": 2
+    },
+    {
+      "name": "折下来的帽尖",
+      "parent": 19,
+      "at": [
+        -0.065,
+        -0.2
+      ],
+      "pin": [
+        0,
+        0.35
+      ],
+      "shape": "peak",
+      "size": [
+        60,
+        112
+      ],
+      "turn": 101,
+      "layer": 2
+    },
+    {
+      "name": "绒球",
+      "parent": 20,
+      "at": [
+        -0.11,
+        -0.46
+      ],
+      "shape": "oval",
+      "size": [
+        44,
+        44
+      ],
+      "layer": 5
+    },
+    {
+      "name": "笑眼",
+      "parent": 1,
+      "at": [
+        0,
+        0.04
+      ],
+      "shape": "eyes",
+      "size": [
+        112,
+        33
+      ],
+      "happy": true,
+      "layer": 5
+    },
+    {
+      "name": "笑口",
+      "parent": 1,
+      "at": [
+        0,
+        0.145
+      ],
+      "shape": "smile",
+      "size": [
+        26,
+        29
+      ],
+      "layer": 5
+    },
+    {
+      "name": "红晕",
+      "parent": 1,
+      "at": [
+        -0.3,
+        0.15
+      ],
+      "shape": "fleck",
+      "size": [
+        23,
+        13
+      ],
+      "turn": 27,
+      "layer": 5
+    },
+    {
+      "name": "红晕",
+      "parent": 1,
+      "at": [
+        0.3,
+        0.15
+      ],
+      "shape": "fleck",
+      "size": [
+        23,
+        13
+      ],
+      "turn": 27,
+      "layer": 5
+    },
+    {
+      "name": "左吊线",
+      "parent": 7,
+      "at": [
+        0,
+        -0.46
+      ],
+      "pin": "W",
+      "shape": "line",
+      "size": [
+        70,
+        3
+      ],
+      "turn": 90,
+      "world": true,
+      "swing": -8,
+      "lag": 10,
+      "layer": -1
+    },
+    {
+      "name": "礼盒",
+      "parent": 26,
+      "at": "E",
+      "pin": "N",
+      "shape": "tile",
+      "size": [
+        83,
+        66
+      ],
+      "turn": -90,
+      "layer": 2
+    },
+    {
+      "name": "盒盖",
+      "parent": 27,
+      "at": "N",
+      "shape": "tile",
+      "size": [
+        90,
+        19
+      ],
+      "layer": 3
+    },
+    {
+      "name": "缎带",
+      "parent": 27,
+      "at": [
+        0,
+        -0.07
+      ],
+      "shape": "tile",
+      "size": [
+        15,
+        74
+      ],
+      "layer": 4
+    },
+    {
+      "name": "蝴蝶结左",
+      "parent": 27,
+      "at": [
+        0,
+        -0.63
+      ],
+      "pin": [
+        0.46,
+        0
+      ],
+      "shape": "oval",
+      "size": [
+        38,
+        18
+      ],
+      "turn": 34,
+      "layer": 1
+    },
+    {
+      "name": "蝴蝶结右",
+      "parent": 27,
+      "at": [
+        0,
+        -0.63
+      ],
+      "pin": [
+        -0.46,
+        0
+      ],
+      "shape": "oval",
+      "size": [
+        38,
+        18
+      ],
+      "turn": -34,
+      "layer": 1
+    },
+    {
+      "name": "右吊线",
+      "parent": 17,
+      "at": [
+        0,
+        -0.47
+      ],
+      "pin": "W",
+      "shape": "line",
+      "size": [
+        30,
+        3
+      ],
+      "turn": 90,
+      "world": true,
+      "swing": -11,
+      "lag": 15,
+      "layer": -1
+    },
+    {
+      "name": "挂钩",
+      "parent": 32,
+      "at": "E",
+      "shape": "tile",
+      "size": [
+        23,
+        18
+      ],
+      "turn": -90,
+      "layer": 1
+    },
+    {
+      "name": "挂球",
+      "parent": 33,
+      "at": "S",
+      "pin": "N",
+      "shape": "oval",
+      "size": [
+        72,
+        72
+      ],
+      "layer": 2
+    },
+    {
+      "name": "雪晶一",
+      "parent": 34,
+      "shape": "line",
+      "size": [
+        32,
+        3
+      ],
+      "turn": 90,
+      "layer": 3
+    },
+    {
+      "name": "雪晶二",
+      "parent": 34,
+      "shape": "line",
+      "size": [
+        32,
+        3
+      ],
+      "turn": 30,
+      "layer": 3
+    },
+    {
+      "name": "雪晶三",
+      "parent": 34,
+      "shape": "line",
+      "size": [
+        32,
+        3
+      ],
+      "turn": 150,
+      "layer": 3
+    },
+    {
+      "name": "左雪一",
+      "parent": 1,
+      "at": [
+        -0.79,
+        -1.16
+      ],
+      "shape": "line",
+      "size": [
+        38,
+        3
+      ],
+      "layer": 4,
+      "world": true,
+      "turn": 90,
+      "swing": 12
+    },
+    {
+      "name": "左雪二",
+      "parent": 38,
+      "shape": "line",
+      "size": [
+        38,
+        3
+      ],
+      "turn": 60,
+      "layer": 4
+    },
+    {
+      "name": "左雪三",
+      "parent": 38,
+      "shape": "line",
+      "size": [
+        38,
+        3
+      ],
+      "turn": 120,
+      "layer": 4
+    },
+    {
+      "name": "右雪一",
+      "parent": 1,
+      "at": [
+        0.78,
+        -1.13
+      ],
+      "shape": "line",
+      "size": [
+        27,
+        3
+      ],
+      "layer": 4,
+      "world": true,
+      "turn": 101,
+      "swing": -18
+    },
+    {
+      "name": "右雪二",
+      "parent": 41,
+      "shape": "line",
+      "size": [
+        27,
+        3
+      ],
+      "turn": 60,
+      "layer": 4
+    },
+    {
+      "name": "右雪三",
+      "parent": 41,
+      "shape": "line",
+      "size": [
+        27,
+        3
+      ],
+      "turn": 120,
+      "layer": 4
+    },
+    {
+      "name": "小雪一",
+      "parent": 1,
+      "at": [
+        -1.14,
+        -0.92
+      ],
+      "shape": "dot",
+      "size": [
+        9,
+        9
+      ],
+      "layer": 4
+    },
+    {
+      "name": "小雪二",
+      "parent": 1,
+      "at": [
+        1.13,
+        1.09
+      ],
+      "shape": "dot",
+      "size": [
+        9,
+        9
+      ],
+      "layer": 4
+    },
+    {
+      "name": "小雪三",
+      "parent": 1,
+      "at": [
+        -0.19,
+        1.23
+      ],
+      "shape": "dot",
+      "size": [
+        8,
+        8
+      ],
+      "layer": 4
+    },
+    {
+      "name": "折痕",
+      "parent": 19,
+      "at": [
+        0.19,
+        -0.126
+      ],
+      "shape": "arc",
+      "size": [
+        47,
+        32
+      ],
+      "turn": -37,
+      "layer": 3
+    }
+  ]
+}

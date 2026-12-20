@@ -1,0 +1,238 @@
+{
+  "title": "一盏很困的台灯",
+  "idea": "底盘压住桌面，关节像打盹的脖子一样慢慢折起。灯罩低垂，光只剩短短几笔。",
+  "paper": "#b8d3d7",
+  "pose": {
+    "lift": 0.04,
+    "reach": 0.6,
+    "beat": -0.35
+  },
+  "parts": [
+    {
+      "name": "底盘",
+      "parent": -1,
+      "shape": "dome",
+      "size": [
+        168,
+        40
+      ],
+      "pin": "S",
+      "detail": "rim",
+      "layer": 3
+    },
+    {
+      "name": "后臂",
+      "parent": 0,
+      "at": [
+        0,
+        0
+      ],
+      "pin": "S",
+      "shape": "tube",
+      "size": [
+        21,
+        224
+      ],
+      "turn": -29,
+      "nod": -0.18,
+      "lean": 8
+    },
+    {
+      "name": "前臂",
+      "parent": 1,
+      "at": [
+        0,
+        -0.45
+      ],
+      "pin": [
+        0,
+        0.45
+      ],
+      "shape": "tube",
+      "size": [
+        21,
+        255
+      ],
+      "world": true,
+      "turn": 75,
+      "nod": 0.89,
+      "swing": -2.5,
+      "lean": 7,
+      "layer": 1
+    },
+    {
+      "name": "转轴",
+      "parent": 1,
+      "at": [
+        0,
+        -0.45
+      ],
+      "shape": "oval",
+      "size": [
+        41,
+        41
+      ],
+      "layer": 2
+    },
+    {
+      "name": "轴心",
+      "parent": 3,
+      "shape": "oval",
+      "size": [
+        13,
+        13
+      ],
+      "layer": 3
+    },
+    {
+      "name": "灯座",
+      "parent": 2,
+      "at": [
+        0,
+        -0.45
+      ],
+      "shape": "tile",
+      "size": [
+        45,
+        54
+      ],
+      "world": true,
+      "turn": -24,
+      "nod": 0.92,
+      "swing": 4,
+      "layer": 2,
+      "lag": 2
+    },
+    {
+      "name": "灯罩",
+      "parent": 5,
+      "at": [
+        0,
+        0.22
+      ],
+      "pin": "N",
+      "shape": "flare",
+      "size": [
+        181,
+        104
+      ],
+      "detail": "rim",
+      "layer": 4
+    },
+    {
+      "name": "眼睛",
+      "parent": 6,
+      "at": [
+        0.03,
+        -0.04
+      ],
+      "shape": "eyes",
+      "size": [
+        78,
+        24
+      ],
+      "layer": 5
+    },
+    {
+      "name": "呵欠",
+      "parent": 6,
+      "at": [
+        0.05,
+        0.11
+      ],
+      "shape": "oval",
+      "size": [
+        10,
+        12
+      ],
+      "layer": 5
+    },
+    {
+      "name": "灯泡",
+      "parent": 6,
+      "at": [
+        0,
+        0.4
+      ],
+      "shape": "oval",
+      "size": [
+        52,
+        59
+      ],
+      "layer": 2
+    },
+    {
+      "name": "微光",
+      "parent": 9,
+      "at": [
+        0,
+        0.85
+      ],
+      "shape": "rays",
+      "size": [
+        62,
+        27
+      ]
+    },
+    {
+      "name": "开关",
+      "parent": 0,
+      "at": [
+        0.23,
+        -0.25
+      ],
+      "shape": "tile",
+      "size": [
+        25,
+        27
+      ],
+      "layer": 2
+    },
+    {
+      "name": "桌面",
+      "parent": 0,
+      "at": [
+        0.47,
+        0.5
+      ],
+      "shape": "line",
+      "size": [
+        412,
+        3
+      ],
+      "layer": -1
+    },
+    {
+      "name": "困意",
+      "parent": 6,
+      "at": [
+        0.61,
+        -0.59
+      ],
+      "shape": "zed",
+      "size": [
+        23,
+        26
+      ],
+      "turn": 20,
+      "layer": 5,
+      "until": 0.34
+    },
+    {
+      "name": "困意",
+      "parent": 13,
+      "at": [
+        1.56,
+        -1.32
+      ],
+      "shape": "zed",
+      "size": [
+        34,
+        39
+      ],
+      "turn": 12,
+      "layer": 5,
+      "until": 0.24
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>游线 Rill · 造型实验</title>
+<style>
+@font-face{font-family:Rill;src:url('Rill-Regular.ttf') format('truetype')}
+*{box-sizing:border-box}
+:root{--ink:#1e2226;--line:#d2d2c9;--muted:#656660}
+body{margin:0;background:#f8f7f1;color:var(--ink);font:15px/1.6 system-ui,"PingFang SC",sans-serif}
+main{max-width:1100px;width:92%;margin:clamp(18px,4vh,44px) auto}
+header,h1,nav,.row,label,.actions{display:flex;align-items:center;gap:10px}
+header,.row{justify-content:space-between}
+header{margin-bottom:24px}
+h1{font-size:16px;letter-spacing:.04em;margin:0;gap:18px}
+h1 b{font:44px/1 Rill,sans-serif;-webkit-text-stroke:1px;letter-spacing:-.035em}
+h2{font-size:clamp(24px,2.4vw,34px);line-height:1.3;letter-spacing:.025em;margin:0 0 12px}
+button,.upload{border:1px solid #c1c3b9;cursor:pointer;color:inherit;background:transparent;font:inherit;border-radius:50px;padding:8px 17px;white-space:nowrap}
+button:hover,.upload:hover{border-color:var(--ink)}
+button[aria-pressed=true],.primary{background:var(--ink);color:#fcfbf3;border-color:var(--ink)}
+#print{position:relative;align-self:center}
+#canvas{aspect-ratio:1;overflow:hidden}
+#canvas svg{display:block;width:100%;height:auto}
+#play{font-size:14px;padding:6px 14px}
+#play:before{content:'▶';margin-right:8px;font-size:.82em}
+#play[aria-pressed=true]:before{content:'Ⅱ';font-weight:bold}
+#editor{display:grid;grid-template-columns:1.5fr 1fr;gap:5.2%;align-items:center}
+section{min-width:0}
+p{color:var(--muted);margin:0;line-height:1.85}
+#idea{min-height:3.8em}
+fieldset{border:0;padding:0;margin:24px 0;display:grid;gap:19px}
+label{gap:18px}
+input[type=range]{min-width:0;flex:1;accent-color:var(--ink);cursor:pointer}
+output{white-space:nowrap;font:14px ui-monospace,monospace;text-align:right;width:4em}
+#mode{display:flex;gap:6px}
+.display{border-bottom:1px solid var(--line);margin-top:20px}
+#mode button{padding:9px 4px;font-size:15px;margin-right:18px;border:0;border-bottom:2px solid transparent;border-radius:0;color:var(--muted);background:none}
+#mode button[aria-pressed=true]{border-color:var(--ink);font-weight:bold;color:var(--ink)}
+.actions{gap:8px;flex-wrap:wrap}
+.actions button,.upload{font-size:14px;padding:8px 14px}
+details{margin:24px 0 0;padding:18px 0;border-top:1px solid var(--line)}
+summary{font-size:16px;font-weight:600;cursor:pointer}
+#more{display:grid;gap:28px;grid-template-columns:1fr 1.5fr;padding-top:20px}
+#more p{font-size:14px}
+#more .actions{margin:9px 0}
+textarea[hidden]{display:none}
+textarea,input[type=text]{display:block;width:100%;background:#fffef9;color:inherit;border:1px solid var(--line);border-radius:6px;padding:12px;font-size:14px;resize:vertical;line-height:1.7}
+input[type=text]{margin:10px 0}
+textarea{font:13px/1.6 ui-monospace,monospace}
+#readout{font-size:14px;color:#704426}
+.upload{position:relative}
+.upload input{position:absolute;opacity:0;inset:0;width:100%;cursor:pointer}
+.upload:focus-within{outline:2px solid}
+@media(max-width:900px){
+  #editor{grid-template-columns:1.26fr 1fr;gap:4%}
+  fieldset{gap:10px;margin:16px 0}
+  .display{margin-top:8px}
+  h1{gap:12px}
+  h1 b{font-size:34px}
+}
+@media(max-width:740px){
+  #editor,#more{display:block}
+  main{max-width:520px}
+  header{margin-bottom:15px}
+  h1{font-size:0;gap:0}
+  #samples{flex-wrap:wrap;justify-content:end}
+  #samples button{padding:7px 10px}
+  nav{gap:6px}
+  button{font-size:14px;padding:7px 12px}
+  #print{margin-bottom:18px}
+  #idea{min-height:auto;font-size:14px}
+  h2{font-size:22px;margin-bottom:6px}
+  .display{margin:6px 0 0}
+  #mode button{padding:6px 2px}
+  #more section{margin-top:22px}
+}
+@media(max-width:445px){
+  header{display:block}
+  h1{font-size:14px;gap:14px;margin-bottom:14px}
+  #samples{justify-content:start}
+  #samples button{font-size:clamp(12px,3.6vw,14px);padding:6px 8px}
+}
+@media(max-width:360px){h1 b{font-size:28px}button{padding:6px 8px}}
+</style>
+</head>
+<body>
+<main>
+  <header><h1><b>Rill</b>造型实验</h1><nav aria-label="切换题材" id="samples"></nav></header>
+  <div id="editor">
+    <div id="print">
+      <div id="canvas" role="img" aria-labelledby="title idea"></div>
+    </div>
+    <section>
+      <h2 id="title"></h2>
+      <p id="idea"></p>
+      <div class="row display">
+      <nav id="mode" aria-label="查看造型过程">
+        <button data-mode="ink" aria-pressed="true">线稿</button>
+        <button data-mode="solid" aria-pressed="false">剪影</button>
+        <button data-mode="parts" aria-pressed="false">关节</button>
+      </nav>
+      <button id="play" aria-pressed="false">播放</button>
+      </div>
+      <fieldset>
+        <label>节拍<input type="range" min="-100" max="100" id="beat"><output for="beat"></output></label>
+        <label>伸展<input type="range" min="0" max="100" id="lift"><output for="lift"></output></label>
+        <label>前探<input type="range" min="0" max="100" id="reach"><output for="reach"></output></label>
+      </fieldset>
+      <div class="row">
+        <div class="actions"><button class="primary" id="save">下载 SVG</button><button id="json">保存结构</button></div>
+        <button id="reset">复位</button>
+      </div>
+    </section>
+  </div>
+  <details id="extra">
+    <summary>换个题材，看看 AI 怎么拆解结构</summary>
+    <div id="more">
+      <div>
+        <p>示例由 AI 在对话中拆解，再经过试画调整。这个页面离线运行。想画新题材，可以把规则和题目一起复制给 AI，再把它返回的 JSON 放进结构框。</p>
+        <input id="subject" type="text" placeholder="例如，一朵害羞的蘑菇" aria-label="新的题材" maxlength="400">
+        <div class="actions"><button id="brief">复制给 AI 的提示词</button></div>
+        <textarea id="manual" hidden readonly rows="6" aria-label="待复制的提示词"></textarea>
+      </div>
+      <section>
+        <textarea id="data" spellcheck="false" rows="12" aria-label="部件结构 JSON"></textarea>
+        <div class="actions">
+          <button class="primary" id="apply">按结构重画</button>
+          <label class="upload">导入 JSON<input id="upload" type="file" accept=".json,application/json"></label>
+        </div>
+      </section>
+    </div>
+    <p role="status" id="readout"></p>
+  </details>
+</main>
+<script src="rill.js"></script>
+<script src="figure.js"></script>
+<script src="scores.js"></script>
+<script src="prompt.js"></script>
+<script src="figure-studio.js"></script>
+</body>
+</html>
