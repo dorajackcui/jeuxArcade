@@ -1,0 +1,9 @@
+file,vertices,triangles,bytes,weldedVertices,weldedTriangles,weldedBytes,reducedVertices,reducedTriangles,reducedBytes
+furniture-kit/desk.glb,380,198,15048,308,198,10892,306,196,10832
+furniture-kit/chair.glb,230,170,10756,230,170,7524,230,170,7524
+furniture-kit/books.glb,424,62,6864,106,62,5784,106,62,5784
+furniture-kit/radio.glb,1644,432,25020,600,432,19272,507,339,16484
+furniture-kit/table.glb,168,120,8196,168,120,5736,168,120,5736
+nature-kit/plant-flattall.glb,50,32,3480,50,32,2480,50,32,2480
+nature-kit/grass-leafs.glb,84,36,4608,84,36,3312,84,36,3312
+nature-kit/grass-large.glb,448,224,18504,448,224,13156,448,224,13156

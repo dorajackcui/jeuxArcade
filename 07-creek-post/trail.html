@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#24303b">
+  <title>放学以后 · 从邮局到废校</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="trail.css">
+</head>
+<body>
+  <canvas id="world" aria-label="控制猫邮差，沿小路过桥，去废校找一只红纸鹤。"></canvas>
+  <svg aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mail" viewBox="0 0 34 23">
+      <path fill="#30202a" d="M0 4h3v1h5v1h2V3h22v1h2v17h-2v2H10v-2H8v-3H5v-2H3v-3H2v-3H1V8H0z"/>
+      <path fill="#fff7d9" d="M2 6h3v1h3v1h1v2H5V9H3V8H2zm2 5h5v2H5zm2 4h3v1H6zM10 5h22v16H10z"/>
+      <path fill="#e5a973" d="M10 7h2v2h3v2h2v2h-2v2h-2v2h-2v2h4v1h12v-1h4v-2h-2v-2h-2v-2h-3v-2h3V9h3V7h2v14H10z"/>
+      <path fill="#553447" d="M10 5h2v2h3v2h3v2h-3V9h-3V7h-2zm22 0h-2v2h-3v2h-3v2h3V9h3V7h2zM17 10h8v5h-2v2h-4v-2h-2z"/>
+      <path fill="#e6412c" d="M18 10h2v1h2v-1h2v4h-2v2h-2v-2h-2z"/>
+      <path fill="#fff7c8" d="M19 11h1v1h-1zM4 1h1v2H4zM0 17h2v1H0z"/>
+    </symbol>
+    <symbol id="home" viewBox="0 0 20 20">
+      <path fill="currentColor" d="M1 2h2v3h2V4h2V3h7v1h2v2h2v2h1v6h-2v2h-2v1H7v-1H5v-2H3v-2h3v1h2v1h6v-1h1v-2h1V9h-1V7h-2V6H8v1H6v1h3v2H1z"/>
+    </symbol>
+  </svg>
+  <header><svg><use href="#mail"/></svg><h1>溪畔邮局</h1></header>
+  <nav>
+    <button type="button" id="audio" aria-label="开关声音" aria-pressed="true" title="声音 M">
+      <svg viewBox="0 0 20 20"><path fill="currentColor" d="M1 7h4V6h1V5h1V4h1V3h2v14H8v-1H7v-1H6v-1H5v-1H1z"/>
+      <path id="waves" fill="currentColor" d="M12 6h2v2h1v4h-1v2h-2v-2h1V8h-1zm3-3h2v2h1v2h1v6h-1v2h-1v2h-2v-2h1v-2h1V7h-1V5h-1z"/>
+      <path id="mute" stroke="currentColor" stroke-width="2" d="M12 7l6 6m-6 0 6-6"/></svg>
+    </button>
+    <button type="button" id="home" aria-label="回邮局重新出发" title="重新出发 R"><svg><use href="#home"/></svg></button>
+  </nav>
+  <div id="hint" role="status"></div>
+  <div id="controls">
+    <div id="pad" aria-label="拖动摇杆移动"><div></div></div>
+    <button type="button" id="leap" aria-label="跳跃">跳</button>
+  </div>
+  <div id="help"><kbd>WASD</kbd> 或 <kbd>方向键</kbd> 移动　<kbd>空格</kbd> 跳跃</div>
+  <div id="loading" role="status">正在打开邮局…</div>
+  <div id="fade"></div>
+  <script src="vendor/three.min.js"></script>
+  <script src="shapes.js"></script>
+  <script src="paint.js"></script>
+  <script src="post.js"></script>
+  <script src="meadow.js"></script>
+  <script src="courier.js"></script>
+  <script src="motion.js"></script>
+  <script src="study-material.js"></script>
+  <script src="school-models.js"></script>
+  <script src="school-dither.js"></script>
+  <script src="school-kit.js"></script>
+  <script src="school.js"></script>
+  <script src="trail-physics.js"></script>
+  <script src="trail-world.js"></script>
+  <script src="trail-scroll.js"></script>
+  <script src="trail.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#24303b">
+  <title>溪畔邮局 · jeux arcade</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <canvas id="world" aria-label="溪畔邮局的三维场景，点击地面移动猫邮差，拖动画面旋转视角"></canvas>
+  <svg aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mail" viewBox="0 0 34 23">
+      <path fill="#30202a" d="M0 4h3v1h5v1h2V3h22v1h2v17h-2v2H10v-2H8v-3H5v-2H3v-3H2v-3H1V8H0z"/>
+      <path fill="#fff7d9" d="M2 6h3v1h3v1h1v2H5V9H3V8H2zm2 5h5v2H5zm2 4h3v1H6zM10 5h22v16H10z"/>
+      <path fill="#e5a973" d="M10 7h2v2h3v2h2v2h-2v2h-2v2h-2v2h4v1h12v-1h4v-2h-2v-2h-2v-2h-3v-2h3V9h3V7h2v14H10z"/>
+      <path fill="#553447" d="M10 5h2v2h3v2h3v2h-3V9h-3V7h-2zm22 0h-2v2h-3v2h-3v2h3V9h3V7h2zM17 10h8v5h-2v2h-4v-2h-2z"/>
+      <path fill="#e6412c" d="M18 10h2v1h2v-1h2v4h-2v2h-2v-2h-2z"/>
+      <path fill="#fff7c8" d="M19 11h1v1h-1zM4 1h1v2H4zM0 17h2v1H0z"/>
+    </symbol>
+    <symbol id="sun" viewBox="0 0 20 20">
+      <path fill="#432226" d="M9 0h2v3H9zM9 17h2v3H9zM0 9h3v2H0zM17 9h3v2h-3zM3 3h2v2H3zm12 0h2v2h-2zM3 15h2v2H3zm12 0h2v2h-2zM7 4h6v1h2v2h1v6h-1v2h-2v1H7v-1H5v-2H4V7h1V5h2z"/>
+      <path fill="#fc8e1c" d="M7 5h6v1h1v1h1v6h-1v1h-1v1H7v-1H6v-1H5V7h1V6h1z"/>
+      <path fill="#ffdf39" d="M7 5h5v1h1v1h1v5h-1v1h-1v1H7v-1H6v-1H5V7h1V6h1z"/>
+      <path fill="ivory" d="M8 6h3v1H8v2H7V7h1z"/>
+    </symbol>
+    <symbol id="dusk" viewBox="0 0 20 20">
+      <path fill="#4c2731" d="M9 1h2v4H9zM2 5h2v1h1v2H3V7H2zm16 0h-2v1h-1v2h2V7h1zM0 12h4V9h1V8h1V7h2V6h4v1h2v1h1v1h1v3h4v2H0zm3 3h14v1H3zm4 3h6v1H7z"/>
+      <path fill="#f4583e" d="M8 7h4v1h2v2h1v2H5v-2h1V8h2z"/>
+      <path fill="#ffb12c" d="M8 7h4v1h1v1H7V8h1zM4 14h12v1H4zM8 17h4v1H8z"/>
+    </symbol>
+    <symbol id="night" viewBox="0 0 20 20">
+      <path fill="#302438" d="M7 1h5v2h-2v4h2v2h5v4h-2v2h-2v1H6v-1H4v-2H2V6h1V4h2V2h2z"/>
+      <path fill="#9692d5" d="M7 2h2v1H8v4h1v2h2v1h4v2h-1v2h-2v1H6v-1H5v-2H3V6h1V5h1V4h1V3h1z"/>
+      <path fill="#ffdb91" d="M7 2h2v1H8v4h1v2h2v1h4v2H8v-1H6V9H5V5h1V3h1zM15 1h1v2h2v1h-2v2h-1V4h-2V3h2z"/>
+      <path fill="#357697" d="M1 14h2v2H2v2H0v-2h1zm9 3h2v2h-1v1H9v-2h1zm7-4h2v2h-1v2h-2v-2h1z"/>
+    </symbol>
+    <symbol id="palette" viewBox="0 0 20 20">
+      <path fill="#392636" d="M7 1h7v1h3v2h2v9h-2v2h-6v4H5v-1H3v-2H1V7h1V5h2V3h3z"/>
+      <path fill="#d39357" d="M7 2h7v1h2v2h2v7h-2v1h-5v1H9v4H6v-1H4v-2H2V7h1V5h2V4h2z"/>
+      <path fill="#ffcf75" d="M7 2h7v1h2v2h1v6h-2v1h-5v1H8v3H5v-2H2V7h1V5h2V4h2z"/>
+      <path fill="#392636" d="M5 11h3v3H5z"/>
+      <path fill="#387ba4" d="M4 7h3v3H4z"/>
+      <path fill="#40814d" d="M8 4h3v3H8z"/>
+      <path fill="#d53934" d="M13 6h3v3h-3z"/>
+    </symbol>
+    <symbol id="camera" viewBox="0 0 20 20">
+      <path fill="#332333" d="M3 4h3V2h8v2h3v1h3v12h-2v1H2v-1H0V5h3z"/>
+      <path fill="#70918d" d="M1 7h18v9H1z"/>
+      <path fill="#ffe8ac" d="M1 6h6V4h6v2h6v3H1z"/>
+      <path fill="#292437" d="M7 6h6v2h2v6h-2v2H7v-2H5V8h2z"/>
+      <path fill="#468492" d="M8 8h4v1h1v4h-1v1H8v-1H7V9h1z"/>
+      <path fill="white" d="M8 9h2v2H8z"/><path fill="#e75434" d="M16 6h2v2h-2z"/>
+    </symbol>
+    <symbol id="home" viewBox="0 0 20 20">
+      <path fill="currentColor" d="M1 2h2v3h2V4h2V3h7v1h2v2h2v2h1v6h-2v2h-2v1H7v-1H5v-2H3v-2h3v1h2v1h6v-1h1v-2h1V9h-1V7h-2V6H8v1H6v1h3v2H1z"/>
+    </symbol>
+    <symbol id="close" viewBox="0 0 20 20">
+      <path fill="currentColor" d="M3 3h3v2h2v2h4V5h2V3h3v3h-2v2h-2v4h2v2h2v3h-3v-2h-2v-2H8v2H6v2H3v-3h2v-2h2V8H5V6H3z"/>
+    </symbol>
+  </svg>
+  <header><svg><use href="#mail"/></svg><h1>溪畔邮局</h1></header>
+  <nav aria-label="场景选项">
+    <div class="plate times" aria-label="时段" role="group">
+      <button data-time="day" title="晴昼 · 1" aria-label="晴昼"><svg><use href="#sun"/></svg></button>
+      <button data-time="dusk" title="黄昏 · 2" aria-label="黄昏"><svg><use href="#dusk"/></svg></button>
+      <button data-time="night" title="雨夜 · 3" aria-label="雨夜"><svg><use href="#night"/></svg></button>
+    </div>
+    <button id="art" class="plate" title="画面调色 · F" aria-controls="controls" aria-expanded="false" aria-label="画面调色"><svg><use href="#palette"/></svg></button>
+  </nav>
+  <section id="controls" class="plate" hidden aria-label="画面调色">
+    <div class="row"><h2>画面调色</h2><button id="closeArt" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
+    <div class="choices" role="group" aria-label="滤镜">
+      <button data-filter="0">原彩</button><button data-filter="1">旧相纸</button><button data-filter="2">蓝晒</button><button data-filter="3">铅笔</button>
+    </div>
+    <label>像素大小<input id="grainSize" type="range" min="0" max="5" value="3"><output></output></label>
+    <label>墨线浓度<input id="outlines" type="range" min="0" max="175" value="125" step="5"><output></output></label>
+    <label>纸张颗粒<input id="tooth" type="range" min="0" max="200" value="100" step="5"><output></output></label>
+    <label>明暗分层<input id="levels" type="range" min="0" max="100" value="100" step="5"><output></output></label>
+    <div class="row"><button id="restore">还原画面</button><button id="portrait">角色特写</button></div>
+  </section>
+  <div class="hints">
+    <div class="keys"><kbd>WASD</kbd> 移动 <kbd>拖动</kbd> 转视角 <kbd>滚轮</kbd> 缩放</div>
+    <div class="touch">点地面移动　拖动旋转　双指缩放</div>
+  </div>
+  <footer>
+    <button class="plate" id="reset" title="回到邮局 · R" aria-label="回到邮局"><svg><use href="#home"/></svg></button>
+    <button class="plate" id="snap" title="保存无界面照片 · P" aria-label="保存照片"><svg><use href="#camera"/></svg></button>
+  </footer>
+  <div role="status" id="notice">正在打开邮局…</div>
+  <script src="vendor/three.min.js"></script>
+  <script src="shapes.js"></script>
+  <script src="paint.js"></script>
+  <script src="post.js"></script>
+  <script src="meadow.js"></script>
+  <script src="courier.js"></script>
+  <script src="motion.js"></script>
+  <script src="cover.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

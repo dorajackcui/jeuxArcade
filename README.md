@@ -2,6 +2,14 @@
 
 jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试一个玩法，看看它能不能让人想再来一局。
 
+## 07 · 溪畔邮局
+
+[![猫邮差和红邮筒上的蓝鸟](07-creek-post/preview.webp)](07-creek-post/trail.html)
+
+陪猫邮差往右过木桥，去废校找红纸鹤。可以踩木箱翻窗，也可以从侧门走进教室。下载后用支持 WebGL 2 的浏览器打开 `07-creek-post/trail.html`，方向键或 WASD 移动，空格跳跃。手机支持摇杆和跳跃键。
+
+[邮局漫游](07-creek-post/index.html) · [黄墙后室](07-creek-post/studies.html?scene=backrooms&view=overhead) · [车间七版对照](07-creek-post/foundry-compare.html) · [废校五版对照](07-creek-post/school-compare.html) · [造型、配色与着色器手记](07-creek-post/README.md)
+
 ## 06 · 游线 Rill
 
 <img src="06-rill/gallery/spider.gif" width="30%" alt="圣诞节蜘蛛把自己也挂上了树"> <img src="06-rill/gallery/dance.gif" width="30%" alt="单脚支撑的猫跟着节拍跳舞"> <img src="06-rill/gallery/doze.gif" width="30%" alt="台灯困得直点头">
@@ -64,6 +72,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 | 目录 | 内容 |
 | --- | --- |
+| [07-creek-post](07-creek-post/) | **溪畔邮局** · [可玩路线](07-creek-post/trail.html) · [机位测试](07-creek-post/FRAMING.md) · [开源模型与着色器](07-creek-post/REUSE.md) |
 | [06-rill](06-rill/) | **游线 Rill** · [造型实验](06-rill/figure.html) · [绘图与排字](06-rill/index.html) · [研究笔记](06-rill/RESEARCH.md) · [字体](06-rill/Rill-Regular.ttf) |
 | [05-rewind](05-rewind/) | **倒带 REWIND** · [双屏放映页](05-rewind/index.html) · [逐帧研究](05-rewind/RESEARCH.md) · [纸纹与分色](05-rewind/look-tests/) |
 | [04-pop-office](04-pop-office/) | **第三期 · POP! 解压气泡膜** · [玩法与测试](04-pop-office/README.md) · [美术与音效](04-pop-office/ASSETS.md) |
