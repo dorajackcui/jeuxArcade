@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>请勿揭下 · 林线以南</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#101a1a;color:#eee2c2;font:16px/1.6 system-ui}
+main{margin:4vh auto;width:min(1180px,94%)}header,nav,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between}h1{font:600 1.45rem/1.5 serif;letter-spacing:.08em;margin:0}small{color:#b1bcac;font-size:.86rem}
+button{font:inherit;font-size:.94rem;color:inherit;background:none;border:1px solid #64716a;padding:7px 13px;cursor:pointer}
+button:hover{background:#35453c}button[aria-pressed=true]{background:#eec682;color:#251b16;border-color:#eec682}
+canvas{width:100%;image-rendering:pixelated;display:block;margin:16px 0;box-shadow:0 2px 10px #060e0d}
+footer{justify-content:space-between}p{margin:0}#sound{margin-left:auto}
+@media(max-width:660px){main{margin:12px auto}button{padding:6px 9px}nav{gap:5px;width:100%}canvas{margin:12px 0}#sound{font-size:13px}}
+</style>
+<main>
+<header><div><h1>槐树站 · 林线以南</h1><small>《请勿揭下》场景与环境声试稿</small></div>
+<nav><button data-mode="0">午后</button><button data-mode="1">雨夜</button><button data-mode="2">断电后</button><button id="sound" aria-pressed="false">开启声音</button></nav></header>
+<canvas width="640" height="360" aria-label="山林旁的站亭，马路对面有一家小餐馆"></canvas>
+<footer><p id="caption" aria-live="polite"></p><small>按 1、2、3 切换 · M 声音</small></footer>
+</main>
+<script>
+const c=document.querySelector('canvas').getContext('2d'),W=640,H=360
+let seed=0,mode=1,night=false,power=true
+const random=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296)
+const tone=(day,dark)=>night?dark:day
+const box=(x,y,w,h,f)=>{c.fillStyle=f;c.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))}
+function poly(a,f,b,w=1) {
+  c.beginPath()
+  for(let i=0;i<a.length;i+=2)c.lineTo(a[i],a[i+1])
+  if(f){c.fillStyle=f;c.closePath();c.fill()}
+  if(b){c.lineWidth=w;c.strokeStyle=b;c.stroke()}
+}
+const line=(a,b,w=1)=>poly(a,null,b,w)
+function glow(x,y,r,f){
+  let g=c.createRadialGradient(x,y,0,x,y,r)
+  g.addColorStop(0,f);g.addColorStop(1,f.slice(0,7)+'00')
+  box(x-r,y-r,r*2,r*2,g)
+}
+function gradient(y,h,a,b){
+  let g=c.createLinearGradient(0,y,0,y+h)
+  g.addColorStop(0,a);g.addColorStop(1,b);box(0,y,W,h,g)
+}
+function ell(x,y,w,h,f,b) {
+  c.beginPath();c.ellipse(x,y,w,h,0,0,Math.PI*2);c.fillStyle=f;c.fill()
+  if(b){c.lineWidth=1.4;c.strokeStyle=b;c.stroke()}
+}
+function label(t,x,y,size,f){
+  c.font='bold '+size+'px monospace';c.textAlign='center';c.fillStyle=f;c.fillText(t,x,y)
+}
+function pine(x,y,h,color){
+  box(x-1,y-h,Math.max(2,h*.019),h,color)
+  for(let i=0;i<30;i++){
+    let r=i/31,yy=y-h+h*r*.88
+    for(let sign of [-1,1]){
+      let dx=sign*(4+h*.19*r)*(.3+random()*.7)
+      poly([x,yy,x+dx*.32,yy+h*.028,x+dx,yy+Math.abs(dx)*.6+2,x+dx*.32,yy+Math.abs(dx)*.49+3,x,yy+h*.076],color)
+      for(let b=0;b<4;b++){
+        const u=random()
+        box(x+u*dx,yy+u*Math.abs(dx)*.57+3,1,1+random()*h*.044,color)
+      }
+    }
+  }
+}
+function forest(){
+  gradient(0,182,tone('#70aca6','#142733'),tone('#f5e4a6','#85a49d'))
+  glow(397,65,140,tone('#ffedb5ce','#d0d6bd3e'))
+  for(let k=0;k<3;k++){
+    const ridge=[0,192]
+    for(let x=0;x<655;x+=6){
+      const y=43+34*k+18*Math.cos(x*.014+1.3*k)+9*Math.sin(.033*x)+random()*6
+      ridge.push(x,y)
+    }
+    ridge.push(654,195)
+    poly(ridge,night?['#37565e','#29484e','#1c373b'][k]:['#719a8b','#597d68','#466b55'][k])
+  }
+  for(let i=0;i<125;i++)pine(random()*W,185,48+random()*80,tone('#365949','#173335'))
+  for(let i=0;i<58;i++)ell(random()*710,101+random()*48,25+random()*111,2+random()*9,tone('#ffe9ac11','#abd6c910'))
+  for(let x=-15;x<670;x+=7+random()*19){
+    const h=85+random()*125-65*Math.exp(-(((x-402)/105)**2))
+    pine(x,192,h,tone('#233e31','#0c2125'))
+  }
+  gradient(115,79,tone('#bac69200','#8ab6b500'),tone('#bac6927c','#8ab6b54c'))
+  for(let x of [11,32,160,246,305,617,635])pine(x,205,202+random()*55,tone('#172d24','#08171c'))
+}
+const ink='#111b1c',wine='#8a3528'
+function cable(x,y,u,v,sag,w=1.2){
+  c.strokeStyle=ink;c.lineWidth=w;c.beginPath();c.moveTo(x,y)
+  c.quadraticCurveTo((x+u)/2,(y+v)/2+sag,u,v);c.stroke()
+}
+function pole(x,y,h,w){
+  const a=y-h
+  box(x-w/2,a,w,h,ink);box(x-w*.35,a,w*.35,h,tone('#77543b','#39332d'))
+  for(let dy of [9,27]){
+    box(x-w*3,a+dy,w*6,w*.48,ink)
+    for(let dx of [-2.6,-1.5,1.5,2.6]){
+      box(x+dx*w-1,a+dy-4,3,5,ink)
+      box(x+dx*w-2,a+dy-4,5,2,tone('#788577','#405357'))
+    }
+  }
+}
+function cafe(){
+  const on=power && night, glass=on?'#ffbc69':tone('#52685a','#14292c')
+  box(410,140,190,51,tone('#663f31','#2e2524'))
+  for(let i=0;i<12;i++)box(410,141+i*4,190,1,tone('#ab7143','#493028'))
+  poly([393,144,427,117,583,117,611,144],tone('#784938','#192425'),ink,2)
+  line([393,144,611,144],on?'#ff693f':'#bc5438',3)
+  box(408,145,195,4,ink)
+  for(let x of [420,456,497,554]){
+    box(x-2,150,33,32,ink)
+    box(x,152,29,27,glass)
+    box(x+12,152,2,27,ink);box(x,158,29,1,ink)
+    for(let i=0;i<5;i++)box(x+i*6,153,2,22,on?'#ffeda05b':'#97c6ad15')
+    box(x,173,29,6,tone('#3a3127','#3d2820'))
+    poly([x,152,x+6,152,x+3,166,x+6,179,x,179],on?'#9e2e22':'#552926')
+    poly([x+29,152,x+23,152,x+26,166,x+23,179,x+29,179],on?'#9e2e22':'#552926')
+  }
+  box(532,151,17,39,ink);box(534,153,13,19,glass);box(545,173,2,2,'#c59655')
+  box(425,122,77,17,ink);label('山 雀 食 堂',464,135,11,on?'#ff9d69':'#bc7556')
+  for(let x of [415,590])box(x,143,3,50,ink)
+  if(on){glow(470,135,45,'#f440184e');glow(493,165,114,'#fa68243b')}
+}
+function road(){
+  box(0,192,W,168,tone('#989073','#25373c'))
+  for(let i=0;i<4300;i++)box(random()*W,193+random()*167,random()*12,1,random()>.5?'#19282b33':'#b7d9bd19')
+  for(let i=0;i<11;i++)box(i*74,212,38,2,tone('#f6dd86','#9e805d'))
+  box(0,234,W,2,tone('#e5d9a1','#849894'))
+  box(0,244,W,116,tone('#b6a675','#354247'))
+  for(let x=-40;x<700;x+=60){
+    line([x,244,x*1.65-225,360],tone('#786b50','#1e2b31'))
+    box(x,239,59,5,tone('#dbc898','#596061'))
+  }
+  for(let y of [263,296,350])line([0,y,W,y],tone('#897d5a','#17292c'))
+  if(night){
+    c.save();c.globalAlpha=.42
+    for(let i=0;i<1600;i++){
+      const y=random(),x=412+random()*183
+      const left=x+random()*10,w=random()*8,color=random()>.3?'#ed9d4c':'#ff5535'
+      if(power)box(left,191+y*42,w,1,color)
+    }
+    c.restore()
+  }
+}
+function shelter(){
+  const post=tone('#293e37','#121e20')
+  poly([79,250,128,203,333,204,283,251],'#16242288')
+  box(104,130,221,103,post)
+  for(let i=0;i<5;i++){
+    const x=109+i*43
+    box(x,131,39,86,tone('#78998b','#254144'))
+    for(let j=0;j<20;j++)box(x+random()*36,134+random()*78,1,2+random()*9,'#cddeb51c')
+    poly([x,151,x+39,133,x+39,151,x,170],'#d5ebc51f')
+  }
+  // An optical echo, still burning after the distant building has lost power.
+  if(night){
+    const x=247
+    box(x-3,146,28,24,'#241717');box(x,148,22,19,'#ffd787')
+    box(x+10,148,2,19,'#552d22')
+    for(const a of [x,x+18])box(a,148,4,19,'#a22e1e')
+    box(x,151,22,2,'#812e21');glow(258,154,34,'#fc762762')
+  }
+  box(104,131,221,10,'#10191775')
+  for(let x of [82,302,321]){
+    box(x,122,7,127,ink)
+    box(x+1,126,2,123,tone('#9a9161','#506057'))
+    box(x-3,243,13,9,tone('#77765b','#333c39'))
+  }
+  poly([68,121,105,98,342,98,312,121],tone('#b5462a','#633027'),ink,2)
+  for(let i=0;i<29;i++)line([72+i*8.1,120,106+i*8.1,99],tone('#e78542','#834232'),1.8)
+  box(68,121,244,9,tone('#7e3024','#4d251f'))
+  poly([312,121,342,98,342,110,312,131],ink)
+  box(155,116,73,19,'#0f2826');box(157,118,69,15,tone('#ffdf9e','#8d886c'));label('槐 树 站',191,129,11,ink)
+  box(115,154,25,35,tone('#ebd29d','#827459'))
+  box(118,158,19,3,wine)
+  for(let i=0;i<6;i++)box(119,165+i*3,14-i%2*3,1,'#513b2e')
+  for(let i=0;i<3;i++){
+    const x=151+i*47
+    box(x,181,41,33,ink);box(x+2,183,37,27,tone('#3f7767','#255053'))
+    box(x+3,184,35,2,tone('#83a88c','#47767a'))
+    box(x+5,217,4,25,ink);box(x+32,217,4,25,ink)
+    poly([x,211,x+41,211,x+38,219,x-3,219],tone('#699c85','#4b685d'),ink)
+    box(x-2,219,41,5,ink)
+    label(i+1,x+20,202,10,'#d3c99c')
+  }
+  box(358,165,5,94,ink)
+  ell(361,159,18,18,tone('#eee4b0','#a6ac92'),ink)
+  box(344,155,34,8,wine);label('BUS',361,162,7,'#ffdea2')
+  box(350,191,23,43,tone('#ebdda7','#9a9879'))
+  for(let i=0;i<10;i++)box(353,196+i*3,16,1,'#504835')
+}
+function child(x,y){
+  c.save();c.translate(x,y)
+  ell(0,1,19,4,'#121b19aa')
+  for(let x of [-6,6])ell(x,0,6,3,'#a9492a',ink)
+  poly([-9,-21,9,-21,14,-4,0,-2,-14,-4],'#d0a13b',ink,2)
+  poly([-6,-20,9,-21,13,-5,1,-4],'#ffda55')
+  ell(0,-31,15,15,'#763b2b',ink)
+  poly([-11,-22,11,-22,6,-17,-4,-16,-17,-10,-16,-15,-21,-18],'#c4432b',ink,1.3)
+  ell(0,-37,21,6,'#cf9140',ink)
+  poly([-15,-39,-10,-50,0,-53,11,-50,15,-39,1,-37],'#f6c058',ink,1.3)
+  line([-15,-39,-4,-38,12,-40],'#85482a',2)
+  box(-9,-47,7,5,'#c95135')
+  c.restore()
+}
+function draw(){
+  night=mode!==0;power=mode!==2;seed=58113
+  forest();road();cafe()
+  pole(570,195,105,4);pole(404,208,144,6)
+  shelter();pole(51,276,282,12)
+  for(let i=0;i<4;i++){
+    const y=9+8*i
+    cable(24+i*15,y,390+i*8,73+6*i,45)
+    cable(390+i*8,73+6*i,561+i*7,101+5*i,27)
+    cable(561+i*7,101+5*i,659,88+i*4,14)
+  }
+  box(36,177,25,46,tone('#c78843','#8e664d'))
+  box(44,193,20,37,tone('#fff2be','#b0a078'))
+  box(45,195,18,4,wine)
+  for(let i=0;i<6;i++)box(47,202+i*3,12,1,ink)
+  for(let i=0;i<3900;i++){
+    const x=random()*W,start=261+72*Math.sin(x*.005)
+    const y=start+random()*85
+    line([x,y,x+random()*6,y-random()*20],night?['#152628','#0c1c1e','#243931'][i%3]:['#526734','#74813a','#a3a948'][i%3])
+  }
+  if(night){
+    for(let i=0;i<460;i++){
+      const k=random()*76,y=246+random()*100
+      const left=250+k*random()-k*.55,w=random()*11,color=random()>.25?'#da805656':'#ead89175'
+      if(power)box(left,y,w,1,color)
+    }
+    for(let i=0;i<540;i++){
+      const x=random()*668,y=random()*362
+      line([x,y,x-2,y+9],'#bedede2c',.7)
+    }
+  }else poly([0,306,198,242,397,242,160,354,0,354],'#1d383547')
+  child(314,293)
+  if(night && power){
+    glow(191,158,128,'#ffe28f33')
+    box(127,131,45,3,'#fff4a5')
+    glow(149,133,45,'#ffdd805c')
+  }
+  if(!night)glow(427,132,212,'#ffd47648')
+  const fog=c.createRadialGradient(317,152,94,322,154,360)
+  fog.addColorStop(0,'#0d191a00');fog.addColorStop(1,night?'#07111699':'#17291e77');box(0,0,640,360,fog)
+  const data=c.getImageData(0,0,W,H)
+  for(let i=0;i<data.data.length;i+=4){
+    const d=(random()-.5)*12
+    for(let j=0;j<3;j++)data.data[i+j]+=d
+  }
+  c.putImageData(data,0,0)
+  for(const b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',Number(b.dataset.mode)===mode)
+  document.querySelector('#caption').textContent=['15:00　你听见一台机器在转。','19:00　雨下起来，山雀食堂亮了灯。','19:00　下午就停电了。现在只听见雨声。'][mode]
+  levels()
+}
+let audio,wind,motor,audible=false
+function levels(){
+  if(!audio)return
+  wind.gain.setTargetAtTime(audible?(night?.09:.018):0,audio.currentTime,.13)
+  motor.gain.setTargetAtTime(audible&&power?.037:0,audio.currentTime,.12)
+}
+function toggle(){
+  if(!audio){
+    audio=new AudioContext()
+    wind=audio.createGain();motor=audio.createGain()
+    wind.gain.value=motor.gain.value=0
+    wind.connect(audio.destination);motor.connect(audio.destination)
+    const noise=audio.createBuffer(1,audio.sampleRate*4,audio.sampleRate)
+    const samples=noise.getChannelData(0)
+    for(let i=0;i<samples.length;i++)samples[i]=Math.random()*2-1
+    const source=audio.createBufferSource(),filter=audio.createBiquadFilter()
+    filter.type='lowpass';filter.frequency.value=1700
+    source.buffer=noise;source.loop=true;source.connect(filter).connect(wind);source.start()
+    for(let f of [60,120,121.1,179.7]){
+      const osc=audio.createOscillator()
+      osc.frequency.value=f;osc.connect(motor);osc.start()
+    }
+  }
+  audio.resume()
+  audible=!audible
+  const b=document.querySelector('#sound')
+  b.setAttribute('aria-pressed',audible)
+  b.textContent=audible?'关闭声音':'开启声音'
+  levels()
+}
+function show(n){mode=Number(n);draw()}
+document.querySelector('#sound').onclick=toggle
+for(const b of document.querySelectorAll('[data-mode]'))b.onclick=()=>show(b.dataset.mode)
+document.onkeydown=e=>{
+  if(e.repeat||e.metaKey||e.ctrlKey||e.altKey)return
+  if(['1','2','3'].includes(e.key))show(+e.key-1)
+  if(e.key.toLowerCase()==='m')toggle()
+}
+draw()
+</script>
+</html>

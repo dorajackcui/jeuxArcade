@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>请勿揭下 · 回声</title>
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box }
+  :root { --paper:#f6f2e6; --ink:#232f29; --soft:#5f675b; --line:#c7c7b4; --red:#a63c1e; --tint:#ebe8d7 }
+  :root[data-sky="黄昏"] { --paper:#f8e2c5; --ink:#41281f; --soft:#77523d; --line:#d3b694; --tint:#f3d4af }
+  :root[data-sky="雨夜"] { --paper:#182529; --ink:#f8eed1; --line:#536365; --red:#ffbf79; --soft:#aec0b8; --tint:#243337 }
+  body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.7 ui-monospace,Consolas,monospace,"Noto Sans CJK SC" }
+  main,dialog { width:min(680px, 92vw); margin:auto }
+  main { padding:clamp(16px,6vh,64px) 0 32px }
+  header,footer,.row,.location,form { display:flex; align-items:center; flex-wrap:wrap; gap:8px 16px }
+  header,.row,.location { justify-content:space-between }
+  header { border-bottom:2px solid; padding-bottom:10px }
+  header strong { letter-spacing:.14em }
+  button,input { font:inherit; color:inherit; background:none; border:0; padding:0 }
+  button { cursor:pointer; min-height:36px; touch-action:manipulation }
+  button:focus-visible, input:focus-visible { outline:2px solid var(--red); outline-offset:2px }
+  button:hover { color:var(--red) }
+  small,.tools,footer,.meta,#pocket { font-size:.84rem; color:var(--soft) }
+  .tools { display:flex; gap:18px }
+  .location { margin:24px 0 6px }
+  h1,h2,p { margin:0 }
+  h1 { font: bold 1.95rem/1.3 "Noto Serif CJK SC",serif; letter-spacing:.07em }
+  #clock { color:var(--red); font-size:1.25rem; font-weight:bold }
+  #feedback { border-left:3px solid var(--red); padding:6px 14px; margin:18px 0; white-space:pre-line; background:var(--tint) }
+  #action { color:var(--red); font-size:.85rem }
+  #description { margin:18px 0 }
+  .group { display:grid; gap:4px 20px; grid-template-columns:1fr 1fr; margin:7px 0 12px }
+  .group button { display:flex; text-align:left; align-items:baseline; gap:12px; padding:7px 4px; line-height:1.5; min-height:44px }
+  kbd { color:var(--red); font:inherit; font-size:.92rem }
+  .group button small { margin-left:auto }
+  .group button:enabled:hover,.group button:focus-visible { background:var(--tint) }
+  .group button:disabled, .group button:disabled kbd { color:var(--soft); cursor:default }
+  .group button:disabled span { text-decoration:line-through; opacity:.75 }
+  .group button small { white-space:nowrap }
+  .rule { display:flex; align-items:center; gap:.8em; font-size:.8rem; color:var(--soft) }
+  .rule::after { content:''; flex:1; border-top:1px dashed var(--line) }
+  footer { border-top:1px solid var(--line); padding-top:12px; justify-content:space-between }
+  dialog { padding:20px; color:var(--ink); background:var(--paper); border:1px solid var(--ink); max-height:88dvh }
+  dialog::backdrop { background:#0d1719a3 }
+  dialog[open] { display:flex; flex-direction:column; gap:12px }
+  #history { overflow:auto; overscroll-behavior:contain }
+  article { border-top:1px dashed var(--line); padding:8px 0 }
+  article p { white-space:pre-line; overflow-wrap:anywhere }
+  form input { flex:1; min-width:0; background:var(--tint); padding:6px 10px }
+  .note { color:var(--red) }
+  @media(max-width:565px) {
+    .group { grid-template-columns:1fr; gap:0 }
+    .location { margin-top:16px }
+    .tools { gap:10px }
+    footer { font-size:.79rem }
+  }
+</style>
+<link rel="stylesheet" href="scene.css">
+<main>
+  <header>
+    <strong>请勿揭下 · 回声</strong>
+    <div class="tools"><button id="sound" title="M" aria-pressed="false">开启声音</button><button id="mode"></button><button id="book">[ 手记 ]</button><button id="export">导出记录</button></div>
+  </header>
+  <div id="layout">
+  <div id="stage" hidden>
+    <div id="art"><div id="targets"></div></div>
+  </div>
+  <div id="controls">
+  <section aria-live="polite" aria-atomic="true">
+    <div class="location"><h1 id="title"></h1><div><span id="clock"></span>　<span id="sky"></span></div></div>
+    <div class="row"><span class="meta" id="trip"></span><span id="pocket"></span></div>
+    <div id="feedback"><div id="action"></div><p id="result"></p></div>
+    <p id="description"></p>
+  </section>
+  <div id="choices"></div>
+  </div></div>
+  <footer><span>数字键选择　·　+10 表示经过 10 分钟　·　M 声音</span><button id="reset">清空重玩</button></footer>
+  <small id="status" role="status"></small>
+</main>
+<dialog id="journal" aria-labelledby="jt">
+  <div class="row"><h2 id="jt">随身手记</h2><button id="close">返回 [Esc]</button></div>
+  <div id="history"></div>
+  <form><input id="note" placeholder="记下刚才的猜想…" aria-label="手记" maxlength="500" required><button>记下</button></form>
+</dialog>
+<script src="game.js"></script>
+<script src="../07-creek-post/vendor/three.min.js"></script>
+<script src="woodland.js"></script>
+<script src="sound.js"></script>
+<script src="scene.js"></script>
+<script>
+  const $ = id => document.getElementById(id)
+  const soundscape = createSoundscape($('sound'),$('status'))
+  const key = 'paper-shift-echo-2'
+  let pictures = new URLSearchParams(location.search).get('view') === 'scene'
+  let scene
+  $('mode').onclick = () => { pictures = !pictures; draw() }
+  let game
+  try { game = PaperShift.session(JSON.parse(localStorage.getItem(key)) || undefined) }
+  catch { game = PaperShift.session(); $('status').textContent = '没有读取到存档。可以手动导出这次记录。' }
+  const put = (parent, tag, text, cls='') => {
+    const el = document.createElement(tag)
+    el.textContent = text
+    el.className = cls
+    parent.append(el)
+    return el
+  }
+  function draw() {
+    const v = game.view()
+    const shot = game.picture()
+    soundscape.update(shot,v)
+    document.documentElement.dataset.sky = v.weather
+    document.body.classList.toggle('illustrated',pictures)
+    $('stage').hidden = !pictures
+    $('mode').textContent = pictures ? '文字版' : '图像版'
+    if (pictures) {
+      scene ??= createStreet($('art'), $('targets'), choose)
+      scene.update(shot, v)
+    } else scene?.pause()
+    $('title').textContent = v.end || v.place
+    $('clock').textContent = v.time
+    $('sky').textContent = v.weather
+    $('trip').textContent = '第 ' + v.day + ' 趟' + (v.end ? '　/　' + v.place : '')
+    $('pocket').textContent = '口袋　' + (v.objects.join('、') || '空')
+    $('feedback').hidden = !v.message
+    $('result').textContent = v.message
+    $('action').textContent = v.last && '> ' + v.last
+    $('description').textContent = v.description
+    const panel = $('choices')
+    panel.replaceChildren()
+    for (const [kind, title] of Object.entries({act:'身边',go:'往哪走',back:'返回',again:'下一趟'})) {
+      const list = v.choices.filter(c => c.kind === kind)
+      if (!list.length) continue
+      if (kind !== 'back') put(panel,'div',title,'rule')
+      const group = put(panel,'div','','group')
+      for (const c of list) {
+        const btn = put(group,'button','')
+        put(btn,'kbd','[' + c.number + ']')
+        put(btn,'span',c.label)
+        btn.disabled = c.disabled
+        btn.dataset.choice = c.number
+        if (pictures) {
+          btn.onmouseenter = btn.onfocus = () => scene.highlight(c.number)
+          btn.onmouseleave = btn.onblur = () => scene.highlight(null)
+        }
+        if (c.disabled) put(btn,'small',c.status)
+        else if (c.minutes) put(btn,'small','+' + c.minutes)
+        btn.onclick = e => choose(c,e)
+      }
+    }
+  }
+  function persist() {
+    try { localStorage.setItem(key, JSON.stringify(game.save())) }
+    catch { $('status').textContent = '本机存储不可用，可手动导出记录。' }
+  }
+  let lastClick
+  function choose(c,e) {
+    if (!c || c.disabled) return
+    // Feedback can move the next row under a second tap, even with stable slots.
+    if (lastClick && e.type === 'click' && e.detail && c.label !== lastClick.label &&
+        e.timeStamp - lastClick.time < 400 &&
+        Math.hypot(e.clientX - lastClick.x, e.clientY - lastClick.y) < 18) return
+    lastClick = e.type === 'click' && e.detail && c.minutes
+      ? {time:e.timeStamp, x:e.clientX, y:e.clientY, label:c.label} : null
+    game.play(c.number)
+    persist()
+    draw()
+    window.scrollTo(0,0)
+  }
+  document.addEventListener('keydown', e => {
+    if ($('journal').open || e.repeat || e.altKey || e.ctrlKey || e.metaKey) return
+    if(e.key.toLowerCase()==='m')return soundscape.toggle()
+    const n = e.key === 'Escape' ? '0' : e.key
+    choose(game.view().choices.find(c => String(c.number) === n),e)
+  })
+  function historyList() {
+    const list = $('history')
+    list.replaceChildren()
+    const events = game.save().events
+    if (!events.length) put(list,'p','你刚刚下车。')
+    for (const e of events) {
+      const a = put(list,'article','')
+      put(a,'small',[e.day + ' 趟',e.time,e.place,e.note ? '手记' : e.label].join(' · '))
+      put(a,'p',e.note || e.result || e.seen,e.note ? 'note' : '')
+      if (e.end) put(a,'b','「' + e.end + '」')
+    }
+    list.scrollTop = list.scrollHeight
+  }
+  $('book').onclick = () => { $('journal').showModal(); historyList() }
+  $('close').onclick = () => $('journal').close()
+  document.querySelector('form').onsubmit = e => {
+    e.preventDefault()
+    if (!$('note').value.trim()) return
+    game.play({note:$('note').value})
+    $('note').value = ''
+    persist()
+    historyList()
+  }
+  $('export').onclick = () => {
+    const a = document.createElement('a')
+    a.download = 'paper-shift-echo-' + Date.now() + '.json'
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(game.save(), null, 2)], {type:'application/json'}))
+    a.click()
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000)
+  }
+  $('reset').onclick = () => {
+    if (!confirm('清空本机的所有趟次和手记，从头试玩？')) return
+    game = PaperShift.session()
+    $('note').value = ''
+    persist()
+    draw()
+  }
+  draw()
+  // Redraw cached station lettering once the bundled CJK face is available.
+  document.fonts?.load('14px Station','槐树站').then(()=>{ if(pictures)scene?.refreshType() }).catch(()=>{})
+</script>
+</html>

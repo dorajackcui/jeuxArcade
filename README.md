@@ -2,6 +2,12 @@
 
 jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试一个玩法，看看它能不能让人想再来一局。
 
+## 08 · 请勿揭下
+
+在槐树站下车，口袋里只有一张工作便条。用数字键或点击选项探索街区。人和 agent 可以用同一套选项试玩，手记和行动记录可以导出重放。
+
+[图像试玩](08-paper-shift/index.html?view=scene) · [文字试玩](08-paper-shift/index.html) · [无剧透试玩说明](08-paper-shift/README.md)
+
 ## 07 · 溪畔邮局
 
 [![猫邮差和红邮筒上的蓝鸟](07-creek-post/preview.webp)](07-creek-post/trail.html)
@@ -72,6 +78,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 | 目录 | 内容 |
 | --- | --- |
+| [09-paper-shift-echo](09-paper-shift-echo/) | **请勿揭下 · 回声** · [新版图像试玩](09-paper-shift-echo/index.html?view=scene) · [文字试玩](09-paper-shift-echo/index.html) · [终端](09-paper-shift-echo/README.md) |
+| [08-paper-shift](08-paper-shift/) | **请勿揭下** · [图像版](08-paper-shift/index.html?view=scene) · [文字版](08-paper-shift/index.html) · [终端试玩](08-paper-shift/README.md) |
 | [07-creek-post](07-creek-post/) | **溪畔邮局** · [可玩路线](07-creek-post/trail.html) · [机位测试](07-creek-post/FRAMING.md) · [开源模型与着色器](07-creek-post/REUSE.md) |
 | [06-rill](06-rill/) | **游线 Rill** · [造型实验](06-rill/figure.html) · [绘图与排字](06-rill/index.html) · [研究笔记](06-rill/RESEARCH.md) · [字体](06-rill/Rill-Regular.ttf) |
 | [05-rewind](05-rewind/) | **倒带 REWIND** · [双屏放映页](05-rewind/index.html) · [逐帧研究](05-rewind/RESEARCH.md) · [纸纹与分色](05-rewind/look-tests/) |
