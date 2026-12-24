@@ -1,0 +1,16 @@
+{
+  "name": "jeux-arcade-tunnel-theatre",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node 01-overtime/build.mjs && node 02-open-plan/build.mjs && node 03-inferno/build.mjs",
+    "check:models": "node 01-overtime/tools/audit-meshes.mjs && node 02-open-plan/tools/audit-meshes.mjs",
+    "test": "node 01-overtime/tools/check-viewer.mjs && node 02-open-plan/tools/check-viewer.mjs && node 03-inferno/tools/check.mjs"
+  },
+  "dependencies": {
+    "three": "0.184.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.3"
+  }
+}

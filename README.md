@@ -2,6 +2,16 @@
 
 jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试一个玩法，看看它能不能让人想再来一局。
 
+## 10 · Tunnel Theatre 隧道书
+
+<a href="https://open-plan-tunnel-theatre.dorajackcui.chatgpt.site/#walk"><img src="10-tunnel-theatre/02-open-plan/open-plan.gif" width="49%" alt="Open Plan 的九张纸页收拢，办公室转到正面"></a> <a href="https://open-plan-tunnel-theatre.dorajackcui.chatgpt.site/inferno/#descend"><img src="10-tunnel-theatre/03-inferno/inferno.gif" width="49%" alt="Inferno 从井口转到整塔，再靠近第一层"></a>
+
+[**Open Plan**](https://open-plan-tunnel-theatre.dorajackcui.chatgpt.site/#walk)　九张纸页合起来，红地毯一路铺到董事长办公室。点一下画面让镜头停住，看谁还在打字，谁已经睡着了。
+
+[**Dante’s Inferno**](https://open-plan-tunnel-theatre.dorajackcui.chatgpt.site/inferno/#descend)　把隧道竖起来，纸页就成了楼板。从井口望下去，九个洞套在一起。镜头转到塔身，跟着但丁和维吉尔乘小电梯下到冰湖。
+
+[三卷存档与制作笔记](10-tunnel-theatre/) · [第一卷 Overtime](10-tunnel-theatre/01-overtime/) · [办公室长卷](https://open-plan-tunnel-theatre.dorajackcui.chatgpt.site/#panorama) · [沿井道俯冲](https://open-plan-tunnel-theatre.dorajackcui.chatgpt.site/inferno/#dive)
+
 ## 08 · 请勿揭下
 
 在槐树站下车，口袋里只有一张工作便条。用数字键或点击选项探索街区。人和 agent 可以用同一套选项试玩，手记和行动记录可以导出重放。
@@ -78,6 +88,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 | 目录 | 内容 |
 | --- | --- |
+| [10-tunnel-theatre](10-tunnel-theatre/) | **Tunnel Theatre** · [Overtime](10-tunnel-theatre/01-overtime/) · [Open Plan](10-tunnel-theatre/02-open-plan/) · [Dante’s Inferno](10-tunnel-theatre/03-inferno/) · 三本 3D 隧道书、配乐短片和建模源码 |
 | [09-paper-shift-echo](09-paper-shift-echo/) | **请勿揭下 · 回声** · [新版图像试玩](09-paper-shift-echo/index.html?view=scene) · [文字试玩](09-paper-shift-echo/index.html) · [终端](09-paper-shift-echo/README.md) |
 | [08-paper-shift](08-paper-shift/) | **请勿揭下** · [图像版](08-paper-shift/index.html?view=scene) · [文字版](08-paper-shift/index.html) · [终端试玩](08-paper-shift/README.md) |
 | [07-creek-post](07-creek-post/) | **溪畔邮局** · [可玩路线](07-creek-post/trail.html) · [机位测试](07-creek-post/FRAMING.md) · [开源模型与着色器](07-creek-post/REUSE.md) |

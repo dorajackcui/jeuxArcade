@@ -1,0 +1,4 @@
+# Browser bundles contain generated WebGL shaders. Edit the sources under src/.
+01-overtime/overtime.js linguist-generated=true -diff
+02-open-plan/open-plan.js linguist-generated=true -diff
+03-inferno/inferno.js linguist-generated=true -diff
