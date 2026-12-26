@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#141414">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>点钞机</title>
+<link rel="icon" href="/assets/logo.svg">
+<link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/counter.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand"><h1><img src="/assets/logo.svg" alt="点钞机"></h1><small id="demo" hidden>演示数据</small></div>
+    <div class="origins" role="group" aria-label="点钞起点">
+      <button type="button" id="allNotes" aria-pressed="true">从头开始</button>
+      <button type="button" id="recentNotes" aria-pressed="false">从上月开始</button>
+    </div>
+    <nav aria-label="工具">
+      <div class="sound">
+        <button id="audio" title="静音" aria-label="静音" aria-pressed="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4 5.5 9H2v6h3.5l5.5 5z"/>
+            <path class="mute" d="m16.5 9.5 5 5m0-5-5 5"/><path class="loud" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5a10 10 0 0 1 0 14"/>
+          </svg>
+        </button>
+        <label class="volume"><input type="range" id="motorLevel" min="0" max="100" value="75" aria-label="点钞音量"></label>
+      </div>
+      <button id="hide" disabled aria-pressed="false" title="隐藏金额" aria-label="隐藏金额">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="blind" d="M3 3l18 18"/></svg>
+      </button>
+      <button id="full" title="全屏显示" aria-label="全屏显示" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="expand" d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/><path class="shrink" d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></svg>
+      </button>
+      <button id="sheet" disabled aria-haspopup="dialog" aria-controls="book">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 21H20V3H6.5A2.5 2.5 0 0 0 4 5.5v13a2.5 2.5 0 0 1 2.5-2.5H20M4 18.5A2.5 2.5 0 0 0 6.5 21M9 8h6"/></svg>账本
+      </button>
+    </nav>
+  </header>
+  <section id="machine" aria-label="百元点钞机" data-state="ready">
+    <div class="counter-stage">
+      <div class="counter-body">
+        <div id="turn" role="slider" tabindex="0" aria-label="点钞机视角"
+             aria-valuemin="-16" aria-valuemax="16" aria-valuenow="-10" aria-valuetext="左侧 10 度"
+             aria-description="左右拖动或用方向键调整角度，双击或按回车键复位">
+          <img id="counterPhoto" src="/assets/bank.webp" fetchpriority="high" alt="" width="1344" height="1200" draggable="false">
+          <canvas id="turnView" width="392" height="350" aria-hidden="true" hidden></canvas>
+          <canvas id="paperStack" width="1008" height="480" aria-hidden="true"></canvas>
+          <canvas id="counterFilm" width="1008" height="480" aria-hidden="true" hidden></canvas>
+        </div>
+        <span id="turnHint" aria-hidden="true">左右拖动机身 · 双击复位</span>
+        <canvas id="led" width="864" height="236" aria-hidden="true"></canvas>
+        <span class="sr">当前金额 ¥<span id="countValue"></span>，<span id="noteNumber"></span> 张，每张 100 元</span>
+        <button type="button" class="key" id="press" aria-label="开始点钞" title="开始点钞" disabled></button>
+        <button type="button" class="key" id="rewind" aria-label="倒放归零" title="倒放归零" disabled></button>
+        <button type="button" class="key" id="countSpeed" value="20" aria-label="点钞速度 1 倍，点击切换为 2 倍" title="切换倍速" disabled>
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <text x="50" y="64" text-anchor="middle">1×</text>
+          </svg>
+        </button>
+        <button type="button" class="key" id="skipCount" aria-label="直接点完" title="直接点完" disabled></button>
+      </div>
+      <canvas id="bundles" aria-hidden="true"></canvas>
+    </div>
+    <p id="unavailable" hidden></p>
+  </section>
+</main>
+<div id="notice" role="status" hidden></div>
+<dialog id="book" aria-labelledby="bookTitle">
+  <div class="title">
+    <h2 id="bookTitle">账本</h2>
+    <button id="close" aria-label="关闭" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+  <p id="infoDemo" hidden>当前为演示数据</p>
+  <div class="book-period">
+    <label for="asof">累计项目金额</label>
+    <div class="month-picker">
+      <select id="asof" aria-label="选择统计截止月份"></select>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </div>
+  </div>
+  <div id="gross"></div>
+  <dl class="stats">
+    <div><dt>已结算</dt><dd id="paid"></dd></div>
+    <div><dt>待结算</dt><dd id="due"></dd></div>
+    <div><dt>已完成项目</dt><dd id="jobs"></dd></div>
+    <div><dt>翻译字数</dt><dd id="words"></dd></div>
+  </dl>
+  <section class="session" aria-label="本次点钞">
+    <div><span id="countAsOf"></span><b id="countTarget"></b></div>
+    <div id="bundleReadout" hidden><span>已点</span><span><b id="bundleCount"></b> 捆 ＋ <b id="looseNotes"></b> 张散钞</span></div>
+    <p id="noteBreakdown"></p>
+    <span class="sr" id="changeDue" hidden></span>
+  </section>
+  <footer>
+    <span id="source"></span>
+    <a id="open" hidden target="_blank" rel="noopener noreferrer">打开表格</a>
+  </footer>
+  <details>
+    <summary>数据与同步</summary>
+    <p>累计金额包含待结算款，按项目字数和单价计算，按截止日期归入各月。</p>
+    <p>演示版使用虚构数据。通过汇总链接导入的账本保存在本机浏览器中，请勿转发含金额的链接。</p>
+  </details>
+</dialog>
+</body>
+</html>

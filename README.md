@@ -2,6 +2,14 @@
 
 jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试一个玩法，看看它能不能让人想再来一局。
 
+## 11 · 点钞机 K-100
+
+[![点钞机每数完一万元，就有一捆钱穿着球鞋在追光下做卷腹](11-cash-counter/preview/demo.gif)](https://coin-valley-payday.dorajackcui.chatgpt.site/)
+
+按下橙色按钮。每数完一百张，一捆钱就会跳到旁边做卷腹。等两边都练起来了，按右下角的倒带键，看它们怎么回去。
+
+[在线试玩](https://coin-valley-payday.dorajackcui.chatgpt.site/) · [有声演示](11-cash-counter/preview/demo.mp4) · [离线版与源码](11-cash-counter/) · [Blender 模型](11-cash-counter/model/K100-Studio.blend)
+
 ## 10 · Tunnel Theatre 隧道书
 
 <a href="https://open-plan-tunnel-theatre.dorajackcui.chatgpt.site/#walk"><img src="10-tunnel-theatre/02-open-plan/open-plan.gif" width="49%" alt="Open Plan 的九张纸页收拢，办公室转到正面"></a> <a href="https://open-plan-tunnel-theatre.dorajackcui.chatgpt.site/inferno/#descend"><img src="10-tunnel-theatre/03-inferno/inferno.gif" width="49%" alt="Inferno 从井口转到整塔，再靠近第一层"></a>

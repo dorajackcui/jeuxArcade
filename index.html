@@ -30,6 +30,7 @@
     #rill + a img { object-fit: contain; background: #c2ddc5; }
     #rewind + a img { object-fit: contain; background: #030408; }
     #pop + a img { object-position: center; }
+    #cash + a img { object-fit: contain; background: #17151e; }
     @media (max-width: 400px) { .alley-entry { grid-template-columns: 1fr 1fr; } .alley-entry span { padding: 8px; } }
     a:focus-visible { outline: 3px solid var(--pi-ink); outline-offset: 4px; }
   </style>
@@ -37,6 +38,16 @@
 <body>
   <main>
     <header><h1>jeux arcade</h1></header>
+    <section aria-labelledby="cash"><h2 id="cash">11 · 点钞机 K-100</h2>
+      <a class="alley-entry" href="11-cash-counter/index.html">
+        <img src="11-cash-counter/preview/demo.gif" width="720" height="360" alt="点钞机两侧的钱捆穿着球鞋做卷腹">
+        <span><small>一百张一捆<br>每满一万元，多一捆钱做卷腹。</small><b>按下橙色按钮</b></span>
+      </a>
+      <div class="choices">
+        <a class="pi-action primary" href="11-cash-counter/preview/demo.mp4">有声演示</a>
+        <a class="pi-action" href="11-cash-counter/model/K100-Studio.blend" download>Blender 模型</a>
+      </div>
+    </section>
     <section aria-labelledby="theatre"><h2 id="theatre">10 · Tunnel Theatre 隧道书</h2>
       <a class="alley-entry" href="10-tunnel-theatre/02-open-plan/index.html#walk">
         <img src="10-tunnel-theatre/02-open-plan/open-plan.gif" width="416" height="234" alt="分开的九张纸页合成一间办公室">

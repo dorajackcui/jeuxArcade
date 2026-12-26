@@ -1,0 +1,51 @@
+#machine{position:relative;width:100%;height:100%;display:grid;grid-template-rows:minmax(0,1fr);justify-items:center;padding-bottom:max(7svh,env(safe-area-inset-bottom))}
+.counter-stage{width:min(100%,1820px);height:100%;position:relative;isolation:isolate;container-type:size}
+.counter-body{--face:matrix(.984808,-.06785,.06785,.997681,0,0);position:absolute;left:50%;top:0;translate:-50% 0;width:min(44%,100cqh);aspect-ratio:1.12;isolation:isolate;user-select:none;-webkit-user-select:none}
+.counter-body.mounted{transition:transform .52s cubic-bezier(.25,.71,.2,1)}
+[data-state=ready] .counter-body{transform:translateY(var(--at-rest,0px))}
+canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#bundles{z-index:1}
+.counter-body:before,.counter-body:after{pointer-events:none;content:'';position:absolute}
+.counter-body:before{inset:65% -62% -23%;background:radial-gradient(ellipse closest-side,#ffb6665c,#ffac8021 49%,transparent 96%);transform:rotate(-4deg);z-index:-2}
+.counter-body:after{left:var(--shadow-x,53%);width:86%;height:11%;bottom:4.3%;transform:translateX(-50%) rotate(var(--tilt,-3.94deg));z-index:-1;box-shadow:0 5px 24px 5px #050504b3;filter:blur(8px);border-radius:42%;background:#030304}
+#turn{position:absolute;inset:0;cursor:grab;touch-action:pan-y pinch-zoom;border-radius:9%;
+  -webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#turn.holding{cursor:grabbing}
+#turnHint{position:absolute;top:99%;left:50%;translate:-50% 0;white-space:nowrap;pointer-events:none;
+  color:#c9c2b8;font-size:.875rem;letter-spacing:.05em;animation:gesture 5.6s both}
+@keyframes gesture{0%,9%,100%{opacity:0}20%,82%{opacity:.85}}
+#machine:not([data-state=ready]) #turnHint{display:none}
+#counterPhoto{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+/* The wider side renders include 2.5% overscan on each edge to keep the
+   focal length constant. Both paper layers use the unpadded camera. */
+#turnView{inset:-2.5%;width:105%;height:105%}
+#paperStack,#counterFilm{width:75%;height:40%;left:12.5%;top:50%}
+/* Initial alignment before the first drag. */
+#led{width:57.54973%;height:17.73079%;left:23.61131%;top:36.72860%;
+  transform-origin:0 0;transform:var(--face)}
+.key{position:absolute;overflow:visible;translate:-50% -50%;width:8%;aspect-ratio:1;border-radius:50%;
+  touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.key:disabled{opacity:1}
+/* Extend touch targets away from each other without enlarging the keycaps. */
+.key:after{content:'';position:absolute;left:50%;translate:-50% 0;width:max(115%,44px);height:max(108%,42px)}
+#press:after,#countSpeed:after{bottom:-4%}
+#rewind:after,#skipCount:after{top:-4%}
+#press{left:87.61617%;top:35.61966%}
+#rewind{left:88.22518%;top:45.64918%}
+#countSpeed{left:17.00252%;top:41.06850%}
+#skipCount{left:17.61152%;top:51.09801%}
+#countSpeed svg{width:100%;height:100%;stroke:none;fill:#f1eada;transform:var(--face)}
+#countSpeed text{font-size:38px;font-weight:710;letter-spacing:-2px}
+@media(hover:hover){
+  .key:enabled:hover{background:radial-gradient(circle at center,#ffffff34,transparent 68%)}
+  #press:enabled:hover{background:radial-gradient(circle at center,#ffd08552,transparent 70%)}
+}
+.key:enabled:active{background:radial-gradient(#0007,transparent 65%)}
+[data-state=rewinding] #rewind:before{content:'';width:83%;aspect-ratio:1;border-radius:50%;
+  box-shadow:0 0 0 1.5px #ffb36c,0 0 10px 2px #fa782670,inset 0 0 6px #ff8b3e63}
+#machine[data-state=running] #press:before{content:'';transform:rotate(var(--tilt,-3.94deg));width:44%;height:44%;border-radius:50%;background:linear-gradient(to right,transparent 21%,#fff3d8 21% 38%,transparent 38% 62%,#fff3d8 62% 79%,transparent 79%) center/100% 62% no-repeat,#d75c18}
+#unavailable{position:absolute;bottom:max(14px,4svh,env(safe-area-inset-bottom));color:var(--dim);font-size:.875rem}
+#machine:has(#unavailable:not([hidden])) #turnHint{display:none}
+@media(max-width:760px) and (orientation:portrait){
+  #machine{padding-bottom:max(10svh,env(safe-area-inset-bottom))}
+}

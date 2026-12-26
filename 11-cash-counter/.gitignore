@@ -1,0 +1,8 @@
+dist/
+.dev.vars
+.sites-runtime/
+node_modules/
+.openai/
+*.blend[0-9]*
+*.blend@
+renders/
