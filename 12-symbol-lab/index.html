@@ -1,0 +1,2225 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf9f3">
+<title>幸运房东 · 符号系统拆解 | 游戏拆解室</title>
+<meta name="description" content="从 1 枚金币的花开始，动手拆解 30 个符号的规则、结算与概率，设计并检验一套新符号。">
+<link rel="icon" href="data:,">
+<style>:root{--bg:#faf9f3;--paper:#fffefa;--ink:#152345;--muted:#51607a;--blue:#2d53e3;--blue-dark:#173db9;--tint:#edf2ff;--rule:#ced4e1;--yellow:#ffdb55;--mint:#d6f4e5;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--sans:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Heiti SC",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:#ffe599;color:#132243}
+h1,h2,h3,h4,p,figure{margin:0}
+p+p{margin-top:.75em}
+a{color:var(--blue-dark);text-underline-offset:4px}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{border:0;padding:0;background:none}
+button:disabled{cursor:default}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #ec8c19;outline-offset:4px}
+button,a,summary,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+h1,h2,h3,h4,b,strong,.bold{font-weight:800}
+.wrap{width:min(1144px,89%);margin-inline:auto}
+.ico{display:inline-block;vertical-align:middle;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pix,canvas{image-rendering:pixelated;vertical-align:middle;flex:none}
+.top{position:sticky;top:0;background:var(--bg);border-bottom:1.5px solid var(--ink);z-index:20}
+.top .wrap,.brand,.links,.flex,.btn,.smallbtn,.eyebrow,.title,.tag,.smalllink,.check,.pill,.rowhead{display:flex;align-items:center}
+.top .wrap,.rowhead{justify-content:space-between;gap:16px}
+.top .wrap{height:76px}
+.brand{font-size:21px;letter-spacing:-.5px;font-weight:900;color:var(--ink);gap:11px;text-decoration:none;-webkit-text-stroke:.45px}
+.links{gap:clamp(26px,3.4vw,56px);height:100%}
+.links a{color:var(--ink);font-weight:700;font-size:15px;text-decoration:none;position:relative}
+.links a:hover,.links a.current,.smalllink:hover{color:var(--blue)}
+.links a.current:after{content:"";position:absolute;bottom:-8px;height:3px;background:var(--blue);left:0;right:0}
+.smallbtn,.pill,.smalllink{gap:7px;color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;line-height:1.25;justify-content:center}
+.smallbtn,.pill{border:1.5px solid var(--ink);padding:10px 16px;background:var(--paper);border-radius:7px}
+.smallbtn:hover,.pill:hover{background:var(--tint);color:var(--blue-dark);border-color:var(--blue)}
+.top .smallbtn{background:transparent}
+#menu{display:none}
+#progress{position:absolute;height:3px;bottom:-2px;left:0;background:var(--blue)}
+.intro{border-bottom:1.5px solid var(--ink);background-image:linear-gradient(90deg,#3156ed09 1px,transparent 1px),linear-gradient(#3156ed09 1px,transparent 1px);background-size:32px 32px;background-position:center top}
+.hero{display:grid;grid-template-columns:48% 52%;align-items:center;padding:clamp(43px,4.4vw,70px) 0 clamp(51px,5vw,80px)}
+.eyebrow{font:700 14px/1.4 var(--mono);letter-spacing:1.65px;gap:12px;color:var(--blue)}
+.pixel-mark{display:inline-block;width:24px;height:12px;background:linear-gradient(90deg,var(--blue) 0 25%,transparent 25% 37%,var(--blue) 37% 62%,transparent 62% 74%,var(--blue) 74%);transform:skewX(-18deg)}
+h1{font-size:clamp(54px,5.2vw,76px);line-height:1.13;letter-spacing:-.045em;margin:18px 0 20px;-webkit-text-stroke:.032em}
+h1 span{color:var(--blue);display:block;margin-top:3px}
+.hero p{font-size:clamp(16px,1.35vw,18px);color:#3e4c64;max-width:26em;line-height:1.85}
+.flex{gap:12px;flex-wrap:wrap}
+.actions{margin-top:29px;gap:18px}
+.btn{justify-content:center;gap:12px;color:var(--ink);border:2px solid var(--ink);border-radius:8px;font-size:16px;line-height:1.5;min-height:51px;background:var(--paper);font-weight:800;text-decoration:none;padding:11px 23px;box-shadow:3px 3px 0 var(--ink);transition:box-shadow .16s,transform .16s}
+.btn.primary,.pill[aria-pressed=true]{background:var(--blue);color:white}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:none}
+#cover{width:100%;height:auto;display:block}
+.chapter{padding:56px 0 76px;border-bottom:1.5px solid var(--ink)}
+.soft{background:#eff3fb}
+.title{gap:18px;line-height:1.3}
+.no{font:bold 24px/1 var(--mono);background:var(--blue);color:white;min-width:52px;text-align:center;padding:10px 7px;border:2px solid var(--ink);border-radius:6px;box-shadow:2px 2px 0 var(--ink);letter-spacing:-1px}
+h2{font-size:clamp(26px,2.42vw,36px);letter-spacing:-.035em;-webkit-text-stroke:.012em}
+.lede{margin:16px 0 29px;font-size:17px;color:#455572;max-width:60em}
+h3{font-size:clamp(21px,1.75vw,26px);letter-spacing:-.02em;margin:46px 0 12px;line-height:1.45}
+h4{font-size:18px;line-height:1.55;margin-bottom:8px}
+h3 .step{font:700 .76em var(--mono);color:var(--blue);margin-right:12px}
+.panel{border:2px solid var(--ink);background:var(--paper);border-radius:14px;box-shadow:4px 4px 0 var(--ink);overflow:hidden}
+.pad{padding:clamp(20px,2.4vw,34px)}
+.workbench{display:grid;grid-template-columns:51% 49%}
+#bench{background:var(--tint);border-right:2px solid var(--ink);padding:24px clamp(22px,2.7vw,42px)}
+.minor,.note,figcaption,small{font-size:14px;color:var(--muted);line-height:1.75}
+.mono,.value,.num,output{font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+.rowhead{flex-wrap:wrap}
+.rowhead b{font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:19px auto 12px;width:100%;max-width:468px}
+.cell{aspect-ratio:1.24;display:grid;place-items:center;background:#fbfcff;border:1.5px solid #acb8d4;border-radius:8px;position:relative;box-shadow:0 2px 0 #c7d2e7}
+.cell.near{border:1.5px dashed #5b82f3;background:#e2ebff}
+.cell.support{background:#fffefa;border:2px solid var(--blue);box-shadow:0 2px 0 var(--blue)}
+.cell.support.far{border-color:#8e9cb9;box-shadow:0 2px 0 #8e9cb9}
+.cell.center{background:var(--yellow);border:2px solid var(--ink);box-shadow:0 2px 0 var(--ink)}
+.cell.dim .pix{opacity:.26;filter:grayscale(1)}
+.cell .pix{width:57%;height:auto}
+.cell .dot{width:5px;height:5px;background:#bdc9dd;border-radius:1px}
+.cell:hover{background:#fff2b5;border-color:var(--ink)}
+.cell sup{position:absolute;right:-4px;top:-6px;font:bold 13px/1 var(--mono);color:white;background:var(--blue);border-radius:4px;padding:3px 5px}
+#bench .minor{text-align:center;margin-top:16px}
+#totals{display:flex;flex-direction:column;justify-content:center;gap:17px}
+#mathLine{font:700 clamp(19px,2.1vw,32px)/1.5 var(--mono);letter-spacing:-.06em;display:flex;align-items:center;flex-wrap:wrap;gap:.5em}
+#mathLine strong{font-size:1.3em;color:var(--blue);letter-spacing:-.06em}
+#sources{display:grid;gap:7px}
+.supportLine,.flat{background:#f7f8fd;border:1px solid #dce2f0;border-radius:9px}
+.supportLine{display:flex;gap:12px;align-items:center;padding:9px 14px;text-align:left}
+.supportLine:hover{border-color:var(--blue)}
+.supportLine b{font-size:15px;white-space:nowrap}
+.supportLine .minor{line-height:1.45}
+.switch{width:35px;flex:none;height:21px;border-radius:15px;padding:3px;background:#99a3bb;margin-left:auto}
+.switch:before{display:block;content:"";background:white;width:15px;height:15px;border-radius:100%}
+[aria-pressed=true] .switch{background:var(--blue)}
+[aria-pressed=true] .switch:before{margin-left:auto}
+.receipt{border-top:1.5px dashed #a9b1c3;padding-top:13px}
+mark{color:inherit;background:linear-gradient(transparent 60%,#ffdf77 60%);font-weight:800}
+code{font-family:var(--mono);color:#2545a6;background:#e9eefc;font-size:.94em;overflow-wrap:anywhere;padding:1px 4px;border-radius:3px}
+[data-icon]{display:inline-flex;align-items:center}
+
+/* Tables, notes and calculators */
+.chapter p{max-width:64em}
+.two,.three,.examples,.postcards,.simgrid,.atlasColumns,.lineup,.flow{display:grid;gap:24px}
+.two,.three,.examples{margin-top:20px;align-items:start}
+.two{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 42px}
+.wide{grid-column:1/-1}
+.three,.examples{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.cite{font:700 .9em var(--mono);padding:0 4px;text-decoration:none}
+.cite:hover{text-decoration:underline}
+.tip,.quiz,#gate{margin-top:26px;background:#fff5d8;border:1px solid #ecd18e;border-radius:10px;padding:21px 25px}
+.tip{display:flex;align-items:flex-start;gap:17px}
+.tip .pix{margin-top:4px}
+.flow{list-style:none;padding:0;counter-reset:steps;grid-template-columns:repeat(5,minmax(0,1fr));margin:24px 0 0;gap:14px}
+.flow li{position:relative;counter-increment:steps;padding:18px 15px 19px;border:1px solid var(--rule);border-top:3px solid var(--blue);border-radius:6px;background:var(--paper);color:#465675;font-size:15px}
+.flow li::before{content:"0"counter(steps);font:bold 16px var(--mono);letter-spacing:1px;color:var(--blue)}
+.flow b,.postcards b{display:block;color:var(--ink);font-size:17px;margin:5px 0}
+details{border:1px solid #c0cadd;border-radius:9px;background:var(--paper);margin:22px 0 0}
+summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;font-weight:700;padding:16px 22px}
+summary::after{content:"＋";color:var(--blue);font:bold 24px/1 var(--mono)}
+summary::-webkit-details-marker{display:none}
+details[open] summary{border-bottom:1px solid var(--rule)}
+details[open] summary::after{content:"−"}
+.inside{margin-top:0;padding:24px}
+pre{border-radius:9px;background:#192747;color:white;font:15px/1.78 var(--mono);padding:19px 23px;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+pre span{color:#a4cbff}
+.formula,.insight{background:var(--tint);padding:15px 18px;border-radius:8px;color:#1f3f9f}
+.formula{font:700 16px/1.6 var(--mono);margin:16px 0}
+.flat{background:#f3f6fe;border-color:#ccd5eb}
+input[type=range]{display:block;width:100%;margin:0;min-height:31px;accent-color:var(--blue);cursor:pointer}
+input[type=checkbox]{accent-color:var(--blue);width:18px;height:18px;margin:0;flex:none}
+input[type=number],select,.searchbox{font-size:15px;height:40px;background:white;border:1px solid #9ba9c4;border-radius:6px;padding:5px 10px;max-width:100%}
+input[type=number]{width:86px;margin-left:.4em}
+.meter{margin:11px 0 17px;font-size:15px}
+.meter>div+div,.track{width:100%;background:#dbe2f4;height:10px;border-radius:2px;overflow:hidden}
+.meter i,.track i{display:block;height:100%;background:var(--blue)}
+.meter .rowhead{margin-bottom:6px}
+.meter strong{font-size:17px}
+#rent{margin-top:24px}
+.bars{display:flex;align-items:stretch;gap:clamp(4px,.9vw,14px);border-bottom:1px solid var(--rule);height:194px;margin:13px 0 18px}
+.bars>*{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:end;gap:8px;min-width:0;font:700 15px/1 var(--mono);padding:0 0 10px}
+.bars i{width:100%;max-width:64px;background:#c0d1ff;border:1px solid #758fd2;border-radius:4px 4px 0 0}
+.bars button:hover i{background:#85a2f5}
+.bars button[aria-pressed=true] i{background:var(--blue);border-color:var(--ink)}
+.bars button[aria-pressed=true]{color:var(--blue)}
+.bars span:last-child{color:#51607a;font-weight:400}
+#rentText{margin-bottom:10px}
+#rentText .flex{gap:6px 20px}
+#rentText strong,.clear,.linksLabel span,.insight b,.value,.feedback b,.quiz h4 span{color:var(--blue-dark)}
+.scroll{overflow:auto;max-width:100%;margin:14px 0 20px}
+.scroll:first-child{margin-top:0}
+table{text-align:left;width:100%;border-collapse:collapse;line-height:1.6;font-size:15px}
+th,td{padding:11px 15px;border-bottom:1px solid var(--rule)}
+th{background:var(--tint);color:#2d4678;white-space:nowrap}
+td:first-child{font-weight:700}
+#trace td{white-space:nowrap}
+table tbody tr:last-child td{border-bottom:0}
+.scroll.framed{border:1px solid var(--rule);border-radius:10px;margin-top:21px;background:var(--paper)}
+/* Illustrated index */
+.tag{display:inline-flex;background:#e4ebff;line-height:1.6;color:var(--blue-dark);border-radius:4px;padding:2px 9px;font-size:14px;font-weight:700}
+.expl>div{border-left:2px solid #b8c7ee;padding-left:18px;color:#435371}
+.expl .tag{background:#d8e4ff}
+.expl h4{color:var(--ink);margin:9px 0 5px}
+#atlas{margin-top:30px}
+.catalogTools{padding:22px 25px 17px;border-bottom:1px solid var(--rule)}
+#filters{gap:8px;margin-top:16px}
+.pill{border:1px solid #acb9cf;border-radius:6px;padding:9px 15px}
+.pill[aria-pressed=true]{border-color:var(--blue)}
+#purpose{margin-top:12px}
+.clear{text-decoration:underline;text-underline-offset:3px;font-weight:bold}
+.searchbox{display:flex;align-items:center;gap:7px}
+.searchbox:focus-within{outline:2px solid var(--blue)}
+.searchbox input{border:none;min-width:0;outline:none;line-height:1.5;font-size:14px;width:168px}
+.atlasColumns{grid-template-columns:57% 43%;gap:0}
+#choices{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;align-content:start;padding:24px}
+.sym{display:flex;min-height:94px;align-items:center;justify-content:center;flex-direction:column;gap:4px;position:relative;border:1px solid var(--rule);background:#fff;border-radius:8px;font-size:14px;line-height:1.4;font-weight:700;padding:12px 2px 6px}
+.sym i{position:absolute;top:4px;right:5px;font:700 12px/16px var(--mono);width:16px;background:#fff0aa;border-radius:50%;color:#6c4513}
+.sym:hover,.sym[aria-pressed=true]{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue);background:var(--tint)}
+.sym[aria-pressed=true]{background:#e1ebff;box-shadow:0 2px 0 1px var(--blue)}
+#detail{border-left:1px solid var(--rule);background:#f5f8ff;padding:24px 28px;font-size:15px}
+.profile{gap:16px;margin-bottom:12px}
+.profile h4{font-size:23px;margin:0 0 5px;line-height:1.3}
+.profile h4 .minor{font-size:15px;margin-left:5px;font-weight:400}
+.profile .flex{gap:10px}
+.ids{margin:7px 0;line-height:1.7}
+.ids button:hover{text-decoration:underline}
+.ids .minor{margin-right:6px}
+.linksLabel{margin:16px 0 7px;font-weight:700}
+.linksLabel span{font-family:var(--mono)}
+.mini{gap:6px}
+.relation{display:inline-flex;align-items:center;gap:5px;font-weight:700;color:var(--ink);padding:5px 8px;border:1px solid #c3cfe7;border-radius:6px;background:white;font-size:14px}
+.relation:hover{border-color:var(--blue)}
+.relation span{font-weight:500;color:#465978;font-size:13px}
+.insight{background:#fff2c4;color:var(--ink);margin:16px 0 10px}
+.insight b{color:#794714}
+.bottom{border-top:1px solid var(--rule);padding:15px 24px}
+.examples article,.recipe article{background:var(--paper);padding:22px;border-radius:10px;border:1px solid #c0cce2}
+.examples,.recipe{gap:16px}
+.examples p,.recipe p{font-size:15px}
+.chain{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:18px}
+.chip{display:flex;flex-direction:column;align-items:center;font-size:14px;font-weight:700;gap:5px}
+.chip:hover{color:var(--blue)}
+.back{transform:rotate(180deg)}
+.quiz{background:var(--paper);border:1px solid #acb9d4;border-left:5px solid var(--blue)}
+.quiz h4{font-size:17px;margin-bottom:14px}
+.quiz h4 span{display:inline-block;margin-right:15px}
+.feedback:not(:empty){margin-top:15px}
+.quiz .pill{text-align:left}
+.positive,.feedback .positive{color:#126f54}
+.negative,.feedback .negative{color:#b3363f}
+/* Experiments */
+.recipe article{border:1.5px solid var(--ink);box-shadow:2px 2px var(--ink)}
+.recipe article .flex{margin-bottom:11px;gap:16px}
+.recipe article h4{margin-bottom:1px}
+.recipe article:first-child{background:#e8f7e8}
+.recipe article:nth-child(2){background:#e6ecff}
+.recipe article:last-child{background:#fff2c4}
+.check,.checks label{display:flex;align-items:center;gap:9px;cursor:pointer}
+.checks label{font-size:15px;font-weight:700}
+.checks.stack{display:grid;gap:12px;margin-top:5px}
+.equation{display:flex;align-items:center;justify-content:space-around;gap:7px;margin:20px 0 12px;text-align:center;font-weight:700}
+.equation strong{font:bold 32px/1 var(--mono);color:var(--blue)}
+.sliders{display:flex;flex-direction:column;gap:14px}
+.sliders>label:not(.check){display:grid;grid-template-columns:auto auto;justify-content:space-between;font-weight:700;align-items:center;line-height:1.6}
+.sliders input[type=range]{grid-column:1/-1;margin-top:4px}
+output{font-size:18px;color:var(--blue)}
+.draft{align-items:center}
+.simhead{padding:18px 26px;border-bottom:1.5px solid var(--ink)}
+.simhead b{font-size:20px}
+.simhead .smalllink{margin-left:14px}
+.simgrid{grid-template-columns:32% minmax(0,1fr);gap:0}
+.controls{padding:26px;background:var(--tint);border-right:1.5px solid var(--ink);justify-content:center}
+#sim,#enumerate{margin-top:25px}
+#sim h4{margin:0}
+.results{text-align:right;font-size:14px}
+.results td{font:bold 17px/1.7 var(--mono)}
+.results td,.results th{white-space:nowrap;padding:10px 8px}
+.results td:first-child,.results th:first-child{font:700 14px var(--sans);text-align:left}
+.results td:nth-child(2){background:#f4f7ff}
+#gate{background:var(--paper);border-color:var(--rule)}
+.gateRow{display:flex;gap:16px;align-items:start;border-top:1px solid var(--rule);padding:13px 0}
+.gateRow b{flex:none;min-width:70px}
+#gate .rowhead{margin-bottom:15px}
+.post h3{margin:0 0 10px;font-size:28px}
+.post .tag{align-self:start;margin-top:6px}
+.postcards{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:22px;gap:12px}
+.postcards>div{padding:18px;border:1px solid var(--rule);background:#fff9ed;border-radius:7px;font-size:15px}
+.routebox,.day{border-top:1.5px solid var(--ink)}
+.routebox{background:#ebf2ff;text-align:center}
+.routebox .rowhead{margin-bottom:10px}
+.lineup{align-items:center;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;max-width:670px;margin:22px auto;gap:10px}
+.postTile{background:var(--paper);box-shadow:2px 3px var(--ink);border:1.5px solid var(--ink);border-radius:8px;padding:14px 4px}
+.postTile b{display:block;margin-top:6px}
+.swap{color:var(--blue-dark);font:bold 25px/1 var(--sans);width:45px;height:45px;background:white;border-radius:50%;border:1.5px solid var(--blue)}
+.swap:hover,.swap[aria-pressed=true]{background:var(--blue);color:white}
+.swap:disabled{opacity:.4}
+.option{display:flex;align-items:center;gap:13px;border:1px solid transparent;width:100%;padding:11px 13px;margin-bottom:5px;border-radius:7px}
+.option>*:not(.track){flex:none}
+.option .mono{min-width:63px;text-align:right}
+.option[aria-pressed=true],.option:hover{border-color:var(--blue);background:var(--tint)}
+.option[aria-pressed=true] .track i{background:#148869}
+.hist{height:146px}
+.hist i{background:#ffd968;border-color:var(--ink)}
+/* References */
+#refs .title .ico{width:38px;height:38px;color:var(--blue)}
+.downloads{margin-bottom:27px}
+#bibliography article{display:flex;gap:20px;padding:20px 0;border-top:1px solid #c4cbd9;scroll-margin-top:10px}
+#bibliography article:target{background:#fff5d4}
+#bibliography .num{font-weight:700;font-size:18px;color:var(--blue)}
+#bibliography h4{margin:0 0 4px}
+#bibliography p{font-size:15px;color:var(--muted)}
+#bibliography .flex{gap:3px 18px;margin-top:7px}
+#bibliography .flex a{font-size:14px;font-weight:700}
+#bibliography .flex a:hover{color:var(--blue)}
+.footer{border-top:1px solid var(--ink);padding-top:25px;margin-top:35px}
+#refs{border:0;padding-bottom:27px}
+#builder{margin-top:24px}
+#builder .two{margin:0}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.fields label{font-weight:700;font-size:15px;min-width:0}
+.fields select,.fields input{display:block;width:100%;margin-top:6px;font-weight:400;min-width:0}
+#newName{height:40px;padding:5px 10px;border:1px solid #9ba9c4;border-radius:6px}
+#builder .sliders{gap:7px}
+#groupOpts{gap:7px 16px;margin-top:8px}
+#groupOpts label{font:700 14px var(--mono)}
+#newSpec{overflow-wrap:anywhere}
+.inbound{display:flex;align-items:center;gap:8px;font-size:14px;padding:5px 0}
+.inbound b{flex:none}
+#newSpec .minor{margin-top:14px}
+.hero p{text-wrap:balance}
+.smalllink:focus-visible,.chip:focus-visible{outline-offset:2px}
+.inside p{max-width:60em}
+#bench .minor,#purpose,.lede{text-wrap:pretty}
+
+
+@media(max-width:1090px){
+  .wrap{width:91%}
+  #choices{padding:18px;gap:8px;grid-template-columns:repeat(5,minmax(0,1fr))}
+  .atlasColumns{grid-template-columns:53% 47%}
+  #detail{padding:22px}
+  .recipe article,.examples article{padding:16px}
+  .simgrid{grid-template-columns:34% minmax(0,1fr)}
+  .controls{padding:22px}
+  .flow{gap:9px}
+  .flow li{font-size:14px;padding:13px}
+  .actions{gap:13px}
+  .btn{padding:10px 18px;gap:8px}
+  .hero p{max-width:92%}
+}
+@media(max-width:880px){
+  .top .wrap{height:64px}
+  .brand{font-size:18px;gap:7px}
+  .links{gap:22px}
+  .links a{font-size:14px}
+  .btn{font-size:15px;min-height:45px;padding:9px 15px}
+  .hero{grid-template-columns:49% 51%}
+  .hero p{max-width:100%}
+  .eyebrow{font-size:12px}
+  h1{font-size:49px;margin:14px 0 18px}
+  .workbench{grid-template-columns:47% 53%}
+  #bench{padding:22px 16px;display:flex;flex-direction:column;justify-content:center}
+  #totals{gap:11px}
+  .cell{aspect-ratio:1}
+  .flow{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .three,.examples{gap:12px}
+  #choices{grid-template-columns:repeat(4,minmax(0,1fr));padding:12px}
+  .smallbtn{padding:9px 12px}
+  .postcards{grid-template-columns:1fr 1fr}
+  .chain{gap:5px}
+  .simgrid{grid-template-columns:minmax(0,1fr)}
+  .controls{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;align-items:center;border-right:none;border-bottom:1.5px solid var(--ink)}
+  .checks.stack{grid-column:1/-1;display:flex;flex-wrap:wrap}
+  .controls .check{font-size:14px}
+  .two{gap:18px}
+  .catalogTools{padding:16px 18px}
+  #filters{gap:6px}
+  .pill{padding:9px 12px}
+}
+@media(max-width:720px){
+  body{font-size:15px}
+  .wrap{width:calc(100% - 36px)}
+  .top .wrap{height:60px;gap:15px}
+  .brand{font-size:18px}
+  .brand img{width:30px;height:30px}
+  #menu{display:flex;padding:8px 0 8px 4px}
+  #menu .ico{width:23px;height:23px}
+  .top .smallbtn{margin-left:auto;border:0;padding:4px 0;font-size:14px}
+  .links{display:none;position:absolute;left:0;top:100%;background:var(--paper);width:100%;height:auto;padding:18px 12px;justify-content:space-evenly;gap:10px;border-bottom:1px solid var(--ink)}
+  .links.open{display:flex}
+  html{scroll-padding-top:72px}
+  .hero{display:flex;flex-direction:column;padding:37px 0 22px;gap:25px}
+  .hero>div{width:100%}
+  .hero h1{font-size:clamp(42px,11.8vw,58px);line-height:1.16;letter-spacing:-.035em}
+  .hero p{font-size:16px;line-height:1.75}
+  .actions{margin-top:21px;gap:15px}
+  #cover{max-width:390px;width:96%}
+  .btn{padding:9px 16px;min-height:45px;font-size:15px}
+  .title{gap:12px;align-items:flex-start}
+  .no{font-size:19px;min-width:39px;padding:6px 4px;border-radius:5px}
+  h2{font-size:clamp(22px,5.6vw,28px);line-height:1.45;letter-spacing:-.03em}
+  h3{margin-top:35px;font-size:21px}
+  h3 .step{font-size:16px;margin-right:9px}
+  .chapter{padding:34px 0 46px}
+  .lede{font-size:15px;margin:14px 0 22px}
+  .panel{box-shadow:3px 3px 0 var(--ink);border-radius:10px}
+  .workbench,.two,.three,.examples,.atlasColumns{grid-template-columns:minmax(0,1fr)}
+  .two{gap:20px}
+  .rowhead{gap:9px}
+  .rowhead b{font-size:16px}
+  #bench{border-bottom:1.5px solid var(--ink);border-right:0;padding:17px 14px}
+  .grid{gap:6px;margin:16px auto 6px}
+  .cell{aspect-ratio:1.18;border-radius:6px}
+  .cell .pix{width:66%}
+  .cell sup{font-size:11px;right:-4px;top:-6px;padding:3px}
+  .supportLine{padding:9px;gap:9px}
+  .supportLine .pix{width:28px;height:28px}
+  .tip,.quiz,#gate{padding:16px}
+  .tip{gap:10px}
+  .tip img{width:28px;height:28px}
+  .pad,.inside{padding:17px}
+  summary{padding:14px 15px}
+  pre{font-size:13px;line-height:1.8;padding:16px}
+  .flow{grid-template-columns:1fr;gap:7px}
+  .flow li{padding:12px 13px 12px 48px;border-top:1px solid var(--rule);border-left:3px solid var(--blue)}
+  .flow b{margin:0;font-size:16px}
+  .flow li::before{position:absolute;left:13px;top:15px}
+  .bars{gap:3px;height:166px}
+  .bars>*{font-size:clamp(10px,2.7vw,14px);letter-spacing:-.065em}
+  .scroll{margin:12px 0}
+  table{min-width:570px;font-size:14px}
+  th,td{padding:9px 10px}
+  .expl>div{padding-left:13px;font-size:15px}
+  .expl .tag,.expl h4{display:inline-block;vertical-align:middle;margin:0 6px 4px 0}
+  .expl h4{font-size:16px}
+  .expl h4:after{content:"";display:block}
+  #atlas{overflow:visible}
+  .catalogTools{padding:14px}
+  .catalogTools .rowhead>.flex+div{display:grid;grid-template-columns:1fr auto;gap:7px;width:100%}
+  .searchbox{min-width:0;padding:4px 7px}
+  .searchbox input{width:100%}
+  select{font-size:14px;padding:4px 5px}
+  #filters{gap:6px}
+  .pill{font-size:14px;padding:9px 11px}
+  #filters .pill{font-size:13px;padding:8px 10px}
+  #choices{grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;max-height:248px;overflow-y:auto;scrollbar-width:thin;background:#fafafa}
+  .sym{min-height:71px;font-size:12px;line-height:1.25;padding:13px 0 6px;gap:6px}
+  .sym img{width:30px;height:30px}
+  .sym i{top:2px;right:2px;width:14px;font-size:11px;line-height:14px}
+  #detail{padding:17px;border-left:0;border-top:1px solid var(--rule)}
+  .bottom{padding:14px}
+  .chain{gap:16px}
+  .chain img{width:38px;height:38px}
+  .simhead{padding:14px}
+  .simhead .flex{gap:7px}
+  .simhead .smalllink{margin-left:6px}
+  .results{min-width:425px}
+  .results td,.results th{font-size:13px}
+  .controls{padding:17px;gap:13px 15px}
+  .controls label{font-size:14px}
+  .postcards{gap:8px}
+  .postcards>div{padding:13px;font-size:14px}
+  .postcards b{font-size:15px}
+  .postcards img{width:36px;height:36px}
+  .lineup{gap:3px}
+  .postTile{padding:10px 0}
+  .postTile img{width:32px;height:32px}
+  .postTile b{font-size:13px}
+  .swap{width:30px;height:34px;font-size:19px}
+  .option{gap:7px;padding:10px 5px}
+  .option .mono{min-width:48px;font-size:14px}
+  .option .pix{width:25px;height:25px}
+  .option .minor{font-size:13px}
+  .hist{height:140px}
+  .hist>*{font-size:12px}
+  #bibliography article{gap:11px}
+  #bibliography h4{font-size:16px}
+  .smallbtn{padding:9px 10px}
+}
+@media(max-width:390px){
+  .wrap{width:calc(100% - 28px)}
+  .btn{font-size:14px;padding:9px 12px}
+  #choices{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .sliders.controls{grid-template-columns:1fr}
+  .bars>*{font-size:10px}
+  .pill{padding:8px}
+  .equation{gap:3px;font-size:14px}
+  .tag{font-size:12px}
+  .swap{width:26px;height:30px}
+  .lineup{gap:2px}
+  .top .wrap{gap:8px}
+  .controls{gap:7px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+@media print{
+  .top,.actions,.smallbtn,.smalllink,.downloads{display:none}
+  body,.intro,.chapter{background:white}
+  .wrap{width:100%}
+  .panel{box-shadow:none}
+  .hero,.chapter{padding:20px 0}
+  .scroll,#choices{max-height:none;overflow:visible}
+  .panel,.quiz,.tip,table,#bibliography article,.postcards,.examples article{break-inside:avoid}
+}
+@media(max-width:720px){
+  #filters{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+  #filters .pill{padding-inline:1px}
+  #sim .scroll{overflow:auto;margin-left:-8px;margin-right:-8px}
+  #sim .results{min-width:0}
+  #sim .results td,#sim .results th,#sim .results td:first-child,#sim .results th:first-child{padding:10px 3px;font-size:clamp(11px,3.2vw,14px)}
+  .sliders.controls{grid-template-columns:1fr 1fr}
+  .controls>.check{grid-column:1/-1}
+  .simhead .smalllink{margin-left:2px}
+  #builder .simhead{gap:5px}
+  #builder .simhead .smalllink{font-size:13px;gap:4px}
+}
+@media(max-width:370px){
+  #filters .pill{font-size:12px}
+  #sim .results td,#sim .results th,#sim .results td:first-child,#sim .results th:first-child{padding:8px 2px;font-size:11px}
+  .sliders.controls{gap:8px}
+  .sliders.controls label,.fields label{font-size:13px}
+}
+
+@media(max-width:1100px){.hero-break{display:none}}
+</style>
+</head>
+<body id="top">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span data-pix="logo" data-size="38"></span>游戏拆解室</a>
+    <nav id="nav" class="links" aria-label="章节">
+      <a href="#settle">结算流程</a><a href="#catalog">符号图鉴</a><a href="#test">扩展实验</a><a href="#design">从零设计</a>
+    </nav>
+    <a class="smallbtn" href="#refs"><span data-icon="book"></span>资料来源</a>
+    <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="章节菜单" data-icon="menu"></button>
+  </div><div id="progress"></div>
+</header>
+<main>
+<div class="intro">
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow"><span class="pixel-mark"></span>LUCK BE A LANDLORD</div>
+      <h1>幸运房东<span>符号系统拆解</span></h1>
+      <p>从一朵值 1 枚金币的花开始，拆解 30 个真实符号。<br class="hero-break">再亲手设计一套能接入旧系统的新符号。</p>
+      <div class="flex actions">
+        <a class="btn primary" href="#settle">开始拆解<span data-icon="down"></span></a>
+        <a class="btn" href="#catalog"><span data-icon="grid"></span>浏览符号图鉴</a>
+      </div>
+    </div>
+    <canvas id="cover" width="244" height="158" role="img" aria-label="像素小橘猫从蓝色手册里探出头，周围有蜜蜂、花、樱桃和金币"></canvas>
+  </div>
+</div>
+<section id="settle" class="chapter">
+<div class="wrap">
+  <div class="title"><span class="no">01</span><h2>一朵花，怎么赚到 20 枚金币？</h2></div>
+  <p class="lede">花的基础收益只有 1。让它和蜜蜂、雨、太阳相邻，三次乘法就能改变这朵花的价值。试着把花移到角落，看看哪条规则失效了。</p>
+  <div class="panel workbench">
+    <div id="bench">
+      <div class="rowhead"><b class="flex"><span data-icon="move"></span>相邻实验</b><button id="resetBoard" class="smalllink"><span data-icon="reset"></span>重置</button></div>
+      <div id="board" class="grid" role="group" aria-label="5 列 4 行的实验盘面"></div>
+      <p class="minor">点空格移花，点符号切换。对角也算相邻。</p>
+    </div>
+    <div id="totals" class="pad">
+      <div class="rowhead"><b>花的收益</b><span class="minor" id="neighborCount"></span></div>
+      <div id="mathLine" aria-live="polite"></div>
+      <div id="sources"></div>
+      <div class="receipt" id="receipt" aria-live="polite"></div>
+    </div>
+  </div>
+    <div class="tip"><span data-pix="bee" data-size="38"></span><div><b>试着只改一个条件。</b> 保持初始布局，只移走蜜蜂。整盘从 27 降到 15。少掉的 12 枚里，2 枚是蜜蜂自己的收入，另外 10 枚来自花失去的翻倍。给蜜蜂定价时，要把这两笔钱都算上。<a class="cite" href="#s3">[3]</a></div></div>
+
+  <h3><span class="step">1.1</span>把一次结算拆成五步</h3>
+  <p>原作里，玩家决定把什么放进自己的符号池。每转能看见 5 列、4 行共 20 格，位置由系统分配。上面允许你手动移花，是为了在其他条件不变时检验一条规则。</p>
+  <ol class="flow">
+    <li><b>抽取并排位</b>池里少于 20 个就留空，超过 20 个就有符号缺席。</li>
+    <li><b>找作用对象</b>按位置、具体类型或组名找目标。普通相邻含对角线，不跨边。</li>
+    <li><b>记录变化</b>给花记 ×2，给蜜蜂记 +1。临时、永久、摧毁、生成分开记。</li>
+    <li><b>结算与清理</b>给钱，处理寿命和离场。摧毁可触发遗留效果，移除另算。</li>
+    <li><b>检查期限</b>通常三选一或跳过。交租时先验余额，再进入奖励和下一期。</li>
+  </ol>
+  <details>
+    <summary>实现细节 · 为什么不能一边遍历一边删除符号？</summary>
+    <div class="inside two">
+      <div><h4>猫与牛奶的单元测试</h4><p>只放相邻的猫和牛奶。社区测试里这一转收入是 <b>1 + 1 + 9 = 11</b>，牛奶随后消失。若当场删掉牛奶，再扫描剩余符号给钱，就会错算成 10。第二转猫单独给 1。<a class="cite" href="#s4">[4]</a></p>
+      <p>再换成矿石。摧毁它会添加宝石，用移除代币清理则不会。用同一个布尔值表示两种离场，会让移除意外变成免费开矿。</p></div>
+      <div><h4>可以复用的最小结构</h4>
+<pre>定义 = {类型, 基础值, 稀有度, 分组, 规则}
+实例 = {编号, 类型, 永久加值, 已给钱次数}
+本转 = {位置, 临时加值, 倍率列表, 离场原因}
+
+读盘面快照，收集符合条件的效果
+分别登记加值、倍率、摧毁与生成
+逐格给钱 = (基础值 + 永久值 + 临时值)
+           × 各项倍率之积
+处理离场事件，写回下转的实例</pre></div>
+      <p class="wide minor">这是便于实现的教学顺序，适用于本例。原作还有前置、后置、反向作用及当转生成等例外。官方接口中 <code>push_front</code> 和 <code>last</code> 可以改变顺序，<code>destroyed</code> 和 <code>removed</code> 是两个字段。<a class="cite" href="#s2">[2]</a></p>
+    </div>
+  </details>
+  <h3><span class="step">1.2</span>随机摆放之后，这只蜜蜂还值多少钱？</h3>
+  <div class="two">
+    <div><p>先只留一蜂一花。两者都出场时，20 格共有 <b>4 个角、10 个边格、6 个内格</b>，分别有 3、5、8 个邻居。把一蜂一花均匀放入两个不同位置，380 种有序摆法中有 110 种相邻。</p>
+      <p class="formula">(4 × 3 + 10 × 5 + 6 × 8) ÷ (20 × 19) = 28.95%</p>
+      <p>一旦相邻，花多给 1，蜜蜂也多给 1。因此在满 20 格、没有其他加成时，用蜜蜂换下一枚固定给 1 的符号，平均每转只多 <b>2 × 28.95% ≈ 0.58</b> 枚。上一幕的 +12 需要好几个条件同时成立。</p>
+    </div>
+    <div class="flat pad">
+      <div class="rowhead"><h4>把自己的符号池塞得更满</h4><b id="bagText"></b></div>
+      <input id="bag" type="range" min="20" max="40" value="20" aria-label="符号池总数">
+      <div id="bagResult" aria-live="polite"></div>
+      <p class="minor">教学近似采用每转等概率、不放回的抽取和排位。实际卷轴与洗牌可能改变分布。只算蜂花额外收益，不计新符号本身的收入。</p>
+    </div>
+  </div>
+  <h3><span class="step">1.3</span>用房租倒推每转要赚多少</h3>
+  <p>开局钱包有 1 枚，基础符号是硬币、樱桃、珍珠、花、猫。每转花费 1，收入可以结转。首期 5 转后要付 25，所以共需赚 <b>25 − 1 + 5 = 29</b> 枚。每转只靠起手的 5 枚，期末就只有 21 枚，差 4 枚。<a class="cite" href="#s5">[5]</a></p>
+  <figure class="panel pad" id="rent">
+    <div class="rowhead"><h4>前 12 期的收入门槛</h4>
+      <div class="flex"><select id="floor" aria-label="选择楼层"><option value="1">第 1 层</option><option value="20">第 20 层</option></select><label class="minor">期初余额 <input id="balance" type="number" value="1" min="1" max="1000" step="1"></label></div>
+    </div>
+    <div id="bars" class="bars" role="group" aria-label="选择期次查看房租及所需毛收入"></div>
+    <div id="rentText" aria-live="polite"></div>
+    <figcaption>点柱子查看该期。柱高和柱顶数字是本期租金，假设没有改变转数的道具。余额只作用于选中期，按期末总额算最低均值，仍需保证中途有钱继续转。</figcaption>
+  </figure>
+  <details id="trace"><summary>逐转验算 · 一份真实开局记录，如何从 1 枚攒到 36 枚？</summary>
+    <div class="inside">
+      <p>社区对照样本 <code>B2AG00000000</code> 含 3 个不产钱的红叉。原记录提供位置和选择，下表的收入由这些信息复算。第 2 转，花在第 1 行第 4 列，蜂在第 2 行第 3 列，正好斜着相邻。<a class="cite" href="#s6">[6]</a></p>
+      <div class="scroll"><table><thead><tr><th>转次</th><th>本转基础</th><th>蜂花额外</th><th>毛收入</th><th>扣费后余额</th><th>随后选择</th></tr></thead><tbody>
+        <tr><td>1</td><td>5</td><td>0</td><td>5</td><td>1 − 1 + 5 = 5</td><td>蜜蜂</td></tr>
+        <tr><td>2</td><td>6</td><td>+2</td><td>8</td><td>12</td><td>幼儿</td></tr>
+        <tr><td>3</td><td>7</td><td>+2</td><td>9</td><td>20</td><td>金鱼</td></tr>
+        <tr><td>4</td><td>8</td><td>+2</td><td>10</td><td>29</td><td>乌龟</td></tr>
+        <tr><td>5</td><td>8</td><td>0</td><td>8</td><td>36</td><td>先付租 25</td></tr>
+      </tbody></table></div>
+      <p>乌龟每 3 转给 4，第 5 转刚刚出场，贡献 0。五次毛收入一共 40，交租后剩 <b>1 + 40 − 5 − 25 = 11</b>。若第一转选了一个同为 1、却没有联动的符号，固定其他条件不动，期末会少 6 枚。单个开局无法估计平均胜率。</p>
+    </div>
+  </details>
+
+</div>
+</section>
+<section class="chapter soft" id="catalog">
+<div class="wrap">
+  <div class="title"><span class="no">02</span><h2>30 个符号，能拆出几种设计？</h2></div>
+  <p class="lede">设计一个符号时，先分别回答三个问题。它多久能被选到？谁能认出它？它怎样改变收入？这三个问题分别对应稀有度、规则分组和经济用途。</p>
+  <div class="three expl">
+    <div><span class="tag">出现频率</span><h4>稀有度决定何时遇见</h4>样本中普通 15、非普通 5、稀有 9、非常稀有 1。普通花和稀有太阳搭配，让玩家能先拿到目标，再找放大器。</div>
+    <div><span class="tag">官方分组</span><h4>组名决定谁能作用</h4>花同时属于植物、农夫目标和蜜蜂目标。蜜蜂自己属于动物，能被驯兽师放大。雨没有组名，仍有主动效果。<a class="cite" href="#s1">[1]</a></div>
+    <div><span class="tag">本课归纳</span><h4>用途决定怎么估价</h4>把样本按主要用途分成六类。肥皂既生产泡泡也有寿命，地质学家既消耗也成长。这里各选一个主要用途，方便比较。</div>
+  </div>
+  <div class="panel" id="atlas">
+    <div class="catalogTools">
+      <div class="rowhead">
+        <div class="flex"><b>符号图鉴</b><span class="minor mono" id="shown"></span></div>
+        <div class="flex"><label class="searchbox"><span data-icon="search"></span><input type="search" placeholder="搜名称、效果、组名" aria-label="搜索符号" id="search"></label><select id="rarity" aria-label="按稀有度筛选"><option value="">全部稀有度</option><option value="C">普通</option><option value="U">非普通</option><option value="R">稀有</option><option value="V">非常稀有</option></select></div>
+      </div>
+      <div class="flex" id="filters" role="group" aria-label="按主要用途筛选"></div>
+      <div class="minor" id="purpose"></div>
+    </div>
+    <div class="atlasColumns">
+      <div id="choices" role="group" aria-label="符号列表"></div>
+      <article id="detail" aria-live="polite"></article>
+    </div>
+    <div class="rowhead bottom">
+      <span class="minor">图标角标是基础金币。箭头从规则持有者指向目标或产物，仅列样本内的 45 条关联。</span>
+      <button class="smalllink" id="exportSymbols"><span data-icon="save"></span>导出 30 个符号 CSV</button>
+    </div>
+  </div>
+  <div class="tip"><span data-pix="cherry" data-size="40"></span><div><b>分组可以重叠，名字也可能骗人。</b> 官方索引中按本课口径有 150 条类型记录，121 条属于至少两个组。<code>fruit</code> 有 11 种，<code>fruitlikes</code> 只有 6 种。苹果和樱桃都是水果，水果夫人的目标组却只包含其中的樱桃。给新水果加标签前，先决定它能不能被吃掉。<a class="cite" href="#s1">[1]</a></div></div>
+  <h3><span class="step">2.1</span>照着蜜蜂，写出一条规则</h3>
+  <div class="two">
+    <div><p>对照图鉴的花和蜜蜂。花可以没有主动规则，只要有 3 个分组，其他符号就能找到它。蜜蜂需要做两笔修改，一笔改目标，一笔回写自己。</p>
+      <p>把目标写成 <code>type = flower</code>，就只认花。写成 <code>groups 包含 beelikes</code>，就能认出花、蜂巢和蜂蜜。两种写法定义了两种不同的扩展成本。</p>
+    </div>
+    <div>
+<pre><span>// 蜜蜂 · 教学伪代码</span>
+每次出场，遍历相邻的 8 个方向
+  如果 目标.groups 包含 "beelikes"
+    目标.本转倍率 *= 2
+    自己.本转加值 += 1
+
+<span>// 每个符合条件的目标执行一次</span>
+两朵花 + 一只蜂 → 2 + 2 + (1+2) = 7</pre>
+    </div>
+  </div>
+  <details><summary>查表 · 这段伪代码如何对应开发者公开的字段？</summary>
+    <div class="inside">
+      <div class="scroll"><table><thead><tr><th>设计时要问</th><th>官方字段或取值</th><th>写错会怎样</th></tr></thead><tbody>
+      <tr><td>何时、在哪找目标</td><td>effect_type / adjacent_symbols</td><td>用 symbols 会把邻接扩成全盘</td></tr>
+      <tr><td>目标必须满足什么</td><td>comparisons / type / groups</td><td>把食物当成牛奶，猫会误吃金蛋</td></tr>
+      <tr><td>改谁，改多少</td><td>target_self / value_to_change / diff</td><td>忘记区分受益者，花会拿走蜂的 +1</td></tr>
+      <tr><td>按目标还是按转计次</td><td>one_time</td><td>按转限一次，贴两朵花时蜂只多 1</td></tr>
+      <tr><td>本次增益还是长期成长</td><td>value_bonus / permanent_bonus</td><td>把蜜蜂写成永久增长，十次后多 10</td></tr>
+      <tr><td>离场和产物如何表示</td><td>destroyed / removed / tiles_to_add</td><td>把移除当摧毁，矿石会额外产宝石</td></tr>
+      </tbody></table></div>
+      <p class="minor">表格是公开接口的概念对照，伪代码不能直接用作模组脚本。读取组名与继承原符号效果有区别。<a class="cite" href="#s2">[2]</a></p>
+    </div>
+  </details>
+  <h3><span class="step">2.2</span>用三条链，学会给不同效果定价</h3>
+  <div class="examples">
+    <article><div class="chain" data-chain="cow,milk,cat"></div><h4>生产 → 库存 → 一次奖励</h4><p>奶牛每次有 5% 产奶，猫喝奶多给 9。若每份都被喝掉一次，折合每次产奶判定贡献 0.45 枚额外奖励。只剩 5 次判定时，连一杯奶都没等到的概率还有 77.4%。</p></article>
+    <article><div class="chain" data-chain="miner,ore,archaeologist"></div><h4>同一块矿，换现金还是成长？</h4><p>矿工一次 +20，地质学家永久 +1。只比较这笔奖励，若还能兑现 8 次，成长只值 8。能兑现 30 次，它就领先 10。还要分别算基础值、宝石和空位。</p></article>
+    <article><div class="chain" data-chain="egg,chick,chicken"></div><h4>变形 → 身份切换 → 再生产</h4><p>蛋和小鸡都给 1，前者是食物，后者是动物。两次各 10% 的转化，独立等待平均共 20 次判定。母鸡又会下蛋。测试时要数池子长了多少，不能只看单格收益。</p></article>
+  </div>
+  <div class="tip"><span data-pix="mouse" data-size="40"></span><div><b>一个真实改动。</b> 2023 年的 The Big Buffs Update 将老鼠每份奶酪的奖励从 15 提到 20。按每 10 次出场吃 1 份算，老鼠的平均收入从 2.5 变成 3。没有奶酪时仍是 1。改触发奖励，能专门照顾成对出现的情况。<a class="cite" href="#s7">[7]</a></div></div>
+  <div class="quiz" data-q="0"></div>
+</div>
+</section>
+
+<section class="chapter" id="test">
+<div class="wrap">
+  <div class="title"><span class="no">03</span><h2>新符号怎么接进旧体系？</h2></div>
+  <p class="lede">做个原创扩展「薄荷茶」。走蜜蜂路线时，玩家愿不愿意放弃一个长期翻倍的目标，换一笔眼前的钱，再转向厨师？</p>
+  <div class="three recipe">
+    <article><div class="flex"><span data-pix="mint" data-size="46"></span><div><h4>薄荷</h4><span class="minor">普通 · 基础 1</span></div></div><p>默认加入 <code>beelikes</code>，蜜蜂能给它翻倍并让自己 +1。先不给植物或食物标签，隔离种子和厨师的影响。</p></article>
+    <article><div class="flex"><span data-pix="pot" data-size="46"></span><div><h4>茶壶</h4><span class="minor">非普通 · 基础 1</span></div></div><p>每转至多冲泡 1 份相邻薄荷。薄荷照常给钱，本转额外拿 <b id="kLabel">6</b> 枚，下转原位换成一杯茶后重新排位。</p></article>
+    <article><div class="flex"><span data-pix="tea" data-size="46"></span><div><h4>薄荷茶</h4><span class="minor">仅生成 · 基础 2</span></div></div><p>默认加入 <code>food</code>，能接受厨师翻倍。给钱 <b id="lifeLabel">2</b> 次后离场。茶不能再变回薄荷，产物也不进入普通三选一。</p></article>
+  </div>
+  <h3><span class="step">3.1</span>先用三格验证分组</h3>
+  <div class="two">
+    <div>
+      <p>用蜂蜜做对照，它原本就在 <code>beelikes</code> 和 <code>food</code> 两组。把蜂蜜放在蜜蜂和厨师中间，三格应有 <b>2 + 12 + 2 = 16</b>。换成基础值 1 的薄荷，依次关掉两个组，分开检查哪一笔钱消失。</p>
+      <p class="minor">这里是独立的分组试验，不会修改下方模拟。结果按公开规则推演，尚未在游戏客户端安装模组验证。正式接入还应测试多个来源、反向效果和已有道具。<a class="cite" href="#s8">[8]</a></p>
+    </div>
+    <div class="flat pad">
+      <div class="flex checks"><label><input id="checkBee" type="checkbox" checked> beelikes</label><label><input id="checkFood" type="checkbox" checked> food</label></div>
+      <div id="unit" aria-live="polite"></div>
+    </div>
+  </div>
+  <details><summary>验收表 · 加组、改类型、生成和抢同一个目标，各测什么？</summary>
+  <div class="inside">
+    <div class="scroll"><table><thead><tr><th>固定输入</th><th>预计结果</th><th>排查方向</th></tr></thead>
+    <tbody>
+    <tr><td>蜂、薄荷、厨师排一行</td><td>无组 4，只入蜂组 6，只入食物组 5，双组 8</td><td>分别核对蜂的回写和目标倍率</td></tr>
+    <tr><td>双组薄荷挨猫和熊</td><td>都不消耗它</td><td>猫点名牛奶，熊点名蜂蜜</td></tr>
+    <tr><td>薄荷靠雨、太阳</td><td>既不会 ×2 也不会 ×5</td><td>它的类型仍是薄荷，不能当作花</td></tr>
+    <tr><td>两壶夹一份薄荷</td><td>只结一次奖励，只出一杯茶</td><td>自定规则按茶壶实例编号依次占用目标</td></tr>
+    <tr><td>一杯茶碰两名厨师</td><td>初稿给 8，限一次后给 4</td><td>限制加在茶上，别削弱其他所有食物</td></tr>
+    <tr><td>第 6 转才冲泡，窗口结束</td><td>本期只有冲泡奖励，茶的收入为 0</td><td>分开记录已到账和待兑现</td></tr>
+    <tr><td>饭盒与饭盒精华</td><td>检查食物候选和累计加入 7 份食物的计数</td><td>限定「只生成」时，还要检查其他按组取样的入口</td></tr>
+    </tbody></table></div>
+    <p>把每个实例的 <code>来源编号、目标编号、阶段、改动、前值、后值</code> 记到日志里。若关掉扩展，原有蜂蜜测试必须仍给 16。这里的独占和限倍是新规则，不能推断原作所有消耗都遵循同样顺序。</p>
+  </div></details>
+
+  <h3><span class="step">3.2</span>第二道检查，玩家拿得到吗？</h3>
+  <p>稀有度先决定候选落在哪一档，同一档才比较有哪些符号。用社区记录里 43 个普通符号为基准。首租前有 4 次普通三选一，假设同次不放回、跨次独立。以“再找一朵花给蜜蜂翻倍”为例，薄荷可以成为替代目标。<a class="cite" href="#s9">[9]</a></p>
+  <div class="two flat pad draft">
+    <div class="sliders">
+      <label>新增普通种类 <output id="moreN"></output><input type="range" min="0" max="15" value="1" id="more"></label>
+      <label>其中能替代花的种类 <output id="subN"></output><input type="range" min="0" max="1" value="1" id="sub"></label>
+      <label>三选一的次数 <output id="triesN"></output><input type="range" min="1" max="10" value="4" id="tries"></label>
+    </div>
+    <div id="draftResults" aria-live="polite"></div>
+    <p class="wide minor">计算式为 1 − [C(N − K, 3) ÷ C(N, 3)]ᵗ。N 是该档总种类，K 是可接受种类，t 是选择次数。C 表示不计顺序地选出 3 种。这里限定普通档，后续期次会混入其他稀有度。</p>
+  </div>
+  <details><summary>关键的第二步 · 有了薄荷，第一笔租金后就能拿到茶壶吗？</summary>
+    <div class="inside">
+      <p>茶壶设在非普通档。按社区表 56 种非普通再加 1 种，假设一次奖励恰好是 3 个不同的非普通符号，只有 <b>3 ÷ 57 ≈ 5.26%</b> 能见到茶壶。四次普通三选一见过薄荷的概率约 24.61%。两段独立且见到就拿，同时拿齐只有约 <b>1.30%</b>。这解释了为什么单拿薄荷时，也应该能和旧蜜蜂配合。</p>
+      <p>这是条件算例。社区第 20 层模型中，普通转的单个候选在付过 0 / 1 / 2 次租后，普通档占 100% / 90% / 79%，非普通占 0% / 10% / 20%，稀有占 0% / 0% / 1%。交租奖励另有保底，道具也能改变稀有度。完整估计须把每次“没见到”的概率逐次相乘。<a class="cite" href="#s9">[9]</a></p>
+    </div>
+  </details>
+  <h3><span class="step">3.3</span>给茶壶定价，和同一格的替代品比</h3>
+  <p>固定 20 个位置。实验组用茶壶，对照组在相同位置放每转稳定给 2 的无效果符号，<b>对照组也保留全部薄荷</b>。每盘都用相同排位，两组差额才是“拿茶壶”这次选择的价值。</p>
+  <div class="tip"><span data-pix="pot" data-size="38"></span><div><b>先用手算猜一个数。</b> 没有支援、只泡一杯、剩 6 转且首转就泡好。茶壶底薪少 6，失去薄荷后五转的 5，茶补回 2 × 2 = 4。要追平，冲泡奖励需 <b>6 + 5 − 4 = 7</b>。若能泡多杯，底薪损失只扣一次，可以先试 6。</div></div>
+  <div id="sim" class="panel">
+    <div class="rowhead simhead">
+      <b>茶壶对照实验</b><div class="flex"><button id="v1" class="pill">初稿</button><button id="v2" class="pill">修订版</button><button id="exportTea" class="smalllink"><span data-icon="save"></span>导出实验</button></div>
+    </div>
+    <div class="simgrid">
+      <div class="sliders controls">
+        <label>冲泡奖励 <output id="rewardN"></output><input id="reward" type="range" min="0" max="15" value="6"></label>
+        <label>茶的给钱次数 <output id="lifeN"></output><input id="life" type="range" min="1" max="5" value="2"></label>
+        <label>剩余转数 <output id="turnsN"></output><input id="turns" type="range" min="1" max="15" value="6"></label>
+        <label>薄荷数量 <output id="countN"></output><input id="count" type="range" min="0" max="6" value="3"></label>
+        <label>茶壶数量 <output id="potsN"></output><input id="pots" type="range" min="1" max="3" value="1"></label>
+        <div class="checks stack">
+          <label><input type="checkbox" checked id="beeLink"> 蜜蜂能放大薄荷</label>
+          <label><input type="checkbox" checked id="food"> 厨师能放大茶</label>
+          <label><input type="checkbox" id="cap"> 每杯茶每转只接受一次翻倍</label>
+        </div>
+      </div>
+      <div class="pad">
+        <div class="rowhead"><h4>累计收入差额</h4><span class="minor">每种配置 4,096 对实验</span></div>
+        <div class="scroll"><table class="results"><thead><tr><th>旧符号配置</th><th>平均差额</th><th>P10</th><th>P90</th><th>赚得更多</th></tr></thead><tbody id="teaResults"></tbody></table></div>
+        <div id="diagnose" aria-live="polite"></div>
+        <p class="minor">差额 = 实验组 − 对照组，单位为金币。P10、P90 两列为第 10 和 90 百分位。最后一列是差额严格大于 0 的比例，平局不计。</p>
+      </div>
+    </div>
+  </div>
+  <details><summary>复现方法 · 随机种子、结算顺序和误差</summary>
+    <div class="inside">
+      <p>每种配置重设种子 1729，使用 32 位线性同余序列，每转用 Fisher–Yates 洗牌。每盘起始薄荷和茶壶数量由滑杆决定，其余格子放指定支援和无效果填充物。所有实例均占一个编号，茶过期变为空位，仍随盘洗牌。</p>
+      <p>每转先算两组差额。每壶底薪差 −1，每失去一份薄荷就扣除原本的 2ᵇ + b，b 是该格相邻的有效蜜蜂数。茶再加 2 × 2ᶜ，c 是有效厨师数，限次后 c 至多为 1。最后按实例编号处理茶壶，每壶找编号最小的可用相邻薄荷，立即占用并领奖，下转开始给茶钱。</p>
+      <p>表中配置的支援不影响冲泡时机。相同排位下，奖励每增加 1，平均差额就增加“平均冲泡次数”。没有补货、重抽、道具、局中选牌和提前破产。百分位反映各盘结果的波动。初稿双蜂的均值标准误约 0.085，按均值上下 1.96 个标准误估计的区间约为 −0.11 到 +0.22，包含 0。导出数据另含样本均值标准误，只描述抽样误差。</p>
+    </div>
+  </details>
+  <details id="proof"><summary>进阶验算 · 不靠随机模拟，能算出茶壶的平均收益吗？</summary>
+    <div class="inside">
+      <p>只有一把壶时，可以只跟踪剩余薄荷数。若还剩 m 株薄荷，壶所在格有 d 个邻居，那么邻居里至少有一株的概率是 <b>1 − C(19 − d, m) / C(19, m)</b>。按 4 个角、10 个边格、6 个内格加权，得到冲泡概率 p(m)。</p>
+      <p>第一转前，3 株薄荷的概率为 1。按初稿，第一转后有 64.55% 的盘面剩 2 株，其余仍是 3 株。第二转起各自重新算。每一步把状态 m 的概率乘 p(m) 转到 m − 1，剩余概率留在 m。这样就能算出每转的冲泡概率。</p>
+      <p>每次成功时，若之后还剩 r 转，这一次的贡献为 <b>奖励 + min(r, 寿命) × 每杯每转均值 − r × 失去薄荷的每转均值</b>。两种均值按相邻支援数量加权，薄荷还要计入蜜蜂少拿的 +1。最后把各转的贡献乘当转冲泡概率，相加后扣掉茶壶底薪差。</p>
+      <div id="exactPotResult"></div>
+      <p class="minor">精确值只针对本课的独立均匀洗牌模型。随机模拟还能直接给出两端的风险和严格胜出比例。比较两个结果，可以检查程序有没有漏扣底薪，或者让产物提早给钱。</p>
+    </div>
+  </details>
+  <h3><span class="step">3.4</span>用失败案例改一次规则</h3>
+  <p>初稿在 4,096 对实验里，五厨师配置平均多赚 <b>30.24</b> 枚，在双蜂下样本均值仅多 <b>0.05</b> 枚，约等于持平。直接把冲泡奖励从 6 砍到 3，两种配置都会少赚约 7.36，反而让双蜂更不愿意转型。真正拉开差距的是茶能接受几次翻倍。用上方的递推法验算，双蜂的精确平均差额约 −0.02，五厨师约 +31.12，方向和抽样结论一致。</p>
+  <p>点击「修订版」，只给茶加一条每转最多翻倍一次的限制。五厨师下平均差额降到 <b>16.47</b>，双蜂保持不变。实装时若原有厨师按组直接叠乘，需改为受限的专用规则并防止双算。下面的门槛只为这个 6 转、3 薄荷、1 茶壶的测试情景设定。</p>
+  <div id="gate"></div>
+  <h3><span class="step">3.5</span>轮到你，写第 31 个符号</h3>
+  <p>先实现最容易验证的一条规则，遇到指定邻居就给自己加钱。给新符号选分组，看哪些旧规则会主动找上它。再改成“每转只触发一次”，比较两种写法在密集布局中的差别。</p>
+  <div class="panel" id="builder">
+    <div class="simhead rowhead"><b>新符号设计单</b><div class="flex"><button id="resetNew" class="smalllink"><span data-icon="reset"></span>还原示例</button><button id="saveNew" class="smalllink"><span data-icon="save"></span>导出符号 JSON</button></div></div>
+    <div class="two pad">
+      <div id="newFields">
+        <div class="fields">
+          <label>符号名<input id="newName" maxlength="16" value="花粉瓶"></label>
+          <label>稀有度<select id="newRarity"><option value="C">普通</option><option value="U" selected>非普通</option><option value="R">稀有</option><option value="V">非常稀有</option></select></label>
+          <label>识别哪种邻居<select id="targetType"></select></label>
+          <label>触发次数<select id="countBy"><option value="each">每个目标 1 次</option><option value="once">每转至多 1 次</option></select></label>
+        </div>
+        <div class="sliders">
+          <label>基础值 <output id="amountN"></output><input type="range" id="amount" min="0" max="5" value="1"></label>
+          <label>每次触发加值 <output id="bonusN"></output><input type="range" id="bonus" min="1" max="6" value="2"></label>
+          <label>20 格内目标数量 <output id="copiesN"></output><input type="range" id="copies" min="0" max="8" value="3"></label>
+        </div>
+        <div class="minor">把新符号放入哪些组？</div>
+        <div class="flex checks" id="groupOpts"></div>
+      </div>
+      <div id="newSpec" aria-live="polite"></div>
+    </div>
+  </div>
+  <div class="quiz" data-q="1"></div>
+</div>
+</section>
+
+<section class="chapter soft" id="design">
+<div class="wrap">
+  <div class="title"><span class="no">04</span><h2>从零搭一套自己的符号系统</h2></div>
+  <p class="lede">玩家选符号，系统随机排位，周期目标检验组合。接下来换掉空间规则，让“谁在谁旁边”变成“谁能把上游的信送出去”。</p>
+  <div class="panel post">
+    <div class="pad">
+      <div class="rowhead"><h3>夜航邮局</h3><span class="tag">原创纸面原型</span></div>
+      <p>每天从 8 枚邮务牌中不放回地排出 4 枚，天结束后全部放回。连续 3 天累计达标。你在启程前决定第 8 枚放什么，每天看完队列后还可以交换一对相邻牌。</p>
+      <div class="postcards">
+        <div><span data-pix="L" data-size="48"></span><b>信件 · 1 分</b>一封信只送一次。</div>
+        <div><span data-pix="B" data-size="48"></span><b>渡船 · 1 分</b>从左到右处理，向左找距离内最近的未送信件。</div>
+        <div><span data-pix="S" data-size="48"></span><b>邮戳 · 1 分</b>信和船之间有邮戳，再得 4 分。每单限一次。</div>
+        <div><span data-pix="D" data-size="48"></span><b>路灯 · 2 分</b>稳定给分，不参与投递。</div>
+      </div>
+    </div>
+    <div class="routebox pad">
+      <div class="rowhead"><h4>先手算一天</h4><button id="resetPost" class="smalllink"><span data-icon="reset"></span>还原本例</button></div>
+      <p class="minor">默认每船向左找 2 格，每单加 4 分。试试交换中间两枚，让邮戳夹在信件和渡船之间。</p>
+      <div class="lineup" id="lineup"></div>
+      <div id="evaluate" aria-live="polite"></div>
+    </div>
+  </div>
+  <h3><span class="step">4.1</span>用枚举算难度，先把目标定在 23</h3>
+  <p>底池固定为 3 信、2 船、1 戳、1 灯。第 8 枚默认选第二盏灯。每天的排列有 <b>8 × 7 × 6 × 5 = 1,680</b> 种，同类牌也按实物分别计数。允许交换时，每种排列比较“不换”和三个相邻交换，取最高分。调一调下面的参数，找出哪一枚最值得带。</p>
+  <div class="panel" id="enumerate">
+    <div class="rowhead simhead"><b>三日达标率 · 精确枚举</b><div class="flex"><button class="smalllink" id="resetRoute"><span data-icon="reset"></span>默认参数</button><button class="smalllink" id="postSave"><span data-icon="save"></span>导出设计稿</button></div></div>
+    <div class="simgrid">
+      <div class="sliders controls">
+        <label>渡船搜索距离 <output id="distanceN"></output><input id="distance" type="range" min="1" max="3" value="2"></label>
+        <label>每单投递奖励 <output id="prizeN"></output><input id="prize" type="range" min="1" max="8" value="4"></label>
+        <label>三日目标 <output id="quotaN"></output><input id="quota" type="range" min="12" max="48" value="23"></label>
+        <label class="check"><input id="allow" type="checkbox" checked> 每天可交换一次相邻牌</label>
+      </div>
+      <div class="pad">
+        <div id="postResults"></div>
+        <p class="minor">点一行选定第 8 枚。达标率假设每天都做最优选择，三个独立日的得分分布精确合并。</p>
+      </div>
+    </div>
+    <div class="day pad" id="daily" aria-live="polite"></div>
+  </div>
+  <details><summary>从一天推到三天 · 怎么避免算 47 亿种排列？</summary>
+    <div class="inside two"><div><p>给单日每个可能的得分建一个计数桶。默认 2 灯且允许交换，1,680 种里恰有 516 种得到 9 分，单日概率是 30.71%。三个独立日的总分可以把三张直方图做离散卷积。</p>
+    <p>选目标时，先提出“希望最优选择至少有 60% 达标”。默认 2 灯的 23 分达标率为 66.03%，24 分只有 53.84%，于是取 23。这个 60% 是原型假设，需要真实玩家测试。</p></div>
+<pre>单日计数[最优得分] += 1
+总计数 = {0 分: 1 种}
+重复 3 天
+  清空 新计数
+  遍历 总计数 中的分数 a
+    遍历 单日计数 中的分数 b
+      新计数[a+b] += 总计数[a] × 单日计数[b]
+  总计数 = 新计数
+达标率 = 达标的总计数之和 ÷ 1680³</pre>
+    </div>
+  </details>
+  <h3><span class="step">4.2</span>用一次测试发现一个坏设计</h3>
+  <div class="two">
+    <div><h4>把距离缩到 1 格</h4><p>船只能收左邻的信，中间根本放不下邮戳。邮戳会退化成一枚 1 分牌。单纯把邮戳奖励从 4 提到 40 也没用。应先让触发条件可达，再谈定价。</p></div>
+    <div><h4>关闭一次交换</h4><p>保持默认 2 灯和 23 分，达标率从 66.03% 降至 30.97%。每天只有 28.93% 的排列能靠交换提高分数，但这几次选择足以改变结果。试玩时要记录玩家是否看出换位机会。</p></div>
+  </div>
+  <h3><span class="step">4.3</span>下一批符号应该补在哪里？</h3>
+  <p>默认配置里，第三艘渡船的达标率为 74.4%，第二枚邮戳只有 56.3%。如果高分选择总是同一艘船，先给低频组合增加另一种用途。下面是下一轮测试计划，尚未计入上方枚举。</p>
+  <div class="scroll framed"><table><thead><tr><th>待测新牌</th><th>第一版规则</th><th>它连接的旧牌</th><th>推翻方案的条件</th></tr></thead>
+    <tbody>
+      <tr><td>明信片</td><td>基础 1，算作信。经邮戳送出再 +2</td><td>船、邮戳</td><td>普通信从此没有优势，就给明信片加成本</td></tr>
+      <tr><td>灯塔</td><td>基础 1，右邻渡船搜索距离 +1，最多 3</td><td>路灯的替代位、渡船</td><td>若默认布局没有新增投递，先改作用方向</td></tr>
+      <tr><td>集邮册</td><td>基础 1，每日有未参与投递的邮戳就 +3，限一次</td><td>用不上邮戳的队列</td><td>若故意不送信更划算，改成成功投递后才触发</td></tr>
+    </tbody></table></div>
+  <div class="tip"><span data-pix="L" data-size="38"></span><div><b>把下一次迭代写成实验。</b> 一次只放进一个新类型。先验算无搭档、单搭档、两份重复和极端组合，再重跑全部排列。最后找 10 位玩家各试 3 局，记录能换出更高分的机会、实际换对的次数和达标率。30 局只用来定位理解障碍，不能证明长期平衡。</div></div>
+  <div class="quiz" data-q="2"></div>
+</div>
+</section>
+
+<section class="chapter" id="refs">
+<div class="wrap">
+  <div class="title"><span data-icon="book"></span><h2>资料来源与复算说明</h2></div>
+  <p class="lede">开发者公开文档提供字段和组名。数值、结算样例及租金用玩家整理的数据和社区测试交叉核对。资料来自不同快照，可能与特定平台、补丁或模组有差异。</p>
+  <div class="flex downloads">
+    <button class="smallbtn" id="downloadPy"><span data-icon="save"></span>复算脚本 Python</button>
+    <button class="smallbtn" id="csvAll"><span data-icon="save"></span>符号表 CSV</button>
+    <button class="smallbtn" id="saveLab"><span data-icon="save"></span>当前实验 JSON</button>
+    <button class="smallbtn" id="saveDraft"><span data-icon="save"></span>原创设计稿 Markdown</button>
+  </div>
+  <details><summary>动手写代码 · 如何在本地复算？</summary><div class="inside">
+    <p>下载复算脚本，在文件所在目录运行 <code>python3 from_scratch.py</code>。需要 Python 3.9 或更新版本，只用标准库。脚本依次计算相邻概率、触发次数、单壶收益和邮局达标率。</p>
+    <p>还可以把设计单或茶壶实验导出的 JSON 放在同一目录，运行 <code>python3 from_scratch.py 新符号设计单.json</code> 或 <code>python3 from_scratch.py 薄荷茶-对照实验.json</code>。多壶争抢仍请看网页模拟。</p>
+  </div></details>
+  <div id="bibliography"></div>
+  <p class="minor">图标和封面为本教程绘制。30 例的功能分类、案例定价和取舍分析是教学归纳。均匀排位、茶壶实验、夜航邮局均有各自的假设。文中的数字不代表作者内部平衡表，也没有用完整客户端复现所有局面。</p>
+  <div class="rowhead footer"><a class="brand" href="#top"><span data-pix="logo" data-size="32"></span>游戏拆解室</a><a href="#top" class="smalllink">回到顶部 <span data-icon="up"></span></a></div>
+</div>
+</section>
+
+</main>
+<script id="pythonSource" type="text/plain">"""从一朵花到一条邮路。Python 3.9+，只用标准库。
+
+直接运行 python3 from_scratch.py 复算四章。
+可选参数是网页中导出的「新符号设计单」或单壶「薄荷茶对照实验」JSON。
+所有公式仅用于教程的简化模型。脚本不会读取游戏文件。
+"""
+
+import json
+import sys
+from collections import Counter
+from itertools import permutations
+from math import comb
+from pathlib import Path
+
+# 01. 画出每格的八邻域，不跨边。divmod 将一维编号换成行列号。
+CELLS = range(20)
+
+
+def adjacent(a, b):
+    row_a, col_a = divmod(a, 5)
+    row_b, col_b = divmod(b, 5)
+    return max(abs(row_a - row_b), abs(col_a - col_b)) == 1
+
+
+DEGREES = [sum(adjacent(a, b) for b in CELLS) for a in CELLS]
+assert Counter(DEGREES) == {3: 4, 5: 10, 8: 6}
+
+
+def neighbor_distribution(copies):
+    """中心占去一格。将 copies 个同类目标放在剩下的 19 格。
+
+    若中心有 d 个邻格，恰好 k 个目标相邻的摆法是
+    C(d,k) × C(19−d,copies−k)。再平均中心可能落在的 20 格。
+    """
+    ways = comb(19, copies)
+    return [
+        sum(comb(d, k) * comb(19 - d, copies - k) for d in DEGREES)
+        / (20 * ways)
+        for k in range(copies + 1)
+    ]
+
+
+def expected(copies, payoff):
+    return sum(p * payoff(k) for k, p in enumerate(neighbor_distribution(copies)))
+
+
+# 02. 用同一份分布比较两种计次方式。
+def price_symbol(base, bonus, copies, once):
+    def payoff(k):
+        triggers = min(1, k) if once else k
+        return base + triggers * bonus
+
+    return expected(copies, payoff)
+
+
+def see_target(pool, acceptable, drafts):
+    """每次三选一中不重复，跨次独立。这里只抽同一稀有度。"""
+    miss = comb(pool - acceptable, 3) / comb(pool, 3)
+    return 1 - miss ** drafts
+
+
+# 03. 比较 1 个茶壶和 1 个固定给 2 的替代符号。
+# 与网页的抽样模拟互相核对。这里直接计算精确期望，不使用随机种子。
+DEFAULT = dict(turns=6, count=3, pots=1, reward=6, life=2,
+               beeLink=True, food=True, cap=False)
+
+
+def tea_value(settings, bees, chefs):
+    if settings["pots"] != 1:
+        raise ValueError("本递推只支持一把壶。多壶争抢请用网页中的模拟。")
+    turns, count = settings["turns"], settings["count"]
+    if not settings["beeLink"]:
+        bees = 0
+    if not settings["food"]:
+        chefs = 0
+
+    # 失去一株薄荷，也会让每只相邻的蜜蜂少拿 1。
+    mint = expected(bees, lambda k: 2 ** k + k)
+    cup = expected(chefs, lambda k: 2 * 2 ** (min(1, k) if settings["cap"] else k))
+
+    # 状态只有“还有几株薄荷”。每次至多冲泡一杯，绝无补货。
+    trigger = [1 - neighbor_distribution(m)[0] for m in range(count + 1)]
+    mass = {count: 1.0}
+    gain = -turns  # 茶壶每转的基础值比对照少 1。
+    brews = 0
+    for turn in range(1, turns + 1):
+        next_mass = Counter()
+        for m, prob in mass.items():
+            hit = prob * trigger[m]
+            next_mass[m] += prob - hit
+            if m > 0:
+                next_mass[m - 1] += hit
+            future = turns - turn
+            # 当转薄荷照常给钱。茶从下一转才开始产出。
+            gain += hit * (settings["reward"] + min(future, settings["life"]) * cup
+                           - future * mint)
+            brews += hit
+        mass = next_mass
+        assert abs(sum(mass.values()) - 1) < 1e-10
+    return brews, gain
+
+
+# 04. 原创原型「夜航邮局」。用四个汉字直接读队列。
+def mail_score(row, distance, prize):
+    points = len(row) + row.count("灯")
+    used = set()
+    for i, tile in enumerate(row):
+        if tile != "船":
+            continue
+        # 由近到远向左找，已送的信不能再次送出。
+        for j in range(i - 1, max(-1, i - distance - 1), -1):
+            if row[j] == "信" and j not in used:
+                used.add(j)
+                points += prize + (4 if "戳" in row[j + 1:i] else 0)
+                break
+    return points
+
+
+def best_score(row, distance, prize, allow):
+    scores = [mail_score(row, distance, prize)]
+    if allow:
+        for i in range(3):
+            other = list(row)
+            other[i], other[i + 1] = other[i + 1], other[i]
+            scores.append(mail_score(other, distance, prize))
+    return max(scores)
+
+
+def mail_distribution(last="灯", distance=2, prize=4, allow=True):
+    # permutations 按实例区分同类牌，不可用 set 去重。
+    rows = permutations("信信信船船戳灯" + last, 4)
+    day = Counter(best_score(row, distance, prize, allow) for row in rows)
+    assert sum(day.values()) == 1680
+
+    # 逐日卷积频数，不必把 1680³ 个三日组合逐个保存。
+    total = {0: 1}
+    for _ in range(3):
+        new = Counter()
+        for a, n in total.items():
+            for b, m in day.items():
+                new[a + b] += n * m
+        total = new
+    assert sum(total.values()) == 1680 ** 3
+    return total
+
+
+def success(distribution, quota):
+    return sum(n for score, n in distribution.items() if score >= quota) / sum(distribution.values())
+
+
+def lesson():
+    print("01　蜂与花都在场的相邻率", f"{sum(DEGREES) / (20 * 19):.2%}")
+    print("02　池中 43 种普通，四次三选一见到花", f"{see_target(43, 1, 4):.2%}")
+    print("　　花粉瓶按目标计次 / 每转限一次",
+          *(f"{price_symbol(1, 2, 3, once):.3f}" for once in [False, True]))
+    for cap in [False, True]:
+        settings = dict(DEFAULT, cap=cap)
+        print("03　茶只翻倍一次" if cap else "03　茶允许多次翻倍")
+        for bees, chefs in [(0, 0), (2, 0), (0, 2), (2, 2), (0, 5)]:
+            brews, gain = tea_value(settings, bees, chefs)
+            print(f"　　{bees} 蜂 {chefs} 厨　平均泡 {brews:.4f} 杯　净差 {gain:+.3f} 枚")
+    for last in "灯信船戳":
+        dist = mail_distribution(last)
+        quota = max(q for q in dist if success(dist, q) >= .60)
+        print(f"04　第八枚选{last}　达成 23 分的概率 {success(dist, 23):.2%}　60% 门槛 {quota} 分")
+    assert round(success(mail_distribution(), 23), 4) == .6603
+    assert round(success(mail_distribution(allow=False), 23), 4) == .3097
+
+
+def check_export(filename):
+    data = json.loads(Path(filename).read_text(encoding="utf-8-sig"))
+    if "settings" in data:
+        for bees, chefs in [(0, 0), (2, 0), (0, 2), (2, 2), (0, 5)]:
+            _, gain = tea_value(data["settings"], bees, chefs)
+            print(f"{bees} 蜂 {chefs} 厨的精确平均差额 {gain:+.4f}")
+    elif "isolatedTest" in data:
+        effect = data["effect"]
+        value = price_symbol(data["base"], effect["bonus"], data["isolatedTest"]["targets"],
+                             effect["oncePerTurn"])
+        print(f"{data['name']}每转的孤立期望 {value:.4f} 枚")
+        assert abs(value - data["isolatedTest"]["expected"]) < 1e-8
+    else:
+        raise ValueError("请使用网页导出的实验或符号 JSON。")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1:
+        check_export(sys.argv[1])
+    else:
+        lesson()
+</script>
+<script>
+'use strict';
+/* Hand-drawn 24px study illustrations. Rows and blocks paint the interior.
+   The final pass inks just the four-neighbour outside contour. */
+function drawExtra(id,ctx) {
+  const ink='#172343', white='#fffef3', ivory='#ffeabe', sand='#f4b47b',
+    ochre='#c97543', brown='#884433', cocoa='#582d38', gold='#ffbd34',
+    lemon='#ffe96b', orange='#ff833e', red='#f65a5a', wine='#b73950',
+    pink='#ff9fb0', blush='#ffd4c9', mint='#91eb81', green='#34bc80',
+    pine='#197367', ice='#d5efff', sky='#7ebcfe', blue='#2c53e8',
+    teal='#32b9ec', aqua='#7dfaff', pale='#c1c9ed', gray='#858eb8',
+    slate='#454d7d', lilac='#dcbcff', violet='#9963df', purple='#67349d';
+  const px=Array.from({length:24},()=>[]);
+  function r(c,x,y,w=1,h=1) {
+    for(let j=y;j<y+h;j++) for(let i=x;i<x+w;i++) px[j][i]=c;
+  }
+  function rows(c,y,...spans) {
+    for(let k=0;k<spans.length;k+=2) r(c,spans[k],y++,spans[k+1]);
+  }
+  function oval(c,x,y,rx,ry=rx) {
+    for(let j=-ry;j<=ry;j++) {
+      const w=Math.floor((rx+.35)*Math.sqrt(1-(j/(ry+.35))**2));
+      r(c,x-w,y+j,w*2+1);
+    }
+  }
+  function sparkle(x,y,c=white) {
+    r(c,x-2,y,5); r(c,x,y-2,1,5); r(white,x,y);
+  }
+  function eyes(y=12,x=8,d=8) {
+    for(const a of [x,x+d]) {r(ink,a-1,y,2,3); r(white,a-1,y);}
+  }
+  function bottle(top) {
+    r(ice,8,5,8,4); r(sky,14,5,2,4);
+    r(ice,6,8,12,2); r(ice,5,10,14,10); r(ice,6,20,12);
+    r(sky,16,8,2,3); r(sky,17,10,2,10); r(sky,6,19,12,2);
+    r(white,6,10,2,8); r(white,8,8,2,2); r(white,9,6,2,2);
+    r(ink,7,2,10,4); r(top,7,2,10,3); r(white,8,2,6); r(wine,15,3,2,2);
+  }
+  function face() {
+    r(cocoa,5,8,14,10); r(sand,4,13,16,3);
+    r(ochre,7,12,10,8); r(ochre,9,20,6);
+    r(sand,6,11,12,6); r(sand,8,17,8,2); r(sand,9,19,5);
+    r(blush,6,15,2,2); r(blush,16,15,2,2);
+    eyes(12); r(cocoa,11,17,2);
+  }
+  function smallBubble(x,y) {
+    oval(ink,x,y,3); oval(sky,x,y,2); r(ice,x-1,y-1,3,2); r(white,x-1,y-1);
+  }
+  function stone() {
+    rows(slate,5,9,7,7,11,6,13,5,14,4,16,4,16,3,18,3,18,2,19,2,19,2,19,3,17,4,15,6,11);
+    rows(gray,5,9,5,7,6,6,6,5,6,4,6,4,5,3,5,3,4,2,4,2,3,2,2);
+    rows(ink,11,19,2,18,3,18,3,17,4,15,6,14,6,9,10,6,11);
+    rows(ink,9,9,3,8,2,7,2,6,2,6,2,7,2,8,3);
+    rows(gray,10,12,4,11,3,10,3);
+    r(pale,8,7,3); r(pale,6,8,2); r(pale,5,9);
+  }
+  function gem(x,y,c,shade) {
+    rows(ink,y-1,x+1,3,x,5,x-1,7,x-1,7,x-1,7,x,5,x+1,3);
+    rows(c,y,x+1,3,x,5,x,5,x,5,x+1,3);
+    r(white,x+1,y+1,2); r(shade,x+3,y+2,2,2); r(shade,x+1,y+4,3);
+  }
+  switch(id) {
+    case 'seed':
+      r(pine,11,6,2,9); r(mint,11,7,1,5);
+      rows(green,2,16,5,14,7,13,8,13,7,12,7,13,4);
+      rows(mint,2,16,5,14,5,13,4,13,2);
+      r(pine,13,7,4); r(pine,17,6,2); r(white,16,3,2);
+      rows(green,4,4,4,4,6,4,7,5,7,6,5,8,3);
+      r(mint,4,4,4,2); r(mint,7,6,3); r(pine,8,8,3);
+      rows(brown,11,9,5,7,9,6,11,5,12,4,13,4,13,4,12,4,11,5,9,6,6);
+      rows(ochre,11,9,5,7,8,6,9,5,10,4,10,4,9,4,8,4,6,5,3);
+      rows(sand,12,8,5,7,4,6,3,5,3,5,2,5,2);
+      r(ivory,7,13,3); r(brown,11,13,2);r(brown,9,14,2); r(brown,8,15);
+      break;
+    case 'beehive':
+      r(brown,10,2,4,3);
+      for(const [x,y,h] of [[7,4,4],[5,7,4],[3,10,5],[2,14,4],[4,17,4]]) {
+        const w=24-2*x;
+        r(brown,x+1,y,w-2,h);r(orange,x,y+1,w,h-2);
+        r(gold,x+1,y,w-3,h-1);r(lemon,x+2,y,w-6);r(white,x+2,y+1,2);
+      }
+      oval(ochre,13,15,4);oval(cocoa,13,15,3);
+      r(ink,11,14,5,3); r(ink,12,13,3); r(ink,12,17,3);
+      break;
+    case 'honey':
+      r(orange,5,7,14,14);r(orange,3,9,18,10);r(gold,4,8,14,11);
+      r(brown,6,19,12);r(ochre,18,9,2,10);
+      r(lemon,4,9,2,8);r(white,5,10,1,4);r(ivory,7,11,10,6);r(ivory,8,10,8,8);
+      rows(orange,11,11,2,11,2,10,4,10,4,10,4,11,2);r(lemon,11,13,1,2);
+      r(cocoa,6,4,12,5);r(red,5,3,14,3);r(wine,15,3,4,3);r(white,6,3,8);
+      r(pink,5,6,14);r(orange,6,7,12);r(lemon,7,7,11);
+      r(lemon,14,8,2,2);r(lemon,17,7,2,5);r(white,17,8);
+      break;
+    case 'bear':
+      for(const x of [6,18]) {oval(ochre,x,6,3); oval(cocoa,x,6,2);}
+      oval(brown,12,13,9,8);oval(ochre,12,12,9,7);
+      rows(sand,5,9,7,8,4,6,3,5,2); r(sand,4,9,2,2);
+      eyes(10);r(red,5,13,3);r(red,16,13,3);
+      oval(ivory,12,16,4,3); r(cocoa,10,14,5,2);r(cocoa,11,16,3);
+      r(white,11,14);r(cocoa,12,17);r(cocoa,10,18,2);r(cocoa,13,18,2);
+      break;
+    case 'milk':
+      bottle(red);r(blue,5,11,14,6);r(teal,5,12,12,4);r(aqua,6,12,1,4);
+      rows(white,11,11,2,11,2,10,4,9,6,9,6,10,4);
+      r(ice,12,15,2);r(white,7,18,8);
+      break;
+    case 'cow':
+      r(gold,5,3,2,6);r(gold,17,3,2,6);r(lemon,5,3);r(lemon,17,3);
+      for(const x of [2,16]){r(slate,x,7,6,3);r(pink,x+1,8,4,3);}
+      oval(pale,12,13,8,7);oval(white,12,12,8,7);
+      rows(slate,5,9,3,7,5,6,5,5,6,5,5,5,4,6,2);
+      r(slate,17,8,2,2);r(slate,18,10,2,4);r(slate,17,12,2,2);
+      eyes(10,9,6);
+      r(wine,6,15,12,5);r(wine,8,20,8);
+      r(pink,6,15,12,4);r(pink,7,14,10);r(blush,8,14,7);
+      r(wine,8,16,2,2); r(wine,14,16,2,2);
+      break;
+    case 'cheese':
+      rows(lemon,4,13,3,11,7,9,11,7,13,6,15,4,17,2,19);
+      r(gold,2,11,19,9);r(orange,17,10,4,10);r(ochre,2,19,19);
+      r(orange,2,18,17);r(white,2,10,11);r(ivory,13,10,4);
+      r(gold,10,7,4,2);r(orange,10,7,4);r(gold,16,6,2);
+      oval(orange,7,15,2);r(ochre,6,13,3);r(ochre,5,14,1,2);
+      r(orange,12,12,3,2);r(ochre,12,12,3);r(orange,12,17,2,2);
+      r(ochre,18,14,2,3);r(white,3,11,1,5);
+      break;
+    case 'mouse':
+      for(const x of [6,17]){oval(gray,x,7,4,5);oval(pink,x,7,3);r(blush,x-2,5,3);}
+      oval(slate,12,13,7);oval(pale,12,13,7,6);r(gray,17,10,2,5);
+      r(white,9,8,4);r(white,8,9,2);eyes(11,9,6);
+      oval(white,12,17,4,3);r(red,10,15,4,2);r(wine,11,17,2);r(ink,11,18,2);
+      for(const x of [2,16]){r(ink,x,14,5);r(ink,x+1,17,5);}
+      r(gray,11,19,1,2);
+      break;
+    case 'chef':
+      face();r(wine,7,20,4,2);r(red,13,20,4,2);
+      r(ink,5,7,14,5);r(ice,5,5,14,6);
+      for(const x of [6,12,18]) oval(ice,x,x===12?5:6,3);
+      for(const x of [6,12,18]) oval(white,x-1,x===12?5:6,3);
+      r(white,6,7,9,3);r(pale,6,10,12);r(ice,8,6,1,3);r(ice,14,6,1,3);
+      r(cocoa,8,16,3,2); r(cocoa,13,16,3,2);r(cocoa,10,16,4);
+      r(sand,11,17,2); r(ivory,11,18,2);r(cocoa,7,16);r(cocoa,16,16);
+      break;
+    case 'beastmaster':
+      r(pine,4,8,16,12);r(green,6,18,12,4);
+      face();
+      for(const x of [5,18]) {oval(pine,x,6,3);r(mint,x-1,4,3,3);}
+      oval(pine,12,8,9,5);oval(green,12,7,8,4);
+      r(mint,8,4,7);r(mint,6,5,3);
+      r(ink,6,6,3,2);r(ink,15,6,3,2);r(gold,10,9,4,2);
+      r(white,6,6);r(white,15,6);r(mint,11,6,2,2);
+      r(sand,7,12,10,3);eyes(12,9,6);
+      for(const x of [5,17]) {r(white,x,10,2,3);r(ice,x+1,13);}
+      r(red,5,15,3);r(red,6,16,2);r(red,16,15,3);r(red,16,16,2);
+      r(gold,11,20,2,2);
+      break;
+    case 'egg':
+    case 'golden_egg': {
+      const shiny=id==='golden_egg';
+      rows(shiny?ochre:pale,2,10,4,9,6,8,8,7,10,7,10,6,12,6,12,5,14,5,14,4,16,4,16,4,16,4,16,4,16,5,14,5,14,6,12,7,10,9,6);
+      rows(shiny?gold:ivory,2,10,4,9,6,8,8,7,10,7,10,6,12,6,12,5,13,5,13,4,14,4,14,4,14,4,13,4,13,5,11,5,10,6,7);
+      oval(shiny?lemon:white,10,11,5,6);r(shiny?lemon:white,9,4,5,4);
+      if(shiny) {
+        r(orange,16,11,2,5);r(orange,14,16,3,2);r(orange,9,18,6);
+        sparkle(9,9);sparkle(19,5,lemon);r(white,6,13,2,2);r(white,13,6);
+      } else {r(white,10,3,3);r(white,7,7,4,4);r(sand,14,16,2);r(sand,16,14);}
+      break;
+    }
+    case 'chick':
+      r(orange,8,18,2,4);r(orange,14,18,2,4);r(orange,9,21,3);r(orange,15,21,3);
+      oval(gold,11,13,8,6);r(gold,2,11,4,4);
+      oval(lemon,12,9,7,6);r(lemon,10,2,2,3);r(lemon,14,2,2,3);
+      r(white,9,5,3);r(white,7,6,2,2);
+      r(ink,14,7,2,3);r(white,14,7);r(orange,18,10,4,2);r(red,18,12,2);
+      r(pink,12,11,3);r(lemon,8,13,9,4);
+      r(orange,6,14,5,2);r(gold,5,13,5,2);r(ivory,13,15,4,2);
+      break;
+    case 'chicken':
+      oval(pale,10,14,8,6);oval(white,10,13,7,5);
+      r(ice,2,8,3,7);r(white,2,8,2,3);r(ink,5,15,3);r(ink,8,16,2);
+      r(orange,7,20,4,2);r(orange,13,20,4,2);
+      oval(white,14,10,5,6);r(orange,18,9,4,2);r(wine,17,11,2,4);
+      r(red,17,11,1,2);r(ink,14,7,2,3);r(white,14,7);
+      r(wine,9,4,9,2);r(red,10,3,3,2);r(red,13,2,3,3);r(red,16,3,2,2);
+      r(pink,13,2,2);r(ice,6,12,5,3);r(white,6,12,4,2);
+      break;
+    case 'goose':
+      r(orange,9,19,5,3);r(orange,13,21,4);
+      oval(pale,10,16,8,4);oval(white,10,15,8,3);r(white,2,11,4,3);
+      r(pale,11,6,6,9);r(white,12,5,5,11);oval(white,14,6,4);
+      r(ink,14,4,2,3);r(white,14,4);r(orange,17,6,5,2);r(red,18,8,3);
+      r(gold,18,6,3);r(ice,5,15,6,2);r(sky,6,17,4);
+      r(red,11,10,6,2);r(wine,9,11,3,2);r(red,8,10,3,2);
+      break;
+    case 'bar_of_soap':
+      r(wine,3,11,18,8);r(wine,5,18,14,3);r(red,4,10,16,9);
+      r(pink,3,10,16,7);r(pink,5,8,14,9);r(pink,5,17,12,2);
+      r(blush,4,10,15,5);r(blush,6,9,11);r(white,6,9,7);r(white,4,11,2,3);
+      r(pink,8,11,7,2);r(red,9,11,5);r(white,8,13,7);
+      r(white,6,16,7);
+      smallBubble(17,6);smallBubble(7,5);r(ice,12,2,2,2);
+      break;
+    case 'bubble':
+      oval(blue,11,13,8);oval(teal,11,12,8);oval(ice,11,12,7);
+      oval(sky,12,13,6);oval(ice,11,12,5);r(aqua,9,18,5);
+      r(lilac,15,15,3,2);r(lilac,13,17,3);r(white,14,16,2);
+      r(white,6,9,3,3);r(white,8,7,3,2);r(white,12,7,1,2);r(white,6,13);
+      smallBubble(18,5);r(white,3,3,2,2);
+      break;
+    case 'goldfish':
+      rows(orange,7,2,2,2,4,2,5,3,5,4,5,4,5,4,5,3,5,2,5,2,4,2,2);
+      rows(gold,8,2,2,3,2,4,2);rows(gold,14,4,2,3,2,2,2);
+      r(red,11,4,5,4);r(orange,9,5,4,3);r(wine,7,11,2,3);
+      r(red,11,17,5,3);r(wine,13,19,2,2);
+      oval(red,14,12,7,6);oval(orange,14,11,6,5);
+      r(gold,10,8,5,2);r(lemon,12,7,3);r(ivory,13,15,6,2);r(ivory,15,14,5);
+      r(white,15,9,4,4);r(ink,16,10,2,3);r(white,17,10);
+      r(wine,20,13,2);r(wine,10,12,3,2);r(red,9,11,3,2);r(gold,10,11,2);
+      break;
+    case 'coal':
+      stone();r(ink,12,6,3,3);r(ink,15,7,3,3);r(ink,17,9,2);
+      rows(slate,3,12,3,10,6,10,7,11,6,13,4,14,3);
+      r(gray,12,3,3);r(gray,11,4,2);r(ice,11,4);r(pale,6,8);
+      r(ink,15,12,1,4);r(ink,13,15,3);r(gray,7,16,3);
+      r(ink,4,19,3,2);r(slate,4,19,2);r(slate,18,19,2,2);
+      break;
+    case 'diamond':
+      rows(blue,4,6,12,5,14,4,16,3,18,2,20,2,20,3,18,4,16,5,14,6,12,7,10,8,8,9,6,10,4,11,2);
+      rows(teal,4,6,12,5,14,4,16,3,18,2,20);
+      rows(ice,4,7,10,8,8,9,6,10,4,11,2);
+      rows(aqua,5,6,2,5,3,4,4,3,5);
+      rows(sky,10,3,5,4,4,5,4,6,3,7,3,8,2,9,2);
+      rows(teal,10,9,6,9,6,9,6,10,4,10,4,10,4,11,2,11,2,11,2);
+      r(aqua,9,10,2,3);r(white,3,9,12);r(ice,15,9,6);
+      r(white,6,5,2);r(white,5,6);r(white,4,10,2);
+      break;
+    case 'ore':
+      stone();gem(11,10,lilac,violet);r(white,12,11,2);
+      r(lilac,5,14,2,2);r(violet,6,15);r(white,5,14);
+      break;
+    case 'big_ore':
+      stone();r(slate,2,16,20,3);r(ink,4,19,16,2);r(gray,3,16,3,2);
+      gem(5,7,pink,red);gem(11,3,pink,wine);gem(16,8,red,wine);
+      gem(9,13,orange,red);r(lemon,10,15);r(white,10,14,2);
+      break;
+    case 'miner':
+      face();r(brown,7,16,10,3);r(brown,9,18,6,3);r(ivory,10,16,4);
+      r(blue,5,19,4,3);r(blue,15,19,4,3);
+      oval(orange,12,9,8,6);r(gold,5,6,13,5);r(gold,7,4,10,5);
+      r(ink,3,10,18,2);r(gold,3,9,18,2);r(lemon,4,9,14);
+      r(lemon,6,6,2,2);r(orange,7,9,2,2);r(orange,15,9,2,2);
+      oval(ink,12,6,4);oval(slate,12,6,3);oval(aqua,12,6,2);r(white,11,5,3,2);
+      r(sand,6,12,12,3);r(pink,6,15,2);r(pink,16,15,2);
+      eyes(12,9,6);
+      break;
+    case 'archaeologist':
+      face();r(pine,5,19,5,3);r(pine,14,19,5,3);r(mint,6,19,2);r(mint,16,19,2);
+      r(brown,5,5,14,4);r(ochre,7,3,10,3);r(ochre,6,4,12,3);
+      r(sand,7,4,5,2);r(sand,8,3,7);r(ivory,7,5,2);
+      r(cocoa,5,7,14,2);r(ink,3,9,18,2);r(ochre,2,8,20,2);
+      r(sand,3,8,16);r(gold,12,7,3,2);r(white,12,7);
+      r(ink,5,12,6,4);r(ink,13,12,6,4);r(ink,10,13,4);
+      r(ice,6,13,4,2);r(ice,14,13,4,2);r(ink,8,13,1,2);r(ink,15,13,1,2);
+      r(white,6,13);r(white,17,13);r(cocoa,10,17,4);r(cocoa,11,18,2);
+      break;
+    case 'pearl':
+      oval(purple,12,12,9);oval(violet,12,12,9,8);oval(lilac,11,11,8);
+      oval(blush,12,11,7);oval(ivory,11,10,6);oval(white,10,9,5);
+      r(pink,16,13,2,3);r(pink,14,15,3,2);
+      r(ice,6,13,3,2);r(ice,8,15,4,2);r(aqua,11,17,3);r(white,14,17,2);
+      r(white,5,8,2,4);r(white,7,6,2,3);
+      sparkle(19,4,lemon);
+      break;
+    default: return false;
+  }
+  for(let y=0;y<24;y++) for(let x=0;x<24;x++) {
+    const color=px[y][x];
+    if(!color&&!px[y-1]?.[x]&&!px[y+1]?.[x]&&!px[y][x-1]&&!px[y][x+1]) continue;
+    ctx.fillStyle=color||ink;
+    ctx.fillRect(x,y,1,1);
+  }
+  return true;
+}
+
+// 类型及组名依 Trampoline Tales 的 Symbol Type and Group Index。
+// role 是本课选定的主要用途。edges 只连样本内的类型，方向是规则持有者 → 作用对象或产物。
+const symbols = [
+  {
+    id: 'flower', name: '花', en: 'Flower', rarity: 'C', base: 1,
+    groups: ['plant','farmerlikes','beelikes'], role: '底材',
+    rule: '每次给 1 枚金币，本身没有主动效果。',
+    note: '同一朵花挨着雨和太阳，单格就能从 1 变成 1 × 2 × 5 = 10。检查这类符号时，要找出所有能改变它的邻居。',
+    edges: []
+  },
+  {
+    id: 'bee', name: '蜜蜂', en: 'Bee', rarity: 'C', base: 1,
+    groups: ['organism','animal'], role: '放大',
+    rule: '相邻的花、蜂巢和蜂蜜收益 ×2。每挨着一个这样的目标，蜜蜂自身还多给 1 枚。',
+    note: '挨着一朵花和一份蜂蜜时，蜜蜂给 3，花给 2，蜂蜜给 6。三格合计 11，其中只有 5 来自基础值。',
+    edges: [['flower','×2，自身+1'],['beehive','×2，自身+1'],['honey','×2，自身+1']]
+  },
+  {
+    id: 'rain', name: '雨', en: 'Rain', rarity: 'U', base: 2,
+    groups: [], role: '放大',
+    rule: '相邻的花收益 ×2，相邻种子的生长几率提高 50%。',
+    note: '一场雨同时挨着 3 朵花，四格共给 2 + 3 × 2 = 8。只移动雨，离开全部花，四格便降到 5。',
+    edges: [['flower','×2'],['seed','生长几率↑']]
+  },
+  {
+    id: 'sun', name: '太阳', en: 'Sun', rarity: 'R', base: 3,
+    groups: [], role: '放大',
+    rule: '相邻的花收益 ×5，相邻种子的生长几率提高 50%。',
+    note: '第一颗太阳让一朵花多给 4 枚，第二颗再让它从 5 涨到 25。设计倍率时，至少要测一次重复拿取。',
+    edges: [['flower','×5'],['seed','生长几率↑']]
+  },
+  {
+    id: 'seed', name: '种子', en: 'Seed', rarity: 'C', base: 1,
+    groups: ['farmerlikes'], role: '成长',
+    rule: '每次有 25% 的概率长成一种植物，可能是花或水果。',
+    note: '按独立判定算，4 次内长成的概率是 1 − 0.75⁴ ≈ 68.4%。这只是长成任意植物的概率，指定要花还得再过一道筛选。',
+    edges: [['flower','可能长成']]
+  },
+  {
+    id: 'beehive', name: '蜂巢', en: 'Beehive', rarity: 'R', base: 3,
+    groups: ['spawner0','beelikes','triggerchance'], role: '生产',
+    rule: '每次有 10% 的概率添加 1 份蜂蜜。',
+    note: '独立判定 10 次，平均产出 1 份蜂蜜，却仍有 0.9¹⁰ ≈ 34.9% 的概率一份也没有。只靠蜂巢供养熊，可能迟迟等不到收入。',
+    edges: [['honey','10% 生成']]
+  },
+  {
+    id: 'honey', name: '蜂蜜', en: 'Honey', rarity: 'R', base: 3,
+    groups: ['food','beelikes'], role: '底材',
+    rule: '每次给 3 枚金币，本身没有主动效果。',
+    note: '蜂蜜既是食物，也是蜜蜂的目标。让它挨着厨师和蜜蜂，一格可给 3 × 2 × 2 = 12。若熊把它吃掉，往后就少了一个能被翻两次的目标。',
+    edges: []
+  },
+  {
+    id: 'bear', name: '熊', en: 'Bear', rarity: 'U', base: 2,
+    groups: ['organism','animal'], role: '消耗',
+    rule: '摧毁相邻的蜂蜜，每摧毁 1 份，熊额外给 40 枚。',
+    note: '只比较额外奖励与未来基础收益，留下蜂蜜需要再结算 14 次才能累计 42 枚，超过立刻兑现的 40 枚。若每次都被蜜蜂翻倍，则只需 7 次。',
+    edges: [['honey','摧毁 +40']]
+  },
+  {
+    id: 'milk', name: '牛奶', en: 'Milk', rarity: 'C', base: 1,
+    groups: ['food','omelettestuff','farmerlikes'], role: '底材',
+    rule: '每次给 1 枚金币，本身没有主动效果。',
+    note: '厨师按食物组匹配牛奶，猫却直接指定牛奶。新建一种食物时，它可以直接吃到厨师的翻倍，仍要另写规则才能被猫喝掉。',
+    edges: []
+  },
+  {
+    id: 'cat', name: '猫', en: 'Cat', rarity: 'C', base: 1,
+    groups: ['organism','animal','witchlikes','raritymod'], role: '消耗',
+    rule: '摧毁相邻的牛奶，每摧毁 1 份，猫额外给 9 枚。',
+    note: '同一只猫挨着两份牛奶，猫这一格给 1 + 2 × 9 = 19。下次若没有新牛奶，猫又回到 1。',
+    edges: [['milk','摧毁 +9']]
+  },
+  {
+    id: 'cow', name: '奶牛', en: 'Cow', rarity: 'R', base: 3,
+    groups: ['organism','animal','farmerlikes','spawner0','triggerchance'], role: '生产',
+    rule: '每次有 5% 的概率添加 1 份牛奶。',
+    note: '假设每份奶最终都由一只猫喝掉，仅看猫的额外奖励，每次产奶判定平均对应 0.05 × 9 = 0.45 枚。临近交租时还得扣掉来不及喝的部分。',
+    edges: [['milk','5% 生成']]
+  },
+  {
+    id: 'cheese', name: '奶酪', en: 'Cheese', rarity: 'C', base: 1,
+    groups: ['food','omelettestuff','richlikes','farmerlikes'], role: '底材',
+    rule: '每次给 1 枚金币，本身没有主动效果。',
+    note: '同样是 1 枚的食物，奶酪和牛奶都能被厨师翻倍。换成老鼠时，只有奶酪能换来 20 枚额外奖励。',
+    edges: []
+  },
+  {
+    id: 'mouse', name: '老鼠', en: 'Mouse', rarity: 'C', base: 1,
+    groups: ['organism','animal'], role: '消耗',
+    rule: '摧毁相邻的奶酪，每摧毁 1 份，老鼠额外给 20 枚。',
+    note: '若 10 次出场只吃到 1 份奶酪，老鼠平均给 (10 + 20) ÷ 10 = 3 枚。实测时记录每 10 次能吃到几份，比只看单次奖励更有用。',
+    edges: [['cheese','摧毁 +20']]
+  },
+  {
+    id: 'chef', name: '厨师', en: 'Chef', rarity: 'R', base: 2,
+    groups: ['organism','human','doglikes'], role: '放大',
+    rule: '所有相邻食物的收益 ×2。',
+    note: '只挨着 1 份牛奶，多赚 1 枚。换成 1 颗金蛋，多赚 4 枚。设计新食物时，它的基础值也决定了厨师能多赚多少。',
+    edges: [['honey','×2'],['milk','×2'],['cheese','×2'],['egg','×2'],['golden_egg','×2']]
+  },
+  {
+    id: 'beastmaster', name: '驯兽师', en: 'Beastmaster', rarity: 'R', base: 2,
+    groups: ['organism','human','doglikes'], role: '放大',
+    rule: '所有相邻动物的收益 ×2。',
+    note: '蜜蜂挨着花时自身先得到 1 + 1，驯兽师再把它放大到 4。花仍给 2，驯兽师无法直接翻倍植物。',
+    edges: [['bee','×2'],['bear','×2'],['cat','×2'],['cow','×2'],['mouse','×2'],['chick','×2'],['chicken','×2'],['goose','×2'],['goldfish','×2']]
+  },
+  {
+    id: 'egg', name: '鸡蛋', en: 'Egg', rarity: 'C', base: 1,
+    groups: ['food','omelettestuff','chickenstuff','farmerlikes','triggerchance'], role: '成长',
+    rule: '每次有 10% 的概率变成小鸡。',
+    note: '变成小鸡前后都值 1 枚，接受翻倍的伙伴却从厨师换成了驯兽师。计算转化价值时，要把原先会失去的加成一同算进去。',
+    edges: [['chick','10% 变成']]
+  },
+  {
+    id: 'chick', name: '小鸡', en: 'Chick', rarity: 'U', base: 1,
+    groups: ['organism','animal','bird','chickenstuff','farmerlikes','triggerchance'], role: '成长',
+    rule: '每次有 10% 的概率变成母鸡。',
+    note: '若交租前还剩 5 次独立判定，来得及长大的概率只有 1 − 0.9⁵ ≈ 41%。还要等母鸡下蛋的话，时间会更紧。',
+    edges: [['chicken','10% 变成']]
+  },
+  {
+    id: 'chicken', name: '母鸡', en: 'Chicken', rarity: 'R', base: 2,
+    groups: ['organism','animal','spawner0','spawner1','bird','chickenstuff','farmerlikes','triggerchance'], role: '生产',
+    rule: '每次有 5% 的概率添加 1 颗鸡蛋，另有 1% 的概率添加 1 颗金蛋。',
+    note: '100 次判定平均产生 5 颗鸡蛋、1 颗金蛋。普通蛋能再长成母鸡，金蛋停在固定收益。测试长局时，要跟踪母鸡总数。',
+    edges: [['egg','5% 生成'],['golden_egg','1% 生成']]
+  },
+  {
+    id: 'golden_egg', name: '金蛋', en: 'Golden Egg', rarity: 'R', base: 4,
+    groups: ['food','chickenstuff','farmerlikes','omelettestuff'], role: '底材',
+    rule: '每次给 4 枚金币，不会孵化。',
+    note: '厨师能把金蛋翻到 8 枚。金蛋虽由动物产出，自己却没有动物标签，所以驯兽师无法给它翻倍。',
+    edges: []
+  },
+  {
+    id: 'goose', name: '鹅', en: 'Goose', rarity: 'C', base: 1,
+    groups: ['organism','animal','bird','spawner0','triggerchance'], role: '生产',
+    rule: '每次有 1% 的概率添加 1 颗金蛋。',
+    note: '连续 20 次独立判定，至少得到 1 颗金蛋的概率约为 18.2%。多数这样的短局里，鹅只能靠每次 1 枚的底薪贡献收入。',
+    edges: [['golden_egg','1% 生成']]
+  },
+  {
+    id: 'bar_of_soap', name: '肥皂', en: 'Bar of Soap', rarity: 'U', base: 1,
+    groups: [], role: '生产',
+    rule: '每次出场添加 1 个泡泡。自身给钱 3 次后自毁。',
+    note: '假设肥皂出场 3 次、每个泡泡都完整给钱 3 次，不算其他加成，这条链合计 3 × 1 + 3 × 3 × 2 = 21 枚。收益分散在多次结算里。',
+    edges: [['bubble','每次生成 1']]
+  },
+  {
+    id: 'bubble', name: '泡泡', en: 'Bubble', rarity: 'C', base: 2,
+    groups: ['toddlerlikes'], role: '限时',
+    rule: '自身给钱 3 次后自毁。',
+    note: '自然到期合计 6 枚，恰好抵得上 1 枚底材的 6 次出场。泡泡把收入集中在前 3 次，之后自动腾出位置。',
+    edges: []
+  },
+  {
+    id: 'goldfish', name: '金鱼', en: 'Goldfish', rarity: 'C', base: 1,
+    groups: ['organism','animal','poslikes'], role: '消耗',
+    rule: '摧毁相邻的泡泡，每摧毁 1 个，金鱼额外给 15 枚。',
+    note: '假设金鱼和新泡泡连续 3 次都能上盘，每次独立、均匀摆放。按单次相邻率 11/38 算，至少相遇一次的概率约 64.1%。',
+    edges: [['bubble','摧毁 +15']]
+  },
+  {
+    id: 'coal', name: '煤', en: 'Coal', rarity: 'C', base: 0,
+    groups: ['time_machine'], role: '成长',
+    rule: '基础收益为 0，经过 20 转后变成钻石。',
+    note: '若等待期少拿了 20 枚，单颗钻石每次比 1 枚底材多给 4 枚，需再出场 5 次才能补回差额。收益要按回本时间看。',
+    edges: [['diamond','20 转后变成']]
+  },
+  {
+    id: 'diamond', name: '钻石', en: 'Diamond', rarity: 'V', base: 5,
+    groups: ['gem','counted','eachother'], role: '成长',
+    rule: '盘面每有 1 颗其他钻石，这颗钻石就多给 1 枚，无需相邻。',
+    note: '同场有 n 颗时，合计 n × (5 + n − 1)。两颗给 12，三颗给 21。新加的第三颗让总额增加 9，已有的两颗也跟着涨。',
+    edges: [['diamond','同场其他 +1']]
+  },
+  {
+    id: 'ore', name: '矿石', en: 'Ore', rarity: 'C', base: 1,
+    groups: ['minerlikes','archlikes','anvillikes','ore','kyle'], role: '生产',
+    rule: '被摧毁时添加 1 颗随机宝石。',
+    note: '矿工敲碎矿石，矿工拿 20 枚奖励，矿石再产出 1 颗宝石。若用移除代币清走矿石，就没有这颗宝石。',
+    edges: [['pearl','可能产出'],['diamond','可能产出']]
+  },
+  {
+    id: 'big_ore', name: '大矿石', en: 'Big Ore', rarity: 'U', base: 2,
+    groups: ['minerlikes','archlikes','anvillikes','ore','kyle'], role: '生产',
+    rule: '被摧毁时添加 2 颗随机宝石。',
+    note: '只看这一次交换，消失 1 块大矿石，新增 2 颗宝石，符号池净增 1。若原有 20 个符号，下转就有 1 个无法上盘。',
+    edges: [['pearl','可能产出'],['diamond','可能产出']]
+  },
+  {
+    id: 'miner', name: '矿工', en: 'Miner', rarity: 'C', base: 1,
+    groups: ['organism','human','doglikes'], role: '消耗',
+    rule: '摧毁相邻的矿石和大矿石，每摧毁 1 块，矿工额外给 20 枚。',
+    note: '相邻一块矿石和一块大矿石，矿工这格给 1 + 20 + 20 = 41。两块矿一共再产出 3 颗宝石，宝石的价值另算。',
+    edges: [['ore','摧毁 +20'],['big_ore','摧毁 +20']]
+  },
+  {
+    id: 'archaeologist', name: '地质学家', en: 'Geologist', rarity: 'R', base: 2,
+    groups: ['organism','human','doglikes','scaler'], role: '成长',
+    rule: '摧毁相邻的矿石、大矿石、珍珠、蓝宝石和闪亮鹅卵石。每摧毁 1 个，自身永久多给 1 枚。',
+    note: '只比吃掉同一块矿带来的奖励。矿工一次拿 20 枚，地质学家要让这笔永久 +1 生效 20 次才追平。越早吃到，越有时间回本。',
+    edges: [['ore','摧毁，永久+1'],['big_ore','摧毁，永久+1'],['pearl','摧毁，永久+1']]
+  },
+  {
+    id: 'pearl', name: '珍珠', en: 'Pearl', rarity: 'C', base: 1,
+    groups: ['gem','archlikes','poslikes'], role: '底材',
+    rule: '每次给 1 枚金币，本身没有主动效果。',
+    note: '珍珠被地质学家吃掉后，少了每次 1 枚的珍珠，多了每次 +1 的永久加成。两者原本都能出场时，基础收入持平，位置却省下了一个。',
+    edges: []
+  }
+];
+// Hand-drawn pixel illustrations. All coordinates are in integer pixels.
+const ink='#172343', ivory='#fffef3', gold='#ffbf26', yellow='#ffe453', pumpkin='#f58826', rust='#c3532a', red='#f54e52', teal='#29b783', cobalt='#3156ed', sky='#9acafa';
+function pen(c){
+  const rect=(color,x,y,w=1,h=1)=>{c.fillStyle=color;c.fillRect(x,y,w,h)};
+  const line=(color,x,y,u,v,k=1)=>{let n=Math.max(Math.abs(x-u),Math.abs(y-v))||1;for(let i=0;i<=n;i++)rect(color,Math.round(x+(u-x)*i/n),Math.round(y+(v-y)*i/n),k,k)};
+  const path=(color,p,k=1)=>{for(let j=2;j<p.length;j+=2)line(color,p[j-2],p[j-1],p[j],p[j+1],k)};
+  function poly(color,p,outline=null,k=1){
+    let ys=p.filter((_,i)=>i%2);
+    for(let y=Math.min(...ys);y<=Math.max(...ys);y++){
+      let xs=[];
+      for(let i=0,j=p.length-2;i<p.length;j=i,i+=2){
+        let a=p[i+1],b=p[j+1];
+        if((y<a)!=(y<b))xs.push(p[i]+(y-a)*(p[j]-p[i])/(b-a));
+      }
+      xs.sort((a,b)=>a-b);
+      for(let j=0;j<xs.length;j+=2)rect(color,Math.round(xs[j]),y,Math.round(xs[j+1])-Math.round(xs[j])+1);
+    }
+    path(outline||color,[...p,p[0],p[1]],k)
+  }
+  function oval(color,x,y,rx,ry=rx){
+    for(let j=-ry;j<=ry;j++){const d=Math.floor((rx+.5)*Math.sqrt(1-(j/(ry+.45))**2));rect(color,x-d,y+j,d*2+1)}
+  }
+  function disk(color,x,y,r,s=r,k=1,out=ink){oval(out,x,y,r,s);oval(color,x,y,r-k,s-k)}
+  return [rect,line,path,poly,oval,disk]
+}
+function draw(id,c){
+  const [r,l,p,f,o,d]=pen(c);
+  if(id==='cat'){
+    f(gold,[3,3,5,3,9,7,14,7,18,3,20,3,20,11,22,14,22,17,19,20,15,21,8,21,4,20,1,17,1,14,3,11],ink);
+    f(ivory,[5,14,9,14,11,12,12,12,14,14,18,14,20,17,17,20,6,20,3,17]);
+    f(red,[5,6,5,10,8,9]);f(red,[18,6,18,10,15,9]);
+    r(pumpkin,9,8,2,2);r(pumpkin,12,8,2,3);r(ink,6,12,2,3);r(ink,16,12,2,3);
+    r('#ff9e83',4,15,3,1);r('#ff9e83',17,15,3,1);r(ink,11,15,2);p(ink,[9,16,10,17,11,17,12,16,13,17,14,17,15,16]);
+  }else if(id==='coin'){
+    d(pumpkin,11,12,9,10);o(gold,11,11,8,8);o(yellow,11,10,7,7);o(pumpkin,11,11,6,6);o(gold,11,12,5,5);r('#b35621',10,8,3,8);r(yellow,11,8,2,7);r(ivory,6,5,4);r(ivory,5,6,2,2);r(ivory,15,16,2,1);
+  }else if(id==='bee'){
+    p(ink,[15,10,16,6,18,4,19,4]);r(ink,18,3,2,2);p(ink,[17,10,20,8,22,8]);r(ink,21,7,2,2);
+    d('#c1eaff',7,7,4,4);d(ivory,11,6,3,4);r(ivory,5,5,3,2);
+    f(ink,[1,16,5,13,5,17]);d(pumpkin,12,14,9,6);o(yellow,12,13,8,4);
+    p(ink,[8,9,6,12,6,15,8,18],2);p(ink,[12,9,10,12,10,16,12,18],2);r(ink,16,12,2,3);r(red,17,15,2);r(ink,16,20,1,2);r(ink,11,20,1,2);
+  }else if(id==='flower'){
+    r(ink,10,12,3,10);r(teal,11,12,1,10);
+    f(teal,[11,20,7,16,3,16,4,19,8,21,11,21],ink);
+    f(teal,[12,19,16,15,20,15,19,19,15,21,12,21],ink);
+    let pts=[[11,4],[16,6],[16,11],[11,13],[6,11],[6,6]];
+    for(let [x,y] of pts)o(ink,x,y,4,3);
+    for(let [x,y] of pts){o(red,x,y,3,2);r('#ff9484',x-1,y-1,2)}
+    d(yellow,11,8,4);r(pumpkin,9,10,5);r(ivory,10,6,2)
+  }else if(id==='rain'){
+    for(let x of [6,12,18]){l(cobalt,x,17,x-2,21,2);r(sky,x,18,1,2)}
+    for(let [x,y,a] of [[6,11,5],[11,8,6],[17,11,5]])o(ink,x,y,a);
+    for(let [x,y,a] of [[6,11,4],[11,8,5],[17,11,4]])o(ivory,x,y,a);
+    r(sky,4,13,16,2);r(sky,3,12,4);r(sky,15,11,6,2);r(sky,18,9,2,2);r(ink,4,15,16);
+  }else if(id==='sun'){
+    for(let i=0;i<8;i++){
+      const x=Math.round(9*Math.cos(i*Math.PI/4)),y=Math.round(9*Math.sin(i*Math.PI/4));
+      r(ink,10+x,10+y,4,4);r(gold,11+x,11+y,2,2)
+    }
+    d(gold,11,11,7);o(yellow,11,10,6,5);r(ivory,8,7,3);r(ink,8,10,1,3);r(ink,14,10,1,3);r(rust,10,13,3,1);
+  }else if(id==='cherry'){
+    p(ink,[5,15,8,10,14,4,15,4,18,17],2);f(teal,[12,5,7,2,2,2,5,6,9,7],ink);d('#ad2540',6,15,5);d('#ad2540',17,17,5);o(red,6,14,4,3);o(red,17,16,4,3);r(ivory,3,13,2,2);r(ivory,14,15,2,2)
+  }else if(id==='mint'){
+    f(teal,[11,19,11,10,15,6,22,4,21,12,16,17],ink);f('#78d267',[12,19,5,16,2,11,2,5,8,6,13,11],ink);p(ink,[12,22,12,17,18,10]);l(ink,12,17,6,10);r('#c4f78c',4,7,2,4);
+  }else if(id==='pot'||id==='tea'){
+    d(ivory,18,13,5,5);d('#e4f0ff',18,13,3,3);
+    if(id==='pot'){
+      f(sky,[9,13,4,9,1,9,6,17,9,17],ink);d(cobalt,13,14,7,7);o('#688efa',13,13,6,5);d(gold,13,4,2);d(sky,13,7,6,2);r(ivory,9,12,2,3);r(yellow,11,17,6);
+    }else{
+      f(ivory,[2,9,18,9,17,16,14,20,6,20,3,16],ink);d('#54b57d',10,9,8,2);r(sky,5,16,3,2);r(ink,4,21,14);for(let x of [7,11,15])p('#7e95bc',[x,5,x-1,3,x,1])
+    }
+  }else if(id==='L'){
+    f('#bedbff',[2,5,21,5,21,18,2,18],ink);f(ivory,[2,18,11,10,12,10,21,18],ink);
+    f(ivory,[2,5,21,5,12,13,11,13],ink);d(red,11,12,2,2);r('#ffb59a',11,11)
+  }else if(id==='B'){
+    r(ink,10,2,2,15);f(ivory,[12,3,19,12,12,12],ink);f(red,[9,5,2,13,9,13],ink);
+    f(pumpkin,[1,15,22,15,18,19,5,19],ink);r(gold,4,16,15);
+    for(let x of [2,8,14])p(cobalt,[x,21,x+2,20,x+4,21],2)
+  }else if(id==='S'){
+    d('#fc7358',12,6,5);r(ink,9,9,7,6);r(red,10,8,5,6);r(ink,3,13,18,6);r(pumpkin,4,14,16,3);r(ink,5,19,14,2);r(red,4,22,16);r(ivory,10,3,3)
+  }else if(id==='D'){
+    r(ink,10,1,4,20);r(ink,7,20,10,2);
+    f(yellow,[6,7,17,7,16,14,14,16,9,16,7,14],ink);f(cobalt,[5,6,11,2,12,2,18,6,18,7,5,7],ink);r(ink,11,8,1,7);r(ivory,8,8,2,5);r(gold,2,10,2,2);r(gold,20,10,2,2);
+
+  }else if(id==='logo'){
+    f(cobalt,[2,8,6,8,6,5,10,5,10,8,14,8,14,5,18,5,18,8,21,8,21,12,23,12,23,19,20,19,17,16,6,16,3,19,0,19,0,12,2,12],ink);
+    r(ivory,4,11,5,1);r(ivory,6,9,1,5);r(yellow,14,12,2,2);r(ivory,17,10,2,2);
+  }else drawExtra(id,c)
+}
+function sprite(id){
+  const cv=document.createElement('canvas');cv.width=cv.height=24;
+  draw(id,cv.getContext('2d'));return cv
+}
+function paintCover(){
+  const c=document.querySelector('#cover').getContext('2d');
+  const [r,l,p,f,o,d]=pen(c);
+  c.imageSmoothingEnabled=false;
+  function stamp(id,x,y,w,flip=false){
+    c.save();c.translate(x,y);if(flip){c.translate(w,0);c.scale(-1,1)}c.drawImage(sprite(id),0,0,w,w);c.restore()
+  }
+  const navy='#162048',blue='#284cdb',dark='#22368f',light='#729afb',cream='#fff8dd',tan='#efc380',umber='#ad713c',orange='#ff9f36',peach='#ffcc68',pink='#ff8680';
+  function spark(x,y,s,color=gold,edged=false){
+    if(edged)f(color,[x-s,y,x-2,y-1,x,y-s,x+2,y-1,x+s,y,x+2,y+1,x,y+s,x-2,y+1],ink)
+    else{r(color,x-1,y-s,2,s*2);r(color,x-s,y-1,s*2,2);r(color,x-2,y-2,4,4)}
+  }
+  // Print dots and glints
+  for(let y=0;y<127;y+=4)for(let x=14;x<233;x+=4)if(((x-123)/102)**2+((y-78)/59)**2<1)r('#cdd7f9',x+(y%8?0:2),y)
+  o('#e3e5f2',126,143,87,7);o('#c2cef4',125,141,74,5);
+  r('#c2cef4',20,141,24);r('#c2cef4',201,141,17);r('#c2cef4',17,141,2);r('#c2cef4',222,141,3);
+  // Bound cover, gold page edges, and gutter
+  f(dark,[25,125,48,91,118,96,190,90,218,125,218,132,137,145,133,149,113,149,109,146,25,134],navy,2);
+  f(blue,[25,126,44,87,117,94,194,87,218,124,218,128,132,141,113,141,25,130],navy,2);
+  p(light,[28,127,114,138,119,142,130,142,136,138,214,125],2);
+  f(tan,[32,122,48,90,116,95,191,90,212,122,212,125,135,138,131,141,114,141,107,138,32,127],navy,2);
+  p(umber,[36,125,81,128,106,134,115,138,130,138,139,134,207,123]);
+  f(cream,[32,120,48,86,114,95,189,85,210,119,210,121,144,130,127,137,115,137,101,131,74,126,32,124],navy);
+  f('#f1dba9',[37,118,49,84,119,94,187,83,207,119,166,121,137,129,122,136,108,133,79,124,36,121],navy);
+  f(cream,[39,116,49,80,73,80,101,84,120,94,138,85,163,80,188,80,204,115,183,115,157,119,135,126,122,134,101,127,83,122,63,118],navy,2);
+  f('#ffe7b9',[120,95,145,85,175,82,187,82,200,113,178,114,150,120,132,127,122,133]);
+  f(ivory,[129,96,147,86,166,82,186,82,198,111,168,113,145,119,128,127]);
+  f(ivory,[52,82,75,82,98,86,114,93,114,126,90,119,64,114,42,114]);
+  p(umber,[120,97,121,128,122,134]);
+  f(red,[151,122,164,119,174,143,166,141,161,147],navy);
+  l('#ff9286',154,123,162,141,2);
+  p('#d2b47b',[47,112,71,113,92,118,109,124]);p('#d2b47b',[136,123,149,118,169,114,189,112]);
+  // Small diagrams in the open book
+  for(let j=0;j<3;j++)p('#b3c9ec',[55-j*2,101+j*4,67-j*2,101+j*4,77-j*2,103+j*4],2);
+  p('#b3c9ec',[153,110,164,108,183,106],2);p('#b3c9ec',[151,114,165,111,180,110],2);
+  // Curled tail
+  const tail=[94,86,82,86,77,81,74,66,69,60,62,59,56,63,56,68];
+  for(const [k,t] of [[navy,14],[orange,10],[gold,7]])p(k,tail.map(v=>v-Math.floor(t/2)),t);
+  f(rust,[66,56,69,55,71,57,67,61]);f(rust,[71,67,78,65,79,69]);r(cream,52,66,8,5);r(cream,54,71,4);
+  // Body & scarf
+  d(orange,116,87,33,18,2);o(cream,116,91,20,13);
+  f(cobalt,[89,74,139,73,142,84,124,90,117,95,93,86],ink,2);p('#6797fc',[94,81,111,88,120,88,136,82],2);
+  d(gold,118,93,6,6,2);r(yellow,115,90,6,3);r(ink,117,94,2,3);
+  // Cat silhouette
+  f(orange,[83,48,83,26,85,21,89,21,104,32,112,31,125,31,131,32,145,20,149,20,152,25,152,47,157,55,157,68,152,76,145,80,125,84,104,84,87,80,80,75,77,69,77,56],ink,2);
+  f(gold,[86,46,86,25,90,25,103,35,117,33,131,34,146,23,149,25,149,47,154,55,154,65,148,71,88,71,80,66,80,55]);
+  f(pink,[89,29,100,38,89,43],ink);f(pink,[136,37,147,28,147,42],ink);
+  p(peach,[91,45,104,37,113,35,124,35,138,39,145,45],3);
+  for(let i=0;i<3;i++){let x=105+i*10,y=i===1?46:42;f(rust,[x,34,x+5,34,x+4,y,x+2,y,x,y-4])}
+  f(rust,[79,56,88,58,79,61]);f(rust,[154,56,145,59,154,61]);
+  f(cream,[81,69,84,65,98,62,107,59,113,52,120,52,126,59,134,63,148,65,153,69,149,75,141,79,122,82,107,82,91,79,84,75]);
+  p(ivory,[90,68,99,66,108,63,114,56,119,56,125,63,140,68],3);
+  // Eyes and smile
+  for(let x of [99,134]){
+    o(ink,x,55,4,6);r(ivory,x-2,51,3,3);r('#79543e',x,58,2,2);o(pink,x+(x<115?-4:4),66,5,2)
+  }
+  f(ink,[110,66,115,64,118,64,124,66,122,72,120,74,115,74,112,72]);r(red,115,70,6,3);
+  p(ink,[106,64,109,66,112,66,116,63,120,66,124,66,127,64],2);
+  f(rust,[114,60,120,60,117,63]);
+  p(ink,[87,64,75,62],2);p(ink,[88,69,74,72],2);p(ink,[146,64,159,61],2);p(ink,[146,69,160,72],2);
+  // Two front paws
+  for(let x of [94,140]){
+    o('#eed9ac',x,104,13,4);d('#ffd382',x,96,12,10,2);o(cream,x,95,10,7);r('#fff',x-5,90,6,2);
+    r(ink,x-4,100,2,5);r(ink,x+3,100,2,5)
+  }
+  // Orbiting symbols
+  stamp('cherry',18,62,38);stamp('flower',159,62,46);stamp('bee',174,18,38,true);
+  stamp('coin',39,16,33);stamp('coin',202,74,23);stamp('coin',5,110,19);
+  for(let i=0;i<64;i+=2){let a=i/64*5.6;let x=212+14*Math.sin(a)+i*.18,y=37+10*Math.cos(a)+i*.47;if(i%6!==0)r(ink,Math.round(x),Math.round(y))}
+  for(const [x,y,s] of [[72,41,6],[159,16,5],[15,54,5],[226,113,5],[66,96,4],[116,12,4]])spark(x,y,s,gold,true);
+  for(const [x,y,s] of [[28,27,4],[162,48,4],[80,10,3],[224,24,3],[196,60,3],[40,53,3],[128,113,3],[48,147,3],[211,149,3]])spark(x,y,s,cobalt);
+}
+
+// Combinatorics and finite-horizon experiments used in the workbook.
+const seq=n=>Array.from({length:n},(_,i)=>i);
+const plus=(x,y)=>x+y;
+const mean=a=>a.reduce(plus,0)/a.length;
+const clamp=(x,a,b)=>Math.max(a,Math.min(x,b));
+const pct=(x,d=1)=>(100*x).toFixed(d)+'%';
+const signed=(x,d=1)=>(x>0?'+':'')+x.toFixed(d);
+const pair=(a,b)=>a!==b && Math.abs(a%5-b%5)<=1 && Math.abs(Math.floor(a/5)-Math.floor(b/5))<=1;
+const neighbors=seq(20).map(i=>seq(20).filter(j=>pair(i,j)));
+const choose=(n,k)=>{if(n<k||k<0)return 0;let nck=1;for(let i=1;i<=k;i++)nck=nck*(n+1-i)/i;return nck};
+const matchChance=(pool,targets,choices=3,tries=4)=>1-(choose(pool-targets,choices)/choose(pool,choices))**tries;
+const meetInBag=n=>110/(Math.max(20,n)*(Math.max(20,n)-1));
+const sourcesAroundFlower=[['bee',6,2,1],['rain',2,2,2],['sun',8,5,3]];
+function flowerValue(pos,off=[]){
+  const active=sourcesAroundFlower.filter(([id,x])=>!off.includes(id)&&pair(x,pos));
+  const value=active.reduce((m,a)=>m*a[2],1);
+  const bee=active.some(([id])=>id==='bee')?1:0;
+  const other=sourcesAroundFlower.reduce((m,[id,,,v])=>m+(off.includes(id)?0:v),bee);
+  return {active,value,bee,other,total:value+other};
+}
+// The tea experiment compares a pot to one stable 2-coin tile in the same cell.
+// State -1 = mint, 0 = empty, >0 = remaining payouts of one tea.
+// positions are indexed by instance, so the control gets the same shuffle.
+const trialCount=4096;
+const arms=[['无支援',0,0],['蜜蜂 ×2',2,0],['厨师 ×2',0,2],['蜂厨各 2',2,2],['厨师 ×5',0,5]];
+function teaTrial({turns,reward,life,food,beeLink,count,pots,cap},b,c,runs=trialCount){
+  let seed=1729;
+  const random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+  const diffs=[],pos=seq(20),states=seq(count);
+  let brewed=0,payments=0;
+  for(let t=0;t<runs;t++){
+    states.fill(-1);
+    let net=0;
+    for(let turn=0;turn<turns;turn++){
+      for(let i=19;i>0;i--){const j=Math.floor(random()*(i+1));const a=pos[i];pos[i]=pos[j];pos[j]=a}
+      // The control keeps all mints. A bee also earns +1 per adjacent mint.
+      net-=pots;
+      for(let i=0;i<count;i++){
+        if(states[i]===-1)continue;
+        let bees=0,chefs=0;
+        if(beeLink)for(let u=count+pots;u<count+pots+b;u++)if(pair(pos[i],pos[u]))bees++;
+        if(food&&states[i]>0)for(let u=count+pots+b;u<count+pots+b+c;u++)if(pair(pos[i],pos[u]))chefs++;
+        net-=2**bees+bees;
+        if(states[i]>0){net+=2*2**(cap?Math.min(chefs,1):chefs);states[i]--;payments++}
+      }
+      // Only untouched mints are available. Pots go in ID order; the first
+      // adjacent mint by ID is reserved immediately. New tea starts next turn.
+      for(let pot=count;pot<count+pots;pot++)for(let i=0;i<count;i++){
+        if(states[i]!==-1||!pair(pos[i],pos[pot]))continue;
+        brewed++;net+=reward;states[i]=life;break;
+      }
+    }
+    diffs.push(net)
+  }
+  diffs.sort((a,b)=>a-b);
+  const avg=mean(diffs),se=Math.sqrt(diffs.reduce((s,x)=>s+(x-avg)**2,0)/(runs*(runs-1)));
+  return {avg,se,p10:diffs[Math.ceil(runs*.1)-1],p90:diffs[Math.ceil(runs*.9)-1],win:diffs.filter(x=>x>0).length/runs,brewed:brewed/runs,payments:payments/runs};
+}
+// Night mail: ordered lines of four distinct instances sampled from eight.
+// Only the lines, rules and badges in this chapter belong to this new design.
+const postNames={L:'信件',B:'渡船',S:'邮戳',D:'路灯'};
+function route(row,distance,prize){
+  let pts=0,used=0;
+  const jobs=[];
+  for(let i=0;i<4;i++){
+    pts+=row[i]==='D'?2:1;
+    if(row[i]!=='B')continue;
+    for(let j=i-1;j>=0&&i-j<=distance;j--){
+      if(row[j]!=='L'||used&(1<<j))continue;
+      const stamp=row.slice(j+1,i).includes('S');
+      jobs.push([j,i,stamp]);pts+=prize+(stamp?4:0);used|=1<<j;break
+    }
+  }
+  return {pts,jobs,row,swap:-1}
+}
+function bestRoute(row,distance,prize,allow){
+  let best=route(row,distance,prize);
+  if(allow)for(let i=0;i<3;i++){
+    const a=row.slice();[a[i],a[i+1]]=[a[i+1],a[i]];
+    const v=route(a,distance,prize);
+    if(v.pts>best.pts){v.swap=i;best=v}
+  }
+  return best
+}
+function allRoutes(last,distance,prize,allow){
+  let n=0,total=0,better=0;
+  const instances=['L','L','L','B','B','S','D',last],freq=[];
+  for(let i=0;i<8;i++)for(let j=0;j<8;j++)if(i!==j)
+    for(let k=0;k<8;k++)if(k!==i&&k!==j)
+      for(let l=0;l<8;l++)if(l!==i&&l!==j&&l!==k){
+        const v=bestRoute([instances[i],instances[j],instances[k],instances[l]],distance,prize,allow);
+        freq[v.pts]=(freq[v.pts]||0)+1;n++;total+=v.pts;if(v.swap>=0)better++
+      }
+  let dist=[1];
+  for(let day=0;day<3;day++){
+    const next=[];
+    dist.forEach((a,i)=>freq.forEach((b,j)=>{next[i+j]=(next[i+j]||0)+a*b}));
+    dist=next
+  }
+  const tails=seq(dist.length+1);let sum=0;
+  for(let k=dist.length;k>=0;k--){sum+=dist[k]||0;tails[k]=sum/n**3}
+  return {avg:total/n,swaps:better/n,odds:q=>tails[q]||0,q60:tails.filter(x=>x>=.6).length-1,n,freq,dist}
+}
+
+// With a single pot the number of remaining mints is a sufficient state.
+// All later shuffles are independent, so lost payments and tea income
+// can be priced separately by linearity of expectation.
+function exactPot(settings,b,c){
+  const {turns,reward,life,food,beeLink,count,cap}=settings;
+  function adjacentExpectation(k,fn){
+    return mean(neighbors.map(ns=>seq(k+1).reduce((s,i)=>
+      s+fn(i)*choose(ns.length,i)*choose(19-ns.length,k-i)/choose(19,k),0)));
+  }
+  const mintValue=adjacentExpectation(beeLink?b:0,k=>2**k+k);
+  const cupValue=adjacentExpectation(food?c:0,k=>2*2**(cap?Math.min(k,1):k));
+  const trigger=seq(count+1).map(n=>adjacentExpectation(n,k=>Number(k>0)));
+  const mass=seq(count+1).map(n=>Number(n===count));
+  let avg=-turns,brewed=0;
+  for(let t=1;t<=turns;t++){
+    let prob=0;
+    for(let m=1;m<=count;m++){
+      const delta=mass[m]*trigger[m];
+      mass[m]-=delta;mass[m-1]+=delta;prob+=delta
+    }
+    brewed+=prob;
+    avg+=prob*(reward+Math.min(turns-t,life)*cupValue-(turns-t)*mintValue)
+  }
+  return {avg,brewed,mintValue,cupValue,open:trigger[count]}
+}
+
+const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
+const el=id=>document.getElementById(id);
+const svgPaths={
+  down:'M12 4v16M5 13l7 7 7-7', grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+  book:'M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5Q16 3 12 6v14', menu:'M3 5h18M3 12h18M3 19h18',
+  reset:'M3 4v6h6M4 9a8.5 8.5 0 1 1 .5 7', move:'M12 3v18M9 6l3-3 3 3M9 18l3 3 3-3M3 12h18M6 9l-3 3 3 3M18 9l3 3-3 3',
+  arrow:'M4 12h16M14 6l6 6-6 6', external:'M6 18L18 6M7 6h11v11', up:'M12 4v16M5 11l7-7 7 7',
+  save:'M12 3v11M7 10l5 5 5-5M4 15v5h16v-5', search:'M17 17l5 5M10 2a8 8 0 1 0 .001 16A8 8 0 1 0 10 2'
+};
+function icon(name,size=18){return `<svg class="ico" aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24"><path d="${svgPaths[name]}"/></svg>`}
+const pixCache={};
+function pic(id,size=32){
+  if(!pixCache[id])pixCache[id]=sprite(id).toDataURL();
+  return `<img class="pix" alt="" width="${size}" height="${size}" src="${pixCache[id]}">`
+}
+const byID=Object.fromEntries(symbols.map(s=>[s.id,s]));
+function decorate(){
+  all('[data-pix]').forEach(e=>e.innerHTML=pic(e.dataset.pix,e.dataset.size||32));
+  all('[data-icon]').forEach(e=>e.innerHTML=icon(e.dataset.icon));
+}
+paintCover();decorate();
+const favicon=sprite("cat");document.querySelector('link[rel=icon]').href=favicon.toDataURL();
+const menu=el('menu');
+function closeMenu(){menu.setAttribute('aria-expanded','false');el('nav').classList.remove('open')}
+menu.onclick=()=>menu.getAttribute('aria-expanded')==='true'?closeMenu():(menu.setAttribute('aria-expanded','true'),el('nav').classList.add('open'));
+document.addEventListener('click',e=>{if(!menu.contains(e.target))closeMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+function track(){
+  let current=all('.chapter').filter(s=>s.getBoundingClientRect().top<155).pop();
+  all('#nav a').forEach(a=>a.classList.toggle('current',current?.id===a.hash.slice(1)));
+  el('progress').style.width=pct(scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))
+}
+window.addEventListener('scroll',track,{passive:true});track();
+const describe={bee:'花 ×2，蜜蜂自身 +1',rain:'花 ×2',sun:'花 ×5'};
+let position=7,removed=[];
+function showBoard(){
+  const {active,value,bee,other,total}=flowerValue(position,removed);
+  const on=id=>active.some(([key])=>id===key);
+  el('board').innerHTML=seq(20).map(i=>{
+    const [id,,times]=sourcesAroundFlower.find(a=>a[1]===i)||[];
+    const here=i===position,near=pair(i,position),present=id&&!removed.includes(id);
+    const label=here?'花的当前位置':id?(present?'移走':'放回')+byID[id].name:'把花移到这里';
+    return `<button type="button" data-cell="${i}" aria-label="第 ${1+Math.floor(i/5)} 行第 ${i%5+1} 列，${label}" class="cell ${here?'center':near?'near':''} ${id?'support '+(on(id)?'':'far'):''} ${id&&!present?'dim':''}">${here?pic('flower',48):id?pic(id,48)+(on(id)?'<sup>×'+times+'</sup>':''):'<span class="dot"></span>'}</button>`
+  }).join('');
+  el('mathLine').innerHTML=`<span>1 ${active.map(a=>'× '+a[2]).join(' ')} =</span><strong>${value}</strong>${pic('coin',32)}`;
+  el('neighborCount').textContent=neighbors[position].length+' 个邻格 · '+active.length+' 个效果生效';
+  el('sources').innerHTML=sourcesAroundFlower.map(([id])=>`<button class="supportLine" data-toggle="${id}" aria-pressed="${!removed.includes(id)}">${pic(id)}<b>${byID[id].name}</b><span class="minor">${removed.includes(id)?'已移出盘面':on(id)?describe[id]:'距离太远，只给基础值'}</span><span aria-hidden="true" class="switch"></span></button>`).join('');
+  el('receipt').innerHTML=`<div class="rowhead"><b>本转毛收入</b><b class="mono">${value} + ${other} = ${total}</b></div><p class="minor">花给 ${value} 枚，其他符号给 ${other} 枚${bee?'（含蜜蜂额外的 1 枚）':''}。扣去 1 枚转动费用，净增 ${total-1} 枚。</p>`;
+}
+function toggleBoard(id){removed=removed.includes(id)?removed.filter(x=>x!==id):removed.concat(id)}
+el('bench').onclick=e=>{
+  const btn=e.target.closest('[data-cell]');if(!btn)return;
+  const n=Number(btn.dataset.cell),fixed=sourcesAroundFlower.find(a=>a[1]===n);
+  if(fixed)toggleBoard(fixed[0]);else position=n;
+  showBoard();$('[data-cell="'+n+'"]').focus({preventScroll:true})
+};
+el('sources').onclick=e=>{
+  const btn=e.target.closest('[data-toggle]');if(!btn)return;
+  const id=btn.dataset.toggle;toggleBoard(id);showBoard();$('[data-toggle="'+id+'"]').focus({preventScroll:true})
+};
+el('resetBoard').onclick=()=>{position=7;removed=[];showBoard()};
+showBoard();
+
+function gauge(label,v,color=''){
+  return `<div class="meter"><div class="rowhead"><span>${label}</span><strong class="mono">${pct(v,2)}</strong></div><div><i style="width:${pct(v,4)};background:${color}"></i></div></div>`
+}
+function bag(){
+  const n=+el('bag').value;
+  el('bagText').textContent=n+' 个符号';
+  el('bagResult').innerHTML=gauge('一蜂一花都出场',380/(n*(n-1)))+gauge('都出场且相邻',meetInBag(n),'#179472')+
+    `<p class="formula">每转联动增益 = 2 × 110 ÷ (${n} × ${n-1}) ≈ ${(2*meetInBag(n)).toFixed(3)} 枚</p>`;
+}
+el('bag').oninput=bag;bag();
+const rent1=[25,50,100,150,225,300,350,425,575,625,675,777];
+const lengths=[5,5,6,6,7,7,8,8,9,9,10,10];
+let period=0;
+function rent(){
+  const schedule=rent1.map((n,i)=>n+(el('floor').value==='20'&&i>=6&&i<=10?25:0));
+  const balance=clamp(Math.floor(+el('balance').value)||1,1,1000);
+  const price=schedule[period],n=lengths[period],need=Math.max(0,price-balance+n);
+  el('bars').innerHTML=schedule.map((value,i)=>`<button data-period="${i}" aria-pressed="${period===i}" aria-label="第 ${i+1} 期，${value} 枚，${lengths[i]} 转"><span>${value}</span><i style="height:${value/777*72}%"></i><span>${i+1}</span></button>`).join('');
+  el('rentText').innerHTML=`<div class="flex"><b>第 ${period+1} 期 · ${n} 转付 ${price}</b><span>${need>0?'('+price+' − '+balance+' + '+n+') ÷ '+n:'余额足以覆盖房租和转动费'} </span><strong>每转至少赚 ${(need/n).toFixed(2)} 枚</strong></div><p class="minor">${period===0?'第一期从 5 枚的基础收入起步。':'若 20 格都在产钱，平均每格每转需贡献约 '+(need/n/20).toFixed(2)+' 枚。'}${period===10?'第 11 期多给一转，租金上涨，平均压力却可能降低。':''}</p>`;
+}
+el('bars').onclick=e=>{const b=e.target.closest('button');if(!b)return;period=+b.dataset.period;rent();$('[data-period="'+period+'"]').focus({preventScroll:true})};
+el('floor').onchange=rent;el('balance').oninput=rent;
+el('balance').onchange=()=>{el('balance').value=clamp(Math.floor(+el('balance').value)||1,1,1000);rent()};rent();
+function saveFile(name,type,content){
+  const url=URL.createObjectURL(new Blob([content],{type})),a=document.createElement('a');
+  a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000)
+}
+function csv(name,data){
+  const str=data.map(row=>row.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n');
+  saveFile(name+'.csv','text/csv;charset=utf-8','\ufeff'+str)
+}
+
+const levels={C:'普通',U:'非普通',R:'稀有',V:'非常稀有'};
+const roles={
+  '全部':'点任意符号查看数值。继续点关联符号，或点组名查找同组成员。',
+  '底材':'先算自身保底，再数有多少种外部规则能提高它的价值。',
+  '放大':'估算目标数量、相遇率和每次增量。多个来源叠乘时要单独测极端值。',
+  '生产':'每次生成率 × 可用判定次数，得到期望新增数量。再扣除挤掉旧搭档的损失。',
+  '消耗':'一次奖励要和目标未来能给的钱比较。还要检查供给能否跟上。',
+  '成长':'先扣掉等待期间的损失，再算还剩多少次能兑现增量。',
+  '限时':'单次收入 × 有效次数是未受干扰时的总额。提前被吃掉时要另算。'
+};
+let role='全部',selected='flower',groupName='';
+const byType=id=>symbols.filter(s=>s.edges.some(([t])=>t===id)).map(s=>[s.id,s.edges.find(([t])=>t===id)[1]]);
+function jumpSymbol(id,keep=false){
+  if(!keep){role='全部';el('search').value='';el('rarity').value='';groupName=''}
+  selected=id;catalog();
+  const main=el('detail');
+  if(main.getBoundingClientRect().bottom>innerHeight||main.getBoundingClientRect().top<70)main.scrollIntoView({block:'nearest'});
+}
+function linkList(edges,incoming){
+  if(!edges.length)return '<span class="minor">样本内无</span>';
+  return edges.map(([id,label])=>`<button class="relation" data-jump="${id}">${pic(id,22)}${byID[id].name} <span>${incoming?'→ ':''}${label}</span></button>`).join('')
+}
+function catalog(){
+  const q=el('search').value.trim().toLowerCase(),r=el('rarity').value;
+  const list=symbols.filter(s=>(role==='全部'||s.role===role)&&(!r||s.rarity===r)
+    &&(groupName?s.groups.includes(groupName):[s.name,s.en,s.rule,s.id,...s.groups].join(' ').toLowerCase().includes(q)));
+  if(!list.some(s=>s.id===selected)&&list.length)selected=list[0].id;
+  el('shown').textContent=list.length+' / 30';
+  el('filters').innerHTML=Object.keys(roles).map(k=>`<button class="pill" aria-pressed="${role===k}" data-role="${k}">${k}</button>`).join('');
+  el('purpose').innerHTML=roles[role]+(groupName||q||r||role!=='全部'?' <button class="clear" data-clear>清除筛选 ×</button>':'');
+  el('choices').innerHTML=list.map(s=>`<button class="sym" aria-pressed="${s.id===selected}" data-sym="${s.id}" aria-label="${s.name}，${levels[s.rarity]}，基础 ${s.base}"><i>${s.base}</i>${pic(s.id,40)}<span>${s.name}</span></button>`).join('')||'<p class="wide">没找到匹配的符号。<br><button class="clear" data-clear>显示全部 30 个符号</button></p>';
+  const s=byID[selected],incoming=byType(selected);
+  el('detail').innerHTML=list.length?`
+    <div class="flex profile">${pic(selected,56)}<div><h4>${s.name} <span class="minor">${s.en}</span></h4><div class="flex minor"><span class="tag">${levels[s.rarity]}</span><b>${s.role}</b><b>${pic('coin',22)} 基础 ${s.base}</b></div></div></div>
+    <p>${s.rule}</p>
+    <div class="ids"><span class="minor">类型</span> <code>${s.id}</code></div>
+    <div class="ids"><span class="minor">分组</span> ${s.groups.map(g=>`<button data-group="${g}"><code>${g}</code></button>`).join(' ')||'无'}</div>
+    <div class="linksLabel">谁会影响或产生它 <span>${incoming.length}</span></div>
+    <div class="flex mini">${linkList(incoming,true)}</div>
+    <div class="linksLabel">它能影响或产生谁 <span>${s.edges.length}</span></div>
+    <div class="flex mini">${linkList(s.edges,false)}</div>
+    <div class="insight"><b>设计算例</b>　${s.note}</div>
+    <p class="minor"><a href="#s1">查分组</a>　<a href="#s3">查数值与效果</a></p>`:'<p>试试「牛奶」「摧毁」或「food」。</p>';
+}
+el('atlas').addEventListener('click',e=>{
+  const btn=e.target.closest('button');if(!btn)return;
+  const a=btn.dataset;
+  if(a.role){role=a.role;el('choices').scrollTop=0;catalog();$('[data-role="'+a.role+'"]').focus({preventScroll:true})}
+  if(a.sym){jumpSymbol(a.sym,true);$('[data-sym="'+a.sym+'"]').focus({preventScroll:true})}
+  if(a.jump)jumpSymbol(a.jump);
+  if(a.group){role='全部';el('rarity').value='';el('search').value=groupName=a.group;catalog();el('atlas').scrollIntoView()}
+  if('clear' in a)jumpSymbol(selected)
+});
+el('search').oninput=()=>{groupName='';catalog()};el('rarity').onchange=catalog;
+const symbolData=[['类型 ID','名称','英文','稀有度','基础金币','官方分组','主要用途（教学）','效果','算例','样本内目标及影响','样本内来源及影响'],...symbols.map(s=>[s.id,s.name,s.en,levels[s.rarity],s.base,s.groups.join(' | '),s.role,s.rule,s.note,...[s.edges,byType(s.id)].map(es=>es.map(([id,label])=>byID[id].name+' '+label).join(' | '))])];
+el('exportSymbols').onclick=()=>csv('幸运房东-30个符号',symbolData);
+all('[data-chain]').forEach(e=>e.innerHTML=e.dataset.chain.split(',').map((id,i)=>(i?i===2&&id==='archaeologist'?'<span class="back">'+icon('arrow')+'</span>':icon('arrow'):'')+`<button class="chip" data-id="${id}">${pic(id)}${byID[id].name}</button>`).join(''));
+all('.chip').forEach(b=>b.onclick=()=>jumpSymbol(b.dataset.id));
+catalog();
+
+function groupsTest(){
+  const b=Number(el('checkBee').checked),c=Number(el('checkFood').checked),v=2**(b+c);
+  el('unit').innerHTML='<div class="equation">'+[['bee','蜜蜂',1+b],['mint','薄荷',v],['chef','厨师',2]].map(([id,k,n])=>`<div>${pic(id,42)}<div>${k} ${n}</div></div>`).join('<span>+</span>')+'<span>=</span><strong>'+(3+b+v)+'</strong></div><p class="minor">薄荷给 1'+(b?' × 2':'')+(c?' × 2':'')+' = '+v+' 枚。蜜蜂自己'+(b?'另得 1 枚。':'没有加成。')+'</p>';
+}
+for(const id of ['checkBee','checkFood'])el(id).onchange=groupsTest;
+groupsTest();
+function sliders(keys){
+  return Object.fromEntries(keys.map(k=>{el(k+'N').textContent=el(k).value;return [k,+el(k).value]}))
+}
+function draft(){
+  el('sub').max=el('more').value;
+  const {more,sub,tries}=sliders(['more','sub','tries']);
+  const n=43+more;
+  el('draftResults').innerHTML=gauge('原池 · 见到花',matchChance(43,1,3,tries),'#60708b')+gauge('扩池后 · 见到花',matchChance(n,1,3,tries))+gauge('扩池后 · 见到花或替代品',matchChance(n,1+sub,3,tries),'#16855e')+
+    `<div class="minor">${n} 种里有 ${1+sub} 种可用。只要 ${tries} 次里见过至少 1 次就算命中。</div>`;
+}
+for(const id of ['more','sub','tries'])el(id).oninput=draft;
+draft();
+const starter={reward:6,life:2,turns:6,count:3,pots:1,beeLink:true,food:true,cap:false};
+let trialExport,timer;
+function experiment(){
+  clearTimeout(timer);
+  const settings=sliders(['reward','life','turns','count','pots']);
+  for(const k of ['food','beeLink','cap'])settings[k]=el(k).checked;
+  el('kLabel').textContent=settings.reward;el('lifeLabel').textContent=settings.life;
+  el('cap').disabled=!settings.food;
+  const results=arms.map(([name,b,c])=>({name,...teaTrial(settings,b,c)}));
+  trialExport={experiment:'薄荷茶的替代收益（金币）',settings,seed:1729,pairsPerArm:trialCount,results};
+  if(settings.pots===1){
+    const exact=arms.map(([,b,c])=>exactPot(settings,b,c));
+    trialExport.singlePotExact=exact;
+    el('exactPotResult').innerHTML='<p class="formula">当前首转冲泡概率 '+pct(exact[0].open,2)+'，全期平均冲泡 '+exact[0].brewed.toFixed(4)+' 杯。</p>'+
+      '<div class="scroll"><table><thead><tr><th>支援配置</th><th>失去薄荷每转成本</th><th>茶每转收益</th><th>精确平均差额</th><th>模拟平均差额</th></tr></thead><tbody>'+
+      results.map((s,i)=>'<tr><td>'+s.name+'</td><td>'+exact[i].mintValue.toFixed(3)+'</td><td>'+exact[i].cupValue.toFixed(3)+'</td><td>'+signed(exact[i].avg,3)+'</td><td>'+signed(s.avg,3)+'</td></tr>').join('')+'</tbody></table></div>';
+  }else el('exactPotResult').innerHTML='<p class="formula">当前有多把茶壶，可能争抢同一株薄荷。上面这个每转只减少 0 或 1 株的递推式已经不适用。把茶壶数量调回 1 可查看精确值。</p>';
+  el('teaResults').innerHTML=results.map(s=>`<tr><td>${s.name}</td><td class="${s.avg<0?'negative':'positive'}">${signed(s.avg,2)}</td><td>${signed(s.p10,0)}</td><td>${signed(s.p90,0)}</td><td>${pct(s.win)}</td></tr>`).join('');
+  const {brewed,payments}=results[0];
+  const gap=results[4].avg-results[1].avg;
+  el('diagnose').innerHTML=`<div class="insight">每盘平均冲泡 <b>${brewed.toFixed(2)}</b> 杯，茶共给钱 <b>${payments.toFixed(2)}</b> 次。${brewed===0?'没有薄荷时，茶壶只剩下底薪差。':settings.turns===1?'最后一转才产的茶，本期来不及兑现。':'奖励再加 1，各组平均差额都会增加 '+brewed.toFixed(2)+'。'}<br>五厨师与双蜂之间的平均差距为 <b>${gap.toFixed(2)}</b> 枚。</div>`;
+  const standard=settings.turns===6&&settings.count===3&&settings.pots===1;
+  const gates=[
+    ['双蜂平均差额 ≥ −1',results[1].avg>=-1,'允许为转型牺牲少量收入，避免旧路线完全拒绝它。'],
+    ['蜂厨各 2 的平均差额在 2 到 8 之间',results[3].avg>=2&&results[3].avg<=8,'希望转型平均每转多约 1 枚，给随机性留些余地。'],
+    ['五厨师的 P90 ≤ 25',results[4].p90<=25,'用一笔首租作为额外收益警戒线，防止极端堆叠。']
+  ];
+  const pass=gates.every(s=>s[1])&&settings.food&&settings.beeLink;
+  el('gate').innerHTML=`<div class="rowhead"><b>这组参数能进入下一轮试玩吗？</b><button class="smallbtn" id="retryTea">回到实验 ↑</button></div>`+gates.map(([label,ok,text])=>`<div class="gateRow"><b class="${!standard?'minor':ok?'positive':'negative'}">${!standard?'另测':ok?'✓ 达标':'× 未达标'}</b><div>${label}<div class="minor">${text}</div></div></div>`).join('')+`<p class="minor">${!standard?'现在是不同规模的情景。请把转数、薄荷、茶壶分别调回 6、3、1 再判断原门槛。':!settings.food||!settings.beeLink?'已有一条旧联动断开，应先恢复两条连接。':pass?'可以进入小规模试玩。下一轮应记录实际拿到组合的频率、选择率、交租失败率，以及它挤掉了哪些旧符号。':'先定位未达标的场景，改一个参数再测。'} 这三项是本课的测试目标，不代表原作的平衡标准。</p>`;
+  el('retryTea').onclick=()=>el('sim').scrollIntoView();
+  for(const j of [1,2])el('v'+j).setAttribute('aria-pressed',Object.keys(starter).every(k=>settings[k]===(k==='cap'?j===2:starter[k])))
+}
+function preset(cap){for(const [k,v] of Object.entries({...starter,cap})){if(typeof v==='boolean')el(k).checked=v;else el(k).value=v}experiment()}
+el('v1').onclick=()=>preset(false);el('v2').onclick=()=>preset(true);
+for(const k of Object.keys(starter))el(k).oninput=()=>{
+  if(el(k+'N'))el(k+'N').textContent=el(k).value;
+  clearTimeout(timer);timer=setTimeout(experiment,75);
+};
+el('exportTea').onclick=()=>{experiment();saveFile('薄荷茶-对照实验.json','application/json',JSON.stringify(trialExport,null,2))};
+experiment();
+
+// Writer's worksheet. Inbound links are checks to perform, not simulated buffs.
+const candidates={
+  beelikes:[['bee','相邻时翻倍，蜜蜂自己也 +1']],
+  food:[['chef','相邻时翻倍，还须检查饭盒']],
+  animal:[['beastmaster','相邻时翻倍']],
+  plant:[['seed','可能进入种子的转化池，需核对生成条件']],
+  gem:[['ore','可能成为产物'],['big_ore','可能成为产物']],
+  minerlikes:[['miner','可能摧毁它并获得 +20']],
+  archlikes:[['archaeologist','可能摧毁它并永久 +1']]
+};
+let worksheet;
+el('targetType').innerHTML=symbols.map(s=>`<option value="${s.id}">${s.name} · ${s.en}</option>`).join('');
+el('groupOpts').innerHTML=Object.keys(candidates).map(g=>`<label><input type="checkbox" value="${g}" ${g==='beelikes'?'checked':''}>${g}</label>`).join('');
+function newSymbol(){
+  const {amount,bonus,copies}=sliders(['amount','bonus','copies']);
+  const label=el('newName').value.trim()||'未命名',rarity=el('newRarity').value;
+  const target=byID[el('targetType').value],once=el('countBy').value==='once';
+  const groups=all('#groupOpts input:checked').map(e=>e.value),links=groups.flatMap(g=>candidates[g]);
+  const rate=mean(neighbors.map(ns=>1-choose(19-ns.length,copies)/choose(19,copies)));
+  const hits=once?rate:copies*11/38,avg=amount+bonus*hits;
+  const hitMax=once?Math.min(1,copies):copies,max=amount+bonus*hitMax;
+  const pool={C:43,U:56,R:38,V:9}[rarity]+1;
+  const rule=(once?'只要有相邻的'+target.name+'，本转自身 +'+bonus+'，限一次。':'每有 1 个相邻的「'+target.name+'」，自身本转 +'+bonus+'。');
+  el('newSpec').innerHTML=`<h4><span id="named"></span> <span class="tag">${levels[rarity]} · 基础 ${amount}</span></h4>
+    <p class="flex">${pic(target.id)} ${rule}</p>
+    <div class="insight"><b>只算这条新规则</b><div>每转平均给 ${amount} + ${bonus} × ${hits.toFixed(3)} ≈ <b>${avg.toFixed(2)}</b> 枚。<br>若所有目标都相邻，单格给 <b>${max}</b> 枚。</div></div>
+    <p class="minor">至少遇见一个目标的概率是 ${pct(rate,2)}。每个都计次时，平均触发 ${copies} × 11/38 次。若三个候选全在同一档，均匀抽取见到这张新牌的概率是 3/${pool} ≈ ${pct(3/pool,2)}。</p>
+    <div class="linksLabel">要回归测试的旧符号 · ${links.length} 个</div>
+    <div>${links.map(([id,desc])=>`<div class="inbound">${pic(id,26)} <b>${byID[id].name}</b> ${desc}</div>`).join('')||'暂时没有命中这 7 个分组里的旧规则。'}</div>
+    <p class="minor">均匀排满 20 格，固定一枚新符号。上面的均值不计旧效果回写、生成或消耗。只列 30 个样本内可预见的分组关系。导出的是设计参数，不能直接载入游戏。</p>`;
+  el('named').textContent=label;
+  worksheet={name:label,base:amount,rarity,groups,rule,effect:{scope:'adjacent',target:target.id,change:'self.value_bonus',bonus,oncePerTurn:once},checks:links,isolatedTest:{targets:copies,rate,expected:avg,max}};
+}
+el('newFields').oninput=newSymbol;
+el('saveNew').onclick=()=>{newSymbol();saveFile('新符号设计单.json','application/json',JSON.stringify(worksheet,null,2))};
+el('resetNew').onclick=()=>{
+  for(const e of all('#newFields input')){if(e.type==='checkbox')e.checked=e.defaultChecked;else e.value=e.defaultValue}
+  el('targetType').value='flower';el('countBy').value='each';el('newRarity').value='U';newSymbol()
+};
+newSymbol();
+
+let last='D',swapAt=-1,routeSettings,postData;
+const sample=['L','B','S','D'];
+function demoRoute(){
+  const {distance,prize,allow}=routeSettings;
+  const a=sample.slice();
+  if(!allow)swapAt=-1;
+  if(swapAt>=0)[a[swapAt],a[swapAt+1]]=[a[swapAt+1],a[swapAt]];
+  const test=route(a,distance,prize),best=bestRoute(sample,distance,prize,allow);
+  const stamps=test.jobs.filter(j=>j[2]).length;
+  el('lineup').innerHTML=a.map((k,i)=>`<div class="postTile">${pic(k,48)}<b>${postNames[k]}</b></div>`+
+    (i<3?`<button class="swap" aria-label="交换第 ${i+1} 和 ${i+2} 枚" data-move="${i}" ${!allow?'disabled':''} aria-pressed="${swapAt===i}">⇄</button>`:'')).join('');
+  el('evaluate').innerHTML=`<b>基础 5 + 投递 ${test.jobs.length*prize} + 盖戳 ${stamps*4} = ${test.pts} 分</b><div class="minor">${!allow?'下方参数已关闭交换。':test.pts===best.pts?'这是当前参数下这组排列能达到的最高分。':'当天最高可得 '+best.pts+' 分。点另一个箭头可从原队列重试，交换次数不会叠加。'}</div>`;
+}
+function post(){
+  const controls=sliders(['prize','quota','distance']),allow=el('allow').checked;
+  routeSettings={...controls,allow};
+  const {distance,prize,quota}=controls;
+  demoRoute();
+  postData=Object.fromEntries(['D','L','B','S'].map(k=>[k,allRoutes(k,distance,prize,allow)]));
+  const selected=postData[last];
+  el('postResults').innerHTML=Object.entries(postData).map(([k,d])=>
+    `<button class="option" data-post="${k}" aria-pressed="${last===k}">${pic(k,30)}<b>${postNames[k]}</b><span class="minor">日均 ${d.avg.toFixed(2)}</span><span class="track"><i style="width:${pct(d.odds(quota),4)}"></i></span><b class="mono">${pct(d.odds(quota))}</b></button>`).join('');
+  const high=Math.max(...selected.freq.filter(Boolean));
+  el('daily').innerHTML=`<div class="rowhead"><h4>第 8 枚选${postNames[last]} · 单日得分分布</h4><span class="minor">柱顶为排列数，柱底为分数</span></div>
+    <div class="bars hist">${seq(selected.freq.length).filter(n=>selected.freq[n]).map(n=>`<div><span>${selected.freq[n]}</span><i style="height:${selected.freq[n]/high*65}%"></i><span>${n}</span></div>`).join('')}</div>
+    <p>当前目标 <b>${quota}</b> 分，达标率 <b>${pct(selected.odds(quota),2)}</b>。${allow?'有 '+pct(selected.swaps,2)+' 的排列可以靠一次交换提高分数。':'关闭交换后，只按队列原顺序计分。'}若要让达标率至少为 60%，最高可设 <b>${selected.q60}</b> 分。</p>
+    <p class="minor">${distance===1?'距离只有 1 格，邮戳没有插入的空间，永远不能触发。':prize===1?'投递奖励很小，比较一下固定收益的路灯和渡船。':'先保持奖励不变，只改搜索距离。看一眼邮戳那一行的变化。'}</p>`;
+}
+el('postResults').onclick=e=>{const b=e.target.closest('[data-post]');if(!b)return;last=b.dataset.post;post();$('[data-post="'+last+'"]').focus({preventScroll:true})};
+el('lineup').onclick=e=>{const b=e.target.closest('[data-move]');if(!b)return;const i=+b.dataset.move;swapAt=swapAt===i?-1:i;demoRoute();$('[data-move="'+i+'"]').focus({preventScroll:true})};
+el('resetPost').onclick=()=>{swapAt=-1;demoRoute()};
+el('resetRoute').onclick=()=>{el('prize').value=4;el('quota').value=23;el('distance').value=2;el('allow').checked=true;last='D';swapAt=-1;post()};
+for(const k of ['prize','quota','distance','allow'])el(k).oninput=post;
+el('postSave').onclick=()=>{
+  const d=routeSettings;
+  const text=['# 夜航邮局 · 实验设计稿','', '底池为 3 信、2 船、1 戳、1 灯，第 8 枚选'+postNames[last]+'。每天抽 4 枚排成一行，日末放回。连续 3 天达到 '+d.quota+' 分。', '',
+  '信、船、邮戳各 1 分，灯 2 分。从左到右，每船向左 '+d.distance+' 格内找最近的未送信，送达 +'+d.prize+'。信船之间有邮戳额外 +4，每单一次。'+(d.allow?'每日可选择交换一对相邻牌。':'不可交换。'),'',
+  '| 第 8 枚 | 日均 | 三天达标率 | 维持至少 60% 达标的最高目标 |','|---|---:|---:|---:|',
+  ...Object.entries(postData).map(([k,a])=>'| '+postNames[k]+' | '+a.avg.toFixed(3)+' | '+pct(a.odds(d.quota),2)+' | '+a.q60+' |'),'',
+  '单日枚举 1680 种等概率排列，按每日最优选择计算。','',
+  '## 下一张牌','', '名称和稀有度____　基础值____　谁能识别它____','',
+  '触发阶段____　范围____　目标____　修改____　上限____　离场____','',
+  '无搭档____　单搭档____　多份重复____　不可触发条件____','',
+  '对照牌____　预计达标率变化____　放弃或回调标准____　实测____'];
+  saveFile('夜航邮局-设计稿.md','text/markdown;charset=utf-8',text.join('\n'))
+};
+post();
+
+const wiki='https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/';
+const stat='https://github.com/naterarmstrong/luck-be-a-statlord/blob/330400ac0fde4d7f909e91fb768e6318209a0e58/frontend/src/';
+const rl='https://github.com/ziybkyle/lbal-rl/blob/8f229dd71937f17f4f49ce1decbfac06386724a0/';
+const rustSrc=rl+'rust/crates/lbal_core/src/';
+const agent='https://github.com/andy35p/luck-be-a-landlord-ai/blob/e3bd3d4cfb72f63595206861d3b437358d0fc056/';
+const patches='https://store.steampowered.com/news/app/1404850/view/';
+const readings=[
+  ['开发者文档 · 类型与分组','Trampoline Tales 的组表是图鉴 ID 和分组的来源。仅统计英文显示名非空、去掉 empty 与 hover_coin 的行，套娃阶段分开计。150 行有 55 种组名，446 次归属，其中 121 行属于至少两个组。行数不等于当前可抽种类数。',
+   ['符号类型与组表',wiki+'Symbol-Type-and-Group-Index'],['定义字段',wiki+'Modding-Variables'],['批量加组',wiki+'Group-Addition']],
+  ['开发者文档 · 规则如何表达','公开的模组接口提供触发条件、作用范围、字段修改、顺序和限次。开发者的示例说明如何在沙盒里摆出固定盘面。',
+   ['效果字段',wiki+'Effects'],['作用范围',wiki+'Effect-Types'],['符号变量',wiki+'Symbol-Variables'],['条件',wiki+'Comparisons'],['沙盒测试',wiki+'Tutorial-1.3:-Testing-in-the-Sandbox'],['制作效果',wiki+'Tutorial-1.4:-Effects']],
+  ['社区数据 · 30 个符号的数值与效果','用 Luck Be a Statlord 和 LBALdle 两张表交叉核对样本基础值与稀有度，规则用中文重述。雨和太阳对种子的“提高 50%”沿用资料表述，不据此推定是乘 1.5 还是加 50 个百分点。',
+   ['Statlord 符号值',stat+'common/models/symbol.ts#L226'],['Statlord 效果表',stat+'utils/symbolDescriptions.ts'],['LBALdle 数据','https://github.com/MonstyrSlayr/lbaldle/blob/555ff1e02dbc1a4306c5a1611fd860d7312b7e9b/data/symbols.js']],
+  ['社区测试 · 相邻、叠乘和摧毁当转','lbal-rl 固定盘面测试含猫与牛奶 11、老鼠与奶酪 22、熊与蜂蜜 45。另对照社区的蜜蜂和泡泡测试，区分出现次数与给钱次数。',
+   ['两格测试',rustSrc+'catalog_matrix_tests.rs#L208-L227'],['八邻域',rustSrc+'state.rs#L74-L110'],['叠乘和泡泡寿命',agent+'notes/bee-bubble-first-rent-20261027.md']],
+  ['开发者文档与社区记录 · 开局和租金','初始五个符号和楼层字段来自官方示例。第 1 层表及每转费用取自社区现金结算模型，第 20 层表取自 Statlord。教程只分析前十二次付款，不把第十二笔等同于整局通关。',
+   ['官方楼层字段',wiki+'Apartment-Floors'],['第 1 层与转费',agent+'luck_agent/env/rollout_cash.py#L1-L45'],['第 20 层',stat+'utils/runUtils.ts#L6-L29']],
+  ['社区样本 · 开局逐转位置','使用第一个样本的选择及排位重新计算收入。数据文件记录盘面和候选，五笔余额是根据符号效果推得，不能当作总体统计。',
+   ['前五转记录',rl+'alignment/fixtures/first_five_spins.json#L1-L157'],['对照测试',rustSrc+'state.rs#L11072']],
+  ['补丁案例 · 单独调整触发奖励','老鼠每份奶酪从 15 到 20，依据社区对 2023 年 8 月 The Big Buffs Update 的摘录。2022 年 Content Patch #14 的索引也记载熊从 35 到 40、蜜蜂增加自身奖励。附上索引所指向的公告便于核对。',
+   ['补丁摘录','https://github.com/growaleaf/luck-be-a-landlord-symbols/blob/a4dca9b80fe4ae284212ae1319a20fa5f13890ba/data.js'],['Steam · Big Buffs',patches+'5127964289177128512'],['Steam · Patch 14',patches+'4348797798079577843']],
+  ['社区实现 · 一次加组会影响哪些对象','对照 beelikes 和 food 的读取位置，以及饭盒与饭盒精华的效果。原作中没有本课的薄荷茶扩展，三格结果是接入前的预期。',
+   ['蜜蜂自身加值',rustSrc+'state.rs#L4689-L4694'],['目标翻倍',rustSrc+'state.rs#L5173-L5179'],['厨师',rustSrc+'state.rs#L5570-L5576'],['饭盒',stat+'utils/itemDescriptions.ts#L236-L239']],
+  ['社区记录 · 候选池与稀有度','按 Statlord 表统计，排除 Special 后四档分别为 43、56、38、9 种。候选概率表采用社区对第 20 层的建模。教程的组合数算例另行限定同档等概率与跨次独立。',
+   ['普通池核对',agent+'notes/common43-capability-matrix-20261027.md'],['四档数据',stat+'common/models/symbol.ts#L226-L382'],['稀有度模型',rustSrc+'state.rs#L10100-L10243']]
+];
+el('bibliography').innerHTML=readings.map(([title,desc,...links],i)=>`<article id="s${i+1}"><div class="num">[${i+1}]</div><div><h4>${title}</h4><p>${desc}</p><div class="flex">${links.map(([label,url])=>`<a target="_blank" rel="noreferrer noopener" href="${url}">${label} ${icon('external',14)}</a>`).join('')}</div></div></article>`).join('');
+el('downloadPy').onclick=()=>saveFile('from_scratch.py','text/plain;charset=utf-8',el('pythonSource').textContent);
+el('csvAll').onclick=()=>el('exportSymbols').click();
+el('saveDraft').onclick=()=>el('postSave').click();
+el('saveLab').onclick=()=>el('exportTea').click();
+const quizData=[
+ ['一只蜜蜂同时挨着一朵花和一份蜂蜜。只算这三格，毛收入是多少？',['8 枚','10 枚','11 枚'],2,'蜜蜂自身 1 + 2，花 1 × 2，蜂蜜 3 × 2，合计 3 + 2 + 6 = 11。别漏掉蜜蜂给自己的加值。'],
+ ['想保留蜜蜂路线，只降低五位厨师的极端收益，哪项最有针对性？',['茶壶底薪改成 0','每杯茶每转只翻倍一次','冲泡奖励减 3'],1,'底薪和冲泡奖励影响所有配置。只有叠乘上限主要改变多厨师局面。修订版也要再测茶与其他道具的组合。'],
+ ['渡船最多向左找 1 格，邮戳奖励从 4 提到 40，会怎样？',['达标率不变','平均分提高','要看邮戳数量'],0,'信和船紧挨时，中间没有位置放邮戳。任何数量的邮戳都不能激活这笔奖励。']
+];
+all('.quiz').forEach((e,i)=>{
+  const [question,options,correct,why]=quizData[i];
+  e.innerHTML=`<h4><span>随堂练习</span>${question}</h4><div class="flex">${options.map((a,j)=>`<button class="pill" aria-pressed="false" data-answer="${j}">${a}</button>`).join('')}</div><div class="feedback" aria-live="polite"></div>`;
+  e.onclick=ev=>{
+    const b=ev.target.closest('[data-answer]');if(!b)return;
+    e.querySelectorAll('button').forEach(btn=>btn.setAttribute('aria-pressed',btn===b));
+    const ok=+b.dataset.answer===correct;
+    e.querySelector('.feedback').innerHTML=`<b class="${ok?'positive':'negative'}">${ok?'答对了。':'再想一步。'}</b>${why}`
+  };
+});
+
+
+</script>
+</body></html>

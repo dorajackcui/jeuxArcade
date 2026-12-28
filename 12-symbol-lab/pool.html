@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>加两种符号，流派会更难凑吗？</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;background:#faf9f3;color:#172343;font:16px/1.75 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:1030px;margin:auto;padding:44px 28px}
+h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(28px,4.2vw,44px);letter-spacing:-.035em;line-height:1.28}
+h2{font-size:23px;margin-top:34px;line-height:1.4}a{color:#2243b4;text-underline-offset:3px}
+small,.note{font-size:14px;color:#51607a}
+header,.flex,.lab,.rack,.stats,.hand{display:flex;gap:16px;align-items:center}
+header{margin-bottom:22px;color:#244cd7;font-weight:700}
+img{image-rendering:pixelated}
+button,input{font:inherit;cursor:pointer;accent-color:#2d53e3;color:inherit}
+button{background:#fffefa;border:1px solid #9dadcc;border-radius:7px;padding:6px 12px;font-size:15px;font-weight:bold}
+button:hover{border-color:#2d53e3}button[aria-pressed=true]{background:#2d53e3;color:#fff}
+:focus-visible{outline:3px solid #ed9902;outline-offset:3px}
+label{display:block;font-size:15px;font-weight:700}input{width:100%;margin:6px 0;min-height:21px}
+output{color:#2149d7;float:right;font:bold 19px/1.4 monospace}
+.lab{border:2px solid #172343;align-items:stretch;box-shadow:4px 4px #172343;border-radius:13px;overflow:hidden;background:#fffefa;margin:25px 0;gap:0}
+.controls{background:#eaf0ff;padding:24px;width:30%;border-right:1.5px solid #172343}
+#report{flex:1;min-width:0;padding:24px}
+.flex{flex-wrap:wrap;gap:7px}
+#parts{display:flex;flex-wrap:wrap;gap:11px;margin:16px 0}
+.rack{border:1px solid #b4c2dd;background:#f7faff;gap:8px;padding:7px 12px;font-size:14px;font-weight:700;border-radius:8px}
+.rack span{display:flex;flex-direction:column;gap:3px;align-items:center}
+.x{display:grid;place-items:center;width:34px;height:34px;font:800 22px monospace;border:1.5px solid #172343;color:#172343;background:#ffdb55;box-shadow:1px 1px 0 #172343;border-radius:6px}
+.stats,.hand{align-items:stretch;gap:10px}
+.stats>div,.hand>div{flex:1;background:#edf1ff;border-radius:8px;padding:11px;font-size:14px}
+.stats strong,.hand strong{display:block;color:#254ad1;font:bold clamp(20px,2.5vw,30px)/1.5 monospace}
+.hand>div{background:#fff4d5;color:#172343;text-align:center}
+.hand img{vertical-align:middle;margin-right:4px}
+hr{border:0;border-top:1px dashed #9aaac5;margin:18px 0}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:right;font-size:15px}td,th{padding:11px 12px;border-bottom:1px solid #c8d3e8;font-variant-numeric:tabular-nums}
+th{background:#edf1ff}th:first-child,td:first-child{text-align:left}tr.on{background:#fff1bc;font-weight:800}
+details{background:white;border-radius:8px;border:1px solid #c4cde1;margin-top:20px;padding:16px}
+summary{font-weight:700;cursor:pointer}details p{margin:10px 0 0}
+footer{border-top:1px solid #b4c2dd;margin-top:26px;padding-top:17px}
+@media(max-width:780px){main{padding:26px 15px}.lab{flex-direction:column}.controls{width:100%;border-right:0;border-bottom:1px solid #172343;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}#report,.controls{padding:15px}.controls button{align-self:center}th,td{padding:8px 4px;font-size:13px}.stats>div,.hand>div{font-size:13px;padding:9px}.rack{padding:6px;gap:5px}.stats,.hand{gap:5px}.stats strong{font-size:19px}.hand strong{font-size:18px}}
+h1{text-wrap:balance}
+.legend{margin-top:24px;border-top:1px solid #bac8e6;padding-top:16px;font-size:14px;color:#394d79}
+@media(max-width:780px){.legend{display:none}#modes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}#modes button{padding:8px 0;font-size:clamp(12px,3.4vw,14px)}}
+</style>
+<main>
+<header><span id="mark"></span>游戏拆解室　/　概率实验</header>
+<h1>加两种符号，流派会更难凑吗？</h1>
+<p>先盯住两对普通符号。老鼠配奶酪，矿工配矿石。每次出现若干候选，最多选一个。截止前先后选过同一对的两个成员，就记一次成功。看看增加新种类后，锁定目标和随时转向的结果有多大差别。</p>
+<div class="lab">
+ <div class="controls">
+  <label>原池种类 <output id="nOut"></output><input type="range" min="10" max="80" value="43" id="n"></label>
+  <label>每次候选 <output id="rOut"></output><input type="range" min="2" max="5" value="3" id="r"></label>
+  <label>可选次数 <output id="tOut"></output><input type="range" min="2" max="20" value="4" id="t"></label>
+  <button id="reset">恢复默认</button>
+  <div class="legend"><b>先试一个问题</b><br>把原池缩到 10 种，每次 5 选 1，只选 2 次。比较原池与新增独立一对。此时即使多了一条路，任意一组成形的概率也可能下降。</div>
+ </div>
+ <div id="report">
+  <div class="flex" id="modes"></div>
+  <div id="parts"></div>
+  <p id="description"></p>
+  <div class="stats" id="stats" aria-live="polite"></div>
+  <hr>
+  <b>第一手同时出现老鼠和奶酪，怎么选？</b>
+  <p class="note">假设其他候选都无关。分别拿下其中一个，之后努力凑成任意一组。下方为剩余机会里的成功率。</p>
+  <div class="hand" id="hand"></div>
+  <p id="decision" style="margin:12px 0 0"></p>
+ </div>
+</div>
+<h2>同一批新符号，三种接法</h2>
+<div class="scroll"><table><thead><tr><th>方案</th><th>老鼠＋奶酪</th><th>老鼠路线</th><th>任意一组</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note">每一列都按自己的目标选到最优。第一列只认指定原配，第二列接受老鼠的任何搭档，第三列只需满足一种组合。三列不可相加。</p>
+<details><summary>怎样算出这些数？</summary>
+<p>每次等概率抽出 r 种不同符号，下一次从完整池独立重抽。一个组合的两端即便出现在同一手，也只能选一个。允许跳过。已经选过的类型会被记住，直到用完 t 次机会。</p>
+<p>举例说，若最后一手还缺奶酪，43 选 3 时命中概率是 3/43。若能替代奶酪的 X 也加入，且另加一种无关符号，45 选 3 时至少出现一种的概率为 1 − C(43,3)/C(45,3)。</p>
+<p>更早的选择用动态规划倒推。机会用尽时，成对记 1，否则记 0。对每一手候选，比较“选这一张之后的成功率”和“跳过的成功率”，取最大值。再对所有可能的手牌加权平均。只要当前机会相同、持有的相关种类相同，后续概率就相同。</p>
+<p>记池中有 N 种，其中 6 种单独追踪。给定其中某 k 种恰好出现在同一手，其余均来自未追踪种类，这一手模式的概率为 C(N−6,r−k) / C(N,r)。把无关手牌合并，最多只需比较 64 种情形。这里只在看到本手后做决定，看不到未来。</p></details>
+<h2>配对只是第一关</h2>
+<p>在扩展里增加一个能被老鼠吃的对象，会让老鼠能接两种后续选择。奶酪只能等老鼠。于是两者原本对称的开局价值分开了。把「分别兼容」切回「独立一对」，看看这种偏好是否还在。</p>
+<p>下一步要测组合多久能触发、触发时能不能救下一笔房租，以及它会不会挤掉其他收入。若某件道具几乎每次都必选，能拼出来的组合再多，玩家也可能只走一条路。</p>
+<h2>原作里也有两种解决办法</h2>
+<p><b>让缺少的符号有其他来源。</b> 2023 年 8 月更新调整了黑色花色道具，等 7 转后可以摧毁它，拿到一张梅花和一张黑桃。玩家可以为此提前留下手上的花色。</p>
+<p><b>给失败的路线安排退出方式。</b> 同一更新改了 Flush。每转前移除全部花色，每个换 12 枚。若上一条路没成，手上 3 张花色能换 36 枚，还能腾位置。</p>
+<p class="note">参考 <a href="https://store.steampowered.com/news/app/1404850/view/5127964289177128512">The Big Buffs Update</a> 的<a href="https://github.com/growaleaf/luck-be-a-landlord-symbols/blob/a4dca9b80fe4ae284212ae1319a20fa5f13890ba/data.js#L53-L77">社区摘录</a>。这些改动能说明作者当时如何调试花色路线，不能据此断言原型阶段预先定了多少流派。</p>
+<footer class="note">这是独立抽取的教学模型。四个旧符号及它们的配对来自原作，X、Y 和三种改法均是假设。默认 43 种取自<a href="https://github.com/naterarmstrong/luck-be-a-statlord/blob/330400ac0fde4d7f909e91fb768e6318209a0e58/frontend/src/common/models/symbol.ts#L226-L382">社区普通符号表</a>。只追踪图中配对，其他组合、场上位置、提前消耗、道具、稀有度变化和租金都不参与计算。数值是选齐两种符号的概率，不代表整局胜率。</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const sprites={"logo":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABCElEQVR4AeyQwQ3CMAxFQw+sgMSVDcoI7ICYgAEYhAGYAHFiAUagCyCuCFbgAn2VHBk3aWkqhJCo+mXH/v4/TuY+/P0NWh/4e080msweFvq6tsdZ9yVv3GA83TmBDOgoPaKu67zRQBNTc2/AihohwZS+N0CQVQXX056Sh9R19M0yidVfDEpe0l9shw6EhmsGEAFkIiBPRSbvKgL54u4AZyIgtyjWSweowwHkAtGtNpD3k2bfqPUqg5CgvZHl5KuNA7Zuz1EDS0w9Rw0ux7nrgtgFggYI386HQRcwEzKpGUBEOERuqjHDrOVUBjQEEC3p3TOzokNkLqOoQbEPtBZ5tUEfwbbZ3zd4AgAA//+PPiH0AAAABklEQVQDAMyDvTFpP0/GAAAAAElFTkSuQmCC","mouse":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAACFElEQVR4AbTUPYyMURTG8UshlFuhFo1CNw2JEMm0VFuIQqcQoqHYbK2gIlHoRbGF0ErER6xmolFoRJQ+GoUE0TC/K8+bO++8M0tiN/ufe85znnPO3HdnZ2fZ5p/BBXsPnPwVttofn3PIO7eA8dKFKyXIhxppavE55fSWmQUMjK1BTm81MU1NHOT05M5ugQIDcW3lRwlyuroYYpo4Pqecri5GXUBQIKyNV0oZ7f/DVOg3/ot32l7qAgHqsMmHUgJxCv3pk81y+NCRihidj3/q88vrDDMLIrbn+P6rgvX1y6UPHa2/Hy9doNnQRw+vlmOjXR0Zoga+aP1zZsG1L7u7uibNBhOfT36WIG/h46e1M+R1wad3j3fcun1DXmLQRFg0VC282JyU4yeOdr1mmaleFwgICuK8G7EbrJ5ZFc4wpPvDm2FWzN0CggJD3j1t38HTjjmG9LYvDd0Cn2+k8L/OuqA/2COBJRv3NgrEHkuggc+tIeZr59UFHo1C8A+lObmho5sXy/ez5zto4Av69LTz6oK++PrNS1LFkBoseGnr6Zu7gd5WlLsuxNhz90559v5bRUwLfEjuzLzBGzAgVxbj3OevBeKWvk8tj6lbEFEhuPL41HWlim/cj28f1Dgv6nzpyZn6zIKIOZk1+8wbFN0pp6vz0YZYukCDZhjko2go5HTwLWLLBWk0qE9qy86/XrBsyLLabwAAAP//k9ZhEwAAAAZJREFUAwCzTE9AwRjs5AAAAABJRU5ErkJggg==","cheese":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABTUlEQVR4AeRSMU4DMRCcINFQQIV4AA0FNUh0iJ6Gv/AG3sAjECUNootE2tAh+tBS0FAQz17G3pPtXCL5qpxuvOvZ3RnHlz2M/Oyowcnpzb8wdMNbXZFEF9MzCOJqRhsZSESiXkycenyN+VoDDUmEAxk+3oEA9XDG91QN2KghG3icAx5GhuX8EiBCWnozAwoTFO8NXP0CHr1i2nCO82KiAUmCDYQaYuQpPWJhfWIGJvz5jEUAjh8wiMkd4OGvjjnSYwa2fbu2AMYhzO8Bj26yuCaDYjknZy9HEPJqzlQNJMLoxy4O/yB4vpYXDSgqEUZMD9J85Z80+9kHkRq7rGjQldqsfQN+3KBrpw6xxds3kCKvQTmj3/O6CPIOPBThKEuTAYc8rLxaSnyJW7X7EA34gVohM/j+ep3cPgGtQD2ZxF9AshUkzhgNuBkDoxssAQAA///sf0wpAAAABklEQVQDAFwqA0BfkgoRAAAAAElFTkSuQmCC","miner":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAACC0lEQVR4AbSTMWuUQRCGX0UbT4iNeNbBRlS0CIaAlX9AsIo2FhLLVBY2QWJ1lQpWVhamFGwEmyAihFgpIjYSbE9SBZI0CST7zGU+5tvdL1wgCXl2d2bemXdvczmtE/45ksGlybt7zrj3GsugNrSWq5keapAPuXF1Ro4PyzWe973TgMbh2w0BYgZPf1iUQ0ye+vDRjtAT51QNENOEuD83Ybdm8OKZTTnEmFBHh54+zpHCABG30tx16drtqO0+z2xbrWZSGJiyY1nYPS+nQ1KkWwZ2+/Sepvr9XUrwaX79WdHq/QVL+0JMnrrn2PNP0RjY8PRHbZ6G51k5J0HqZBhDHeKUHtXR8kyOFUZLYzAK05puzc2NFPLLLYGhDjG3pR61FoelZcA3osW7s+pD+iaRD30itlqoWy5po64x+L+2fMoL3Gzt9bRg+PejpTlH8jw9gDjOagwoAEO2bt3haPSv3LM9X2r52Of6wsALR91rw5nRadBbnxLwiaD345siPIflD3QMq9Ey4O0m51f1+NmyNHVZg6UXevPqs6EnzxUZfN2yPBq09NDLjGjUMoiF2dn5GGrw4GmLWMy1sVYYcIMv2z1BFB52Rgv05rrCgP/oizeXBO8nPgnyJo+pAVqg12u+FwZeOK59LIOX/y6oxjiXKAx4x/WfDxUhVyNqOKPJTQsDBAgj5GpEDeeaZh8AAP//eH3R4gAAAAZJREFUAwDdsURARAlVnAAAAABJRU5ErkJggg==","ore":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABcklEQVR4AeyToU4DQRRFH2g8H1CHwGFYFPApJISQEAwG0R9AQYLAYDF8AoUKFoND4JpgQePbnEnu5O3sTLtpWtGkJCfz3ps79w7TdtOW/LcOmPnAnZ5ou3c0LjErYWqATC/Oryxld2ffQJpSUDGAgzJNDw/f6jgiBNDHoSuyAYgxR3dQ7Zmg9+b0ohTSCpC5TN/rTxMlc4Xk1kaAN5cph+7ubwy+vj/Mw54n9180AiTGXDXG1BxmrR9eTBDGbBoxQLf3Ym+OGca9w38DdPTMqUE1XvQQA2g83tzPR69bBoOnHwPtyVy91hBAor412ljUGgJSs+vLKrwzc92Mz6A6PQ631s37w5PwY5MGfUorgK+ingBTDmAA9JgK7bGWCAG/o8EGb445wrPbvj3/PVKGG2IMDFiBugR+2gsBNAy5JXUK85RUox4f1awxgIbN1IievS5wPtU1AthEBNRdQQ85fStAIg50RWdyazEgJ55ntvoBEwAAAP//JdLf8QAAAAZJREFUAwDZc/4xYGiHfQAAAABJRU5ErkJggg=="};
+function pic(key,w=34){return '<img width="'+w+'" height="'+w+'" src="'+sprites[key]+'" alt="">';}
+$('mark').innerHTML=pic('logo',39);
+function choose(n,k){if(k<0||k>n)return 0;let x=1;for(let i=1;i<=k;i++)x=x*(n-i+1)/i;return x}
+const two=[[0,1],[2,3]];
+const schemes=[
+ ['原池','只追踪这两组。原池中的其他符号都不计入本次目标。',two],
+ ['两种无关','增加 X、Y。两者都不参与配对，也不能帮助旧组合。',two],
+ ['独立一对','X、Y 可以相互配对，给你第三条路，但都不能替代旧搭档。',[...two,[4,5]]],
+ ['分别兼容','新增 X 可替代奶酪，Y 可替代矿石。两组旧搭档都保留。',[...two,[0,4],[2,5]]]
+];
+function solve(n,r,t,edges){
+ const masks=edges.map(([a,b])=>(1<<a)|(1<<b));
+ const hands=[];
+ for(let offer=0;offer<64;offer++){
+  const cards=[];for(let k=0;k<6;k++)if((offer>>k)&1)cards.push(1<<k);
+  const p=choose(n-6,r-cards.length)/choose(n,r);
+  if(p)hands.push([p,cards]);
+ }
+ let v=Array.from({length:64},(_,s)=>Number(masks.some(m=>(s&m)===m)));
+ const before=[];
+ for(let step=0;step<t;step++){
+  if(step===t-1)before.push(v[1],v[2]);
+  v=v.map((value,s)=>{
+   if(value===1)return 1;
+   let expected=0;
+   for(const [p,cards] of hands){
+    let best=value;
+    for(const bit of cards)best=Math.max(best,v[s|bit]);
+    expected+=p*best;
+   }
+   return expected;
+  });
+ }
+ return {chance:v[0],before}
+}
+const percent=n=>(100*n).toFixed(2)+'%';
+const names=['老鼠','奶酪','矿工','矿石','X','Y'];
+const ids=['mouse','cheese','miner','ore'];
+const tile=i=>'<span>'+(i<4?pic(ids[i]):'<i class="x">'+names[i]+'</i>')+names[i]+'</span>';
+let active=3;
+function paint(){
+ const [n,r,t]=['n','r','t'].map(id=>+($(id+'Out').value=$(id).value));
+ const answers=schemes.map(([title,desc,edges],i)=>{
+  const size=n+(i?2:0),all=solve(size,r,t,edges);
+  return {size,values:[solve(size,r,t,[[0,1]]).chance,solve(size,r,t,edges.filter(e=>e[0]===0)).chance,all.chance],first:all.before};
+ });
+ $('rows').innerHTML=answers.map((a,i)=>'<tr class="'+(active===i?'on':'')+'"><td>'+schemes[i][0]+' · '+a.size+' 种</td>'+a.values.map(x=>'<td>'+percent(x)+'</td>').join('')+'</tr>').join('');
+ $('parts').innerHTML=schemes[active][2].map(([a,b])=>'<div class="rack">'+tile(a)+' ＋ '+tile(b)+'</div>').join('');
+ $('description').textContent=schemes[active][1];
+ $('stats').innerHTML=answers[active].values.map((v,i)=>'<div>'+['老鼠＋奶酪','老鼠路线','任意一组'][i]+'<strong>'+percent(v)+'</strong></div>').join('');
+ const pair=answers[active].first;
+ $('hand').innerHTML=pair.map((v,i)=>'<div>'+pic(ids[i],28)+' 先拿'+names[i]+'<strong>'+percent(v)+'</strong></div>').join('');
+ $('decision').textContent=active===3?'先拿老鼠的优势为 '+((pair[0]-pair[1])*100).toFixed(2)+' 个百分点。它既可以等奶酪，也可以等 X。':'两种选择同样好。两者都只有一个直接搭档。';
+ document.querySelectorAll('[data-mode]').forEach((b,i)=>b.setAttribute('aria-pressed',i===active));
+}
+schemes.forEach(([title],i)=>{
+ const b=document.createElement('button');b.dataset.mode=i;b.textContent=title;b.onclick=()=>{active=i;paint()};$('modes').appendChild(b)
+});
+for(const id of ['n','r','t'])$(id).oninput=paint;
+$('reset').onclick=()=>{active=3;$('n').value=43;$('r').value=3;$('t').value=4;paint()};paint();
+</script>
+</html>
