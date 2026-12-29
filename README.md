@@ -2,6 +2,14 @@
 
 jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试一个玩法，看看它能不能让人想再来一局。
 
+## 14 · 万物皆可掷 Everything is a Die
+
+<a href="14-everything-is-a-die/"><img src="14-everything-is-a-die/dist/dice.svg" width="76" alt="橙色骰子"></a>
+
+先掷一对杯筊，再从三件物品里挑一件加入下一掷。抽到 9 分的签，要靠一平一凸的圣筊才能兑现。也可以让斜块托起香蕉，或用磁铁吸住螺母。24 种选项，八掷挑战 86 分。
+
+[**源码与运行说明**](14-everything-is-a-die/) · [离线试玩入口](14-everything-is-a-die/dist/index.html) · [发牌与计分](14-everything-is-a-die/src/cards.mjs) · [原始 Site，需访问权限](https://everything-is-a-die.dorajackcui.chatgpt.site/)
+
 ## 13 · 岚汀系列
 
 <a href="13-lanting/"><img width="49%" src="13-lanting/05-valley-letters/docs/studies/ref-niwa-shop.png" alt="岚汀长屋的窗格和屋檐"></a> <a href="13-lanting/"><img width="49%" src="13-lanting/05-valley-letters/docs/studies/ref-murren-shop.png" alt="米伦木屋的花箱和阳台"></a>

@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>万物皆可掷 · Everything is a Die</title><meta name="description" content="从一对杯筊开始，每掷三选一。24 种投掷物，自由组一盘。">
+<meta name="theme-color" content="#eaf2ed"><link rel="stylesheet" href="play.css"><link rel="icon" href="dice.svg"></head>
+<body>
+<main>
+<header>
+ <div class="brand"><img alt="" src="dice.svg"><div><h1>万物皆可掷</h1><small>EVERYTHING IS A DIE</small></div></div>
+ <nav><button id="library"><span data-symbol="grid"></span>卡池<span class="total">24</span></button><button id="custom"><span data-symbol="mix"></span>自由配盘</button><button id="rules" aria-label="玩法说明"><span data-symbol="question"></span><span class="hideSmall">玩法</span></button><button aria-label="重新开始" title="重新开始" id="reset"><span data-symbol="reload"></span></button></nav>
+</header>
+<section id="play">
+<div class="table">
+ <div class="topline"><div class="line"><div id="phase">八掷挑战</div><div id="pips"></div></div><div class="line"><button id="replay" hidden><span data-symbol="reload"></span>慢放</button><button id="view">俯视</button></div></div>
+ <div id="board" aria-label="木质投盘，拖动可旋转视角"><div id="loading">正在准备投盘…</div></div>
+ <div class="boardtip" id="tip"></div>
+</div>
+<aside>
+ <div class="scoreboard">
+   <div class="row"><b id="scorelabel">累计得分</b><span id="round"></span></div>
+   <div class="num"><span id="score">0</span><small id="target"></small><div id="plus" hidden></div></div>
+   <div class="meter"><div id="bar"></div></div>
+ </div>
+ <div class="panel" id="panel" aria-live="polite"></div>
+ <div class="controls"><button class="primary" id="go" disabled>投盘准备中</button></div>
+</aside>
+</section>
+<section id="rack">
+ <div class="row"><h2 id="racktitle"></h2><div class="row" id="racktools"></div></div>
+ <div id="items"></div>
+</section>
+</main>
+<dialog id="modal"><div class="modhead"><h2 id="title"></h2><button class="cross" aria-label="关闭" id="close">×</button></div><div id="inset"></div><div id="modfoot"></div></dialog>
+<div id="toast" role="status"></div>
+<script defer src="play.js"></script>
+</body></html>

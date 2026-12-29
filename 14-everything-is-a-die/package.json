@@ -1,0 +1,14 @@
+{
+  "name": "everything-is-a-die",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.19.0",
+    "esbuild": "^0.25.10",
+    "three": "^0.180.0"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node verify.mjs && node flow.cjs"
+  }
+}

@@ -30,6 +30,7 @@
     #rill + a img { object-fit: contain; background: #c2ddc5; }
     #rewind + a img { object-fit: contain; background: #030408; }
     #pop + a img { object-position: center; }
+    #everything-die + a img { object-fit: contain; padding: 20px; background: #eaf2ed; }
     #lanting + a img { height: auto; }
     #cash + a img { object-fit: contain; background: #17151e; }
     @media (max-width: 400px) { .alley-entry { grid-template-columns: 1fr 1fr; } .alley-entry span { padding: 8px; } }
@@ -39,6 +40,16 @@
 <body>
   <main>
     <header><h1>jeux arcade</h1></header>
+    <section aria-labelledby="everything-die"><h2 id="everything-die">14 · 万物皆可掷 Everything is a Die</h2>
+      <a class="alley-entry" href="14-everything-is-a-die/dist/index.html">
+        <img src="14-everything-is-a-die/dist/dice.svg" width="146" height="146" alt="橙色骰子">
+        <span><small>从一对杯筊开始<br>24 种选项，八掷挑战 86 分</small><b>开始投掷</b></span>
+      </a>
+      <div class="choices">
+        <a class="pi-action" href="14-everything-is-a-die/README.md">运行说明</a>
+        <a class="pi-action" href="14-everything-is-a-die/src/cards.mjs">发牌与计分</a>
+      </div>
+    </section>
     <section aria-labelledby="lanting"><h2 id="lanting">13 · 岚汀系列</h2>
       <a class="alley-entry" href="13-lanting/index.html">
         <img src="13-lanting/01-niwa/preview.webp" width="987" height="658" alt="暮色里，岚汀的山门和水边的纸窗亮起暖光">
