@@ -1,0 +1,22 @@
+﻿编号,日期 UTC 或提交,文献,用途,链接
+D59,2022-11-25,Giving Enjoyment instead of Taking Money,创作动机与构筑、房租出现的先后,https://blog.trampolinetales.com/giving-enjoyment-not-taking-money/
+D13,2023-05-29,Questions and Danswers,同局多策略、普通符号、道具、保留最后一币,https://blog.trampolinetales.com/questions-and-danswers/
+D49,2023-08-10,The Big Buffs Update - Preview,为什么改狗、老千和花色周边道具,https://blog.trampolinetales.com/the-big-buffs-update-preview/
+D43,2023-08-18,The Big Buffs Update - Patch Notes,实装数值、未成形路线的补救,https://blog.trampolinetales.com/the-big-buffs-update/
+D58,2022-11-29,Optimal Numbers,让小数收益容易心算,https://blog.trampolinetales.com/optimal-numbers/
+D54,2023-03-21,Making Rules and Breaking Rules,移除和摧毁引发的误读,https://blog.trampolinetales.com/making-rules-and-breaking-rules/
+S335,2021-01-11,Launch Hotfix #2,提高前两期选符号的稀有度下限,https://steamcommunity.com/games/1404850/announcements/detail/2953765324049670067
+S334,2021-01-12,Launch Hotfix #3,开锁概率、保留强组合,https://steamcommunity.com/games/1404850/announcements/detail/2953765324053138769
+S333,2021-01-22,Content Patch #1,新增椰子与半颗椰子，改猴子公式,https://steamcommunity.com/games/1404850/announcements/detail/3055097584340741788
+S326,2021-02-05,Content Patch #2 -- Endless Mode,按失败时点重排房租,https://steamcommunity.com/games/1404850/announcements/detail/3051721152650359038
+S316,2021-03-05,Content Patch #3 -- Symbol Removal,新增重掷、移除并提高部分房租,https://steamcommunity.com/games/1404850/announcements/detail/3049471889098458558
+S311,2021-03-19,Content Patch #4 -- More Languages,邪教徒的单枚代价,https://steamcommunity.com/games/1404850/announcements/detail/3041591859999248110
+S308,2021-03-20,Content Patch #4 -- Hotfix #3,成套门槛从四降到三,https://steamcommunity.com/games/1404850/announcements/detail/3041591860002746549
+S306,2021-04-02,Content Patch #5 -- Apartment Floors,调酒师触发频率与分层难度,https://steamcommunity.com/games/1404850/announcements/detail/3016823329564341799
+S288,2021-06-11,Content Patch #7 -- Quality of Life,空位优先展示有效符号,https://steamcommunity.com/games/1404850/announcements/detail/5652561542225446370
+S242,2021-08-13,Content Patch #10 -- Balance and Quality of Life,精华、猫与自动获胜的风险,https://steamcommunity.com/games/1404850/announcements/detail/4271087968787433636
+S231,2021-09-03,Content Patch #11 -- Stats Menu,猴子与矮人、幼儿的相对收益,https://steamcommunity.com/games/1404850/announcements/detail/2976304885455876914
+S171,2022-04-22,Content Patch #14 -- Spring Cleaning & Steam Trading Cards,作者自纠动物与食物的差别,https://steamcommunity.com/games/1404850/announcements/detail/3210512992268460828
+S90,2023-01-06,Full Release -- Exiting Early Access!,油壶的操作频率与回报,https://steamcommunity.com/games/1404850/announcements/detail/3649636149281436865
+T,8f229dd,lbal-rl · alignment,社区原版轨迹的采集条件与限制,https://github.com/ziybkyle/lbal-rl/blob/8f229dd71937f17f4f49ce1decbfac06386724a0/alignment/README.md
+G,8f229dd,trajectories_100.jsonl.gz,100 局，单局案例取第 73 行,https://github.com/ziybkyle/lbal-rl/blob/8f229dd71937f17f4f49ce1decbfac06386724a0/alignment/trajectories_100.jsonl.gz

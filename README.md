@@ -10,6 +10,12 @@ jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试�
 
 [**风格迁移手记**](13-lanting/README.md) · [进入系列](13-lanting/index.html) · [四景校样台](13-lanting/lab.html) · [场景美术 Skill](.agents/skills/lanting-art/SKILL.md)
 
+## 12 · 《幸运房东》构筑设计研究
+
+为下一个构筑 Demo 留下的设计依据。从 43 种普通符号出发，查 145 种候选的用途、12 期发牌与交租概率，再用 100 局 AI 操作记录核对首次触发和后期转向。附可调参数、离线图谱和 Python 复算脚本。
+
+[**设计与数据总览**](12-symbol-lab/reference/) · [43 枚逐项拆解](12-symbol-lab/reference/common43/guide.md) · [概率与公式](12-symbol-lab/reference/probability/) · [早期交互教程](12-symbol-lab/)
+
 ## 11 · 点钞机 K-100
 
 [![点钞机每数完一万元，就有一捆钱穿着球鞋在追光下做卷腹](11-cash-counter/preview/demo.gif)](https://coin-valley-payday.dorajackcui.chatgpt.site/)

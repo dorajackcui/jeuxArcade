@@ -1,0 +1,135 @@
+﻿规则归属 ID,对象 ID,分组 @ 或指定 ID,规则或条件,Slot Icon 行号,规则归属,检查对象
+diver,anchor,@poslikes,移除后永久加1,5435,潜水员,锚
+diver,crab,@poslikes,移除后永久加1,5435,潜水员,螃蟹
+diver,goldfish,@poslikes,移除后永久加1,5435,潜水员,金鱼
+diver,oyster,@poslikes,移除后永久加1,5435,潜水员,牡蛎
+diver,pearl,@poslikes,移除后永久加1,5435,潜水员,珍珠
+diver,snail,@poslikes,移除后永久加1,5435,潜水员,蜗牛
+diver,turtle,@poslikes,移除后永久加1,5435,潜水员,乌龟
+archaeologist,ore,@archlikes,摧毁或响应移除后永久加1,5352,地质学家,矿石
+archaeologist,pearl,@archlikes,摧毁或响应移除后永久加1,5352,地质学家,珍珠
+archaeologist,shiny_pebble,@archlikes,摧毁或响应移除后永久加1,5352,地质学家,闪亮鹅卵石
+pirate,anchor,@piratelikes,摧毁或响应移除后永久加1,5501,海盗,锚
+pirate,beer,@piratelikes,摧毁或响应移除后永久加1,5501,海盗,啤酒
+pirate,coin,@piratelikes,摧毁或响应移除后永久加1,5501,海盗,硬币
+pirate,lockbox,@piratelikes,摧毁或响应移除后永久加1,5501,海盗,锁箱
+dwarf,beer,@dwarflikes,摧毁并按价值兑奖,5139,矮人,啤酒
+dwarf,wine,@dwarflikes,摧毁并按价值兑奖,5139,矮人,葡萄酒
+mrs_fruit,banana,@fruitlikes,摧毁后永久加1,5358,水果夫人,香蕉
+mrs_fruit,cherry,@fruitlikes,摧毁后永久加1,5358,水果夫人,樱桃
+monkey,banana,@monkeylikes,摧毁并按价值兑奖,5231,猴子,香蕉
+monkey,coconut,@monkeylikes,摧毁并按价值兑奖,5231,猴子,椰子
+monkey,coconut_half,@monkeylikes,摧毁并按价值兑奖,5231,猴子,半椰子
+toddler,bubble,@toddlerlikes,摧毁后加6,5015,幼儿,泡泡
+toddler,candy,@toddlerlikes,摧毁后加6,5015,幼儿,糖果
+toddler,pinata,@toddlerlikes,摧毁后加6,5015,幼儿,皮纳塔
+toddler,present,@toddlerlikes,摧毁后加6,5015,幼儿,礼物
+goldfish,bubble,bubble,摧毁后加15,5650,金鱼,泡泡
+cat,milk,milk,摧毁后加9,5010,猫,牛奶
+mouse,cheese,cheese,摧毁后加20,5052,老鼠,奶酪
+miner,big_ore,@minerlikes,摧毁后加20,5023,矿工,大矿石
+miner,ore,@minerlikes,摧毁后加20,5023,矿工,矿石
+hooligan,urn,@spiritbox,摧毁后加6,5474,流氓,骨灰瓮
+key,lockbox,@chest,开箱并消耗自身,5339,钥匙,锁箱
+key,mega_chest,@chest,开箱并消耗自身,5339,钥匙,超级宝箱
+key,safe,@chest,开箱并消耗自身,5339,钥匙,保险箱
+key,treasure_chest,@chest,开箱并消耗自身,5339,钥匙,宝箱
+magic_key,lockbox,@chest,开箱并使箱子乘3,5497,魔法钥匙,锁箱
+dame,pearl,@gem,乘2,5332,贵妇,珍珠
+dame,shiny_pebble,@gem,乘2,5332,贵妇,闪亮鹅卵石
+light_bulb,amethyst,@gem,乘2并累计命中数,5614,灯泡,紫水晶
+light_bulb,diamond,@gem,乘2并累计命中数,5614,灯泡,钻石
+light_bulb,emerald,@gem,乘2并累计命中数,5614,灯泡,绿宝石
+light_bulb,pearl,@gem,乘2并累计命中数,5614,灯泡,珍珠
+light_bulb,ruby,@gem,乘2并累计命中数,5614,灯泡,红宝石
+light_bulb,sapphire,@gem,乘2并累计命中数,5614,灯泡,蓝宝石
+light_bulb,shiny_pebble,@gem,乘2并累计命中数,5614,灯泡,闪亮鹅卵石
+light_bulb,void_stone,@gem,乘2并累计命中数,5614,灯泡,虚空石
+beastmaster,bee,@animal,乘2,4873,驯兽师,蜜蜂
+beastmaster,cat,@animal,乘2,4873,驯兽师,猫
+beastmaster,crab,@animal,乘2,4873,驯兽师,螃蟹
+beastmaster,crow,@animal,乘2,4873,驯兽师,乌鸦
+beastmaster,dog,@animal,乘2,4873,驯兽师,狗
+beastmaster,goldfish,@animal,乘2,4873,驯兽师,金鱼
+beastmaster,goose,@animal,乘2,4873,驯兽师,鹅
+beastmaster,magpie,@animal,乘2,4873,驯兽师,喜鹊
+beastmaster,monkey,@animal,乘2,4873,驯兽师,猴子
+beastmaster,mouse,@animal,乘2,4873,驯兽师,老鼠
+beastmaster,owl,@animal,乘2,4873,驯兽师,猫头鹰
+beastmaster,oyster,@animal,乘2,4873,驯兽师,牡蛎
+beastmaster,snail,@animal,乘2,4873,驯兽师,蜗牛
+beastmaster,turtle,@animal,乘2,4873,驯兽师,乌龟
+chef,banana,@food,乘2,4917,厨师,香蕉
+chef,beer,@food,乘2,4917,厨师,啤酒
+chef,candy,@food,乘2,4917,厨师,糖果
+chef,cheese,@food,乘2,4917,厨师,奶酪
+chef,cherry,@food,乘2,4917,厨师,樱桃
+chef,egg,@food,乘2,4917,厨师,鸡蛋
+chef,milk,@food,乘2,4917,厨师,牛奶
+farmer,banana,@farmerlikes,乘2,5154,农夫,香蕉
+farmer,cheese,@farmerlikes,乘2,5154,农夫,奶酪
+farmer,cherry,@farmerlikes,乘2,5154,农夫,樱桃
+farmer,egg,@farmerlikes,乘2,5154,农夫,鸡蛋
+farmer,flower,@farmerlikes,乘2,5154,农夫,花
+farmer,milk,@farmerlikes,乘2,5154,农夫,牛奶
+farmer,seed,@farmerlikes,乘2,5154,农夫,种子
+bee,beehive,@beelikes,乘2并回馈蜜蜂,4861,蜜蜂,蜂巢
+bee,flower,@beelikes,乘2并回馈蜜蜂,4861,蜜蜂,花
+bee,honey,@beelikes,乘2并回馈蜜蜂,4861,蜜蜂,蜂蜜
+sun,flower,flower,乘5,4910,太阳,花
+rain,flower,flower,乘2,4867,雨,花
+witch,cat,@witchlikes,乘2,5086,女巫,猫
+witch,crow,@witchlikes,乘2,5086,女巫,乌鸦
+witch,owl,@witchlikes,乘2,5086,女巫,猫头鹰
+moon,owl,@night,乘3,4896,月亮,猫头鹰
+king_midas,coin,coin,乘3,5151,迈达斯国王,硬币
+comedian,banana,@funny,乘3,5606,喜剧演员,香蕉
+comedian,banana_peel,@funny,乘3,5606,喜剧演员,香蕉皮
+comedian,dog,@funny,乘3,5606,喜剧演员,狗
+comedian,monkey,@funny,乘3,5606,喜剧演员,猴子
+comedian,toddler,@funny,乘3,5606,喜剧演员,幼儿
+billionaire,cheese,@richlikes,乘2,5493,亿万富翁,奶酪
+general_zaroff,bounty_hunter,@human,摧毁后加25,5019,扎罗夫将军,赏金猎人
+general_zaroff,cultist,@human,摧毁后加25,5019,扎罗夫将军,邪教徒
+general_zaroff,dwarf,@human,摧毁后加25,5019,扎罗夫将军,矮人
+general_zaroff,gambler,@human,摧毁后加25,5019,扎罗夫将军,赌徒
+general_zaroff,miner,@human,摧毁后加25,5019,扎罗夫将军,矿工
+general_zaroff,toddler,@human,摧毁后加25,5019,扎罗夫将军,幼儿
+bounty_hunter,thief,thief,摧毁后加20,4819,赏金猎人,小偷
+banana_peel,thief,thief,摧毁时自身消失,5235,香蕉皮,小偷
+eldritch_beast,cultist,@fossillikes,摧毁并按历史成长,5545,远古生物,邪教徒
+rain,seed,seed,概率参数加50,4868,雨,种子
+sun,seed,seed,概率参数加50,4911,太阳,种子
+farmer,seed,seed,概率参数加50,5155,农夫,种子
+dog,archaeologist,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,地质学家
+dog,bartender,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,酒保
+dog,beastmaster,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,驯兽师
+dog,bounty_hunter,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,赏金猎人
+dog,card_shark,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,老千
+dog,chef,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,厨师
+dog,comedian,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,喜剧演员
+dog,cultist,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,邪教徒
+dog,dame,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,贵妇
+dog,diver,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,潜水员
+dog,dwarf,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,矮人
+dog,farmer,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,农夫
+dog,gambler,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,赌徒
+dog,general_zaroff,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,扎罗夫将军
+dog,hooligan,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,流氓
+dog,joker,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,小丑
+dog,king_midas,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,迈达斯国王
+dog,miner,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,矿工
+dog,mrs_fruit,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,水果夫人
+dog,ninja,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,忍者
+dog,pirate,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,海盗
+dog,robin_hood,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,罗宾汉
+dog,thief,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,小偷
+dog,toddler,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,幼儿
+dog,witch,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗,女巫
+omelette,cheese,@omelettestuff,至少一枚相邻，自身合计加 2,4727–4729,煎蛋卷,奶酪
+omelette,egg,@omelettestuff,至少一枚相邻，自身合计加 2,4727–4729,煎蛋卷,鸡蛋
+omelette,milk,@omelettestuff,至少一枚相邻，自身合计加 2,4727–4729,煎蛋卷,牛奶
+crab,crab,crab,同行每一只其他螃蟹使它加3，彼此都算。,5345–5349,螃蟹,螃蟹
+cultist,cultist,cultist,每名其他邪教徒加1，合计达到3名后每名再加1。,4920–4922,邪教徒,邪教徒
+d3,gambler,gambler,掷出 1 可令同盘赌徒自毁,886–914,三面骰,赌徒
+d5,gambler,gambler,掷出 1 可令同盘赌徒自毁,886–914,五面骰,赌徒

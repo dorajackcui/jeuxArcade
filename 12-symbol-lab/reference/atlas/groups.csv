@@ -1,0 +1,56 @@
+﻿原始分组,导览分类（本文）,本文简释,四档成员数,成员 ID,中文名
+organism,物种与题材,生物,53,archaeologist bartender bear beastmaster bee bounty_hunter card_shark cat chef chick chicken comedian cow crab crow cultist dame diver dog dove dwarf eldritch_beast farmer gambler general_zaroff goldfish golem goose hooligan jellyfish joker king_midas magpie miner monkey mouse mrs_fruit ninja owl oyster pirate pufferfish rabbit robin_hood sand_dollar sloth snail thief toddler turtle void_creature witch wolf,地质学家、酒保、熊、驯兽师、蜜蜂、赏金猎人、老千、猫、厨师、小鸡、母鸡、喜剧演员、奶牛、螃蟹、乌鸦、邪教徒、贵妇、潜水员、狗、鸽子、矮人、远古生物、农夫、赌徒、扎罗夫将军、金鱼、魔像、鹅、流氓、水母、小丑、迈达斯国王、喜鹊、矿工、猴子、老鼠、水果夫人、忍者、猫头鹰、牡蛎、海盗、河豚、兔子、罗宾汉、沙钱、树懒、蜗牛、小偷、幼儿、乌龟、虚空生物、女巫、狼
+human,物种与题材,人类,26,archaeologist bartender beastmaster billionaire bounty_hunter card_shark chef comedian cultist dame diver dwarf farmer gambler general_zaroff hooligan joker king_midas miner mrs_fruit ninja pirate robin_hood thief toddler witch,地质学家、酒保、驯兽师、亿万富翁、赏金猎人、老千、厨师、喜剧演员、邪教徒、贵妇、潜水员、矮人、农夫、赌徒、扎罗夫将军、流氓、小丑、迈达斯国王、矿工、水果夫人、忍者、海盗、罗宾汉、小偷、幼儿、女巫
+animal,物种与题材,动物,27,bear bee cat chick chicken cow crab crow dog dove eldritch_beast goldfish goose jellyfish magpie monkey mouse owl oyster pufferfish rabbit sand_dollar sloth snail turtle void_creature wolf,熊、蜜蜂、猫、小鸡、母鸡、奶牛、螃蟹、乌鸦、狗、鸽子、远古生物、金鱼、鹅、水母、喜鹊、猴子、老鼠、猫头鹰、牡蛎、河豚、兔子、沙钱、树懒、蜗牛、乌龟、虚空生物、狼
+bird,物种与题材,鸟类,7,chick chicken crow dove goose magpie owl,小鸡、母鸡、乌鸦、鸽子、鹅、喜鹊、猫头鹰
+plant,物种与题材,植物,11,apple banana cherry coconut flower orange peach pear strawberry void_fruit watermelon,苹果、香蕉、樱桃、椰子、花、橙子、桃子、梨、草莓、虚空水果、西瓜
+fruit,物种与题材,水果,11,apple banana cherry coconut coconut_half orange peach pear strawberry void_fruit watermelon,苹果、香蕉、樱桃、椰子、半椰子、橙子、桃子、梨、草莓、虚空水果、西瓜
+food,物种与题材,食物,21,apple banana beer candy cheese chemical_seven cherry coconut_half egg golden_egg honey martini milk omelette orange peach pear strawberry void_fruit watermelon wine,苹果、香蕉、啤酒、糖果、奶酪、化学七、樱桃、半椰子、鸡蛋、金蛋、蜂蜜、马天尼、牛奶、煎蛋卷、橙子、桃子、梨、草莓、虚空水果、西瓜、葡萄酒
+booze,物种与题材,酒类,4,beer chemical_seven martini wine,啤酒、化学七、马天尼、葡萄酒
+gem,物种与题材,宝石,8,amethyst diamond emerald pearl ruby sapphire shiny_pebble void_stone,紫水晶、钻石、绿宝石、珍珠、红宝石、蓝宝石、闪亮鹅卵石、虚空石
+ore,物种与题材,矿石,2,big_ore ore,大矿石、矿石
+suit,物种与题材,扑克牌花色,4,clubs diamonds hearts spades,梅花、方块、红桃、黑桃
+chest,物种与题材,可打开的箱子,4,lockbox mega_chest safe treasure_chest,锁箱、超级宝箱、保险箱、宝箱
+arrow,物种与题材,箭,3,bronze_arrow golden_arrow silver_arrow,铜箭、金箭、银箭
+hex,物种与题材,诅咒,7,hex_of_destruction hex_of_draining hex_of_emptiness hex_of_hoarding hex_of_midas hex_of_tedium hex_of_thievery,毁灭诅咒、汲取诅咒、空虚诅咒、囤积诅咒、迈达斯诅咒、乏味诅咒、偷窃诅咒
+capsule,物种与题材,胶囊,10,buffing_powder essence_capsule hustler item_capsule lucky_capsule rarity_capsule removal_capsule reroll_capsule tedium_capsule time_capsule,增益胶囊、精华胶囊、诈财胶囊、道具胶囊、财富胶囊、幸运胶囊、移除胶囊、重掷胶囊、乏味胶囊、时间胶囊
+void,物种与题材,虚空,3,void_creature void_fruit void_stone,虚空生物、虚空水果、虚空石
+doglikes,指定对象,能让狗触发,25,archaeologist bartender beastmaster bounty_hunter card_shark chef comedian cultist dame diver dwarf farmer gambler general_zaroff hooligan joker king_midas miner mrs_fruit ninja pirate robin_hood thief toddler witch,地质学家、酒保、驯兽师、赏金猎人、老千、厨师、喜剧演员、邪教徒、贵妇、潜水员、矮人、农夫、赌徒、扎罗夫将军、流氓、小丑、迈达斯国王、矿工、水果夫人、忍者、海盗、罗宾汉、小偷、幼儿、女巫
+beelikes,指定对象,蜜蜂的伙伴,3,beehive flower honey,蜂巢、花、蜂蜜
+omelettestuff,指定对象,煎蛋卷的伙伴,5,cheese egg golden_egg milk omelette,奶酪、鸡蛋、金蛋、牛奶、煎蛋卷
+monkeylikes,指定对象,猴子能吃,3,banana coconut coconut_half,香蕉、椰子、半椰子
+fruitlikes,指定对象,水果夫人能吃,6,banana cherry coconut coconut_half orange peach,香蕉、樱桃、椰子、半椰子、橙子、桃子
+minerlikes,指定对象,矿工能开,2,big_ore ore,大矿石、矿石
+archlikes,指定对象,地质学家可处理,5,big_ore ore pearl sapphire shiny_pebble,大矿石、矿石、珍珠、蓝宝石、闪亮鹅卵石
+poslikes,指定对象,潜水员可移除,10,anchor crab goldfish jellyfish oyster pearl pufferfish sand_dollar snail turtle,锚、螃蟹、金鱼、水母、牡蛎、珍珠、河豚、沙钱、蜗牛、乌龟
+piratelikes,指定对象,海盗的目标,8,anchor beer coin lockbox mega_chest orange safe treasure_chest,锚、啤酒、硬币、锁箱、超级宝箱、橙子、保险箱、宝箱
+dwarflikes,指定对象,矮人的饮品,2,beer wine,啤酒、葡萄酒
+anvillikes,指定对象,铁砧相关目标,4,beer big_ore ore wine,啤酒、大矿石、矿石、葡萄酒
+farmerlikes,指定对象,农夫可放大,19,apple banana cheese cherry chick chicken coconut cow egg flower golden_egg milk orange peach pear seed strawberry void_fruit watermelon,苹果、香蕉、奶酪、樱桃、小鸡、母鸡、椰子、奶牛、鸡蛋、花、金蛋、牛奶、橙子、桃子、梨、种子、草莓、虚空水果、西瓜
+witchlikes,指定对象,女巫可放大,13,apple cat crow eldritch_beast hex_of_destruction hex_of_draining hex_of_emptiness hex_of_hoarding hex_of_midas hex_of_tedium hex_of_thievery owl spirit,苹果、猫、乌鸦、远古生物、毁灭诅咒、汲取诅咒、空虚诅咒、囤积诅咒、迈达斯诅咒、乏味诅咒、偷窃诅咒、猫头鹰、灵魂
+toddlerlikes,指定对象,幼儿的目标,4,bubble candy pinata present,泡泡、糖果、皮纳塔、礼物
+fossillikes,指定对象,远古生物的目标,9,cultist hex_of_destruction hex_of_draining hex_of_emptiness hex_of_hoarding hex_of_midas hex_of_tedium hex_of_thievery witch,邪教徒、毁灭诅咒、汲取诅咒、空虚诅咒、囤积诅咒、迈达斯诅咒、乏味诅咒、偷窃诅咒、女巫
+richlikes,指定对象,亿万富翁可放大,2,cheese wine,奶酪、葡萄酒
+robinlikes,指定对象,罗宾汉加币对象,4,bronze_arrow golden_arrow silver_arrow thief,铜箭、金箭、银箭、小偷
+robinhates,指定对象,罗宾汉摧毁对象,3,apple billionaire target,苹果、亿万富翁、靶子
+funny,指定对象,喜剧演员可放大,6,banana banana_peel dog joker monkey toddler,香蕉、香蕉皮、狗、小丑、猴子、幼儿
+darkhumor,指定对象,黑色幽默道具扩展对象,7,bartender beer big_urn spirit tomb urn wine,酒保、啤酒、大骨灰瓮、灵魂、墓碑、骨灰瓮、葡萄酒
+night,指定对象,月亮可放大,3,owl rabbit wolf,猫头鹰、兔子、狼
+spiritbox,指定对象,流氓可打碎,3,big_urn tomb urn,大骨灰瓮、墓碑、骨灰瓮
+chickenstuff,指定对象,鸡舍的目标,4,chick chicken egg golden_egg,小鸡、母鸡、鸡蛋、金蛋
+kyle,指定对象,Kyle 道具的目标,3,big_ore ore shiny_pebble,大矿石、矿石、闪亮鹅卵石
+halloween,指定对象,南瓜灯的目标,2,candy toddler,糖果、幼儿
+box,指定对象,掠夺手套相关集合,15,billionaire chemical_seven gambler lockbox lucky_capsule mega_chest present safe target tedium_capsule thief treasure_chest void_creature void_fruit void_stone,亿万富翁、化学七、赌徒、锁箱、财富胶囊、超级宝箱、礼物、保险箱、靶子、乏味胶囊、小偷、宝箱、虚空生物、虚空水果、虚空石
+counted,结算与状态,计数登记,13,candy clubs cultist diamond diamonds emerald hearts ninja ruby spades spirit strawberry watermelon,糖果、梅花、邪教徒、钻石、方块、绿宝石、红桃、忍者、红宝石、黑桃、灵魂、草莓、西瓜
+eachother,结算与状态,与其他同名符号计数有关,4,cultist diamond ninja watermelon,邪教徒、钻石、忍者、西瓜
+raritymod,结算与状态,与稀有度调整有关,4,cat hex_of_tedium rabbit_fluff shiny_pebble,猫、乏味诅咒、兔毛、闪亮鹅卵石
+scaler,结算与状态,反复成长的成员,7,amethyst archaeologist diver dove mrs_fruit pear pirate,紫水晶、地质学家、潜水员、鸽子、水果夫人、梨、海盗
+slow,结算与状态,慢速周期,6,magpie owl robin_hood sloth snail turtle,喜鹊、猫头鹰、罗宾汉、树懒、蜗牛、乌龟
+spawner0,结算与状态,传送带影响参数 0 的成员,9,bartender beehive chicken cow goose hex_of_midas oyster rabbit tomb,酒保、蜂巢、母鸡、奶牛、鹅、迈达斯诅咒、牡蛎、兔子、墓碑
+spawner1,结算与状态,传送带影响参数 1 的成员,1,chicken,母鸡
+triggerchance,结算与状态,带概率的生成或变形,9,bartender beehive chick chicken cow egg goose oyster tomb,酒保、蜂巢、小鸡、母鸡、奶牛、鸡蛋、鹅、牡蛎、墓碑
+triggerhex,结算与状态,带触发判定的诅咒,6,hex_of_destruction hex_of_draining hex_of_emptiness hex_of_hoarding hex_of_midas hex_of_thievery,毁灭诅咒、汲取诅咒、空虚诅咒、囤积诅咒、迈达斯诅咒、偷窃诅咒
+destroyable_matryoshka,结算与状态,套娃等可毁阶段,2,golem matryoshka_doll_1,魔像、套娃
+time_machine,结算与状态,时间机器相关,5,coal frozen_fossil golem matryoshka_doll_1 present,煤、冰冻化石、魔像、套娃、礼物
+time_machine3,结算与状态,时间机器的子集,2,frozen_fossil present,冰冻化石、礼物
+time_capsule_effects,结算与状态,时间胶囊处理范围,1,time_capsule,时间胶囊

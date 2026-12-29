@@ -1,0 +1,146 @@
+﻿ID,名称,基础稀有度,基础币,原始分组,静态组数量,本文职责,职责数量,它点到谁,谁点到它,涉及几张不同对象名单（作为对象）,摘要,默认 Slot Icon 行号,符号表行号
+amethyst,紫水晶,稀有,1,gem scaler,2,搭配对象 / 永久加值,2,,dame light_bulb,2,其他符号给它加值或倍率时永久加1，排除道具直接加成。,"2600–2602,2682–2694",2
+anchor,锚,普通,1,poslikes piratelikes,2,搭配对象 / 自身条件计酬,2,,diver pirate,2,处在四角之一时额外给4。,5509–5513,14
+apple,苹果,稀有,3,plant food fruit witchlikes farmerlikes robinhates,6,搭配对象,1,,chef farmer robin_hood witch,4,收益固定。厨师或农夫可以将其翻倍。,"4915–4917,5152–5155",26
+archaeologist,地质学家,稀有,2,organism human doglikes scaler,4,搭配对象 / 清除其他符号 / 永久加值,3,big_ore ore pearl sapphire shiny_pebble,dog general_zaroff,2,摧毁邻近的archlikes目标，结算也响应这些目标的移除，每个永久加1。,5350–5355,40
+banana,香蕉,普通,1,plant food fruit monkeylikes fruitlikes farmerlikes funny,7,搭配对象 / 产生或转化,2,,chef comedian farmer monkey mrs_fruit,5,被摧毁后添加香蕉皮。,5248–5249,56
+banana_peel,香蕉皮,普通,1,funny,1,搭配对象 / 清除其他符号,2,thief,comedian,1,摧毁相邻小偷，成功时自己也消失。,5233–5235,71
+bar_of_soap,肥皂,非普通,1,,0,产生或转化,1,,,0,上盘产泡泡，正常给钱到第3次时仍生产并自毁。,5505–5507,82
+bartender,酒保,稀有,3,organism human doglikes spawner0 darkhumor triggerchance,6,搭配对象 / 产生或转化,2,,dog general_zaroff,2,每次有10%机会添加一份booze组饮品。,5144–5146,93
+bear,熊,非普通,2,organism animal,2,搭配对象 / 清除其他符号,2,honey,beastmaster,1,摧毁邻近蜂蜜，每份额外给40。,4855–4858,111
+beastmaster,驯兽师,稀有,2,organism human doglikes,3,搭配对象 / 提高他人收益,2,bear bee cat chick chicken cow crab crow dog dove eldritch_beast goldfish goose jellyfish magpie monkey mouse owl oyster pufferfish rabbit sand_dollar sloth snail turtle void_creature wolf,dog general_zaroff,2,相邻动物收益乘2。,4871–4873,125
+bee,蜜蜂,普通,1,organism animal,2,搭配对象 / 提高他人收益 / 自身条件计酬,3,beehive flower honey,beastmaster,1,相邻beelikes成员收益乘2，每个这样的邻居又让蜜蜂加1。,"4724–4726,4859–4861",140
+beehive,蜂巢,稀有,3,spawner0 beelikes triggerchance,3,搭配对象 / 产生或转化,2,,bee,1,每次有10%机会产蜂蜜，自身也是蜜蜂的目标。,4862–4864,155
+beer,啤酒,普通,1,food booze dwarflikes piratelikes anvillikes darkhumor,6,搭配对象,1,,chef dwarf pirate,3,矮人和海盗都能处理它，兑现方式不同。,"5134–5140,5499–5504",170
+big_ore,大矿石,非普通,2,minerlikes archlikes anvillikes ore kyle,5,搭配对象 / 产生或转化,2,,archaeologist miner,2,被摧毁后添加两颗宝石。,5268–5283,184
+big_urn,大骨灰瓮,非普通,2,spiritbox darkhumor,2,搭配对象 / 产生或转化,2,,hooligan,1,被摧毁后添加两个灵魂。,4970–4988,199
+billionaire,亿万富翁,非普通,0,human box robinhates,3,搭配对象 / 提高他人收益 / 离场给钱,3,cheese wine,general_zaroff robin_hood,2,相邻richlikes成员收益乘2，自身被摧毁额外给39。,5491–5494,213
+bounty_hunter,赏金猎人,普通,1,organism human doglikes,3,搭配对象 / 清除其他符号,2,thief,dog general_zaroff,2,摧毁相邻小偷，每个额外给20。,4808–4820,237
+bronze_arrow,铜箭,非普通,0,arrow robinlikes,2,搭配对象 / 清除其他符号 / 提高他人收益,3,target,robin_hood,1,随机方向射线上的收益乘2，摧毁指到的靶子。,5437–5455,252
+bubble,泡泡,普通,2,toddlerlikes,1,搭配对象,1,,goldfish toddler,2,自然给钱3次后自毁。可以提前被吃掉。,4928–4929,266
+buffing_powder,增益胶囊,非普通,0,capsule,1,提高他人收益,1,,,0,自毁并令邻近符号收益乘2。,5156–5168,279
+candy,糖果,普通,1,food toddlerlikes halloween counted,4,搭配对象,1,,chef toddler,2,可被幼儿吃掉。单凭counted标签不能判为数量收益。,5012–5016,292
+card_shark,老千,稀有,3,organism human doglikes,3,搭配对象 / 改规则或给资源,2,clubs diamonds hearts spades,dog general_zaroff,2,相邻花色按万能符号处理。,5430–5432,304
+cat,猫,普通,1,organism animal witchlikes raritymod,4,搭配对象 / 清除其他符号,2,milk,beastmaster witch,2,摧毁相邻牛奶，每瓶额外给9。,5006–5011,317
+cheese,奶酪,普通,1,food omelettestuff richlikes farmerlikes,4,搭配对象,1,,billionaire chef farmer mouse omelette,5,可给老鼠吃，也可被厨师翻倍。,"5050–5054,4915–4917",333
+chef,厨师,稀有,2,organism human doglikes,3,搭配对象 / 提高他人收益,2,apple banana beer candy cheese chemical_seven cherry coconut_half egg golden_egg honey martini milk omelette orange peach pear strawberry void_fruit watermelon wine,dog general_zaroff,2,相邻food成员收益乘2。,4915–4917,345
+chemical_seven,化学七,非普通,0,box food booze,3,搭配对象 / 离场给钱 / 改规则或给资源,3,,chef,1,自毁给7和一件幸运七道具。,5068–5073,360
+cherry,樱桃,普通,1,plant food fruit fruitlikes farmerlikes,5,搭配对象,1,,chef farmer mrs_fruit,3,可被水果夫人吃掉，也可保留收取食物加成。,"5356–5359,4915–4917",376
+chick,小鸡,非普通,1,organism animal bird chickenstuff farmerlikes triggerchance,6,搭配对象 / 产生或转化,2,,beastmaster farmer,2,每次有10%机会变成母鸡。,5037–5039,389
+chicken,母鸡,稀有,2,organism animal spawner0 spawner1 bird chickenstuff farmerlikes triggerchance,8,搭配对象 / 产生或转化,2,,beastmaster farmer,2,两次产出判定分别为5%鸡蛋、1%金蛋。,5030–5036,407
+clubs,梅花,非普通,1,suit counted,2,搭配对象 / 数量联动,2,clubs diamonds hearts spades,card_shark clubs diamonds hearts joker spades,1,场上总花色满3张自身加1，同黑色相邻花色互加1。,5360–5372,428
+coal,煤,普通,0,time_machine,1,产生或转化,1,,,0,默认第20次上盘转为钻石，换了身份。,4798–4805,442
+coconut,椰子,非普通,1,plant fruit fruitlikes monkeylikes farmerlikes,5,搭配对象 / 产生或转化,2,,farmer monkey mrs_fruit,3,被摧毁后添加两份半椰子。,5340–5344,455
+coconut_half,半椰子,非普通,2,fruit food fruitlikes monkeylikes,4,搭配对象,1,,chef monkey mrs_fruit,3,猴子和水果夫人都能以它为目标。,"5229–5232,5356–5359",470
+coin,硬币,普通,1,piratelikes,1,搭配对象,1,,king_midas pirate,2,可被迈达斯国王放大，或由海盗兑现成长。,"5147–5151,5499–5504",482
+comedian,喜剧演员,稀有,3,organism human doglikes,3,搭配对象 / 提高他人收益,2,banana banana_peel dog joker monkey toddler,dog general_zaroff,2,相邻funny组成员收益乘3。,5604–5606,491
+cow,奶牛,稀有,3,organism animal farmerlikes spawner0 triggerchance,5,搭配对象 / 产生或转化,2,,beastmaster farmer,2,每次有15%机会产一瓶牛奶。,5530–5532,513
+crab,螃蟹,普通,1,organism animal poslikes,3,搭配对象 / 数量联动,2,crab,beastmaster crab diver,3,同行每一只其他螃蟹使它加3，彼此都算。,5345–5349,530
+crow,乌鸦,普通,2,organism animal bird witchlikes,4,搭配对象 / 自身条件计酬,2,,beastmaster witch,2,每第4次上盘扣3，随后计数复位。,5206–5208,543
+cultist,邪教徒,普通,0,organism human doglikes fossillikes counted eachother,6,搭配对象 / 数量联动,2,cultist,cultist dog eldritch_beast general_zaroff,4,每名其他邪教徒加1，合计达到3名后每名再加1。,4920–4922,558
+d3,三面骰,普通,0,,0,清除其他符号 / 自身条件计酬,2,gambler,,0,给1到3，掷到1能触发场上赌徒的摧毁。,"4745–4753,902–914",576
+d5,五面骰,非普通,0,,0,清除其他符号 / 自身条件计酬,2,gambler,,0,给1到5，掷到1能触发场上赌徒的摧毁。,"4745–4753,886–898",609
+dame,贵妇,稀有,2,organism human doglikes,3,搭配对象 / 清除其他符号 / 提高他人收益,3,amethyst diamond emerald martini pearl ruby sapphire shiny_pebble void_stone,dog general_zaroff,2,相邻宝石乘2，摧毁相邻马天尼并每杯加40。,5330–5336,621
+diamond,钻石,非常稀有,5,gem counted eachother,3,搭配对象 / 数量联动,2,diamond,dame diamond light_bulb,3,场上每颗其他钻石使它加1。,4806–4807,638
+diamonds,方块,非普通,1,suit counted,2,搭配对象 / 数量联动,2,clubs diamonds hearts spades,card_shark clubs diamonds hearts joker spades,1,场上总花色满3张自身加1，同红色相邻花色互加1。,5373–5385,651
+diver,潜水员,稀有,2,organism human doglikes scaler,4,搭配对象 / 清除其他符号 / 永久加值,3,anchor crab goldfish jellyfish oyster pearl pufferfish sand_dollar snail turtle,dog general_zaroff,2,移除相邻poslikes成员，每个永久加1。,5433–5436,700
+dog,狗,普通,1,organism animal funny,3,搭配对象 / 自身条件计酬,2,archaeologist bartender beastmaster bounty_hunter card_shark chef comedian cultist dame diver dwarf farmer gambler general_zaroff hooligan joker king_midas miner mrs_fruit ninja pirate robin_hood thief toddler witch,beastmaster comedian,2,邻近至少一名doglikes成员时加2，只算一次。,4721–4723,716
+dove,鸽子,稀有,2,organism animal bird scaler,4,搭配对象 / 永久加值 / 改规则或给资源,3,,beastmaster,1,阻止相邻符号被摧毁，成功保护可永久加1。无法阻止移除。,"2029–2043,5654–5656",732
+dwarf,矮人,普通,1,organism human doglikes,3,搭配对象 / 清除其他符号,2,beer wine,dog general_zaroff,2,摧毁相邻dwarflikes对象，按其当转价值的10倍加给自己。,5134–5140,759
+egg,鸡蛋,普通,1,food omelettestuff chickenstuff farmerlikes triggerchance,5,搭配对象 / 产生或转化,2,,chef farmer omelette,3,未在待毁等状态时，有10%机会孵成小鸡。,5040–5044,775
+eldritch_beast,远古生物,非常稀有,4,organism animal witchlikes,3,搭配对象 / 清除其他符号 / 自身条件计酬,3,cultist hex_of_destruction hex_of_draining hex_of_emptiness hex_of_hoarding hex_of_midas hex_of_tedium hex_of_thievery witch,beastmaster witch,2,摧毁相邻fossillikes成员，按整局相关毁移记录加值。,"5543–5546,696–697,2937",793
+emerald,绿宝石,稀有,3,gem counted,2,搭配对象 / 数量联动,2,emerald,dame emerald light_bulb,3,场上同名达到2颗时，每颗加1。,5641–5642,808
+essence_capsule,精华胶囊,非普通,-12,capsule,1,改规则或给资源,1,,,0,支付12金的基础代价，自毁换精华代币。,5586–5593,828
+farmer,农夫,稀有,2,organism human doglikes,3,搭配对象 / 提高他人收益,2,apple banana cheese cherry chick chicken coconut cow egg flower golden_egg milk orange peach pear seed strawberry void_fruit watermelon,dog general_zaroff,2,相邻farmerlikes成员乘2，给相邻种子的概率参数加50。,5152–5155,841
+flower,花,普通,1,plant farmerlikes beelikes,3,搭配对象,1,,bee farmer rain sun,3,可接蜜蜂、雨、太阳等。其自身基础收入固定。,"4724–4726,4859–4861,4910",857
+frozen_fossil,冰冻化石,稀有,0,time_machine3 time_machine,2,产生或转化,1,,,0,基准20次上盘后碎裂并产生远古生物，相关历史能缩短等待。,5533–5542,868
+gambler,赌徒,普通,1,organism human doglikes box,4,搭配对象 / 离场给钱,2,,d3 d5 dog general_zaroff,3,被摧毁时额外给上盘次数乘2，骰子掷1是其中一个触发来源。,"5652–5653,886–914",883
+general_zaroff,扎罗夫将军,稀有,1,organism human doglikes,3,搭配对象 / 清除其他符号,2,archaeologist bartender beastmaster billionaire bounty_hunter card_shark chef comedian cultist dame diver dwarf farmer gambler general_zaroff hooligan joker king_midas miner mrs_fruit ninja pirate robin_hood thief toddler witch,dog general_zaroff,2,摧毁相邻human成员，每名额外给25。,5017–5020,900
+golden_arrow,金箭,非常稀有,0,arrow robinlikes,2,搭配对象 / 清除其他符号 / 提高他人收益,3,target,robin_hood,1,随机方向射线上的收益乘4，摧毁指到的靶子。,5437–5455,915
+golden_egg,金蛋,稀有,4,food chickenstuff farmerlikes omelettestuff,4,搭配对象,1,,chef farmer omelette,3,作为食物可被翻倍，不走普通蛋的孵化规则。,"4915–4917,5040–5044",929
+goldfish,金鱼,普通,1,organism animal poslikes,3,搭配对象 / 清除其他符号,2,bubble,beastmaster diver,2,摧毁邻近泡泡，每个额外给15。,5648–5651,941
+golem,魔像,非普通,0,organism destroyable_matryoshka time_machine,3,产生或转化,1,,,0,基准第5次上盘自毁，碎裂时添加5块矿石。,5319–5329,956
+goose,鹅,普通,1,organism animal bird spawner0 triggerchance,5,搭配对象 / 产生或转化,2,,beastmaster,1,每次有1%机会添加金蛋。,5226–5228,972
+hearts,红桃,非普通,1,suit counted,2,搭配对象 / 数量联动,2,clubs diamonds hearts spades,card_shark clubs diamonds hearts joker spades,1,场上总花色满3张自身加1，同红色相邻花色互加1。,5373–5385,989
+hex_of_destruction,毁灭诅咒,非普通,3,hex witchlikes fossillikes triggerhex,4,搭配对象 / 清除其他符号,2,,eldritch_beast witch,2,有30%机会摧毁一枚随机相邻符号。,5104–5121,1003
+hex_of_draining,汲取诅咒,非普通,3,hex witchlikes fossillikes triggerhex,4,搭配对象 / 改规则或给资源,2,,eldritch_beast witch,2,有30%机会使一枚随机相邻符号本转不给钱。,5250–5267,1019
+hex_of_emptiness,空虚诅咒,非普通,3,hex witchlikes fossillikes triggerhex,4,搭配对象 / 改规则或给资源,2,,eldritch_beast witch,2,常规非到期转有30%机会阻止一次选符号。,5122–5133,1036
+hex_of_hoarding,囤积诅咒,非普通,3,hex witchlikes fossillikes triggerhex,4,搭配对象 / 改规则或给资源,2,,eldritch_beast witch,2,常规非到期转有30%机会让下一次选择不能跳过。,5514–5521,1052
+hex_of_midas,迈达斯诅咒,非普通,3,hex witchlikes fossillikes spawner0 triggerhex,5,搭配对象 / 产生或转化,2,,eldritch_beast witch,2,有30%机会添加一枚硬币，会占库存。,5522–5529,1068
+hex_of_tedium,乏味诅咒,非普通,3,hex witchlikes raritymod fossillikes,4,搭配对象 / 改规则或给资源,2,,eldritch_beast witch,2,使非普通及更高各档的自然概率乘0.7。,5087–5095,1085
+hex_of_thievery,偷窃诅咒,非普通,3,hex witchlikes fossillikes triggerhex,4,搭配对象 / 自身条件计酬,2,,eldritch_beast witch,2,30%机会额外扣6。正面值与风险同时存在。,5096–5103,1099
+highlander,高地人,非常稀有,6,,0,改规则或给资源,1,,,0,库存已有时，普通发牌剔除同名候选。,"M3759–3764,P1247–1249",1116
+honey,蜂蜜,稀有,3,food beelikes,2,搭配对象,1,,bear bee chef,3,是熊的食物，也是蜜蜂和厨师的倍率目标。,"4855–4861,4915–4917",1125
+hooligan,流氓,非普通,2,organism human doglikes,3,搭配对象 / 清除其他符号,2,big_urn tomb urn,dog general_zaroff,2,摧毁相邻spiritbox对象，每个额外给6。,5472–5475,1135
+hustler,诈财胶囊,非普通,-7,capsule,1,改规则或给资源,1,,,0,自毁，基础代价7金，换取台球道具。,5074–5083,1157
+item_capsule,道具胶囊,非普通,0,capsule,1,改规则或给资源,1,,,0,自毁获得一件随机普通道具。,5238–5247,1170
+jellyfish,水母,非普通,2,organism animal poslikes,3,搭配对象 / 改规则或给资源,2,,beastmaster diver,2,被移除时给1枚移除代币。,5659–5660,1183
+joker,小丑,稀有,3,organism human doglikes funny,4,搭配对象 / 提高他人收益,2,clubs diamonds hearts spades,comedian dog general_zaroff,3,相邻花色乘2。,4754–4756,1196
+key,钥匙,普通,1,,0,清除其他符号,1,lockbox mega_chest safe treasure_chest,,0,开相邻chest组宝箱，成功后钥匙也会消失。,5337–5339,1212
+king_midas,迈达斯国王,稀有,1,organism human doglikes,3,搭配对象 / 产生或转化 / 提高他人收益,3,coin,dog general_zaroff,2,每次添加硬币，且相邻硬币乘3。,5147–5151,1221
+light_bulb,灯泡,普通,1,,0,提高他人收益,1,amethyst diamond emerald pearl ruby sapphire shiny_pebble void_stone,,0,相邻宝石乘2，累计命中宝石达到5次后进入自毁判断。,5611–5615,1237
+lockbox,锁箱,普通,1,box chest piratelikes,3,搭配对象 / 离场给钱,2,,key magic_key pirate,2,被摧毁时加15，另有本转基础值。,4869–4870,1250
+lucky_capsule,财富胶囊,非普通,0,box capsule,2,离场给钱,1,,,0,自毁给10。注意其内部ID容易和幸运胶囊混淆。,4885–4892,1265
+magic_key,魔法钥匙,稀有,2,,0,清除其他符号 / 提高他人收益,2,lockbox mega_chest safe treasure_chest,,0,开相邻宝箱，并令该宝箱价值乘3，开锁后钥匙消失。,5495–5498,1279
+magpie,喜鹊,普通,-1,organism animal bird slow,4,搭配对象 / 自身条件计酬,2,,beastmaster,1,每第4次上盘额外加9，基础为负1。,5169–5178,1290
+martini,马天尼,稀有,3,food booze,2,搭配对象,1,,chef dame,2,可被贵妇喝掉，属于食物。,5330–5336,1305
+matryoshka_doll_1,套娃,非普通,0,destroyable_matryoshka time_machine,2,产生或转化,1,,,0,第一层默认第3次上盘自毁，逐层产生下一层套娃。,5386–5425,1315
+mega_chest,超级宝箱,非常稀有,3,box chest piratelikes,3,搭配对象 / 离场给钱,2,,key magic_key pirate,2,被摧毁时加100。,4918–4919,1378
+midas_bomb,迈达斯炸弹,非常稀有,0,,0,清除其他符号 / 提高他人收益,2,,,0,自毁并尝试摧毁邻居，符合待毁条件的邻居乘7。,4821–4833,1393
+milk,牛奶,普通,1,food omelettestuff farmerlikes,3,搭配对象,1,,cat chef farmer omelette,4,猫按具体类型找它，厨师按食物组找它。,"5006–5011,4915–4917",1404
+mine,矿井,稀有,4,,0,产生或转化 / 改规则或给资源,2,,,0,产矿石，正常给钱到第4次时自毁，附带矿镐道具。,5312–5318,1415
+miner,矿工,普通,1,organism human doglikes,3,搭配对象 / 清除其他符号,2,big_ore ore,dog general_zaroff,2,摧毁相邻矿石和大矿石，每块额外给20。,5021–5024,1427
+monkey,猴子,普通,1,organism animal funny,3,搭配对象 / 清除其他符号,2,banana coconut coconut_half,beastmaster comedian,2,摧毁相邻monkeylikes成员，按目标当转价值的6倍加给自己。,5229–5232,1449
+moon,月亮,稀有,3,,0,产生或转化 / 提高他人收益,2,owl rabbit wolf,,0,相邻night成员乘3，自身被摧毁时产生3份奶酪。,4893–4904,1464
+mouse,老鼠,普通,1,organism animal,2,搭配对象 / 清除其他符号,2,cheese,beastmaster,1,摧毁相邻奶酪，每份额外给20。,5050–5054,1475
+mrs_fruit,水果夫人,稀有,2,organism human doglikes scaler,4,搭配对象 / 清除其他符号 / 永久加值,3,banana cherry coconut coconut_half orange peach,dog general_zaroff,2,摧毁相邻fruitlikes成员，每个永久加1。梨不在这组。,5356–5359,1489
+ninja,忍者,非普通,2,organism human doglikes counted eachother,5,搭配对象 / 数量联动,2,ninja,dog general_zaroff ninja,3,场上每名其他忍者令自己减1，诅咒武士刀能改变正负号。,4836–4848,1506
+omelette,煎蛋卷,稀有,3,food omelettestuff,2,搭配对象 / 自身条件计酬,2,cheese egg golden_egg milk omelette,chef omelette,2,相邻至少一名omelettestuff成员时加2，只算一次。该组中也含煎蛋卷。,4727–4729,1523
+orange,橙子,非普通,2,plant food fruit fruitlikes farmerlikes piratelikes,6,搭配对象,1,,chef farmer mrs_fruit pirate,4,水果夫人与海盗可共用的目标。,"5356–5359,5499–5504",1535
+ore,矿石,普通,1,minerlikes archlikes anvillikes ore kyle,5,搭配对象 / 产生或转化,2,,archaeologist miner,2,被摧毁时产生一颗宝石。,4785–4797,1549
+owl,猫头鹰,普通,1,organism animal night bird witchlikes slow,6,搭配对象 / 自身条件计酬,2,,beastmaster moon witch,3,每第3次上盘额外给1。,5169–5178,1562
+oyster,牡蛎,普通,1,organism animal poslikes spawner0 triggerchance,5,搭配对象 / 产生或转化,2,,beastmaster diver,2,20%机会产珍珠，被移除也会产一枚。,5426–5429,1579
+peach,桃子,非普通,2,plant food fruit fruitlikes farmerlikes,5,搭配对象 / 产生或转化,2,,chef farmer mrs_fruit,3,被摧毁后产一颗种子。,5629–5631,1596
+pear,梨,稀有,1,plant food fruit farmerlikes scaler,5,搭配对象 / 永久加值,2,,chef farmer,2,被其他符号加值或翻倍时永久加1。道具直接加成不写入这笔成长。,"2600–2602,2682–2694",1609
+pearl,珍珠,普通,1,gem archlikes poslikes,3,搭配对象,1,,archaeologist dame diver light_bulb,4,宝石、地质学家目标、潜水员目标三组重叠。,"3298–3301,5350–5355,5433–5436",1624
+pinata,皮纳塔,非普通,1,toddlerlikes,1,搭配对象 / 产生或转化,2,,toddler,1,被摧毁后添加7颗糖果。,4880–4884,1649
+pirate,海盗,非常稀有,2,organism human doglikes scaler,4,搭配对象 / 清除其他符号 / 永久加值,3,anchor beer coin lockbox mega_chest orange safe treasure_chest,dog general_zaroff,2,摧毁相邻piratelikes成员，也响应相关移除，每个永久加1。,5499–5504,1660
+present,礼物,普通,0,toddlerlikes box time_machine3 time_machine,4,搭配对象 / 离场给钱,2,,toddler,1,基准第12次上盘自毁，被摧毁时加10。,5572–5579,1683
+pufferfish,河豚,非普通,2,organism animal poslikes,3,搭配对象 / 改规则或给资源,2,,beastmaster diver,2,被移除时给1枚重掷代币。,5661–5662,1700
+rabbit,兔子,非普通,1,organism animal night spawner0,4,搭配对象 / 永久加值,2,,beastmaster moon,2,第10次上盘永久加2，只跳一次。,5561–5562,1720
+rabbit_fluff,兔毛,非普通,2,raritymod,1,改规则或给资源,1,,,0,非普通及更高各档自然概率乘1.2。,5025–5029,1737
+rain,雨,非普通,2,,0,提高他人收益,1,flower seed,,0,相邻花乘2，给相邻种子的概率参数加50。,4865–4868,1748
+rarity_capsule,幸运胶囊,非普通,0,capsule,1,改规则或给资源,1,,,0,自毁后让下一组选项至少一个位置保底稀有。,5209–5220,1760
+removal_capsule,移除胶囊,非普通,0,capsule,1,改规则或给资源,1,,,0,自毁换1枚移除代币。,5464–5471,1773
+reroll_capsule,重掷胶囊,非普通,0,capsule,1,改规则或给资源,1,,,0,自毁换1枚重掷代币。,5456–5463,1786
+robin_hood,罗宾汉,稀有,-4,organism human doglikes slow,4,搭配对象 / 清除其他符号 / 提高他人收益 / 自身条件计酬,4,apple billionaire bronze_arrow golden_arrow silver_arrow target thief,dog general_zaroff,2,每第4次上盘加25，邻近robinlikes加3，摧毁robinhates目标每个加15。,5547–5560,1799
+ruby,红宝石,稀有,3,gem counted,2,搭配对象 / 数量联动,2,ruby,dame light_bulb ruby,3,场上同名达到2颗时，每颗加1。,5641–5642,1819
+safe,保险箱,非普通,1,box chest piratelikes,3,搭配对象 / 离场给钱,2,,key magic_key pirate,2,被摧毁时加30。,4878–4879,1832
+sand_dollar,沙钱,非普通,2,organism animal poslikes,3,搭配对象 / 离场给钱,2,,beastmaster diver,2,被移除时加10。,5657–5658,1847
+sapphire,蓝宝石,非普通,2,gem archlikes,2,搭配对象,1,,archaeologist dame light_bulb,3,宝石，可给贵妇放大或供地质学家成长。,"5332,5350–5355",1860
+seed,种子,普通,1,farmerlikes,1,搭配对象 / 产生或转化,2,,farmer rain sun,2,基础25%机会变成一种植物，植物种类另抽。,4757–4784,1870
+shiny_pebble,闪亮鹅卵石,普通,1,gem archlikes raritymod kyle,4,搭配对象 / 改规则或给资源,2,,archaeologist dame light_bulb,3,非普通及更高各档自然概率乘1.1。,5221–5225,1883
+silver_arrow,银箭,稀有,0,arrow robinlikes,2,搭配对象 / 清除其他符号 / 提高他人收益,3,target,robin_hood,1,随机方向射线上的收益乘3，摧毁指到的靶子。,5437–5455,1897
+sloth,树懒,非普通,0,organism animal slow,3,搭配对象 / 自身条件计酬,2,,beastmaster,1,基准每第2次上盘额外给4。,5179–5191,1911
+snail,蜗牛,普通,0,organism animal slow poslikes,4,搭配对象 / 自身条件计酬,2,,beastmaster diver,2,基准每第4次上盘额外给5。,5169–5178,1925
+spades,黑桃,非普通,1,suit counted,2,搭配对象 / 数量联动,2,clubs diamonds hearts spades,card_shark clubs diamonds hearts joker spades,1,场上总花色满3张自身加1，同黑色相邻花色互加1。,5360–5372,1940
+spirit,灵魂,稀有,6,witchlikes darkhumor counted,3,搭配对象,1,,witch,1,默认给钱4次后自毁，每次6。,4923–4927,1954
+strawberry,草莓,稀有,3,plant food fruit farmerlikes counted,5,搭配对象 / 数量联动,2,strawberry,chef farmer strawberry,3,同名达到2颗时，每颗加1。,5635–5638,1969
+sun,太阳,稀有,3,,0,提高他人收益,1,flower seed,,0,相邻花乘5，给相邻种子的概率参数加50。,4905–4911,1985
+target,靶子,非普通,2,box robinhates,2,搭配对象 / 离场给钱,2,,bronze_arrow golden_arrow robin_hood silver_arrow,2,被摧毁时加10。箭能触发它。,5489–5490,1997
+tedium_capsule,乏味胶囊,非普通,0,box capsule,2,离场给钱 / 改规则或给资源,2,,,0,自毁给5，下一组一个位置固定普通。,5476–5488,2011
+thief,小偷,非普通,-1,organism human doglikes box robinlikes,5,搭配对象 / 离场给钱,2,,banana_peel bounty_hunter dog general_zaroff robin_hood,4,被摧毁时额外给上盘次数乘4，日常面值为负1。,4834–4835,2026
+time_capsule,时间胶囊,非普通,0,capsule time_capsule_effects,2,产生或转化,1,,,0,自毁后尝试从已摧毁历史中带回一枚合格符号。,5616–5628,2042
+toddler,幼儿,普通,1,organism human doglikes halloween funny,5,搭配对象 / 清除其他符号,2,bubble candy pinata present,comedian dog general_zaroff,3,摧毁相邻toddlerlikes目标，每个额外给6。,5012–5016,2056
+tomb,墓碑,稀有,3,spiritbox spawner0 darkhumor triggerchance,4,搭配对象 / 产生或转化,2,,hooligan,1,每次有6%机会产灵魂，被摧毁时产生4个。,4930–4950,2073
+treasure_chest,宝箱,稀有,2,box chest piratelikes,3,搭配对象 / 离场给钱,2,,key magic_key pirate,2,被摧毁时加50。,4876–4877,2097
+turtle,乌龟,普通,0,organism animal slow poslikes,4,搭配对象 / 自身条件计酬,2,,beastmaster diver,2,每第3次上盘额外给4。,5192–5205,2112
+urn,骨灰瓮,普通,1,spiritbox darkhumor,2,搭配对象 / 产生或转化,2,,hooligan,1,被摧毁后添加一个灵魂。,4951–4969,2127
+void_creature,虚空生物,非普通,0,organism animal box void,4,搭配对象 / 提高他人收益 / 离场给钱,3,,beastmaster,1,使邻近空格各给1。无相邻空格时自毁，被摧毁时加8。,5284–5292,2139
+void_fruit,虚空水果,非普通,0,plant food fruit box farmerlikes void,6,搭配对象 / 提高他人收益 / 离场给钱,3,,chef farmer,2,使邻近空格各给1。无相邻空格时自毁，被摧毁时加8。,5302–5311,2157
+void_stone,虚空石,非普通,0,gem box void,3,搭配对象 / 提高他人收益 / 离场给钱,3,,dame light_bulb,2,使邻近空格各给1。无相邻空格时自毁，被摧毁时加8。,5293–5301,2177
+watermelon,西瓜,非常稀有,4,plant food fruit farmerlikes counted eachother,6,搭配对象 / 数量联动,2,watermelon,chef farmer watermelon,3,每个其他西瓜使它加1。,5580–5583,2194
+wildcard,万能符号,非常稀有,0,,0,改规则或给资源,1,,,0,参照相邻非万能符号的最高收益。,"4874–4875,M4567–4573",2210
+wine,葡萄酒,非普通,2,food booze dwarflikes richlikes anvillikes darkhumor,6,搭配对象 / 永久加值,2,,billionaire chef dwarf,3,第8次上盘永久加1，只跳一次。,5643–5645,2217
+witch,女巫,稀有,2,organism human doglikes fossillikes,4,搭配对象 / 提高他人收益,2,apple cat crow eldritch_beast hex_of_destruction hex_of_draining hex_of_emptiness hex_of_hoarding hex_of_midas hex_of_tedium hex_of_thievery owl spirit,dog eldritch_beast general_zaroff,3,相邻witchlikes成员乘2。,5084–5086,2236
+wolf,狼,非普通,2,organism animal night,3,搭配对象,1,,beastmaster moon,2,基础固定，属于月亮会加成的night组。,4893–4898,2252

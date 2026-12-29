@@ -1,0 +1,44 @@
+﻿编号,范围,归属,对象,对象种数,归属 ID,对象 ID
+1,单一异名,熊,蜂蜜,1,bear,honey
+2,单一异名,香蕉皮、赏金猎人,小偷,1,banana_peel bounty_hunter,thief
+3,单一异名,铜箭、金箭、银箭,靶子,1,bronze_arrow golden_arrow silver_arrow,target
+4,单一异名,猫,牛奶,1,cat,milk
+5,同名,螃蟹,螃蟹,1,crab,crab
+6,同名,邪教徒,邪教徒,1,cultist,cultist
+7,单一异名,三面骰、五面骰,赌徒,1,d3 d5,gambler
+8,同名,钻石,钻石,1,diamond,diamond
+9,同名,绿宝石,绿宝石,1,emerald,emerald
+10,单一异名,金鱼,泡泡,1,goldfish,bubble
+11,单一异名,迈达斯国王,硬币,1,king_midas,coin
+12,单一异名,老鼠,奶酪,1,mouse,cheese
+13,同名,忍者,忍者,1,ninja,ninja
+14,同名,红宝石,红宝石,1,ruby,ruby
+15,同名,草莓,草莓,1,strawberry,strawberry
+16,同名,西瓜,西瓜,1,watermelon,watermelon
+17,多种对象,亿万富翁,奶酪、葡萄酒,2,billionaire,cheese wine
+18,多种对象,矮人,啤酒、葡萄酒,2,dwarf,beer wine
+19,多种对象,矿工,大矿石、矿石,2,miner,big_ore ore
+20,多种对象,雨、太阳,花、种子,2,rain sun,flower seed
+21,多种对象,蜜蜂,蜂巢、花、蜂蜜,3,bee,beehive flower honey
+22,多种对象,流氓,大骨灰瓮、墓碑、骨灰瓮,3,hooligan,big_urn tomb urn
+23,多种对象,猴子,香蕉、椰子、半椰子,3,monkey,banana coconut coconut_half
+24,多种对象,月亮,猫头鹰、兔子、狼,3,moon,owl rabbit wolf
+25,多种对象,老千、梅花、方块、红桃、小丑、黑桃,梅花、方块、红桃、黑桃,4,card_shark clubs diamonds hearts joker spades,clubs diamonds hearts spades
+26,多种对象,钥匙、魔法钥匙,锁箱、超级宝箱、保险箱、宝箱,4,key magic_key,lockbox mega_chest safe treasure_chest
+27,多种对象,幼儿,泡泡、糖果、皮纳塔、礼物,4,toddler,bubble candy pinata present
+28,多种对象,地质学家,大矿石、矿石、珍珠、蓝宝石、闪亮鹅卵石,5,archaeologist,big_ore ore pearl sapphire shiny_pebble
+29,多种对象,煎蛋卷,奶酪、鸡蛋、金蛋、牛奶、煎蛋卷,5,omelette,cheese egg golden_egg milk omelette
+30,多种对象,喜剧演员,香蕉、香蕉皮、狗、小丑、猴子、幼儿,6,comedian,banana banana_peel dog joker monkey toddler
+31,多种对象,水果夫人,香蕉、樱桃、椰子、半椰子、橙子、桃子,6,mrs_fruit,banana cherry coconut coconut_half orange peach
+32,多种对象,罗宾汉,苹果、亿万富翁、铜箭、金箭、银箭、靶子、小偷,7,robin_hood,apple billionaire bronze_arrow golden_arrow silver_arrow target thief
+33,多种对象,灯泡,紫水晶、钻石、绿宝石、珍珠、红宝石、蓝宝石、闪亮鹅卵石、虚空石,8,light_bulb,amethyst diamond emerald pearl ruby sapphire shiny_pebble void_stone
+34,多种对象,海盗,锚、啤酒、硬币、锁箱、超级宝箱、橙子、保险箱、宝箱,8,pirate,anchor beer coin lockbox mega_chest orange safe treasure_chest
+35,多种对象,贵妇,紫水晶、钻石、绿宝石、马天尼、珍珠、红宝石、蓝宝石、闪亮鹅卵石、虚空石,9,dame,amethyst diamond emerald martini pearl ruby sapphire shiny_pebble void_stone
+36,多种对象,远古生物,邪教徒、毁灭诅咒、汲取诅咒、空虚诅咒、囤积诅咒、迈达斯诅咒、乏味诅咒、偷窃诅咒、女巫,9,eldritch_beast,cultist hex_of_destruction hex_of_draining hex_of_emptiness hex_of_hoarding hex_of_midas hex_of_tedium hex_of_thievery witch
+37,多种对象,潜水员,锚、螃蟹、金鱼、水母、牡蛎、珍珠、河豚、沙钱、蜗牛、乌龟,10,diver,anchor crab goldfish jellyfish oyster pearl pufferfish sand_dollar snail turtle
+38,多种对象,女巫,苹果、猫、乌鸦、远古生物、毁灭诅咒、汲取诅咒、空虚诅咒、囤积诅咒、迈达斯诅咒、乏味诅咒、偷窃诅咒、猫头鹰、灵魂,13,witch,apple cat crow eldritch_beast hex_of_destruction hex_of_draining hex_of_emptiness hex_of_hoarding hex_of_midas hex_of_tedium hex_of_thievery owl spirit
+39,多种对象,农夫,苹果、香蕉、奶酪、樱桃、小鸡、母鸡、椰子、奶牛、鸡蛋、花、金蛋、牛奶、橙子、桃子、梨、种子、草莓、虚空水果、西瓜,19,farmer,apple banana cheese cherry chick chicken coconut cow egg flower golden_egg milk orange peach pear seed strawberry void_fruit watermelon
+40,多种对象,厨师,苹果、香蕉、啤酒、糖果、奶酪、化学七、樱桃、半椰子、鸡蛋、金蛋、蜂蜜、马天尼、牛奶、煎蛋卷、橙子、桃子、梨、草莓、虚空水果、西瓜、葡萄酒,21,chef,apple banana beer candy cheese chemical_seven cherry coconut_half egg golden_egg honey martini milk omelette orange peach pear strawberry void_fruit watermelon wine
+41,多种对象,狗,地质学家、酒保、驯兽师、赏金猎人、老千、厨师、喜剧演员、邪教徒、贵妇、潜水员、矮人、农夫、赌徒、扎罗夫将军、流氓、小丑、迈达斯国王、矿工、水果夫人、忍者、海盗、罗宾汉、小偷、幼儿、女巫,25,dog,archaeologist bartender beastmaster bounty_hunter card_shark chef comedian cultist dame diver dwarf farmer gambler general_zaroff hooligan joker king_midas miner mrs_fruit ninja pirate robin_hood thief toddler witch
+42,多种对象,扎罗夫将军,地质学家、酒保、驯兽师、亿万富翁、赏金猎人、老千、厨师、喜剧演员、邪教徒、贵妇、潜水员、矮人、农夫、赌徒、扎罗夫将军、流氓、小丑、迈达斯国王、矿工、水果夫人、忍者、海盗、罗宾汉、小偷、幼儿、女巫,26,general_zaroff,archaeologist bartender beastmaster billionaire bounty_hunter card_shark chef comedian cultist dame diver dwarf farmer gambler general_zaroff hooligan joker king_midas miner mrs_fruit ninja pirate robin_hood thief toddler witch
+43,多种对象,驯兽师,熊、蜜蜂、猫、小鸡、母鸡、奶牛、螃蟹、乌鸦、狗、鸽子、远古生物、金鱼、鹅、水母、喜鹊、猴子、老鼠、猫头鹰、牡蛎、河豚、兔子、沙钱、树懒、蜗牛、乌龟、虚空生物、狼,27,beastmaster,bear bee cat chick chicken cow crab crow dog dove eldritch_beast goldfish goose jellyfish magpie monkey mouse owl oyster pufferfish rabbit sand_dollar sloth snail turtle void_creature wolf

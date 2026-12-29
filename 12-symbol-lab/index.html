@@ -508,6 +508,8 @@ output{font-size:18px;color:var(--blue)}
       <div class="flex actions">
         <a class="btn primary" href="#settle">开始拆解<span data-icon="down"></span></a>
         <a class="btn" href="#catalog"><span data-icon="grid"></span>浏览符号图鉴</a>
+        <a class="btn" href="reference/common43/index.html">43 枚普通符号</a>
+        <a class="btn" href="reference/first-rent/index.html">首租概率实验</a>
       </div>
     </div>
     <canvas id="cover" width="244" height="158" role="img" aria-label="像素小橘猫从蓝色手册里探出头，周围有蜜蜂、花、樱桃和金币"></canvas>
@@ -592,7 +594,7 @@ output{font-size:18px;color:var(--blue)}
         <tr><td>4</td><td>8</td><td>+2</td><td>10</td><td>29</td><td>乌龟</td></tr>
         <tr><td>5</td><td>8</td><td>0</td><td>8</td><td>36</td><td>先付租 25</td></tr>
       </tbody></table></div>
-      <p>乌龟每 3 转给 4，第 5 转刚刚出场，贡献 0。五次毛收入一共 40，交租后剩 <b>1 + 40 − 5 − 25 = 11</b>。若第一转选了一个同为 1、却没有联动的符号，固定其他条件不动，期末会少 6 枚。单个开局无法估计平均胜率。</p>
+      <p>乌龟每 3 次上盘给 4，第 5 转刚刚出场，贡献 0。五次毛收入一共 40，交租后剩 <b>1 + 40 − 5 − 25 = 11</b>。若第一转选了一个同为 1、却没有联动的符号，固定其他条件不动，期末会少 6 枚。单个开局无法估计平均胜率。</p>
     </div>
   </details>
 
@@ -657,7 +659,7 @@ output{font-size:18px;color:var(--blue)}
   </details>
   <h3><span class="step">2.2</span>用三条链，学会给不同效果定价</h3>
   <div class="examples">
-    <article><div class="chain" data-chain="cow,milk,cat"></div><h4>生产 → 库存 → 一次奖励</h4><p>奶牛每次有 5% 产奶，猫喝奶多给 9。若每份都被喝掉一次，折合每次产奶判定贡献 0.45 枚额外奖励。只剩 5 次判定时，连一杯奶都没等到的概率还有 77.4%。</p></article>
+    <article><div class="chain" data-chain="cow,milk,cat"></div><h4>生产 → 库存 → 一次奖励</h4><p>奶牛每次有 15% 产奶，猫喝奶多给 9。若每份都被喝掉一次，折合每次产奶判定贡献 1.35 枚额外奖励。只剩 5 次判定时，连一杯奶都没等到的概率还有 44.37%。</p></article>
     <article><div class="chain" data-chain="miner,ore,archaeologist"></div><h4>同一块矿，换现金还是成长？</h4><p>矿工一次 +20，地质学家永久 +1。只比较这笔奖励，若还能兑现 8 次，成长只值 8。能兑现 30 次，它就领先 10。还要分别算基础值、宝石和空位。</p></article>
     <article><div class="chain" data-chain="egg,chick,chicken"></div><h4>变形 → 身份切换 → 再生产</h4><p>蛋和小鸡都给 1，前者是食物，后者是动物。两次各 10% 的转化，独立等待平均共 20 次判定。母鸡又会下蛋。测试时要数池子长了多少，不能只看单格收益。</p></article>
   </div>
@@ -714,8 +716,8 @@ output{font-size:18px;color:var(--blue)}
   </div>
   <details><summary>关键的第二步 · 有了薄荷，第一笔租金后就能拿到茶壶吗？</summary>
     <div class="inside">
-      <p>茶壶设在非普通档。按社区表 56 种非普通再加 1 种，假设一次奖励恰好是 3 个不同的非普通符号，只有 <b>3 ÷ 57 ≈ 5.26%</b> 能见到茶壶。四次普通三选一见过薄荷的概率约 24.61%。两段独立且见到就拿，同时拿齐只有约 <b>1.30%</b>。这解释了为什么单拿薄荷时，也应该能和旧蜜蜂配合。</p>
-      <p>这是条件算例。社区第 20 层模型中，普通转的单个候选在付过 0 / 1 / 2 次租后，普通档占 100% / 90% / 79%，非普通占 0% / 10% / 20%，稀有占 0% / 0% / 1%。交租奖励另有保底，道具也能改变稀有度。完整估计须把每次“没见到”的概率逐次相乘。<a class="cite" href="#s9">[9]</a></p>
+      <p>茶壶设在非普通档。按 Linux 1.2.24 全部 55 种非普通（含精华胶囊）再加 1 种，假设一次奖励恰好是 3 个不同的非普通符号，只有 <b>3 ÷ 56 ≈ 5.36%</b> 能见到茶壶。四次普通三选一见过薄荷的概率约 24.61%。两段独立且见到就拿，同时拿齐只有约 <b>1.32%</b>。这解释了为什么单拿薄荷时，也应该能和旧蜜蜂配合。</p>
+      <p>这是条件算例。原版无修正时，普通转的单个候选在付过 0 / 1 / 2 次租后，普通档占 100% / 90% / 79%，非普通占 0% / 10% / 20%，稀有占 0% / 0% / 1%。交租奖励另有保底，道具也能改变稀有度。完整估计须把每次“没见到”的概率逐次相乘。<a class="cite" href="#s9">[9]</a></p>
     </div>
   </details>
   <h3><span class="step">3.3</span>给茶壶定价，和同一格的替代品比</h3>
@@ -1381,14 +1383,14 @@ const symbols = [
   {
     id: 'rain', name: '雨', en: 'Rain', rarity: 'U', base: 2,
     groups: [], role: '放大',
-    rule: '相邻的花收益 ×2，相邻种子的生长几率提高 50%。',
+    rule: '相邻的花收益 ×2，相邻种子的生长几率提高 50 个百分点。',
     note: '一场雨同时挨着 3 朵花，四格共给 2 + 3 × 2 = 8。只移动雨，离开全部花，四格便降到 5。',
     edges: [['flower','×2'],['seed','生长几率↑']]
   },
   {
     id: 'sun', name: '太阳', en: 'Sun', rarity: 'R', base: 3,
     groups: [], role: '放大',
-    rule: '相邻的花收益 ×5，相邻种子的生长几率提高 50%。',
+    rule: '相邻的花收益 ×5，相邻种子的生长几率提高 50 个百分点。',
     note: '第一颗太阳让一朵花多给 4 枚，第二颗再让它从 5 涨到 25。设计倍率时，至少要测一次重复拿取。',
     edges: [['flower','×5'],['seed','生长几率↑']]
   },
@@ -1437,9 +1439,9 @@ const symbols = [
   {
     id: 'cow', name: '奶牛', en: 'Cow', rarity: 'R', base: 3,
     groups: ['organism','animal','farmerlikes','spawner0','triggerchance'], role: '生产',
-    rule: '每次有 5% 的概率添加 1 份牛奶。',
-    note: '假设每份奶最终都由一只猫喝掉，仅看猫的额外奖励，每次产奶判定平均对应 0.05 × 9 = 0.45 枚。临近交租时还得扣掉来不及喝的部分。',
-    edges: [['milk','5% 生成']]
+    rule: '每次有 15% 的概率添加 1 份牛奶。',
+    note: '假设每份奶最终都由一只猫喝掉，仅看猫的额外奖励，每次产奶判定平均对应 0.15 × 9 = 1.35 枚。临近交租时还得扣掉来不及喝的部分。',
+    edges: [['milk','15% 生成']]
   },
   {
     id: 'cheese', name: '奶酪', en: 'Cheese', rarity: 'C', base: 1,
@@ -1528,9 +1530,9 @@ const symbols = [
   {
     id: 'coal', name: '煤', en: 'Coal', rarity: 'C', base: 0,
     groups: ['time_machine'], role: '成长',
-    rule: '基础收益为 0，经过 20 转后变成钻石。',
-    note: '若等待期少拿了 20 枚，单颗钻石每次比 1 枚底材多给 4 枚，需再出场 5 次才能补回差额。收益要按回本时间看。',
-    edges: [['diamond','20 转后变成']]
+    rule: '基础收益为 0，第 20 次上盘变成钻石。',
+    note: '对照每次给 1 的底材，前 19 次少拿 19 枚。变成钻石后每次多给 4，含变身当次共需 5 次，累计第 24 次追平并超过。收益要按回本时间看。',
+    edges: [['diamond','第 20 次上盘变成']]
   },
   {
     id: 'diamond', name: '钻石', en: 'Diamond', rarity: 'V', base: 5,
@@ -2105,7 +2107,7 @@ function newSymbol(){
   const rate=mean(neighbors.map(ns=>1-choose(19-ns.length,copies)/choose(19,copies)));
   const hits=once?rate:copies*11/38,avg=amount+bonus*hits;
   const hitMax=once?Math.min(1,copies):copies,max=amount+bonus*hitMax;
-  const pool={C:43,U:56,R:38,V:9}[rarity]+1;
+  const pool={C:43,U:55,R:38,V:9}[rarity]+1;
   const rule=(once?'只要有相邻的'+target.name+'，本转自身 +'+bonus+'，限一次。':'每有 1 个相邻的「'+target.name+'」，自身本转 +'+bonus+'。');
   el('newSpec').innerHTML=`<h4><span id="named"></span> <span class="tag">${levels[rarity]} · 基础 ${amount}</span></h4>
     <p class="flex">${pic(target.id)} ${rule}</p>
@@ -2184,7 +2186,7 @@ const readings=[
    ['符号类型与组表',wiki+'Symbol-Type-and-Group-Index'],['定义字段',wiki+'Modding-Variables'],['批量加组',wiki+'Group-Addition']],
   ['开发者文档 · 规则如何表达','公开的模组接口提供触发条件、作用范围、字段修改、顺序和限次。开发者的示例说明如何在沙盒里摆出固定盘面。',
    ['效果字段',wiki+'Effects'],['作用范围',wiki+'Effect-Types'],['符号变量',wiki+'Symbol-Variables'],['条件',wiki+'Comparisons'],['沙盒测试',wiki+'Tutorial-1.3:-Testing-in-the-Sandbox'],['制作效果',wiki+'Tutorial-1.4:-Effects']],
-  ['社区数据 · 30 个符号的数值与效果','用 Luck Be a Statlord 和 LBALdle 两张表交叉核对样本基础值与稀有度，规则用中文重述。雨和太阳对种子的“提高 50%”沿用资料表述，不据此推定是乘 1.5 还是加 50 个百分点。',
+  ['社区数据 · 30 个符号的数值与效果','用 Luck Be a Statlord 和 LBALdle 两张表交叉核对样本基础值与稀有度，规则用中文重述。按 Linux 1.2.24 复核，雨和太阳对种子各加 50 个百分点，奶牛产奶为 15%。',
    ['Statlord 符号值',stat+'common/models/symbol.ts#L226'],['Statlord 效果表',stat+'utils/symbolDescriptions.ts'],['LBALdle 数据','https://github.com/MonstyrSlayr/lbaldle/blob/555ff1e02dbc1a4306c5a1611fd860d7312b7e9b/data/symbols.js']],
   ['社区测试 · 相邻、叠乘和摧毁当转','lbal-rl 固定盘面测试含猫与牛奶 11、老鼠与奶酪 22、熊与蜂蜜 45。另对照社区的蜜蜂和泡泡测试，区分出现次数与给钱次数。',
    ['两格测试',rustSrc+'catalog_matrix_tests.rs#L208-L227'],['八邻域',rustSrc+'state.rs#L74-L110'],['叠乘和泡泡寿命',agent+'notes/bee-bubble-first-rent-20261027.md']],
@@ -2196,7 +2198,7 @@ const readings=[
    ['补丁摘录','https://github.com/growaleaf/luck-be-a-landlord-symbols/blob/a4dca9b80fe4ae284212ae1319a20fa5f13890ba/data.js'],['Steam · Big Buffs',patches+'5127964289177128512'],['Steam · Patch 14',patches+'4348797798079577843']],
   ['社区实现 · 一次加组会影响哪些对象','对照 beelikes 和 food 的读取位置，以及饭盒与饭盒精华的效果。原作中没有本课的薄荷茶扩展，三格结果是接入前的预期。',
    ['蜜蜂自身加值',rustSrc+'state.rs#L4689-L4694'],['目标翻倍',rustSrc+'state.rs#L5173-L5179'],['厨师',rustSrc+'state.rs#L5570-L5576'],['饭盒',stat+'utils/itemDescriptions.ts#L236-L239']],
-  ['社区记录 · 候选池与稀有度','按 Statlord 表统计，排除 Special 后四档分别为 43、56、38、9 种。候选概率表采用社区对第 20 层的建模。教程的组合数算例另行限定同档等概率与跨次独立。',
+  ['社区记录 · 候选池与稀有度','按 Linux 1.2.24 基础表，四档分别为 43、55、38、9 种。精华未解锁时非普通少 1 种。候选概率表采用社区对第 20 层的建模。教程的组合数算例另行限定同档等概率与跨次独立。',
    ['普通池核对',agent+'notes/common43-capability-matrix-20261027.md'],['四档数据',stat+'common/models/symbol.ts#L226-L382'],['稀有度模型',rustSrc+'state.rs#L10100-L10243']]
 ];
 el('bibliography').innerHTML=readings.map(([title,desc,...links],i)=>`<article id="s${i+1}"><div class="num">[${i+1}]</div><div><h4>${title}</h4><p>${desc}</p><div class="flex">${links.map(([label,url])=>`<a target="_blank" rel="noreferrer noopener" href="${url}">${label} ${icon('external',14)}</a>`).join('')}</div></div></article>`).join('');

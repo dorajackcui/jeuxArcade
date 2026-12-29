@@ -1,0 +1,64 @@
+{
+  "version": "Linux v1.2.24",
+  "engine": "Godot 3.4.4",
+  "tool": "morluto/rea · rea-agents 7.2.0",
+  "zip": {
+    "bytes": 97934629,
+    "sha256": "38e8e5d8f3cb286b7a6709efe6373e1cbf3bfdee327b46a59971828aec3d267b"
+  },
+  "pck": {
+    "bytes": 90817744,
+    "sha256": "006db078ebc968fd6f08c43743fb13ba3adfbafc08d7fe3d52385c8520bd6fd4"
+  },
+  "selected_reference_files": {
+    "Main.tscn": {
+      "bytes": 352826,
+      "sha256": "8fc8547be296d731a504ad42fa3241443a79d7ba12827731063d1ca43957400a"
+    },
+    "Reel.tscn": {
+      "bytes": 33921,
+      "sha256": "bdcb086e0ef13b66eaba80e89cdd4b37b0cf18a00c13b2d0ee0c63606d29bdba"
+    },
+    "Slot Icon.tscn": {
+      "bytes": 342661,
+      "sha256": "7fc64be8f36008ba82173a150d3a471410b61b4e485e46f10a7cb5b5f3b50feb"
+    },
+    "Pop-up.tscn": {
+      "bytes": 195073,
+      "sha256": "b15971ae576a42496d704f92f563b248af98233d574e7255279d1c6c5e93722c"
+    },
+    "Item.tscn": {
+      "bytes": 202153,
+      "sha256": "e594240d1a6a34ddc14d575e7be22c17845863dc52a05b5e5f3dbd49dd74d4ce"
+    },
+    "Stats.tscn": {
+      "bytes": 11908,
+      "sha256": "60b87fb6fb6492f99f488a52b7996d7473cf9302e36549e5d1805e94453adc05"
+    },
+    "Landlord.tscn": {
+      "bytes": 22372,
+      "sha256": "8747dcf4f0ea2bc7eac14c15e18acdfb133f6881cca5d661546736f8753aa86d"
+    },
+    "JSON/Symbols - JSON.json": {
+      "bytes": 33827,
+      "sha256": "fb7e5b10de7cd26e092e6f9584f6a82710683d9921a0ec4336d1713b07011bb9"
+    },
+    "JSON/Items - JSON.json": {
+      "bytes": 12419,
+      "sha256": "c72cb7d79a9e35cabe199776156a5dc31500babd825659c0c8f6e383b97b9ad4"
+    },
+    "JSON/Essences - JSON.json": {
+      "bytes": 16209,
+      "sha256": "e34e5e82c9a0478fdec93d00fa47208e6822cea7548c18615ded31d9fcc1d2a3"
+    },
+    "JSON/Fine Print - JSON.json": {
+      "bytes": 4605,
+      "sha256": "fb1cca979b7f2ed6f16f2087f51a0d50ffb58593ea5a83403f357e5c9174cd0f"
+    }
+  },
+  "trajectories": {
+    "source": "https://github.com/ziybkyle/lbal-rl/blob/8f229dd71937f17f4f49ce1decbfac06386724a0/alignment/trajectories_100.jsonl.gz",
+    "bytes": 3018646,
+    "sha256": "79c9d79dffa68f14dc29150de811eb25565af13942d0245b477314abd3452388"
+  }
+}

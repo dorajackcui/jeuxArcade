@@ -1,0 +1,292 @@
+﻿规则归属 ID,对象 ID,分组 @ 或指定 ID,规则或条件,Slot Icon 行号
+diver,anchor,@poslikes,移除后永久加1,5435
+diver,crab,@poslikes,移除后永久加1,5435
+diver,goldfish,@poslikes,移除后永久加1,5435
+diver,jellyfish,@poslikes,移除后永久加1,5435
+diver,oyster,@poslikes,移除后永久加1,5435
+diver,pearl,@poslikes,移除后永久加1,5435
+diver,pufferfish,@poslikes,移除后永久加1,5435
+diver,sand_dollar,@poslikes,移除后永久加1,5435
+diver,snail,@poslikes,移除后永久加1,5435
+diver,turtle,@poslikes,移除后永久加1,5435
+archaeologist,big_ore,@archlikes,摧毁或响应移除后永久加1,5352
+archaeologist,ore,@archlikes,摧毁或响应移除后永久加1,5352
+archaeologist,pearl,@archlikes,摧毁或响应移除后永久加1,5352
+archaeologist,sapphire,@archlikes,摧毁或响应移除后永久加1,5352
+archaeologist,shiny_pebble,@archlikes,摧毁或响应移除后永久加1,5352
+pirate,anchor,@piratelikes,摧毁或响应移除后永久加1,5501
+pirate,beer,@piratelikes,摧毁或响应移除后永久加1,5501
+pirate,coin,@piratelikes,摧毁或响应移除后永久加1,5501
+pirate,lockbox,@piratelikes,摧毁或响应移除后永久加1,5501
+pirate,mega_chest,@piratelikes,摧毁或响应移除后永久加1,5501
+pirate,orange,@piratelikes,摧毁或响应移除后永久加1,5501
+pirate,safe,@piratelikes,摧毁或响应移除后永久加1,5501
+pirate,treasure_chest,@piratelikes,摧毁或响应移除后永久加1,5501
+dwarf,beer,@dwarflikes,摧毁并按价值兑奖,5139
+dwarf,wine,@dwarflikes,摧毁并按价值兑奖,5139
+mrs_fruit,banana,@fruitlikes,摧毁后永久加1,5358
+mrs_fruit,cherry,@fruitlikes,摧毁后永久加1,5358
+mrs_fruit,coconut,@fruitlikes,摧毁后永久加1,5358
+mrs_fruit,coconut_half,@fruitlikes,摧毁后永久加1,5358
+mrs_fruit,orange,@fruitlikes,摧毁后永久加1,5358
+mrs_fruit,peach,@fruitlikes,摧毁后永久加1,5358
+monkey,banana,@monkeylikes,摧毁并按价值兑奖,5231
+monkey,coconut,@monkeylikes,摧毁并按价值兑奖,5231
+monkey,coconut_half,@monkeylikes,摧毁并按价值兑奖,5231
+toddler,bubble,@toddlerlikes,摧毁后加6,5015
+toddler,candy,@toddlerlikes,摧毁后加6,5015
+toddler,pinata,@toddlerlikes,摧毁后加6,5015
+toddler,present,@toddlerlikes,摧毁后加6,5015
+goldfish,bubble,bubble,摧毁后加15,5650
+cat,milk,milk,摧毁后加9,5010
+bear,honey,honey,摧毁后加40,4857
+mouse,cheese,cheese,摧毁后加20,5052
+miner,big_ore,@minerlikes,摧毁后加20,5023
+miner,ore,@minerlikes,摧毁后加20,5023
+hooligan,big_urn,@spiritbox,摧毁后加6,5474
+hooligan,tomb,@spiritbox,摧毁后加6,5474
+hooligan,urn,@spiritbox,摧毁后加6,5474
+key,lockbox,@chest,开箱并消耗自身,5339
+key,mega_chest,@chest,开箱并消耗自身,5339
+key,safe,@chest,开箱并消耗自身,5339
+key,treasure_chest,@chest,开箱并消耗自身,5339
+magic_key,lockbox,@chest,开箱并使箱子乘3,5497
+magic_key,mega_chest,@chest,开箱并使箱子乘3,5497
+magic_key,safe,@chest,开箱并使箱子乘3,5497
+magic_key,treasure_chest,@chest,开箱并使箱子乘3,5497
+dame,martini,martini,摧毁后加40,5333
+dame,amethyst,@gem,乘2,5332
+dame,diamond,@gem,乘2,5332
+dame,emerald,@gem,乘2,5332
+dame,pearl,@gem,乘2,5332
+dame,ruby,@gem,乘2,5332
+dame,sapphire,@gem,乘2,5332
+dame,shiny_pebble,@gem,乘2,5332
+dame,void_stone,@gem,乘2,5332
+light_bulb,amethyst,@gem,乘2并累计命中数,5614
+light_bulb,diamond,@gem,乘2并累计命中数,5614
+light_bulb,emerald,@gem,乘2并累计命中数,5614
+light_bulb,pearl,@gem,乘2并累计命中数,5614
+light_bulb,ruby,@gem,乘2并累计命中数,5614
+light_bulb,sapphire,@gem,乘2并累计命中数,5614
+light_bulb,shiny_pebble,@gem,乘2并累计命中数,5614
+light_bulb,void_stone,@gem,乘2并累计命中数,5614
+beastmaster,bear,@animal,乘2,4873
+beastmaster,bee,@animal,乘2,4873
+beastmaster,cat,@animal,乘2,4873
+beastmaster,chick,@animal,乘2,4873
+beastmaster,chicken,@animal,乘2,4873
+beastmaster,cow,@animal,乘2,4873
+beastmaster,crab,@animal,乘2,4873
+beastmaster,crow,@animal,乘2,4873
+beastmaster,dog,@animal,乘2,4873
+beastmaster,dove,@animal,乘2,4873
+beastmaster,eldritch_beast,@animal,乘2,4873
+beastmaster,goldfish,@animal,乘2,4873
+beastmaster,goose,@animal,乘2,4873
+beastmaster,jellyfish,@animal,乘2,4873
+beastmaster,magpie,@animal,乘2,4873
+beastmaster,monkey,@animal,乘2,4873
+beastmaster,mouse,@animal,乘2,4873
+beastmaster,owl,@animal,乘2,4873
+beastmaster,oyster,@animal,乘2,4873
+beastmaster,pufferfish,@animal,乘2,4873
+beastmaster,rabbit,@animal,乘2,4873
+beastmaster,sand_dollar,@animal,乘2,4873
+beastmaster,sloth,@animal,乘2,4873
+beastmaster,snail,@animal,乘2,4873
+beastmaster,turtle,@animal,乘2,4873
+beastmaster,void_creature,@animal,乘2,4873
+beastmaster,wolf,@animal,乘2,4873
+chef,apple,@food,乘2,4917
+chef,banana,@food,乘2,4917
+chef,beer,@food,乘2,4917
+chef,candy,@food,乘2,4917
+chef,cheese,@food,乘2,4917
+chef,chemical_seven,@food,乘2,4917
+chef,cherry,@food,乘2,4917
+chef,coconut_half,@food,乘2,4917
+chef,egg,@food,乘2,4917
+chef,golden_egg,@food,乘2,4917
+chef,honey,@food,乘2,4917
+chef,martini,@food,乘2,4917
+chef,milk,@food,乘2,4917
+chef,omelette,@food,乘2,4917
+chef,orange,@food,乘2,4917
+chef,peach,@food,乘2,4917
+chef,pear,@food,乘2,4917
+chef,strawberry,@food,乘2,4917
+chef,void_fruit,@food,乘2,4917
+chef,watermelon,@food,乘2,4917
+chef,wine,@food,乘2,4917
+farmer,apple,@farmerlikes,乘2,5154
+farmer,banana,@farmerlikes,乘2,5154
+farmer,cheese,@farmerlikes,乘2,5154
+farmer,cherry,@farmerlikes,乘2,5154
+farmer,chick,@farmerlikes,乘2,5154
+farmer,chicken,@farmerlikes,乘2,5154
+farmer,coconut,@farmerlikes,乘2,5154
+farmer,cow,@farmerlikes,乘2,5154
+farmer,egg,@farmerlikes,乘2,5154
+farmer,flower,@farmerlikes,乘2,5154
+farmer,golden_egg,@farmerlikes,乘2,5154
+farmer,milk,@farmerlikes,乘2,5154
+farmer,orange,@farmerlikes,乘2,5154
+farmer,peach,@farmerlikes,乘2,5154
+farmer,pear,@farmerlikes,乘2,5154
+farmer,seed,@farmerlikes,乘2,5154
+farmer,strawberry,@farmerlikes,乘2,5154
+farmer,void_fruit,@farmerlikes,乘2,5154
+farmer,watermelon,@farmerlikes,乘2,5154
+bee,beehive,@beelikes,乘2并回馈蜜蜂,4861
+bee,flower,@beelikes,乘2并回馈蜜蜂,4861
+bee,honey,@beelikes,乘2并回馈蜜蜂,4861
+sun,flower,flower,乘5,4910
+rain,flower,flower,乘2,4867
+joker,clubs,@suit,乘2,4756
+joker,diamonds,@suit,乘2,4756
+joker,hearts,@suit,乘2,4756
+joker,spades,@suit,乘2,4756
+card_shark,clubs,@suit,按万能符号处理,5432
+card_shark,diamonds,@suit,按万能符号处理,5432
+card_shark,hearts,@suit,按万能符号处理,5432
+card_shark,spades,@suit,按万能符号处理,5432
+witch,apple,@witchlikes,乘2,5086
+witch,cat,@witchlikes,乘2,5086
+witch,crow,@witchlikes,乘2,5086
+witch,eldritch_beast,@witchlikes,乘2,5086
+witch,hex_of_destruction,@witchlikes,乘2,5086
+witch,hex_of_draining,@witchlikes,乘2,5086
+witch,hex_of_emptiness,@witchlikes,乘2,5086
+witch,hex_of_hoarding,@witchlikes,乘2,5086
+witch,hex_of_midas,@witchlikes,乘2,5086
+witch,hex_of_tedium,@witchlikes,乘2,5086
+witch,hex_of_thievery,@witchlikes,乘2,5086
+witch,owl,@witchlikes,乘2,5086
+witch,spirit,@witchlikes,乘2,5086
+moon,owl,@night,乘3,4896
+moon,rabbit,@night,乘3,4896
+moon,wolf,@night,乘3,4896
+king_midas,coin,coin,乘3,5151
+comedian,banana,@funny,乘3,5606
+comedian,banana_peel,@funny,乘3,5606
+comedian,dog,@funny,乘3,5606
+comedian,joker,@funny,乘3,5606
+comedian,monkey,@funny,乘3,5606
+comedian,toddler,@funny,乘3,5606
+billionaire,cheese,@richlikes,乘2,5493
+billionaire,wine,@richlikes,乘2,5493
+general_zaroff,archaeologist,@human,摧毁后加25,5019
+general_zaroff,bartender,@human,摧毁后加25,5019
+general_zaroff,beastmaster,@human,摧毁后加25,5019
+general_zaroff,billionaire,@human,摧毁后加25,5019
+general_zaroff,bounty_hunter,@human,摧毁后加25,5019
+general_zaroff,card_shark,@human,摧毁后加25,5019
+general_zaroff,chef,@human,摧毁后加25,5019
+general_zaroff,comedian,@human,摧毁后加25,5019
+general_zaroff,cultist,@human,摧毁后加25,5019
+general_zaroff,dame,@human,摧毁后加25,5019
+general_zaroff,diver,@human,摧毁后加25,5019
+general_zaroff,dwarf,@human,摧毁后加25,5019
+general_zaroff,farmer,@human,摧毁后加25,5019
+general_zaroff,gambler,@human,摧毁后加25,5019
+general_zaroff,general_zaroff,@human,摧毁后加25,5019
+general_zaroff,hooligan,@human,摧毁后加25,5019
+general_zaroff,joker,@human,摧毁后加25,5019
+general_zaroff,king_midas,@human,摧毁后加25,5019
+general_zaroff,miner,@human,摧毁后加25,5019
+general_zaroff,mrs_fruit,@human,摧毁后加25,5019
+general_zaroff,ninja,@human,摧毁后加25,5019
+general_zaroff,pirate,@human,摧毁后加25,5019
+general_zaroff,robin_hood,@human,摧毁后加25,5019
+general_zaroff,thief,@human,摧毁后加25,5019
+general_zaroff,toddler,@human,摧毁后加25,5019
+general_zaroff,witch,@human,摧毁后加25,5019
+bounty_hunter,thief,thief,摧毁后加20,4819
+banana_peel,thief,thief,摧毁时自身消失,5235
+eldritch_beast,cultist,@fossillikes,摧毁并按历史成长,5545
+eldritch_beast,hex_of_destruction,@fossillikes,摧毁并按历史成长,5545
+eldritch_beast,hex_of_draining,@fossillikes,摧毁并按历史成长,5545
+eldritch_beast,hex_of_emptiness,@fossillikes,摧毁并按历史成长,5545
+eldritch_beast,hex_of_hoarding,@fossillikes,摧毁并按历史成长,5545
+eldritch_beast,hex_of_midas,@fossillikes,摧毁并按历史成长,5545
+eldritch_beast,hex_of_tedium,@fossillikes,摧毁并按历史成长,5545
+eldritch_beast,hex_of_thievery,@fossillikes,摧毁并按历史成长,5545
+eldritch_beast,witch,@fossillikes,摧毁并按历史成长,5545
+robin_hood,apple,@robinhates,摧毁后加15,5559
+robin_hood,billionaire,@robinhates,摧毁后加15,5559
+robin_hood,target,@robinhates,摧毁后加15,5559
+robin_hood,bronze_arrow,@robinlikes,加3,5558
+robin_hood,golden_arrow,@robinlikes,加3,5558
+robin_hood,silver_arrow,@robinlikes,加3,5558
+robin_hood,thief,@robinlikes,加3,5558
+rain,seed,seed,概率参数加50,4868
+sun,seed,seed,概率参数加50,4911
+farmer,seed,seed,概率参数加50,5155
+dog,archaeologist,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,bartender,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,beastmaster,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,bounty_hunter,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,card_shark,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,chef,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,comedian,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,cultist,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,dame,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,diver,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,dwarf,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,farmer,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,gambler,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,general_zaroff,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,hooligan,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,joker,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,king_midas,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,miner,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,mrs_fruit,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,ninja,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,pirate,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,robin_hood,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,thief,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,toddler,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+dog,witch,@doglikes,至少一位相邻，自身合计加 2,4721–4723
+omelette,cheese,@omelettestuff,至少一枚相邻，自身合计加 2,4727–4729
+omelette,egg,@omelettestuff,至少一枚相邻，自身合计加 2,4727–4729
+omelette,golden_egg,@omelettestuff,至少一枚相邻，自身合计加 2,4727–4729
+omelette,milk,@omelettestuff,至少一枚相邻，自身合计加 2,4727–4729
+omelette,omelette,@omelettestuff,至少一枚相邻，自身合计加 2,4727–4729
+bronze_arrow,target,target,射线命中使靶子摧毁。通用倍率另算,5437–5455
+clubs,clubs,@suit,全盘至少三枚花色时自己加 1,5360–5372
+clubs,diamonds,@suit,全盘至少三枚花色时自己加 1,5360–5372
+clubs,hearts,@suit,全盘至少三枚花色时自己加 1,5360–5372
+clubs,spades,@suit,全盘至少三枚花色时自己加 1,5360–5372
+clubs,clubs,clubs,同色相邻，每对双方各加 1,5360–5372
+clubs,spades,spades,同色相邻，每对双方各加 1,5360–5372
+crab,crab,crab,同行每一只其他螃蟹使它加3，彼此都算。,5345–5349
+cultist,cultist,cultist,每名其他邪教徒加1，合计达到3名后每名再加1。,4920–4922
+d3,gambler,gambler,掷出 1 可令同盘赌徒自毁,886–914
+d5,gambler,gambler,掷出 1 可令同盘赌徒自毁,886–914
+diamond,diamond,diamond,场上每颗其他钻石使它加1。,4806–4807
+diamonds,clubs,@suit,全盘至少三枚花色时自己加 1,5373–5385
+diamonds,diamonds,@suit,全盘至少三枚花色时自己加 1,5373–5385
+diamonds,hearts,@suit,全盘至少三枚花色时自己加 1,5373–5385
+diamonds,spades,@suit,全盘至少三枚花色时自己加 1,5373–5385
+diamonds,hearts,hearts,同色相邻，每对双方各加 1,5373–5385
+diamonds,diamonds,diamonds,同色相邻，每对双方各加 1,5373–5385
+emerald,emerald,emerald,场上同名达到2颗时，每颗加1。,5641–5642
+golden_arrow,target,target,射线命中使靶子摧毁。通用倍率另算,5437–5455
+hearts,clubs,@suit,全盘至少三枚花色时自己加 1,5373–5385
+hearts,diamonds,@suit,全盘至少三枚花色时自己加 1,5373–5385
+hearts,hearts,@suit,全盘至少三枚花色时自己加 1,5373–5385
+hearts,spades,@suit,全盘至少三枚花色时自己加 1,5373–5385
+hearts,hearts,hearts,同色相邻，每对双方各加 1,5373–5385
+hearts,diamonds,diamonds,同色相邻，每对双方各加 1,5373–5385
+ninja,ninja,ninja,场上每名其他忍者令自己减1，诅咒武士刀能改变正负号。,4836–4848
+ruby,ruby,ruby,场上同名达到2颗时，每颗加1。,5641–5642
+silver_arrow,target,target,射线命中使靶子摧毁。通用倍率另算,5437–5455
+spades,clubs,@suit,全盘至少三枚花色时自己加 1,5360–5372
+spades,diamonds,@suit,全盘至少三枚花色时自己加 1,5360–5372
+spades,hearts,@suit,全盘至少三枚花色时自己加 1,5360–5372
+spades,spades,@suit,全盘至少三枚花色时自己加 1,5360–5372
+spades,clubs,clubs,同色相邻，每对双方各加 1,5360–5372
+spades,spades,spades,同色相邻，每对双方各加 1,5360–5372
+strawberry,strawberry,strawberry,同名达到2颗时，每颗加1。,5635–5638
+watermelon,watermelon,watermelon,每个其他西瓜使它加1。,5580–5583

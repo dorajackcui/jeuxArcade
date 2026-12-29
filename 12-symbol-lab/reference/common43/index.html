@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>43 枚普通符号的设计 · 幸运房东研究手册</title>
+<style>
+:root{--ink:#172e37;--mut:#506370;--bg:#f5f4ed;--fern:#096655;--paper:#fffef9;--line:#d4dbd3;--br:#ac4a26;--yl:#f9cf81;--sub:#e6efe9;--serif:"Noto Serif CJK SC","Songti SC",STSong,serif}*{box-sizing:border-box}body{margin:0;font:16px/1.8 system-ui,"PingFang SC","Noto Sans CJK SC",sans-serif;background:var(--bg);color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}header{background:#103039;color:white}.wrap,main{width:min(1090px,93%);margin:auto}header .wrap{display:flex;align-items:center;justify-content:space-between;padding:32px 0 31px;gap:26px}.cap,.label{font-weight:700;font-size:13px;color:var(--br);letter-spacing:.09em}.cap{color:var(--yl)}h1,h2,h3,h4,p{margin:0}h1,h2,h3,h4{line-height:1.42}h1,h2{font-family:var(--serif);letter-spacing:-.025em}h1{font-size:clamp(32px,4.5vw,49px);margin:6px 0 8px}header p{color:#cfdfdf}.diagram{width:315px;flex:none}nav{background:var(--paper);border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:clamp(10px,3vw,34px);justify-content:flex-start;flex-wrap:wrap}nav a{font-weight:650;font-size:16px;border-bottom:3px solid transparent;text-decoration:none;padding:14px 3px 12px;color:var(--mut)}nav a[aria-current=page]{border-color:var(--br);color:var(--br)}button,input,select{font:inherit;line-height:1.35;padding:9px 12px;min-height:40px;color:var(--ink);background:var(--paper);border:1px solid #b9c7c1;border-radius:8px;max-width:100%;min-width:0}select,input[type=search]{width:100%}button,summary,select,input[type=range]{cursor:pointer}input[type=range]{width:100%;display:block;margin:7px 0;padding:0;accent-color:var(--fern)}button:hover,select:hover,input:hover{border-color:var(--fern)}button[aria-pressed=true],.primary{background:var(--fern);color:white;border-color:var(--fern)}button:disabled{opacity:.5;cursor:default}button,a,select,input,summary{touch-action:manipulation}a{color:#10665c;text-underline-offset:3px}a:hover{color:var(--br)}:focus-visible{outline:3px solid #e39139;outline-offset:2px}
+main{padding:22px 0 56px}section[hidden],[hidden]{display:none!important}.panel{padding:clamp(18px,3vw,30px);background:var(--paper);border:1px solid var(--line);border-radius:16px;min-width:0;box-shadow:0 3px 4px #11333404}.stack>*+*{margin-top:16px}h2{font-size:clamp(25px,3vw,31px)}h3{font-size:20px}p+p{margin-top:10px}.note,small,.dim{font-size:14px;color:var(--mut);line-height:1.68}.note{margin-top:9px}.flex{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.strip{margin:0 0 15px;display:flex;align-items:center;gap:12px}.strip p{flex:auto;color:var(--mut);font-size:15px}.strip button{font-size:14px;background:#fafbf8}.layout{display:grid;grid-template-columns:320px minmax(0,1fr);gap:18px;align-items:start}.side{padding:16px;position:sticky;top:12px;border-radius:14px}.side input{margin:10px 0 7px}.count{color:var(--fern);font-weight:700;font-size:14px}.side h3{font-size:17px}.names{display:grid;grid-template-columns:1fr 1fr;gap:6px;max-height:min(62vh,635px);overflow:auto;scrollbar-width:thin;padding:3px 4px 5px 2px;margin-top:8px}.names b{font-size:13px;color:var(--mut);grid-column:1/-1;padding-top:5px}.names button{text-align:left;font-size:15px;line-height:1.4;padding:9px 7px;border-color:#d7dfda;white-space:nowrap}.names button span{font-size:12px;opacity:.72;margin-right:6px}.names button[aria-pressed=true]{border-color:var(--fern)}.navbtn{min-height:34px;font-size:14px;padding:6px 9px}.indexbar{margin-bottom:12px}.top{display:flex;align-items:center;gap:18px;margin:9px 0 16px}.top h2{font-size:clamp(30px,4vw,40px);display:inline-block;line-height:1.3}.coin{display:grid;place-items:center;border:1px solid #c0812b;box-shadow:inset 0 0 0 5px #ffdf99,inset 0 0 0 6px #d49536;border-radius:50%;background:#ffe9b3;color:#754308;font-family:Georgia,serif;font-weight:700;font-size:30px;min-width:64px;height:64px}.tag{padding:2px 9px;font-weight:600;color:#8b5117;background:#faecc9;border-radius:5px;font-size:13px;margin-left:10px;vertical-align:6px}.top p{font-weight:600;font-size:16px;margin-top:2px;color:var(--fern)}.line{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}.step h3{font-size:16px;color:var(--fern);margin-bottom:5px}.step p{line-height:1.84}.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.chip{font-size:14px;padding:6px 10px;min-height:34px;font-weight:600}.chip i{font-weight:400;font-style:normal;font-size:12px;margin-right:7px;opacity:.94}.c0{background:#f4f5ef;border-color:#d4d9cd}.c1{color:#165f52;background:#e9f6ed;border-color:#b7d8c9}.c2{color:#255281;background:#e5effa;border-color:#bed1e7}.c3{color:#7d3977;background:#f6e7f5;border-color:#e6c3dd}.tip{background:#fdf0d6;padding:15px 18px;border-radius:9px;margin-top:16px;color:#583b1c}.tip b{color:#8d471b}.soft{background:#e9f2eb;padding:15px 18px;border-radius:9px}.backs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.backs b{font-size:14px}.backs .chips{margin:5px 0 0}summary{font-weight:650;color:var(--fern)}details{margin-top:14px;padding-top:11px;border-top:1px solid var(--line)}details[open]>summary{margin-bottom:10px}dialog{border:1px solid var(--line);color:var(--ink);background:var(--paper);width:min(92%,535px);padding:22px;border-radius:16px;max-height:86vh}dialog::backdrop{background:#0e2c36aa}dialog h2{margin-bottom:8px}
+.read{width:min(100%,892px);margin:auto}.article h2,.article h3{margin:26px 0 14px}.article h2:first-child{margin-top:0}.article p,.article ul,.article ol{margin:12px 0}.article li+li{margin-top:9px}ul,ol{padding-left:1.55em}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}td,th{padding:12px 10px;border:1px solid var(--line);text-align:left;vertical-align:top}thead{background:var(--sub)}table tr:nth-child(even) td{background:#f5f7f2}.article td:first-child{width:20%;font-weight:650}.article table{margin:16px 0}.stat{font:700 30px/1.2 Georgia,serif;color:var(--fern)}.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}.measure{padding:16px;border:1px solid var(--line);border-radius:12px}.meter{height:10px;background:#e3e8e3;border-radius:5px;overflow:hidden;margin:7px 0}.meter i{display:block;height:100%;background:#238374}.meter.alt i{background:#c7733e}.offers button{flex:1;min-width:80px;text-align:center;font-weight:600}.offers small{display:block;font-size:12px}.offers button[aria-pressed=true] small{color:#e0f5eb}#answer h3{margin-top:20px}.choices button{font-size:15px}.nums td,.nums th{padding:9px 6px;text-align:center;vertical-align:middle}.nums td:first-child,.nums th:first-child{text-align:left;padding-left:10px}.nums td:last-child{font-weight:700;color:var(--fern)}.muted{color:#909d9c;background:#f4f5f3}.good{color:var(--fern);font-weight:700}.bad{color:#b34c23}.pill{font-size:14px;border:1px solid #c4d7ce;border-radius:8px;padding:6px 10px;color:var(--fern);background:#eff6f1}.lead{color:var(--mut);margin:4px 0 14px}.data p{margin:10px 0}footer{color:var(--mut);font-size:13px;margin-top:22px;border-top:1px solid var(--line);padding-top:14px}.links button{font-size:14px}.hl{color:var(--br)}code{white-space:pre-wrap}#quiz h3{font-size:19px}
+@media(max-width:850px){.diagram{width:245px}.layout{grid-template-columns:260px minmax(0,1fr)}.names button{font-size:14px}.side{padding:11px}.backs{grid-template-columns:1fr;gap:10px}nav .wrap{gap:14px}}
+@media(max-width:720px){.diagram{display:none}.layout{display:block}header .wrap{padding:22px 0}header p{font-size:14px}.side{position:static;margin-bottom:12px;padding:12px}.names{display:flex;flex-wrap:wrap;max-height:135px;gap:5px}.names b{display:none}.names button{padding:6px 9px;min-height:36px}.names button span{display:none}.filter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;margin-top:8px}.side input{margin:0}.filter>*{padding:8px 7px;font-size:15px}.strip{display:none}.wrap,main{width:94%}nav .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}nav a{padding:9px 0 7px;font-size:14px;text-align:center}main{padding-top:13px}.top{gap:12px}.panel:not(.side){padding:16px}.nums{font-size:14px}.article table,.article tbody,.article tr,.article td{display:block;width:100%!important}.article tr{border:1px solid var(--line);border-radius:10px;margin:9px 0;overflow:hidden}.article td{border:0;border-bottom:1px solid #e8ebe2;padding:9px}.article td:first-child{background:var(--sub)!important}.article thead{display:none}.article td:before{content:attr(data-title);display:block;color:var(--mut);font-size:12px}.cols{gap:7px}.measure{padding:10px}.measure .stat{font-size:24px}.choices button{font-size:14px;padding:8px}.tip,.soft{padding:12px}.line{margin-top:14px;padding-top:14px}h1{font-size:clamp(26px,7.5vw,34px)}.cap{font-size:12px}.coin{min-width:56px;height:56px}.navbtn{padding:6px 8px}#quiz h3{font-size:17px}.article ul,.article ol{padding-left:1.2em}}
+
+#all{width:min(98%,1100px);padding:0 18px 18px;max-height:92vh}#all header{position:sticky;top:0;padding:15px 0 10px;z-index:1;background:var(--paper);color:var(--ink)}#all table{table-layout:fixed}#all td{padding:8px;vertical-align:middle}#all td:first-child{width:17%}#all tr th{color:var(--fern)}#all .goto{font-size:14px;color:var(--fern);padding:6px 9px;min-height:34px}#all td:nth-child(2){width:37%}#all td:last-child{font-size:14px;color:var(--mut)}.sourceitem{font-size:14px;padding:8px 0 0}.sourceitem a{display:inline-block;margin-left:5px}.src{background:#eef4f5;border-radius:8px;padding:13px 15px;margin-top:12px}.src summary{color:#275879;font-size:15px}.src[open]>summary{margin:0}.src summary span{font-weight:400;margin-left:9px}
+@media(max-width:720px){.names{max-height:122px}#all table,#all tbody,#all tr,#all td{display:block;width:100%!important}#all{padding:0 12px 12px}#all td{border:0;background:transparent!important;padding:2px 5px}#all tr{padding:9px 0;border-top:1px solid var(--line)}#all th{display:block;background:var(--sub)}#all tr:has(th){padding:0}.side .flex{gap:4px}.side .navbtn{min-height:31px;padding:5px 8px}.side h3{font-size:16px}.side .count{font-size:13px}.offers button{padding:8px}.offers button small{font-size:12px}}
+</style></head>
+<body>
+<header><div class="wrap"><div><div class="cap">《幸运房东》　/　机制研究　·　1.2.24</div><h1>拆开 43 枚普通符号</h1><p>同样只能给 1 币，为什么有些要留，有些要吃掉？</p></div>
+<svg class="diagram" viewBox="0 0 320 132" role="img" aria-label="珍珠能被贵妇翻倍、地质学家摧毁或潜水员移除"><g stroke="#81b9ae" stroke-width="1.5" fill="none"><path d="M69 66 C115 66 100 19 144 19H174M69 66H174M69 66C115 66 100 113 144 113H174"/><circle cx="39" cy="66" r="34" stroke-dasharray="2 4"/></g><circle fill="#f8f3de" cx="39" cy="66" r="28"/><text x="39" y="71" text-anchor="middle" font-size="16" font-weight="700" fill="#153840">珍珠</text><g fill="#f6c980"><circle cx="174" cy="19" r="4"/><circle cx="174" cy="66" r="4"/><circle cx="174" cy="113" r="4"/></g><g font-size="15" fill="#ebf6f3"><text x="189" y="24">贵妇　×2</text><text x="189" y="71">地质学家　摧毁</text><text x="189" y="118">潜水员　移除</text></g></svg></div></header>
+<nav><div class="wrap" id="nav"><a href="#atlas">逐枚拆解</a><a href="#why">为什么分档</a><a href="#reverse">从核心反查</a><a href="#lab">首租实验</a><a href="#cases">五局复盘</a><a href="#source">资料与核对</a></div></nav>
+<main><section id="atlas"><div class="strip"><p>按首要用途分成 7 组。选一枚看数字，点搭档看它为什么能接上。</p><button data-key="milk">从牛奶开始</button><button data-key="monkey">看猴子与椰子</button></div>
+<div class="layout"><div class="panel side"><div class="flex between"><h3>普通索引</h3><span id="count" class="count"></span><button id="overview" class="navbtn">总表</button><button id="reset" class="navbtn">重置</button></div><div class="filter"><input type="search" aria-label="按名字或搭档搜索" placeholder="搜符号或搭档" id="search"><select id="group" aria-label="按用途选择"></select></div><div class="names" id="names"></div></div>
+<div id="detail" class="panel"></div></div></section>
+<section id="why" hidden><div class="panel article read"><h2 id="先问一个具体问题为什么牛奶普通奶牛稀有">先问一个具体问题，为什么牛奶普通，奶牛稀有？</h2>
+<p>一瓶牛奶只需要判断一次。开局有猫，碰到它就给猫加 9，牛奶离场。稀有奶牛自己给 3，每次上盘又有 15% 机会添加牛奶。若有 20 次独立生产判定，期望补 3 瓶。要再算 27 奖金，得让这 3 瓶都被猫喝掉。<strong>一种符号教会玩家一次交易，另一种改变这笔交易以后能发生多少次。</strong></p>
+<p><a href="https://blog.trampolinetales.com/questions-and-danswers/">作者 Dan 的设计问答</a>里有两条明说的原则。第一，开头只出普通，所以借鉴《万智牌》的做法，有意降低这一档的理解难度。第二，鼓励在同一局并用多种策略，选了一种搭配并不会让系统持续发它的同伴。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4074045244008061305">第 6 次内容更新</a>更具体地点名了初始猫和普通牛奶，目的是让许多对局都能度过开局。奶牛为何放在稀有档，以上解释是从现版规则作的推断。</p>
+<h3 id="五个起手符号分给玩家哪些可能">五个起手符号分给玩家哪些可能？</h3>
+<table>
+<thead>
+<tr class="header">
+<th>起手，每枚 1 币</th>
+<th>再来一个普通就能做什么</th>
+<th>有哪些稀有符号直接利用它</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>猫</td>
+<td>喝牛奶，猫另 +9</td>
+<td>驯兽师、女巫</td>
+</tr>
+<tr class="even">
+<td>花</td>
+<td>蜜蜂和花相邻，两格合计 4</td>
+<td>太阳、农夫</td>
+</tr>
+<tr class="odd">
+<td>珍珠</td>
+<td>灯泡让珍珠 ×2</td>
+<td>贵妇、地质学家、潜水员</td>
+</tr>
+<tr class="even">
+<td>樱桃</td>
+<td>稳定给 1</td>
+<td>厨师、农夫、水果夫人</td>
+</tr>
+<tr class="odd">
+<td>硬币</td>
+<td>稳定给 1</td>
+<td>迈达斯国王</td>
+</tr>
+</tbody>
+</table>
+<p><strong>只看这五枚，已经对应 10 种不同的稀有符号。</strong> 农夫在两行出现，去重后计一次。若继续数非常稀有，还有海盗能利用硬币。这里统计规则中能点到的对象，后续能否保留到那时另算。</p>
+<h3 id="43-这个数从哪里来">43 这个数从哪里来？</h3>
+<p>没有查到作者先定下 43 个坑位或给各流派等分名额的证据。实际有调入、调出、删减和改起手。下面列出真实改动。早期数字仅用于解释取舍，逐枚表采用 Linux 1.2.24。</p>
+<table>
+<thead>
+<tr class="header">
+<th>历史证据</th>
+<th>作者的调整理由</th>
+<th>可以拿来检验的设计问题</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820">椰子升档</a></td>
+<td>早期猴子来钱过多，椰子由普通升至非普通，猴子 7 倍降到 5 倍。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4020014099092449336">后来回调至 6 倍</a>。</td>
+<td>一次出现能喂几次？现版一整颗能喂三次，香蕉通常只能喂一次。</td>
+</tr>
+<tr class="even">
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4048146376714610834">蜜蜂降档</a></td>
+<td>强度符合普通。后来<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4032392655068006944">增加蜂巢、蜂蜜</a>作为目标。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4348797798079577843">试过 2.5 倍太强</a>，改给蜜蜂自身加钱。</td>
+<td>增强入门配件，能不能避免把后期叠乘也放大？</td>
+</tr>
+<tr class="odd">
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/5019805792165272755">兔子升档</a></td>
+<td>拿到提高稀有度的胡萝卜后反而难找普通兔子，改为非普通并增加成长。</td>
+<td>想要这件配件的时候，玩家的发牌权重已变成什么样？</td>
+</tr>
+<tr class="even">
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/6402455182508789839">矿工提高奖金</a></td>
+<td>奖金从 10 到 15 再到 20。破矿后还要装下可能只有 1 币的宝石。</td>
+<td>给得多是否来自真实成本？调金额和调出现频率要分别测试。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4048146376714610834">邪教徒减底值</a></td>
+<td>前两笔租期太容易无条件选。首张改为 0，凑齐奖励门槛先到 4，<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4048146376718069083">次日降回 3 人</a>。</td>
+<td>同名路线要常见才凑得齐，但第一张需不需要承担风险？</td>
+</tr>
+</tbody>
+</table>
+<h3 id="规则分布告诉我们什么">规则分布告诉我们什么？</h3>
+<ul>
+<li>43 枚普通里，34 枚底值 1，6 枚为 0，2 枚为 2，1 枚为 −1。底值是数据表里的初始值。三面骰底值 0，通常实际给 1 至 3。</li>
+<li>在 43 普通、55 非普通、38 稀有、9 非常稀有中，能给自己写入永久加值的分别有 <strong>0、2、6、1</strong> 种。非普通的两种是兔子与葡萄酒，各只跳涨一次。能反复写入的七种是地质学家、潜水员、水果夫人、紫水晶、梨、鸽子和海盗。煤变钻石是换身份，邪教徒依赖眼前数量，另算。</li>
+<li>按相同归类，直接提高其他符号收益的普通只有 <strong>蜜蜂、灯泡</strong> 两种，稀有有 13 种。普通也能做出高额结算，差异集中在这种高额收益是否能留到下一转、能影响多少种未来选择。</li>
+<li>15 种稀有符号会按名称或指定分组检查普通对象，共 64 个不同的“规则归属 → 普通对象”组合，去重覆盖 36 枚普通。其余 7 枚中，钥匙、灯泡主动作用于高档对象，骨灰瓮可被非普通流氓砸开。余下泡泡、煤、三面骰、礼物没有跨档直接指定关系，仍然能通过补货、转化、共用搭档继续发挥作用。</li>
+<li>这 64 对里，驯兽师一人就占 14 对。名单长度无法直接换算为流派数或强度。普通狗能认出 25 种人物，贴一人和贴五人都只加 2。稀有太阳只明确检查花、种子两种，但一朵同时挨着蜜蜂和雨的花，遇到太阳会从 4 涨到 20。</li>
+</ul>
+<h3 id="从普通到稀有中间那一档在做什么">从普通到稀有，中间那一档在做什么？</h3>
+<p>看同一个起点，后续能不能让玩家改选。下表是几条可能的分支。箭头表示拿牌思路，只有明确写出“生成”或“变成”时才有自动转化。</p>
+<table>
+<thead>
+<tr class="header">
+<th>普通档先学会什么</th>
+<th>非普通档改变哪件事</th>
+<th>再往后，哪一手会改选</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>矿工破矿，每块 +20</td>
+<td>大矿石多出一颗宝石，魔像能一次补 5 块矿</td>
+<td>稀有地质学家每吃一件永久 +1。珍珠、闪亮鹅卵石突然值得主动拿，矿工却可能要退场。</td>
+</tr>
+<tr class="even">
+<td>猫喝奶，老鼠吃奶酪</td>
+<td>亿万富翁让奶酪 ×2，却不会让老鼠的固定 +20 翻倍</td>
+<td>稀有厨师和农夫都能放大牛奶、奶酪。若有两人一起增益，就要考虑留食物收租。</td>
+</tr>
+<tr class="odd">
+<td>花和蜜蜂各给 2</td>
+<td>雨也让花 ×2，另能加速种子生长</td>
+<td>稀有太阳让花 ×5。若先拿到稀有蜂巢，原来的蜜蜂也能转去放大蜂巢和蜂蜜。</td>
+</tr>
+<tr class="even">
+<td>猴子吃香蕉，按 6 倍拿奖金</td>
+<td>椰子碎成两半，让一次选牌多出两次喂食机会</td>
+<td>碰到稀有水果夫人，半椰子可以换她的永久 +1。临近交租时，猴子的即时 +12 可能更合适。</td>
+</tr>
+<tr class="odd">
+<td>金鱼吃泡泡，额外 +15</td>
+<td>肥皂持续补泡泡，也能给幼儿吃</td>
+<td>稀有驯兽师能把金鱼放大，潜水员则会收走金鱼。两位都认金鱼，留鱼和交鱼的打算完全不同。</td>
+</tr>
+<tr class="even">
+<td>钥匙开锁箱，箱子另给 15</td>
+<td>同一钥匙开保险箱，箱子另给 30</td>
+<td>抽到稀有宝箱后普通钥匙仍有用。抽到稀有魔法钥匙，原来的普通锁箱也能从 16 变 48。</td>
+</tr>
+<tr class="odd">
+<td>先拿煤，暂时没钱</td>
+<td>没有必须补的非普通配件</td>
+<td>靠第 20 次上盘直接变成非常稀有钻石。如果三颗同盘，总收入 21，灯泡与贵妇仍能继续放大。</td>
+</tr>
+</tbody>
+</table>
+<p>关键区别在于<strong>下一件想拿的普通符号是否改变了</strong>。拿到贵妇后，珍珠本身更值钱。拿到地质学家后，玩家希望珍珠被摧毁。拿到潜水员后，原本只想要一枚珍珠的玩家，可能更想要移除后还能留下珍珠的牡蛎。这就是同一组低档材料能够支持几种不同玩法的原因。</p>
+<h3 id="如何给自己的第-44-枚定档">如何给自己的第 44 枚定档？</h3>
+<p>先选一种要测试的改变。下面是设计实验，采用原作数值作参照。</p>
+<ol type="1">
+<li><strong>写出最小组合。</strong> 若新增一种“猫能喝的 1 币饮品”，明确改动猫的对象名单。单纯分到食物组不会让猫识别它。开局已经有猫，玩家只缺一件。</li>
+<li><strong>计算机会成本。</strong> 原池 43，每次同手三张不同。四手至少看见一种猫可喝饮品的概率为 25.12%。添一枚无关符号，变成 24.61%。添一枚也能喝的普通饮品，则看到至少一种的概率升到 43.55%，其他单卡路线仍被稀释。先测这个差异，再定奖金。</li>
+<li><strong>分清一次兑现和反复兑现。</strong> 若第一瓶喝完再多一瓶，两瓶都喝掉时会得到两次 +9。可先把批量供给放到非普通对照，或把每瓶奖励调低，分别跑测试。不要同时改两个参数再猜原因。</li>
+<li><strong>测试后期反转。</strong> 列出谁能留着翻倍，谁能拿去永久成长，谁会抢走它。用相同候选序列比较第一次交租缺口、前十转实际触发次数、第 20 个格子被占满的时间、后期仍愿意拿它的局数。若一枚出现就逼玩家每次都选，优先检查第一张的即时价值。</li>
+</ol>
+<p><strong>一个反例。</strong> 有些牌的使命就是过渡。泡泡在三次后离场，让玩家无需为早期那 6 币长期付出一个位置。给每个普通符号都强配一个专属稀有终点，反而可能需要玩家等更多指定牌。</p>
+<div class="links flex"><button data-go="lab">动手改池子 →</button><button data-go="source">查看完整调档史</button></div></div></section>
+<section id="reverse" hidden><div class="read stack"><div class="panel stack"><div class="label">反过来看　/　按规则检查的对象</div><h2>有了一个核心，普通池里什么变得有用？</h2><p>这里列出 21 种明确检查普通对象的高档符号。选择一个，看它能用哪些普通符号、还能从哪里补货。</p><select id="core" aria-label="选择高档核心"></select><div class="flex choices" id="hot"></div></div><div id="result" class="panel stack"></div>
+<div class="panel stack"><h3>有直接关系就能成流派吗？</h3><p>表格从左向右读。普通符号的规则会点到 21 个稀有搭配，稀有规则会点到 64 个普通搭配。数字按“规则归属、对象”成对去重，不代表 64 种不同的普通符号。</p><table class="nums"><thead><tr><th>规则 ＼ 对象</th><th>普通</th><th>非普通</th><th>稀有</th><th>非常稀有</th></tr></thead><tbody id="matrix"></tbody></table><p>在普通档，钥匙能开稀有宝箱，灯泡能加成稀有紫水晶。方向反过来，稀有奶牛能生产普通牛奶，却不会以已有的牛奶为条件。生产、变形、道具、通用加成不进入矩阵。</p><div class="soft">稀有的 64 对来自 15 位规则拥有者，覆盖 36 枚普通。只去掉驯兽师就少 14 对。一种稀有能同时让许多旧选择重新有价值。</div></div></div></section>
+<section id="lab" hidden><div class="read stack">
+<div class="panel stack"><div class="label">实验 01　/　拿牌时间</div><h2>四次都赚 5，交租时能差多少？</h2><p>第一层开局 1 币，起手 5 枚每转合计给 5，转一次花 1。五转后要交 25。全程跳过只有 21，缺 4。以下只在你选的时点补一枚，其余全跳过。</p>
+<div class="flex choices" id="when"></div><div id="balance"></div><p class="note">选入后从下一转起算。数字是新牌自己的收入，灰色格表示尚未拿到，泡泡到期后的空位按 0 计。假设连续上盘、无其他加成。余额按交租前展示。</p></div>
+<div class="panel stack"><div class="label">实验 02　/　出现、拿齐、触发</div><h2>为什么 +9 可能比 +20 更常救场？</h2><div class="flex between"><label for="n">普通池总数　新增的都是无关项</label><output class="stat" id="size"></output></div><input id="n" type="range" min="43" max="85" value="43"><div class="flex choices"><button data-n="43">原池 43</button><button data-n="44">只加一种</button><button data-n="53">加十种</button></div><div class="cols" id="prob"></div><div id="extra" class="soft"></div><p>对照 100 局第 20 层 AI 记录，23 局在前四手看见奶，13 局选入，第五转结算后累计有 6 局记录到牛奶被摧毁。实局会选其他路线，以上模型只追一组。</p>
+<details><summary>模型假设与复算方法</summary><p>每轮从 N 枚普通中等概率抽 3 种，轮内不同，轮间独立。缺两件时，至少见一件的概率 q＝1−C(N−2,3)/C(N,3)。缺一件时 p＝3/N。有缺的就拿一枚，其他情况跳过。同一手拿不到两件，不再补重复。猫本来就有。</p><p>每轮用旧状态更新。缺两件者按 q 进入缺一件，缺一件者按 p 进入已齐。再将已齐且没碰过面的部分按 11/38 算入已触发。共算四轮，每手对应第 2 至第 5 转的一次机会。</p><p>用 5×4 的 20 格均匀重排作近似。四角各 3 邻，十个边格各 5 邻，六个内格各 8 邻，所以 (4×3+10×5+6×8)/(20×19)＝11/38。假设各转独立，两枚必上盘。只计首次奖金，不含底值与选牌机会成本。指定策略的理论估计不能直接用于预测胜率。</p></details></div>
+<div class="panel stack"><div class="label">实验 03　/　同一个对象，改哪一边</div><h2>给蜜蜂加 1，和提高花的倍率</h2><p>固定一朵花，假设所选符号都贴着它。只考察花与蜜蜂两格，其他符号的收入略去。右边是教学用的对照方案，参考作者曾测试过的 2.5 倍。</p><div class="flex choices" id="boost"></div><div class="cols" id="flower"></div><p id="lesson" class="tip"></p><p class="note">对照组令蜜蜂没有自加值，采用 2.5 倍原始乘积，保留小数，只比较设计差异。原作采用左边的现版规则。</p></div></div></section>
+<section id="cases" hidden><div class="read stack"><div class="panel stack"><div class="label">第 20 层　/　五个真实选择</div><h2>如果是你，这手会拿哪一枚？</h2><p>从 100 局社区 AI 操作记录中选取五局，只给出与本题有关的条件。选一次，再对照实际选择与接下来的结算。记录不代表唯一最优解。</p><div class="flex choices" id="trtabs"></div><div id="quiz" class="stack"></div></div>
+<div id="answer" class="panel article" hidden><div id="reaction" class="soft"></div><div id="tr0"><p>第 2 转拿矿工，第 4 转拿闪亮鹅卵石。第 6、23 转各拿一块普通矿石。第 7、24 转矿工都上盘，矿石各被摧毁一块，库存先多一颗珍珠，再多一颗鹅卵石。算上开局的珍珠和第 4 转的选择，已有两颗珍珠和两颗鹅卵石。</p>
+<p>第 36 转拿稀有地质学家。第 37 转摧毁一颗鹅卵石，永久加值 0 → 1。第 38 转摧毁另一颗鹅卵石和两颗珍珠，1 → 4。随后又从小鸡、红桃、珍珠里选了珍珠，第 40 转珍珠被摧毁，4 → 5。第 44 转主动移除矿工，选入非普通蓝宝石，第 53 转蓝宝石被摧毁，5 → 6。</p>
+<p><strong>看点</strong>　矿工只开两种矿，地质学家还能利用矿石产物中的珍珠、鹅卵石和蓝宝石。普通矿工可以退场，留下的材料和后续选择仍能支持地质学家。两人同在时也会争夺矿石。</p>
+</div><div id="tr1"><p>开局持有普通珍珠，第 9 转拿普通锚，第 12 转拿稀有潜水员。第 13 转珍珠和非普通水母被移除，潜水员 0 → 2。第 15 转移除沙钱升至 +3。第 17 转选牡蛎，第 19 转移除锚、牡蛎和珍珠，3 → 6。</p>
+<p>第 33 转在小鸡、珍珠、牡蛎中选择牡蛎。第 41 转移除牡蛎，潜水员 13 → 14，珍珠库存 0 → 1。第 42 转这颗珍珠被移除，14 → 15。</p>
+<p><strong>看点</strong>　一次选择可以留下第二次成长机会。牡蛎被移除时产珍珠，平时也有概率产珠。珍珠能否再用上取决于后续上盘和位置。这里看的是移除记录，与地质学家摧毁珍珠分开记。</p>
+</div><div id="tr2"><p>开局自带普通樱桃，第 6 转选稀有水果夫人，第 7 转首次上盘给钱，加值仍是 0。第 7 转结算后选非普通半椰子。第 8 转摧毁樱桃，0 → 1。第 11 转摧毁半椰子，1 → 2。</p>
+<p>第 16 转选一整颗非普通椰子。转前没有半椰子，第 17 转摧毁一颗椰子和一份半椰子，2 → 4，库存还多出一份半椰子。第 20 转再摧毁这一份，4 → 5。第 29 转又选椰子，类似变化在第 33、35 转再次出现，5 → 7 → 8。</p>
+<p><strong>看点</strong>　开局的樱桃能直接贡献一次成长。椰子被摧毁后产生两份半椰子，三份材料都在水果夫人的目标名单内，可以分几转结算。</p>
+</div><div id="tr3"><p>第 9 转选普通灯泡。第 52 转结算后珍珠在第 14 格，灯泡在第 15 格，灯泡命中计数 0 → 1。该转同时有牡蛎和珍珠移除，无法认定是哪颗珍珠。第 61 转拿稀有紫水晶。</p>
+<table>
+<thead>
+<tr class="header">
+<th>转数</th>
+<th>灯泡与紫水晶格号</th>
+<th>灯泡累计命中</th>
+<th>紫水晶永久加值</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>62</td>
+<td>5、10，上下相邻</td>
+<td>1 → 2</td>
+<td>0 → 1</td>
+</tr>
+<tr class="even">
+<td>63–65</td>
+<td>2、13 / 12、14 / 2、12，都不相邻</td>
+<td>保持 2</td>
+<td>保持 +1</td>
+</tr>
+<tr class="odd">
+<td>66</td>
+<td>7、2，上下相邻</td>
+<td>2 → 3</td>
+<td>1 → 2</td>
+</tr>
+<tr class="even">
+<td>73</td>
+<td>12、11，左右相邻</td>
+<td>3 → 5</td>
+<td>2 → 3</td>
+</tr>
+<tr class="odd">
+<td>74</td>
+<td>灯泡被摧毁</td>
+<td>已离场</td>
+<td>3 → 4</td>
+</tr>
+<tr class="even">
+<td>75</td>
+<td>灯泡已离场</td>
+<td>已离场</td>
+<td>保持 +4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>看点</strong>　两枚符号同屏时，加值有时不会涨。灯泡的计数包括其他宝石，第 73 转另有珍珠被移除，不能把两次命中全算在紫水晶身上。第 78 转又拿了稀有贵妇，第 83 转贵妇与紫水晶在第 11、6 格相邻，金箭没有上盘，紫水晶 6 → 7。即使前一枚提供倍率的灯泡离场，已有成长仍留在紫水晶上。</p>
+</div><div id="tr4"><p>第 14、32、51、67 转各选一块普通煤。第 34、55、75 转都出现同样变化，转前有上盘 19 次的煤，转后少一块煤、多一颗已给钱一次的非常稀有钻石。第一次直接选择钻石是在第 77 转结算后。</p>
+<p>第 76 转，三颗钻石在第 2、14、18 格。上盘次数和给钱次数从 1、19、39 变成 2、20、40。按钻石每颗基础 5、每颗其他同屏钻石再加 1 的规则，只计这两项为 3 × (5 + 2) = 21。快照没有单枚金币流水，21 是按规则计算的值。</p>
+<p><strong>看点</strong>　这条路线通过变身跨档。等待看上盘次数，不能只按整局转数倒推。多颗钻石的联动看同屏数，不要求相邻。</p>
+</div><div class="flex between"><button id="related">查对应普通符号</button><button id="more" class="primary">看下一局 →</button></div></div>
+<p class="note">“第几转拿”均指结算后的选择。快照可以看到选牌、移除、摧毁、上盘和永久值的变化，无法逐笔反查谁给了多少钱。样本版本未确认与研究包完全一致。</p></div></section>
+<section id="source" hidden><div class="read panel data"><h2>这份拆解能核到哪一步？</h2><p><b>原作规则</b>取自用户提供的 Linux 1.2.24 包。以基础稀有度为准，无模组。符号名为简译，逐枚页有内部 ID。额外收入不含底值，未注明时均已满足相邻等条件。初始成员数、道具改变档位和局内能否上盘分别看待。例如雨云能把雨降为普通。</p>
+<p><b>设计解读</b>按拿到普通符号时的首要用处分七组，每枚只放一次。另沿用九项可重叠的分析标签。真实分组见每枚的核对栏。作者没有逐枚公布定档说明。数字算例是按规则对给定局面计算的。</p>
+<p><b>定向关系</b>按指定 ID 或分组检查展开，含自身、反向和同名条件。例如蜜蜂检查花，花给蜜蜂回馈。普通相关 134 条条件合为 133 对，农夫对种子的两条算一对。生成、变形、道具、通用倍率和其他间接路径另举例。高档伙伴清单包含替代与竞争，不能把它当作所有可能组合的穷举。</p>
+<p><b>发牌</b>见 Main.tscn 1442–1475、5452–5462，Reel.tscn 587–606，Pop-up.tscn 1247–1256、1379–1396、1452–1455、2772–2812、2888–2915。首次交租前有四次普通三选一。交租后首次奖励给非普通，常规单格从普通、非普通 90%、10% 起，再交租后为 79%、20%、1% 稀有。道具、保底和修改概率另算。</p>
+<p><b>实局样本</b>为 <a href="https://github.com/ziybkyle/lbal-rl/blob/8f229dd71937f17f4f49ce1decbfac06386724a0/alignment/README.md">社区 AI 第 20 层原作轨迹</a>。从<a href="https://github.com/ziybkyle/lbal-rl/blob/8f229dd71937f17f4f49ce1decbfac06386724a0/alignment/trajectories_100.jsonl.gz">这 100 局</a>选出可看清符号进出的五局。选例无法说明各流派的胜率或流行度。</p>
+<details><summary>调档史与作者原文 · 19 则公告，5 篇博客</summary><div class="article"><h1 id="幸运房东为什么分档从作者亲自调过的符号看">《幸运房东》为什么分档？从作者亲自调过的符号看</h1>
+<p><strong>作者最直接的回答在 <a href="https://blog.trampolinetales.com/questions-and-danswers/" title="2023-05-29 · Questions and Danswers">Questions and Danswers 第三问</a>（2023-05-29）。</strong> Dan 说自己借鉴《万智牌》的 New World Order，尽量把普通牌设计得易懂。开头几次旋转只提供普通符号，因此能减少新手困惑，随后再逐渐让人看到难懂的效果。第一问还说，游戏鼓励一局并用多种策略，点名 Cultist 是刻意让玩家较难强行走通的例子。这里的“开头几次”特指常规候选，原文没有给出统一的精确次数或百分比。</p>
+<p><strong>从调档记录可以再推一步。</strong> 设计者也在决定一件事应该多早、多常发生。玩家能否在第一笔房租前拿到能救急的搭配？连续拿到同类时，会不会很早就赢定？中途才拿到启动符号，还有没有机会收齐配件？作者对下列个案有明确回答。把这些问题并列起来用作分析框架，是本文的归纳。</p>
+<p>下文的 C、U、R、VR 分别对应 Common、Uncommon、Rare、Very Rare。标有“调档”的记录直接涉及稀有度，“改效果”只证明设计者为何调整玩法。2021–2022 年的数字来自抢先体验版，不能直接当成现版说明。道具与符号分开看待。</p>
+<h2 id="哪些符号真的调过档">哪些符号真的调过档</h2>
+<table>
+<thead>
+<tr class="header">
+<th>符号</th>
+<th>官方记录</th>
+<th>作者给出的理由及证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>蜜蜂 Bee</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4048146376714610834" title="2021-03-19 · Content Patch #4 -- More Languages">#4</a> U → C</td>
+<td>当时的强度更符合普通档预期。作者原话是“Bees are now Common as their power level is more in line with what one would expect from a Common symbol.” 此后又多次增强，详见下文。</td>
+</tr>
+<tr class="even">
+<td>椰子 Coconut</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820" title="2021-02-05 · Content Patch #2 -- Endless Mode">#2</a> C → U</td>
+<td>猴子前期能赚过多金币，于是同时调低猴子的倍率，把椰子调出普通池。作者明确把椰子调档与猴子的收益联系起来。</td>
+</tr>
+<tr class="odd">
+<td>四个扑克牌花色</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820" title="2021-02-05 · Content Patch #2 -- Endless Mode">#2</a>、<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173772251" title="2021-02-05 · Content Patch #2 -- Hotfix #1">当日热修 #1</a> C → U</td>
+<td>给四花色加上互相加钱的效果后，测试发现四种全在普通池太强。先升红桃、黑桃，实际仍超预期，同日又升梅花、方块。之后 <a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4057152305716980231" title="2021-03-05 · Content Patch #3 -- Symbol Removal">#3</a> 让珍珠替代开局花色、收窄跨色联动，要求玩家投入更多才成型。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4048146376714610834" title="2021-03-19 · Content Patch #4 -- More Languages">#4</a> 再给花色额外收益以匹配 U 档。</td>
+</tr>
+<tr class="even">
+<td>熊 Bear</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4048146376714610834" title="2021-03-19 · Content Patch #4 -- More Languages">#4</a> C → U，同时底值 1 → 2</td>
+<td>作者说熊变成 U 后给的钱更多，因此降低配套道具的倍率。文中没有单独交代最初选择把熊升档的原因。</td>
+</tr>
+<tr class="odd">
+<td>兔子 Rabbit</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/5019805792165272755" title="2021-06-11 · Content Patch #7 -- Quality of Life">#7</a> C → U，并增加成长效果</td>
+<td>拿到幸运胡萝卜或金胡萝卜后，普通档兔子反而难找。升档改善这类局面的配合。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4348797798079577843" title="2022-04-22 · Content Patch #14 -- Spring Cleaning &amp; Steam Trading Cards">#14</a> 取消诅咒武士刀把忍者改成 C 的效果，作者也说，较晚租期或带兔毛时保留 U 更容易找到忍者。后者是道具改变临时稀有度的例子。</td>
+</tr>
+<tr class="even">
+<td>冰冻化石 Frozen Fossil</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4074045244009038081" title="2021-04-23 · Content Patch #6 -- Hotfix #1">#6 热修 #1</a> U → R</td>
+<td>相对潜在强度，获得频率太高。该条只说明频率与潜力的权衡。</td>
+</tr>
+<tr class="odd">
+<td>老千 Card Shark</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458176665361" title="2021-02-06 · Content Patch #2 -- Hotfix #4">#2 热修 #4</a> R → VR，后在 <a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4074045244008061305" title="2021-04-23 · Content Patch #6 -- Lots of Symbols and Items">#6</a> VR → R</td>
+<td>起初限制强力效果的出现次数，后来发现潜力虽高，兑现很不稳定，需要在玩家手里已经有很多花色时更常出现。<a href="https://blog.trampolinetales.com/the-big-buffs-update-preview/" title="2023-08-10 · The Big Buffs Update - Preview">2023 年更新预告</a> 又解释底值 2 → 3，希望像小丑 Joker 一样，没配套也能先拿，随后补花色。</td>
+</tr>
+<tr class="even">
+<td>迈达斯国王 King Midas</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458176665361" title="2021-02-06 · Content Patch #2 -- Hotfix #4">#2 热修 #4</a> VR → R</td>
+<td>作者认为当时强度更接近其余 R 档符号。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="43-种普通符号中哪些用途能找到作者的解释">43 种普通符号中，哪些用途能找到作者的解释</h2>
+<p>下面是<strong>改效果或改相关搭配</strong>的证据，除蜜蜂外不由此断言作者曾逐一说明为何将它们放在普通档。</p>
+<table>
+<thead>
+<tr class="header">
+<th>例子</th>
+<th>设计者说自己在解决什么问题</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>猫、牛奶</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4074045244008061305" title="2021-04-23 · Content Patch #6 -- Lots of Symbols and Items">#6</a> 让猫摧毁相邻牛奶并给 9 金。作者强调每局都有初始猫、牛奶属于普通档，所以这组改动能帮很多局撑过开局。玩家只需再找到一件东西。</td>
+</tr>
+<tr class="even">
+<td>樱桃</td>
+<td><a href="https://blog.trampolinetales.com/the-big-buffs-update-preview/" title="2023-08-10 · The Big Buffs Update - Preview">2023 年更新预告</a> 用初始樱桃做思想实验。假如由 1 金变成 20 金，玩家就没什么理由拿别的符号。20 金从未作为这篇文章中的实际改动。</td>
+</tr>
+<tr class="odd">
+<td>蜜蜂、花</td>
+<td>旧版蜂巢产生的蜜蜂经常拖累玩家，<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/5019805792165272755" title="2021-06-11 · Content Patch #7 -- Quality of Life">#7</a> 取消产蜂。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4032392655068006944" title="2021-06-25 · Content Patch #8 -- New Soundtrack">#8</a> 指出蜜蜂几乎只在最早期有用，让它也能增强蜂巢和蜂蜜。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4348797798079577843" title="2022-04-22 · Content Patch #14 -- Spring Cleaning &amp; Steam Trading Cards">#14</a> 实测 2.5 倍太强，改为每邻接一个相关符号就让蜜蜂自身多得 1 金。作者对强度、适用阶段及叠乘影响分别做了取舍。</td>
+</tr>
+<tr class="even">
+<td>猴子、矮人、幼儿</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820" title="2021-02-05 · Content Patch #2 -- Endless Mode">#2</a> 将猴子 7 倍调到 5 倍，同时因矮人比幼儿、猴子弱，将矮人从 7 倍升到 10 倍。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4020014099092449336" title="2021-09-03 · Content Patch #11 -- Stats Menu">#11</a> 又以矮人、幼儿为同档参照，把猴子从 5 倍升到 6 倍。作者会比较承担相同功能的普通符号在开局实际赚了多少。</td>
+</tr>
+<tr class="odd">
+<td>幼儿、糖果和更高一档的 Piñata</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4698935641759430252" title="2021-10-15 · Content Patch #12 -- In Memory of Nori">#12</a> 说这组 C + U 搭配看起来强，但幼儿要花时间清掉糖果，实际收益比同档组合差。因此打破后产糖从 5 增至 7。把 Piñata 底值改成 2 只是当时的备选方案。</td>
+</tr>
+<tr class="even">
+<td>矿工、矿石</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4023377846279336065" title="2021-04-02 · Content Patch #5 -- Apartment Floors">#5</a> 说玩家宁愿等矿镐或地质学家，于是让矿工破矿得 10 金。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4516534149059594363" title="2021-08-13 · Content Patch #10 -- Balance and Quality of Life">#10</a> 提到中期不够用，破矿还会带来低价值符号，调至 15 金。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/6402455182508789839" title="2022-10-14 · Content Patch #17 -- Controller Support">#17</a> 再以同一占位问题调至 20 金。由此可以解释为何普通符号也能一次给出很大的数字。</td>
+</tr>
+<tr class="odd">
+<td>邪教徒 Cultist、螃蟹</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4048146376714610834" title="2021-03-19 · Content Patch #4 -- More Languages">#4</a> 作者观察到前一两笔租期几乎无脑拿教徒都对，将底值从 1 调至 0，另设凑齐 4 个的加成。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4048146376718069083" title="2021-03-20 · Content Patch #4 -- Hotfix #3">次日热修</a> 认为过头，将这项门槛降至 3 个。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820" title="2021-02-05 · Content Patch #2 -- Endless Mode">#2</a> 提高螃蟹同排同类奖励，明确将教徒作为同类参照。</td>
+</tr>
+<tr class="even">
+<td>狗、老鼠、奶酪、金鱼、泡泡</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4516534149059594363" title="2021-08-13 · Content Patch #10 -- Balance and Quality of Life">#10</a> 和 <a href="https://blog.trampolinetales.com/the-big-buffs-update/" title="2023-08-18 · The Big Buffs Update - Patch Notes">2023 年更新</a> 两次改善狗的早期表现，减少对特定道具或喜剧演员的依赖。老鼠吃奶酪的奖励从 15 升至 20，希望没凑成忍者组合也值得选。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4020014099092449336" title="2021-09-03 · Content Patch #11 -- Stats Menu">#11</a> 让金鱼吃泡泡，减轻玩家提前拿鱼、等待潜水员或鱼缸的代价。</td>
+</tr>
+<tr class="odd">
+<td>种子、雨、猫头鹰</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820" title="2021-02-05 · Content Patch #2 -- Endless Mode">#2</a> 把种子从 0 改到 1 金，同时提高雨的催生效果来扶持植物路线。为猫头鹰加上每 3 次多给 1 金，作者明确定位为改善早期表现的临时办法。</td>
+</tr>
+<tr class="even">
+<td>蜗牛、乌龟、喜鹊、猫头鹰</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820" title="2021-02-05 · Content Patch #2 -- Endless Mode">#2</a> 为提高周期结算类符号的可用性，把有关道具 Checkered Flag 降为普通。另见作者 <a href="https://blog.trampolinetales.com/optimal-numbers/" title="2022-11-29 · Optimal Numbers">Optimal Numbers</a> 把每 4 次给 5 金解释为方便阅读的 1.25 金均值。该文只举算法示例，未指认具体符号。</td>
+</tr>
+<tr class="odd">
+<td>香蕉皮、赏金猎人、小偷</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4043637702551822780" title="2021-01-22 · Content Patch #1">#1</a> 调整香蕉皮和赏金猎人，作者说目的是使小偷更值得拿。说明配件的价值也要看它能替别的符号解决什么问题。</td>
+</tr>
+<tr class="even">
+<td>牡蛎、珍珠</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/6402455182508789839" title="2022-10-14 · Content Patch #17 -- Controller Support">#17</a> 牡蛎因被移除而产珍珠，是配合潜水员的预期互动。作者另在 <a href="https://blog.trampolinetales.com/making-rules-and-breaking-rules/" title="2023-03-21 · Making Rules and Breaking Rules">Making Rules and Breaking Rules</a> 解释了玩家经常混淆“移除”和“摧毁”。这属于规则可读性证据。</td>
+</tr>
+<tr class="odd">
+<td>煤炭</td>
+<td><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4057152305716980231" title="2021-03-05 · Content Patch #3 -- Symbol Removal">#3</a> 加快套娃各阶段的速度，因为作者用其普通档同类煤炭作比较。这里能确认作者会跨档比较同类回报，不能推断他为何选择了煤炭的具体等待时间。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="高档符号的收益凭什么更高">高档符号的收益凭什么更高</h2>
+<ul>
+<li><strong>看同档有没有足够补偿。</strong> <a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4020014099092449336" title="2021-09-03 · Content Patch #11 -- Stats Menu">#11</a> 调整树懒，称 U 档低于 2 金时，很少没有显著联动或其他好处。树懒因缺乏配合，由每 2 次 3 金改成 4 金。金蛋的联动少于许多 R 档，故底值由 3 升至 4，成为当时唯一底值 4 的 R。这里有经验参照，不能当成每档的硬性定额。</li>
+<li><strong>看组合有多难凑，搭档还有没有别的用。</strong> <a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4348797798079577843" title="2022-04-22 · Content Patch #14 -- Spring Cleaning &amp; Steam Trading Cards">#14</a> 熊吃蜂蜜（U + R）和贵妇喝马提尼（R + R）都从 35 升至 40。贵妇还能增强宝石，因此更难凑的 R + R 组合也不必付更多。</li>
+<li><strong>看能否赶上房租。</strong> <a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4348797798079577843" title="2022-04-22 · Content Patch #14 -- Spring Cleaning &amp; Steam Trading Cards">#14</a> 旧版幽灵分次给 16 金，若距交租只剩一次且差 10 金，可能还不如低档的富裕胶囊。于是作者把幽灵每次 4 金升到 6 金。</li>
+<li><strong>保留好玩的效果，也可降低数字。</strong> <a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4348797798079577843" title="2022-04-22 · Content Patch #14 -- Spring Cleaning &amp; Steam Trading Cards">#14</a> 鸽子比预想更容易触发。作者考虑过升到 VR，但想让人常有机会玩到，最终留在 R，永久成长从每次 2 降为 1。反过来看，<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4204657340169653431" title="2021-07-16 · Content Patch #9 -- Essences">#9</a> 西瓜被认为作为 VR 略弱，增加同类奖励时还要考虑精华的间接加强。</li>
+<li><strong>看整个候选池。</strong> <a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820" title="2021-02-05 · Content Patch #2 -- Endless Mode">#2</a> 和 <a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4057152305716980231" title="2021-03-05 · Content Patch #3 -- Symbol Removal">#3</a> 曾移除一些功能重复的符号，明说目的是让人更容易找到有用的 C 和 U 候选。<a href="https://blog.trampolinetales.com/the-big-buffs-update/" title="2023-08-18 · The Big Buffs Update - Patch Notes">2023 年更新</a> 又解释，降低抽到高档的机会能帮助邪教徒和许多依赖摧毁普通符号的组合。不能由这些说明倒推出“43”是作者预设的最优池容量。</li>
+</ul>
+<h2 id="补充旁证仅适用于道具">补充旁证，仅适用于道具</h2>
+<p><a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/3942305442263745577" title="2021-01-12 · Launch Hotfix #3">2021 年 1 月热修</a> 明说有趣的强力组合应尽量保留，升档能降低太早出现的频率。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4032392655068006944" title="2021-06-25 · Content Patch #8 -- New Soundtrack">#8</a> 将 5th Ace、Birdhouse 和 Rain Cloud 三种道具从 U 降至 C，既因强度偏低，也因太难拿便无法带动一套玩法。<a href="https://store.steampowered.com/news/externalpost/steam_community_announcements/4516534149059594363" title="2021-08-13 · Content Patch #10 -- Balance and Quality of Life">#10</a> 将 Anthropology Degree 和 Capsule Machine 两件道具升至 R，理由分别是可配合的人类种类已从 19 增到 25，胶囊从 5 增到 10。这些数字只代表当时版本。</p>
+<h2 id="原文核对">原文核对</h2>
+<p>Steam 原文均为 TrampolineTales 署名、正文落款 Dan 的官方公告。文中编号对应 Content Patch，热修对应 Hotfix。可直接在公告的 Game Balance 段搜索英文名，改动清单后紧接作者解释。日期按 UTC 记录。博客链接使用原网页的规范地址。</p>
+</div></details>
+<details><summary>结算时点、道具例外和具体行号</summary><div class="article"><h1 id="43-枚普通符号独立复核">43 枚普通符号独立复核</h1>
+<p>Linux v1.2.24，无模组。S / I / M / R / H / P 分别指 原作资源目录（不随研究资料提供）下 Slot Icon、Item、Main、Reel、Hover Icon、Pop-up 的 tscn 文件行号。面值、参数和基础档取该目录 JSON 下的 Symbols、Items、Essences。以下为静态规则核对，算例都假定只有所列对象、没有附加修正。</p>
+<h2 id="范围和时点">范围和时点</h2>
+<ul>
+<li>43 枚普通符号的基础币、分组与 common43.csv 一致。pairs.csv 里任一端为普通的 134 行折成 133 个不同有向对。分组型判断按原表展开，无成员偏差。普通指向普通 22 对，普通指向非普通、稀有、非常稀有分别 13、21、3 对，反方向依次 5、64、5 对。唯一重复是农夫对种子，有收益×2和生长率加 50 个百分点两条独立规则。此表不含生成、道具、无差别倍率等全部交互。</li>
+<li>M4370–4375 先加当转上盘次数，再建普通效果。M4624–4627 只在正收益时累加给币次数。S407–414、662–670、1255–1278 说明旧形态在本转保留收益，变形后重查新形态和邻居。负值不吃倍率。若鸡蛋变成小鸡且没有继续变形，当转旧蛋和小鸡合计 2。若直接喝奶，猫得 1+9，奶另有 1，合计 11。</li>
+<li>添加时先找盘上有空格的列，在列内随机补可见空格，其次盘外或扩展。新符号能在本转继续反应，不能把新符号必定算在原地或下转。M4113–4148、4405–4422，R676–688。给出的产量不能都计作立即到手的收益，尤其是皮纳塔的七颗糖。</li>
+<li>43 是静态普通成员数。rain_cloud 把雨降普通并加 1，flush 把四花色降普通并另有移除结算，void_party 把三虚空降普通，lucky_seven_essence 被摧毁后化学七降普通。dark_humor 只把喜剧演员降为非普通。I2713–2730、2740–2747、3106–3133，M5444–5449，R260–269、320–325。进入普通档和实际留盘分开看。</li>
+</ul>
+<h2 id="衍生与跨档">衍生与跨档</h2>
+<table>
+<thead>
+<tr class="header">
+<th>起点</th>
+<th>常规规则和容易误读之处</th>
+<th>依据</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>种子</td>
+<td>每次 25% 原位变植物。先按当前自然稀有率和加成抽档，档内等抽。普通香蕉、樱桃、花，非普通椰子、橙子、桃子、虚空水果，稀有苹果、梨、草莓，非常稀有西瓜。没有其他修正的常规首租前，变成三种普通植物各占成功时的 1/3。雨、太阳、农夫分别能给相邻种子加 50 个百分点，单个使 25% 变 75%。农夫另给种子收益×2。堆肥堆保底非普通，肥料加 50 个百分点并保底稀有，肥料精华指定最低非常稀有。</td>
+<td>S2746–2811、3373、4757–4784、4865–4868、4905–4911、5152–5155，I2668–2694，M1475，P2777–2794</td>
+</tr>
+<tr class="even">
+<td>矿石</td>
+<td>摧毁后添加 1 颗宝石，大矿石 2 颗。先抽档再抽成员，普通珍珠、闪亮鹅卵石，非普通蓝宝石、虚空石，稀有紫水晶、绿宝石、红宝石，非常稀有钻石。首租前正常无修正时为两种普通各半。X 光机保底稀有，精华保底非常稀有。矿工每块 +20，地质学家每块永久 +1，后者还能继续吃珍珠、闪亮鹅卵石、蓝宝石。</td>
+<td>S2217–2274、4785–4797、5021–5024、5268–5283、5350–5355</td>
+</tr>
+<tr class="odd">
+<td>煤、礼物</td>
+<td>煤第 20 次上盘变基础 5 的钻石，钻石同盘每颗其他钻石再 +1。礼物第 12 次上盘自毁，任何有效摧毁都能拿 10，幼儿能提前触发。单件时间机器分别把两者改到第 15、7 次。</td>
+<td>S4798–4807、5572–5579，M4287–4313</td>
+</tr>
+<tr class="even">
+<td>鸡蛋、鹅</td>
+<td>蛋未被毁或待毁时 10% 原位变非普通小鸡 1，小鸡 10% 变稀有母鸡 2。母鸡分别做 5% 加鸡蛋和 1% 加金蛋两次判定。鹅只做 1% 加稀有金蛋 4，鹅仍在。鸡舍使鸡系列四种各 +2，母鸡两种生产率和蛋孵化率×3，小鸡成长率仍 10%。平底锅让有相邻煎蛋卷材料的蛋摧毁，蛋被摧毁时产稀有煎蛋卷。</td>
+<td>S4727–4732、5030–5044、5226–5228，I2780–2784、2869–2873</td>
+</tr>
+<tr class="odd">
+<td>骨灰瓮</td>
+<td>普通瓮需要外力摧毁，正常添加 1 个稀有灵魂。非普通流氓每砸一件 +6，盗墓者道具有 66% 机会使灵魂容器被摧毁。灵魂基础 6，正常给币 4 次合计 24 后自毁，殡葬师可阻止。</td>
+<td>S4923–4927、4951–4969、5472–5475，I2766–2769</td>
+</tr>
+<tr class="even">
+<td>牡蛎</td>
+<td>每次 20% 加珍珠，被移除时也加珍珠。潜水员的移除和手动移除都能触发。地质学家可处理珍珠，不处理牡蛎。手动移除不应套用摧毁类奖励。</td>
+<td>S5426–5429、5433–5436、5350–5355，H462–481</td>
+</tr>
+<tr class="odd">
+<td>其它补给</td>
+<td>奶牛 15% 加牛奶，蜂巢 10% 加蜂蜜。肥皂正常产三次泡泡后自毁。香蕉被摧毁加香蕉皮，桃子被摧毁加种子，椰子被摧毁加两个半椰子。上述添加都不要求玩家自然抽到产物的档次。</td>
+<td>S5530–5532、4862–4864、5505–5507、5248–5249、5629–5630、5340–5344</td>
+</tr>
+</tbody>
+</table>
+<h2 id="相邻计数和道具">相邻、计数和道具</h2>
+<ul>
+<li>猫按牛奶的 ID，喝一瓶额外 +9。自带 raritymod 分组，只有幸运猫道具启用时才据此修改抽档倍率，单件为 1.3。闪亮鹅卵石自身就乘 1.1。两者都无法单凭乘法把零提高成正概率。S4989–5011、5221–5225。</li>
+<li>蜜蜂给花、蜂巢、蜂蜜逐个×2，自身每个合格邻居 +1。一蜂邻两花，蜂给 3、两花合计 4。狗邻接至少一名 doglikes 只 +2，25 名里有 6 名基础普通，分别为赏金猎人、邪教徒、矮人、赌徒、矿工、幼儿。26 个人类里只有亿万富翁例外。quigley_the_wolf 能使狗变非普通狼，另给狼 +1。S4721–4726、4859–4861，I2838–2840。</li>
+<li>幼儿每个合格对象额外 +6。泡泡基础 2、正常给币 3 次后自毁，金鱼每个泡泡额外 +15。糖果仅 1，counted 用于计数条件，未给它同名加值。礼物触发时幼儿与礼物当转合计 17。非普通皮纳塔被毁补七颗糖。南瓜灯令糖果和幼儿收益×2。S4880–4884、4928–4929、5012–5016、5578–5579、5648–5651，I2773–2774。</li>
+<li>三面骰 1–3，五面骰 1–5，掷出 1 遍历同盘所有赌徒，不限相邻。赌徒在任何有效摧毁时额外得自身累计上盘次数×2，含当次，另有基础 1。幸运骰固定最高点，因而阻断这一路。重掷道具在三面骰首掷 1 或五面骰首掷 1、2 时重掷，判定用重掷后点数。S886–917、4745–4753、5652–5653，I2699–2709。</li>
+<li>灯泡按相邻宝石枚次累积，收益×2，累计达到或超过 5 次进入自毁判断。同一颗可以重复计数，同转也能累计多次。紫水晶受灯泡加成还能永久 +1，擦布对宝石直接 +1 不触发该永久成长。S5611–5615、2600–2602、2682–2694，I2695–2696。</li>
+<li>赏金猎人和香蕉皮默认只处理非普通小偷。小偷本身 -1，摧毁时另加上盘次数×4。赏金猎人每名 +20，香蕉皮成功时也消耗。扎罗夫的合同使猎人能杀人类，每名另 +25。钥匙可开锁箱、保险箱、宝箱、超级宝箱，箱体基础分别 1、1、2、3，被毁分别另加 15、30、50、100。钥匙或香蕉皮在同转能处理多个目标，程序专有 ≥2 目标的成就判断。S4808–4820、4834–4835、5233–5235、5337–5339、2905–2915、4869–4870、4876–4879、4918–4919。开锁器给箱体 35% 自毁机会，I2736–2737。</li>
+<li>矮人吃啤酒或葡萄酒取目标当转该形态价值×10，猴子吃香蕉、椰子、半椰子按×6，均加到自己身上。老鼠吃奶酪固定 +20。矮人铁砧让矮人自身×2并能处理两档矿石。S5134–5143、5229–5232、5050–5054，I2815–2816。</li>
+<li>锚处四角时给 5。同行螃蟹无需紧邻，2 只各 4，3 只各 7。邪教徒按同盘总数，1、2、3 名时每名分别 0、1、3。乌鸦四次为 2、2、2、−1，喜鹊为 −1、−1、−1、8，蜗牛为 0、0、0、5，猫头鹰三次为 1、1、2，乌龟为 0、0、4。方格旗缩短后四者周期 1 次，不改乌鸦。S5509–5513、5345–5349、4920–4922、5169–5208，M4287–4313。</li>
+<li>鸡蛋盒、鱼缸和穿线硬币走另一类移除逻辑。蛋盒每移除一枚鸡蛋每转增 1，最多累计 6。鱼缸每移除一条金鱼每转增 1。穿线硬币自身每转 1，另每移除一枚硬币给 3。R242–259、279–287、300–313、326–331，I2652–2653、2793–2794。</li>
+</ul>
+</div></details>
+<details><summary>版本指纹</summary><p>game.pck · SHA-256</p><code>006db078ebc968fd6f08c43743fb13ba3adfbafc08d7fe3d52385c8520bd6fd4</code></details></div></section>
+<footer class="flex between"><span>幸运房东　/　原版 Linux 1.2.24　·　符号名为简译　·　七组用途为本文归纳</span><a href="#source">依据与例外 ↗</a></footer></main>
+<dialog id="all" aria-label="四十三枚速览"><header><div class="flex between"><h3>43 枚普通符号速览</h3><form method="dialog"><button>关闭</button></form></div><div class="note">点名称查看详情。数字是底值，右列为部分相关高档，含补货和替代。</div></header><table><tbody id="ledger"></tbody></table></dialog>
+<dialog id="pop" aria-label="搭档详情"><div id="popbody"></div><form method="dialog" class="line"><button>关闭</button></form></dialog>
+<script>const D={"b":{"pearl":{"num":1,"g":1,"title":"一份材料，三种去向","play":"开局自带。单放给 1。灯泡能把它翻到 2，同时用掉一次命中。","h":["sapphire","dame","archaeologist","diver"],"higher":"贵妇让相邻宝石 ×2。地质学家摧毁珍珠、潜水员移除珍珠，都能永久 +1。蓝宝石能走前两条，接不上潜水员。","design":"初始给一枚三种身份重叠的材料，能让三张不同的稀有牌刚拿到就有事做。若已有高倍率，留着也有价值。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/6402455182508789839","第 17 次内容更新","潜水员加入后，摧毁和移除的区别让原来的牡蛎产珠逻辑偏离预期。作者将移除时产珠改成明确互动。"]]},"flower":{"num":2,"g":1,"title":"小底值，叠倍率","play":"开局自带。和蜜蜂相邻，花 1→2，蜜蜂 1→2，两格合计 4。","h":["rain","sun","farmer"],"higher":"雨 ×2，太阳 ×5，农夫 ×2。花同时贴蜜蜂、雨和太阳时只算花就有 1×2×2×5＝20。","design":"最容易见到的是被放大的 1。让最强倍率晚到，就能让同一朵花在中后期重新值得拿。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4348797798079577843","第 14 次内容更新","作者试过将蜜蜂倍率提高到 2.5，实测太强，最后改为蜜蜂每遇到一个合格邻居，自己多拿 1。"]]},"cherry":{"num":3,"g":1,"title":"留着收钱或喂掉","play":"开局自带。没有搭档时稳定给 1。普通符号里没有专门吃樱桃的角色。","h":["mrs_fruit","chef","farmer","peach"],"higher":"水果夫人吃掉它永久 +1，厨师和农夫各让它 ×2。换成桃子，吃完还会留下种子。","design":"用一枚保底收入给以后留选择。若同时邻接厨师和农夫，吃掉一枚能给 4 的樱桃有代价。","sources":[["https://blog.trampolinetales.com/the-big-buffs-update-preview/","大幅增强更新预告","作者用起手樱桃举例，假如直接让它给 20，玩家就没多少理由再选别的符号。这是思想实验。"]]},"coin":{"num":4,"g":1,"title":"收入基准与后期负担","play":"开局自带。没有专属普通搭档，每上盘一次就给 1。","h":["hex_of_midas","king_midas","pirate"],"higher":"迈达斯诅咒有 30% 机会加硬币。国王每次都加，且让邻币 ×3。海盗摧毁邻币，每枚换永久 +1。","design":"同一枚硬币在空盘填格、满盘挤人。让后期有办法消化过量硬币，才有理由容纳持续产币。"},"milk":{"num":5,"g":1,"title":"自带搭档的救急钱","play":"开局已有猫。牛奶平时给 1，和猫相邻被喝掉，猫额外 +9。首轮选后有最多四次碰面机会。","h":["cow","chef","farmer","omelette"],"higher":"奶牛每次有 15% 机会补一瓶。厨师或农夫可把奶翻倍，煎蛋卷旁有合格食材则自身合计 +2。","design":"只需要再找一半就能触发，适合教第一次消耗。喝掉会腾位置，别把奶牛的 15% 当成每转都有 +9。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4074045244008061305","第 6 次内容更新","作者给猫加上喝奶能力时，特意指出每局都有猫、牛奶又很常见。这样许多局只要再找到一件就能缓解开局压力。"]]},"cheese":{"num":6,"g":1,"title":"低频搭配，高额兑现","play":"奶酪给 1。老鼠吃掉它，老鼠额外 +20。两件都得自己拿。","h":["billionaire","moon","chef","farmer","omelette"],"higher":"亿万富翁、厨师、农夫能把奶酪 ×2。月亮被摧毁会留下 3 份奶酪，若全被老鼠吃掉，合计奖金 60。","design":"比牛奶多缺一件，奖励也更大。提高奶酪面值不会提高老鼠固定的 20。","sources":[["https://blog.trampolinetales.com/the-big-buffs-update/","大幅增强更新","作者将老鼠奖金从 15 提到 20，希望即使拿不到“忍者和老鼠”道具，只要找到奶酪也值得早点选。"]]},"beer":{"num":7,"g":1,"title":"随面值变贵的消耗品","play":"给 1。矮人喝掉它，额外收入是啤酒当转价值的 10 倍，未加成时为 10。","h":["wine","chef","bartender","pirate"],"higher":"厨师把啤酒翻到 2，矮人的额外收入随之升到 20。酒保有 10% 机会添加酒类。海盗吃啤酒则换永久 +1。","design":"普通版先教面值能传给奖金。葡萄酒给更高底值，后期还要选即时兑现还是长期成长。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820","第 2 次内容更新","作者将矮人与同样摧毁符号的幼儿、猴子比较，认为矮人收入不足，把倍率从 7 提到 10。"]]},"candy":{"num":8,"g":1,"title":"可批量补充的口粮","play":"给 1。幼儿吃一颗，额外 +6。没有幼儿时可以留在场上慢慢给钱。","h":["pinata","chef","comedian"],"higher":"皮纳塔碎后一次加 7 颗。幼儿若全部吃掉，仅糖果部分就有 42 奖金。厨师翻倍糖，喜剧演员翻三倍幼儿。","design":"把单颗放普通、整包放非普通。糖多时，限制收益的是清掉它们的速度。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4698935641759430252","第 12 次内容更新","幼儿清掉糖果需要时间。作者将皮纳塔碎后的产量从 5 提到 7，补偿和其他普通加非普通组合之间的收益差。"]]},"banana":{"num":9,"g":1,"title":"吃完仍有下一步","play":"给 1。猴子吃一根，按原值额外 +6。香蕉被摧毁会留下 1 枚香蕉皮。","h":["thief","mrs_fruit","chef","farmer","comedian"],"higher":"水果夫人能吃香蕉换永久 +1。留下的皮可以处理小偷。喜剧演员同时认香蕉、猴子、香蕉皮。","design":"先教一次吃掉的收益，再让残留物连接另一组牌。没有后续处理时，吃香蕉通常没省格子。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820","第 2 次内容更新","为了压低猴子在前期的高收入，作者把椰子调至非普通，同时把猴子倍率从 7 降到 5。"]]},"cat":{"num":10,"g":2,"title":"预置的消耗者","play":"开局自带。没奶给 1，有相邻牛奶就喝，每瓶固定额外 +9。","h":["cow","witch","beastmaster"],"higher":"奶牛补奶。女巫或驯兽师把猫 ×2，若恰好喝 1 瓶，猫这一格从 1+9 变成 20。","design":"给所有人同一位消耗者，看到第一瓶牛奶就能判断。第二只猫要看供奶够不够。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4074045244008061305","第 6 次内容更新","作者给猫加上喝奶能力时，特意指出每局都有猫、牛奶又很常见。这样许多局只要再找到一件就能缓解开局压力。"]]},"mouse":{"num":11,"g":2,"title":"专吃一种的兑现者","play":"给 1。唯一指定食物是奶酪，每份额外 +20。没有奶酪就只稳定拿 1。","h":["moon","beastmaster"],"higher":"月亮被摧毁能补奶酪。若驯兽师相邻且老鼠吃一份，老鼠一格为 (1+20)×2＝42。","design":"高额奖励换来窄目标。月亮正常存在时不会定期产奶酪，不能靠它保证续航。","sources":[["https://blog.trampolinetales.com/the-big-buffs-update/","大幅增强更新","作者将老鼠奖金从 15 提到 20，希望即使拿不到“忍者和老鼠”道具，只要找到奶酪也值得早点选。"]]},"dwarf":{"num":12,"g":2,"title":"把食物倍率变成奖金","play":"给 1。吃相邻啤酒或葡萄酒，按目标本转价值的 10 倍另给钱。普通档只有啤酒。","h":["wine","bartender","chef","billionaire"],"higher":"葡萄酒从 2 起，第 8 次上盘永久 +1。无其他加成时对应 20 或 30 奖金。酒保可能补货，厨师能放大酒。","design":"先放一个好懂的乘法角色，后面让更贵的酒接上。酒被喝得太快就等不到涨价。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820","第 2 次内容更新","作者将矮人与同样摧毁符号的幼儿、猴子比较，认为矮人收入不足，把倍率从 7 提到 10。"]]},"monkey":{"num":13,"g":2,"title":"同一食物能结三次账","play":"给 1。吃相邻香蕉、椰子、半椰子，按各自当转价值的 6 倍另给钱。普通档只供香蕉。","h":["coconut","coconut_half","mrs_fruit","comedian"],"higher":"完整椰子 1 碎出两半，各 2。若都给猴子吃，奖金 6+12+12＝30。水果夫人全吃则永久 +3。","design":"普通档提供吃法，批量食物晚到。喜剧演员还能把猴子 ×3。30 为整条链的奖金，可能分多转到账。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820","第 2 次内容更新","为了压低猴子在前期的高收入，作者把椰子调至非普通，同时把猴子倍率从 7 降到 5。"],["https://store.steampowered.com/news/externalpost/steam_community_announcements/4020014099092449336","第 11 次内容更新","和同档负责摧毁符号的矮人、幼儿比较，猴子的前期表现偏弱，倍率从 5 调回 6。"]]},"miner":{"num":14,"g":2,"title":"先拿现金，再处理残留","play":"给 1。破掉相邻矿石或大矿石，每块固定额外 +20。破掉一块普通矿石会多出 1 颗宝石。","h":["big_ore","golem","mine","archaeologist"],"higher":"大矿石出 2 颗宝石，仍只按 1 块奖 20。魔像碎出 5 矿，矿井正常产 4 次矿。地质学家可接手矿石和部分宝石。","design":"作者提高奖金来补偿低值残留。换成长核心后，继续保留矿工可能让他先抢走矿石。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/6402455182508789839","第 17 次内容更新","作者再加 5 币奖金，补偿大量破矿后低值符号挤占库存的代价。"]]},"toddler":{"num":15,"g":2,"title":"用多种低值品换小奖金","play":"给 1。吃泡泡、礼物、糖果或皮纳塔，每个额外 +6。礼物还会另付摧毁款 10。","h":["pinata","bar_of_soap","comedian"],"higher":"皮纳塔加 7 颗糖。整包连糖全由幼儿处理共 8×6＝48 奖金。肥皂补泡泡，喜剧演员让幼儿 ×3。","design":"接受的普通品种多，所以可以把单件奖金做小。库存会暂时变大，48 到账需要时间。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4698935641759430252","第 12 次内容更新","幼儿清掉糖果需要时间。作者将皮纳塔碎后的产量从 5 提到 7，补偿和其他普通加非普通组合之间的收益差。"]]},"goldfish":{"num":16,"g":2,"title":"短时窗口里的高奖金","play":"给 1。吃相邻泡泡，每个额外 +15。幼儿只多得 6，泡泡自己给满 3 次就会消失。","h":["bar_of_soap","beastmaster","diver"],"higher":"肥皂在正常寿命内供 3 个泡泡，全吃完是 45 奖金。驯兽师放大鱼，潜水员则能把鱼移除换永久 +1。","design":"先有一份可独立完成的工作，等到潜水员再改变职责。移除金鱼也会中断吃泡泡。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4020014099092449336","第 11 次内容更新","为了等潜水员或鱼缸而提前拿金鱼，代价有些高。作者给金鱼增加了吃泡泡的工作。"]]},"key":{"num":17,"g":2,"title":"同一工具贯穿四档","play":"给 1。开相邻箱，成功后自身也消失。开普通锁箱时，箱子另给 15。","h":["safe","treasure_chest","mega_chest","magic_key"],"higher":"保险箱额外 30，宝箱 50，超级宝箱 100。魔法钥匙还让箱子 ×3，例如宝箱 (2+50)×3＝156。","design":"把操作放普通，把奖品分档。遇小箱就可能提前耗掉工具。一次结算可开多箱。"},"banana_peel":{"num":18,"g":2,"title":"给负收入符号留出口","play":"给 1。摧毁相邻小偷，成功后自身也消失。普通档没有它的猎物，但香蕉可额外产生它。","h":["thief","comedian"],"higher":"小偷每次 −1，毁掉时额外给上盘次数 ×4。喜剧演员能让香蕉皮 ×3。","design":"只需提前认识一条解除风险的规则。既然吃香蕉也能得到皮，就不必每次主动选它。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4043637702551822780","第 1 次内容更新","作者一起调整香蕉皮、赏金猎人和小偷，明确要解决的是小偷是否值得拿。"]]},"bounty_hunter":{"num":19,"g":2,"title":"反复处理同一种风险","play":"给 1。摧毁相邻小偷时，每个额外 +20，自身保留。开局也可让相邻狗 +2。","h":["thief","general_zaroff"],"higher":"若小偷第 5 次上盘被抓，小偷额外 +20，猎人另 +20。扎罗夫将军也能把猎人当人类清掉，额外 +25。","design":"和香蕉皮相比，多得钱但会留下人。只有一个猎物时，回头还要考虑这个 1 币位置。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4043637702551822780","第 1 次内容更新","作者一起调整香蕉皮、赏金猎人和小偷，明确要解决的是小偷是否值得拿。"]]},"crow":{"num":20,"g":3,"title":"先收钱，后扣款","play":"每次给 2，每第 4 次扣 3。净序列 2、2、2、−1。离交租 3 次时可先拿 6。","h":["witch","beastmaster"],"higher":"女巫或驯兽师让相邻正收益 ×2。若每次都有一个倍率，序列为 4、4、4、−1。","design":"早发钱能救急。负值不乘倍，放大它时要逐转算，不能只看四次平均值。"},"magpie":{"num":21,"g":3,"title":"先垫钱，后收款","play":"每次 −1，每第 4 次额外 +9。净序列 −1、−1、−1、8。四次总计 5。","h":["beastmaster"],"higher":"驯兽师要在收款那次相邻才有用。四次都邻接时，前三次仍各 −1，第四次是 16。","design":"用与乌鸦相同的平均值考验现金储备。只剩三次时，不能拿未来的 8 付本次房租。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820","第 2 次内容更新","为改善周期付钱的符号，作者将配套道具方格旗降至普通，让更多对局有机会缩短周期。"]]},"snail":{"num":22,"g":3,"title":"把收益集中到一天","play":"前三次 0，第四次 5，循环。与乌鸦、喜鹊四次总额相同，途中既不付也不收。","h":["beastmaster","diver"],"higher":"驯兽师在付款转可把 5 变 10。潜水员可提前移除蜗牛换永久 +1。","design":"相同均值可以设计出第三种风险。要等四次上盘，库存超过 20 时等待可能更长。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820","第 2 次内容更新","为改善周期付钱的符号，作者将配套道具方格旗降至普通，让更多对局有机会缩短周期。"]]},"turtle":{"num":23,"g":3,"title":"短周期整笔到账","play":"序列 0、0、4。第二转后拿且连续上盘，刚好赶上第五转交租。","h":["sloth","beastmaster","diver"],"higher":"非普通树懒每 2 次给 4。驯兽师能把乌龟付款翻到 8，也可由潜水员收走。","design":"缩短等待本身就能让同样数额升档。距离交租仅剩两次时，两个版本差 4。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820","第 2 次内容更新","为改善周期付钱的符号，作者将配套道具方格旗降至普通，让更多对局有机会缩短周期。"]]},"owl":{"num":24,"g":3,"title":"稳定底薪和小额周期奖","play":"每次给 1，每第 3 次多 1。序列 1、1、2。和乌龟三次共得 4，前两次先有钱。","h":["moon","witch","beastmaster"],"higher":"月亮让猫头鹰 ×3，女巫、驯兽师各能让它 ×2。只贴月亮时变成 3、3、6。","design":"给保守选择一个后期入口。与乌龟均值相同，能接上的倍率和付款时间不同。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820","第 2 次内容更新","作者给猫头鹰增加每三次额外 1 币，希望它开局更有用，当时仍视为临时方案。"]]},"bubble":{"num":25,"g":3,"title":"用完自动腾位置","play":"正常给 2 共 3 次，自毁。自然合计 6。若被金鱼或幼儿吃掉，提前结束，另给对方 15 或 6。","h":["bar_of_soap"],"higher":"肥皂正常给钱 3 次，每次产 1 个泡泡后到期。它负责补货，没有指定高档符号直接以泡泡为目标。","design":"短命符号可在最初几转给高于 1 的收入。即使没走成流派，也不会长期挤占位置。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4020014099092449336","第 11 次内容更新","为了等潜水员或鱼缸而提前拿金鱼，代价有些高。作者给金鱼增加了吃泡泡的工作。"]]},"d3":{"num":26,"g":3,"title":"有底线的随机收入","play":"字段底值 0，实际等概率给 1、2、3，均值 2。掷 1 会触发同盘赌徒销毁，无需相邻。","h":["d5"],"higher":"五面骰均值 3，但掷 1 的概率从 1/3 降至 1/5。两种骰都在时，独立掷出至少一个 1 的概率为 7/15。","design":"同一种操作先给小范围，再给大范围。骰子升级提高日常钱，也改变赌徒的兑现时间。"},"anchor":{"num":27,"g":3,"title":"用四个角教位置","play":"平时 1，角落额外 +4。均匀落在 20 格，4 个角，期望 1+4×4/20＝1.8。","h":["diver","pirate"],"higher":"潜水员移除它，海盗摧毁它，两者都能因此永久 +1。","design":"位置判定不需要第二张牌。等到高档收集者出现，它又是两个不同组合共用的材料。"},"seed":{"num":28,"g":4,"title":"小成本抽一种未来","play":"给 1，每次有 25% 机会变植物。首租前无修正，成功时香蕉、樱桃、花各 1/3。","h":["rain","sun","farmer","peach","watermelon"],"higher":"雨、太阳或农夫单独相邻，使生长率从 25% 到 75%。植物还要按当时稀有率抽档。桃子被毁又能产种子。","design":"提高生长率只缩短等待。若想靠种子变西瓜，必须让非常稀有档可达，或有道具改变保底。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820","第 2 次内容更新","为了扶持种子和植物搭配，作者让种子底值从 0 升为 1，并改善雨等配件。"]]},"ore":{"num":29,"g":4,"title":"一块矿，两次利用","play":"给 1。被摧毁加 1 颗宝石。首租前无修正，珍珠和闪亮鹅卵石各半。矿工先拿 +20。","h":["big_ore","mine","archaeologist","dame"],"higher":"地质学家可先吃矿石成长 +1，若产出珍珠、鹅卵石或蓝宝石，之后又有一次机会。贵妇则适合留宝石。","design":"一件普通材料既能供即时奖金，也能为之后准备第二件材料。要为残留物留位置。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/6402455182508789839","第 17 次内容更新","作者再加 5 币奖金，补偿大量破矿后低值符号挤占库存的代价。"]]},"oyster":{"num":30,"g":4,"title":"保留和退出都产货","play":"给 1，每次 20% 机会加珍珠。被移除也会加 1 枚。手动移除同样适用。","h":["diver","archaeologist","dame"],"higher":"潜水员先移除牡蛎永久 +1，产出的珍珠若再被他移除，又 +1。地质学家只收珍珠，贵妇能翻倍珍珠。","design":"产率不高也会累积占位。潜水员同时处理生产者和产物，让退出本身变成收益。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/6402455182508789839","第 17 次内容更新","潜水员加入后，摧毁和移除的区别让原来的牡蛎产珠逻辑偏离预期。作者将移除时产珠改成明确互动。"]]},"egg":{"num":31,"g":4,"title":"分两次跨档","play":"给 1，每次有 10% 机会原地变成非普通小鸡。小鸡仍给 1，每次又有 10% 机会长成母鸡。","h":["chick","chicken","golden_egg","omelette"],"higher":"稀有母鸡给 2，每次分别有 5% 机会加蛋、1% 机会加金蛋。鸡蛋还可让相邻煎蛋卷自身 +2。","design":"把养成的前两步做成小收入，玩家承受的是时间不确定。提前走烹饪，就放弃等这枚蛋长大。"},"goose":{"num":32,"g":4,"title":"给稳定收入附小概率大奖","play":"给 1，每次有 1% 机会额外加金蛋。若独立判定 10 次，至少中一次的概率约 9.56%。","h":["golden_egg","beastmaster","chef","farmer"],"higher":"金蛋是稀有、底值 4，厨师或农夫能把它翻到 8。驯兽师作用于鹅，鹅产蛋后仍在。","design":"不必等到稀有候选开放才可能见到金蛋。把出大奖的机会放普通，但别把大奖当成近期预算。"},"coal":{"num":33,"g":4,"title":"用空窗期购买高档","play":"前 19 次上盘给 0，第 20 次变成非常稀有钻石。库存超过 20 时，上盘次数可能落后于转数。","h":["diamond","dame"],"higher":"钻石底值 5，每颗同盘的其他钻石再 +1。三颗同盘各 7，共 21。灯泡、贵妇都能放大钻石。","design":"把 5 币成品拆成一段等待。越晚拿越难回本，抽到煤也不等于现在拿到钻石。"},"urn":{"num":34,"g":4,"title":"等外力打开短期高收入","play":"给 1。被摧毁后加 1 个稀有灵魂。普通档没有专门负责砸瓮的符号。","h":["hooligan","big_urn","spirit","tomb"],"higher":"流氓每砸一件额外 +6。灵魂正常给 6 共 4 次，合计 24。大骨灰瓮出 2 个，墓碑被毁出 4 个。","design":"把低成本容器放普通，开容器者和批量容器放后面。没有开法时，24 只是潜在收入。"},"lockbox":{"num":35,"g":5,"title":"自带底薪的等待奖","play":"给 1，被摧毁时另 +15。相邻钥匙开箱后消失。箱子这次给 1+15＝16。","h":["magic_key","pirate","safe"],"higher":"魔法钥匙把这枚普通箱子的 16 变 48。海盗既能开掉箱子又能永久 +1。保险箱走同一规则，另给 30。","design":"奖励本身能先占位收钱。等高档开法时可能更赚，但普通钥匙也可能先耗掉它。"},"present":{"num":36,"g":5,"title":"可以提前支取的定期款","play":"底值 0，第 12 次上盘自毁，任何有效摧毁另给 10。幼儿提前吃时，两格当转为 10+1+6＝17。","h":["pinata","comedian"],"higher":"没有高档专门打开礼物。下一步可以用皮纳塔继续喂幼儿，喜剧演员能让幼儿 ×3，礼物自己的 10 不跟着翻。","design":"靠自然到期，12 次才得 10，低于稳定的 1。幼儿是提前支取的理由，接续的是幼儿这条线。"},"gambler":{"num":37,"g":5,"title":"把等待次数存起来","play":"给 1，被摧毁额外给上盘次数 ×2，算当次。三面骰掷到 1 可触发同盘赌徒。第 5 次被毁另给 10。","h":["d5","general_zaroff"],"higher":"五面骰也能触发。扎罗夫将军可直接摧毁相邻赌徒，每人另拿 25。幸运骰道具固定最高点，会切断掷 1 路径。","design":"同样是等结算，等得越久奖越高。增加触发机会能提早收钱，同时缩短积攒时间。"},"bee":{"num":38,"g":6,"title":"互相受益的邻接教学","play":"给 1。每个相邻花、蜂巢或蜂蜜都 ×2，蜜蜂自身每个 +1。一蜂紧贴两花，三格共 3+2+2＝7。","h":["rain","sun","beehive","honey","beastmaster"],"higher":"雨和太阳能继续放大花。蜂巢给 3，有 10% 机会产蜂蜜。蜂巢、蜂蜜这两种稀有符号都受蜜蜂加成。","design":"先靠自带花起效，后面角色不变、目标更贵。额外的 +1 加在蜜蜂自己身上，避免抬高花的连乘。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4348797798079577843","第 14 次内容更新","作者试过将蜜蜂倍率提高到 2.5，实测太强，最后改为蜜蜂每遇到一个合格邻居，自己多拿 1。"],["https://store.steampowered.com/news/externalpost/steam_community_announcements/4048146376714610834","第 4 次内容更新","蜜蜂以前属于非普通。作者认为它当时的强度更符合普通档，因此将它调低一档。"],["https://store.steampowered.com/news/externalpost/steam_community_announcements/4032392655068006944","第 8 次内容更新","花以外几乎没有用武之地，作者让蜜蜂也能增强蜂巢和蜂蜜，延长它在一局中的有用时间。"]]},"dog":{"num":39,"g":6,"title":"有搭档就拿固定奖","play":"给 1。相邻至少一名合格人物时合计 +2。六种普通搭档含矿工、幼儿等。两人一起也只给到 3。","h":["thief","billionaire","comedian","beastmaster","wolf"],"higher":"全档共 25 名合格人物，亿万富翁例外。相邻喜剧演员自己就符合条件，还会让狗 ×3，因此狗给 9。特定道具还能把狗变狼。","design":"名单很长，玩家只需检查有没有。用一次性判定限制后期人多时的上限。","sources":[["https://blog.trampolinetales.com/the-big-buffs-update/","大幅增强更新","没有特定道具和喜剧演员时，狗常被跳过。作者保留 1 币底值，把触发的额外收入从 1 提到 2。"]]},"crab":{"num":40,"g":6,"title":"用整行奖励重复拿取","play":"给 1。同行每只其他螃蟹令自己 +3。两只同行合计 8，分行合计 2。三只同行合计 21。","h":["beastmaster","diver"],"higher":"驯兽师能放大收益。若后续没再摸到同类，潜水员可移除落单螃蟹换永久 +1。","design":"高峰值靠重复拿取和随机位置共同限制。两只同盘且位置均匀，同行概率只有 4/19。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4051520458173399820","第 2 次内容更新","作者拿邪教徒作参照，增加螃蟹同排奖励，使这种同名玩法更有竞争力。"]]},"cultist":{"num":41,"g":6,"title":"赌能否凑过门槛","play":"单张 0。每名其他同盘邪教徒让自己 +1，至少 3 名时每人再 +1。1、2、3、4 人合计 0、2、9、16。","h":["general_zaroff","frozen_fossil","eldritch_beast"],"higher":"扎罗夫将军能清掉落单者换 +25。相关摧毁或移除历史还能帮助冰冻化石、远古生物。","design":"同名路线需要足够高的出现频率。第一张没收入，压低见到就拿的吸引力。三人减一人会损失 7。","sources":[["https://store.steampowered.com/news/externalpost/steam_community_announcements/4048146376714610834","第 4 次内容更新","作者发现前两次交租前几乎总该拿邪教徒，于是让第一枚底值降为 0，集齐门槛先设 4。"],["https://store.steampowered.com/news/externalpost/steam_community_announcements/4048146376718069083","次日热修","作者认为削弱过头，集齐时的额外加成改为 3 名就触发。"]]},"light_bulb":{"num":42,"g":7,"title":"有限次数的通用宝石倍率","play":"给 1。相邻宝石 ×2，按命中的宝石枚次累计，达到 5 次后进入自毁判定。开局已有珍珠。","h":["sapphire","amethyst","dame","diamond"],"higher":"蓝宝石被翻到 4。紫水晶受其他符号加成会永久 +1，初次单独吃到灯泡时给 (1+1)×2＝4。贵妇也能持续翻倍。","design":"让低档符号提供有限次数的高倍率。过早在普通珍珠上花完次数，后面就无法喂紫水晶。"},"shiny_pebble":{"num":43,"g":7,"title":"小幅改变未来的选择","play":"给 1。非普通、稀有、非常稀有的自然概率各 ×1.1。例如 10%→11%，0% 仍为 0%。","h":["rabbit_fluff","archaeologist","dame"],"higher":"非普通兔毛的倍率为 1.2。鹅卵石还是宝石，能被贵妇翻倍，或由地质学家吃掉永久 +1。","design":"早期拿它保留选择。提高高档出现率也会挤压普通档，追同名邪教徒时未必有利。"}},"s":{"amethyst":{"n":"紫水晶","t":2,"v":1,"g":["宝石 · gem","反复成长的成员 · scaler"],"x":"长","d":"其他符号给它加值或倍率时永久加1，排除道具直接加成。","l":"2600–2602,2682–2694","j":2,"r":["搭配对象","永久加值"],"o":[],"i":["light_bulb","dame"],"b":[32,34]},"anchor":{"n":"锚","t":0,"v":1,"g":["潜水员可移除 · poslikes","海盗的目标 · piratelikes"],"x":"位","d":"处在四角之一时额外给4。","l":"5509–5513","j":14,"r":["搭配对象","自身条件计酬"],"o":[],"i":["diver","pirate"],"b":[33,36]},"apple":{"n":"苹果","t":2,"v":3,"g":["植物 · plant","食物 · food","水果 · fruit","女巫可放大 · witchlikes","农夫可放大 · farmerlikes","罗宾汉摧毁对象 · robinhates"],"x":"","d":"收益固定。厨师或农夫可以将其翻倍。","l":"4915–4917,5152–5155","j":26,"r":["搭配对象"],"o":[],"i":["chef","farmer","robin_hood","witch"],"b":[31,37,38,39]},"archaeologist":{"n":"地质学家","t":2,"v":2,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes","反复成长的成员 · scaler"],"x":"毁位长","d":"摧毁邻近的archlikes目标，结算也响应这些目标的移除，每个永久加1。","l":"5350–5355","j":40,"r":["搭配对象","清除其他符号","永久加值"],"o":["ore","pearl","shiny_pebble","big_ore","sapphire"],"i":["dog","general_zaroff"],"b":[40,41]},"banana":{"n":"香蕉","t":0,"v":1,"g":["植物 · plant","食物 · food","水果 · fruit","猴子能吃 · monkeylikes","水果夫人能吃 · fruitlikes","农夫可放大 · farmerlikes","喜剧演员可放大 · funny"],"x":"产","d":"被摧毁后添加香蕉皮。","l":"5248–5249","j":56,"r":["搭配对象","产生或转化"],"o":[],"i":["monkey","chef","comedian","farmer","mrs_fruit"],"b":[22,29,30,38,39]},"banana_peel":{"n":"香蕉皮","t":0,"v":1,"g":["喜剧演员可放大 · funny"],"x":"毁位","d":"摧毁相邻小偷，成功时自己也消失。","l":"5233–5235","j":71,"r":["搭配对象","清除其他符号"],"o":["thief"],"i":["comedian"],"b":[29]},"bar_of_soap":{"n":"肥皂","t":1,"v":1,"g":[],"x":"产时","d":"上盘产泡泡，正常给钱到第3次时仍生产并自毁。","l":"5505–5507","j":82,"r":["产生或转化"],"o":[],"i":[],"b":[]},"bartender":{"n":"酒保","t":2,"v":3,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes","传送带影响参数 0 的成员 · spawner0","黑色幽默道具扩展对象 · darkhumor","带概率的生成或变形 · triggerchance"],"x":"产","d":"每次有10%机会添加一份booze组饮品。","l":"5144–5146","j":93,"r":["搭配对象","产生或转化"],"o":[],"i":["dog","general_zaroff"],"b":[40,41]},"bear":{"n":"熊","t":1,"v":2,"g":["生物 · organism","动物 · animal"],"x":"毁位","d":"摧毁邻近蜂蜜，每份额外给40。","l":"4855–4858","j":111,"r":["搭配对象","清除其他符号"],"o":["honey"],"i":["beastmaster"],"b":[42]},"beastmaster":{"n":"驯兽师","t":2,"v":2,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes"],"x":"增位","d":"相邻动物收益乘2。","l":"4871–4873","j":125,"r":["搭配对象","提高他人收益"],"o":["bee","cat","crab","crow","dog","goldfish","goose","magpie","monkey","mouse","owl","oyster","snail","turtle","bear","chick","jellyfish","pufferfish","rabbit","sand_dollar","sloth","void_creature","wolf","chicken","cow","dove","eldritch_beast"],"i":["dog","general_zaroff"],"b":[40,41]},"bee":{"n":"蜜蜂","t":0,"v":1,"g":["生物 · organism","动物 · animal"],"x":"增位","d":"相邻beelikes成员收益乘2，每个这样的邻居又让蜜蜂加1。","l":"4724–4726,4859–4861","j":140,"r":["搭配对象","提高他人收益","自身条件计酬"],"o":["flower","beehive","honey"],"i":["beastmaster"],"b":[42]},"beehive":{"n":"蜂巢","t":2,"v":3,"g":["传送带影响参数 0 的成员 · spawner0","蜜蜂的伙伴 · beelikes","带概率的生成或变形 · triggerchance"],"x":"产","d":"每次有10%机会产蜂蜜，自身也是蜜蜂的目标。","l":"4862–4864","j":155,"r":["搭配对象","产生或转化"],"o":[],"i":["bee"],"b":[20]},"beer":{"n":"啤酒","t":0,"v":1,"g":["食物 · food","酒类 · booze","矮人的饮品 · dwarflikes","海盗的目标 · piratelikes","铁砧相关目标 · anvillikes","黑色幽默道具扩展对象 · darkhumor"],"x":"","d":"矮人和海盗都能处理它，兑现方式不同。","l":"5134–5140,5499–5504","j":170,"r":["搭配对象"],"o":[],"i":["dwarf","chef","pirate"],"b":[17,33,39]},"big_ore":{"n":"大矿石","t":1,"v":2,"g":["矿工能开 · minerlikes","地质学家可处理 · archlikes","铁砧相关目标 · anvillikes","矿石 · ore","Kyle 道具的目标 · kyle"],"x":"产","d":"被摧毁后添加两颗宝石。","l":"5268–5283","j":184,"r":["搭配对象","产生或转化"],"o":[],"i":["miner","archaeologist"],"b":[18,27]},"big_urn":{"n":"大骨灰瓮","t":1,"v":2,"g":["流氓可打碎 · spiritbox","黑色幽默道具扩展对象 · darkhumor"],"x":"产","d":"被摧毁后添加两个灵魂。","l":"4970–4988","j":199,"r":["搭配对象","产生或转化"],"o":[],"i":["hooligan"],"b":[21]},"billionaire":{"n":"亿万富翁","t":1,"v":0,"g":["人类 · human","掠夺手套相关集合 · box","罗宾汉摧毁对象 · robinhates"],"x":"增位兑","d":"相邻richlikes成员收益乘2，自身被摧毁额外给39。","l":"5491–5494","j":213,"r":["搭配对象","提高他人收益","离场给钱"],"o":["cheese","wine"],"i":["general_zaroff","robin_hood"],"b":[31,41]},"bounty_hunter":{"n":"赏金猎人","t":0,"v":1,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes"],"x":"毁位","d":"摧毁相邻小偷，每个额外给20。","l":"4808–4820","j":237,"r":["搭配对象","清除其他符号"],"o":["thief"],"i":["dog","general_zaroff"],"b":[40,41]},"bronze_arrow":{"n":"铜箭","t":1,"v":0,"g":["箭 · arrow","罗宾汉加币对象 · robinlikes"],"x":"增位毁","d":"随机方向射线上的收益乘2，摧毁指到的靶子。","l":"5437–5455","j":252,"r":["搭配对象","清除其他符号","提高他人收益"],"o":["target"],"i":["robin_hood"],"b":[31]},"bubble":{"n":"泡泡","t":0,"v":2,"g":["幼儿的目标 · toddlerlikes"],"x":"时","d":"自然给钱3次后自毁。可以提前被吃掉。","l":"4928–4929","j":266,"r":["搭配对象"],"o":[],"i":["goldfish","toddler"],"b":[9,26]},"buffing_powder":{"n":"增益胶囊","t":1,"v":0,"g":["胶囊 · capsule"],"x":"增位","d":"自毁并令邻近符号收益乘2。","l":"5156–5168","j":279,"r":["提高他人收益"],"o":[],"i":[],"b":[]},"candy":{"n":"糖果","t":0,"v":1,"g":["食物 · food","幼儿的目标 · toddlerlikes","南瓜灯的目标 · halloween","计数登记 · counted"],"x":"","d":"可被幼儿吃掉。单凭counted标签不能判为数量收益。","l":"5012–5016","j":292,"r":["搭配对象"],"o":[],"i":["toddler","chef"],"b":[26,39]},"card_shark":{"n":"老千","t":2,"v":3,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes"],"x":"位改","d":"相邻花色按万能符号处理。","l":"5430–5432","j":304,"r":["搭配对象","改规则或给资源"],"o":["clubs","diamonds","hearts","spades"],"i":["dog","general_zaroff"],"b":[40,41]},"cat":{"n":"猫","t":0,"v":1,"g":["生物 · organism","动物 · animal","女巫可放大 · witchlikes","与稀有度调整有关 · raritymod"],"x":"毁位","d":"摧毁相邻牛奶，每瓶额外给9。","l":"5006–5011","j":317,"r":["搭配对象","清除其他符号"],"o":["milk"],"i":["beastmaster","witch"],"b":[37,42]},"cheese":{"n":"奶酪","t":0,"v":1,"g":["食物 · food","煎蛋卷的伙伴 · omelettestuff","亿万富翁可放大 · richlikes","农夫可放大 · farmerlikes"],"x":"","d":"可给老鼠吃，也可被厨师翻倍。","l":"5050–5054,4915–4917","j":333,"r":["搭配对象"],"o":[],"i":["mouse","billionaire","chef","farmer","omelette"],"b":[11,16,28,38,39]},"chef":{"n":"厨师","t":2,"v":2,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes"],"x":"增位","d":"相邻food成员收益乘2。","l":"4915–4917","j":345,"r":["搭配对象","提高他人收益"],"o":["banana","beer","candy","cheese","cherry","egg","milk","chemical_seven","coconut_half","orange","peach","void_fruit","wine","apple","golden_egg","honey","martini","omelette","pear","strawberry","watermelon"],"i":["dog","general_zaroff"],"b":[40,41]},"chemical_seven":{"n":"化学七","t":1,"v":0,"g":["掠夺手套相关集合 · box","食物 · food","酒类 · booze"],"x":"改","d":"自毁给7和一件幸运七道具。","l":"5068–5073","j":360,"r":["搭配对象","离场给钱","改规则或给资源"],"o":[],"i":["chef"],"b":[39]},"cherry":{"n":"樱桃","t":0,"v":1,"g":["植物 · plant","食物 · food","水果 · fruit","水果夫人能吃 · fruitlikes","农夫可放大 · farmerlikes"],"x":"","d":"可被水果夫人吃掉，也可保留收取食物加成。","l":"5356–5359,4915–4917","j":376,"r":["搭配对象"],"o":[],"i":["chef","farmer","mrs_fruit"],"b":[30,38,39]},"chick":{"n":"小鸡","t":1,"v":1,"g":["生物 · organism","动物 · animal","鸟类 · bird","鸡舍的目标 · chickenstuff","农夫可放大 · farmerlikes","带概率的生成或变形 · triggerchance"],"x":"变","d":"每次有10%机会变成母鸡。","l":"5037–5039","j":389,"r":["搭配对象","产生或转化"],"o":[],"i":["beastmaster","farmer"],"b":[38,42]},"chicken":{"n":"母鸡","t":2,"v":2,"g":["生物 · organism","动物 · animal","传送带影响参数 0 的成员 · spawner0","传送带影响参数 1 的成员 · spawner1","鸟类 · bird","鸡舍的目标 · chickenstuff","农夫可放大 · farmerlikes","带概率的生成或变形 · triggerchance"],"x":"产","d":"两次产出判定分别为5%鸡蛋、1%金蛋。","l":"5030–5036","j":407,"r":["搭配对象","产生或转化"],"o":[],"i":["beastmaster","farmer"],"b":[38,42]},"clubs":{"n":"梅花","t":1,"v":1,"g":["扑克牌花色 · suit","计数登记 · counted"],"x":"数位","d":"场上总花色满3张自身加1，同黑色相邻花色互加1。","l":"5360–5372","j":428,"r":["搭配对象","数量联动"],"o":["clubs","diamonds","hearts","spades"],"i":["clubs","diamonds","hearts","spades","card_shark","joker"],"b":[24]},"coal":{"n":"煤","t":0,"v":0,"g":["时间机器相关 · time_machine"],"x":"变时","d":"默认第20次上盘转为钻石，换了身份。","l":"4798–4805","j":442,"r":["产生或转化"],"o":[],"i":[],"b":[]},"coconut":{"n":"椰子","t":1,"v":1,"g":["植物 · plant","水果 · fruit","水果夫人能吃 · fruitlikes","猴子能吃 · monkeylikes","农夫可放大 · farmerlikes"],"x":"产","d":"被摧毁后添加两份半椰子。","l":"5340–5344","j":455,"r":["搭配对象","产生或转化"],"o":[],"i":["monkey","farmer","mrs_fruit"],"b":[22,30,38]},"coconut_half":{"n":"半椰子","t":1,"v":2,"g":["水果 · fruit","食物 · food","水果夫人能吃 · fruitlikes","猴子能吃 · monkeylikes"],"x":"","d":"猴子和水果夫人都能以它为目标。","l":"5229–5232,5356–5359","j":470,"r":["搭配对象"],"o":[],"i":["monkey","chef","mrs_fruit"],"b":[22,30,39]},"coin":{"n":"硬币","t":0,"v":1,"g":["海盗的目标 · piratelikes"],"x":"","d":"可被迈达斯国王放大，或由海盗兑现成长。","l":"5147–5151,5499–5504","j":482,"r":["搭配对象"],"o":[],"i":["king_midas","pirate"],"b":[10,33]},"comedian":{"n":"喜剧演员","t":2,"v":3,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes"],"x":"增位","d":"相邻funny组成员收益乘3。","l":"5604–5606","j":491,"r":["搭配对象","提高他人收益"],"o":["banana","banana_peel","dog","monkey","toddler","joker"],"i":["dog","general_zaroff"],"b":[40,41]},"cow":{"n":"奶牛","t":2,"v":3,"g":["生物 · organism","动物 · animal","农夫可放大 · farmerlikes","传送带影响参数 0 的成员 · spawner0","带概率的生成或变形 · triggerchance"],"x":"产","d":"每次有15%机会产一瓶牛奶。","l":"5530–5532","j":513,"r":["搭配对象","产生或转化"],"o":[],"i":["beastmaster","farmer"],"b":[38,42]},"crab":{"n":"螃蟹","t":0,"v":1,"g":["生物 · organism","动物 · animal","潜水员可移除 · poslikes"],"x":"数位","d":"同行每一只其他螃蟹使它加3，彼此都算。","l":"5345–5349","j":530,"r":["搭配对象","数量联动"],"o":["crab"],"i":["crab","beastmaster","diver"],"b":[4,36,42]},"crow":{"n":"乌鸦","t":0,"v":2,"g":["生物 · organism","动物 · animal","鸟类 · bird","女巫可放大 · witchlikes"],"x":"时","d":"每第4次上盘扣3，随后计数复位。","l":"5206–5208","j":543,"r":["搭配对象","自身条件计酬"],"o":[],"i":["beastmaster","witch"],"b":[37,42]},"cultist":{"n":"邪教徒","t":0,"v":0,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes","远古生物的目标 · fossillikes","计数登记 · counted","与其他同名符号计数有关 · eachother"],"x":"数","d":"每名其他邪教徒加1，合计达到3名后每名再加1。","l":"4920–4922","j":558,"r":["搭配对象","数量联动"],"o":["cultist"],"i":["cultist","dog","general_zaroff","eldritch_beast"],"b":[5,35,40,41]},"d3":{"n":"三面骰","t":0,"v":0,"g":[],"x":"毁","d":"给1到3，掷到1能触发场上赌徒的摧毁。","l":"4745–4753,902–914","j":576,"r":["清除其他符号","自身条件计酬"],"o":["gambler"],"i":[],"b":[]},"d5":{"n":"五面骰","t":1,"v":0,"g":[],"x":"毁","d":"给1到5，掷到1能触发场上赌徒的摧毁。","l":"4745–4753,886–898","j":609,"r":["清除其他符号","自身条件计酬"],"o":["gambler"],"i":[],"b":[]},"dame":{"n":"贵妇","t":2,"v":2,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes"],"x":"增毁位","d":"相邻宝石乘2，摧毁相邻马天尼并每杯加40。","l":"5330–5336","j":621,"r":["搭配对象","清除其他符号","提高他人收益"],"o":["pearl","shiny_pebble","sapphire","void_stone","amethyst","emerald","martini","ruby","diamond"],"i":["dog","general_zaroff"],"b":[40,41]},"diamond":{"n":"钻石","t":3,"v":5,"g":["宝石 · gem","计数登记 · counted","与其他同名符号计数有关 · eachother"],"x":"数","d":"场上每颗其他钻石使它加1。","l":"4806–4807","j":638,"r":["搭配对象","数量联动"],"o":["diamond"],"i":["light_bulb","dame","diamond"],"b":[7,32,34]},"diamonds":{"n":"方块","t":1,"v":1,"g":["扑克牌花色 · suit","计数登记 · counted"],"x":"数位","d":"场上总花色满3张自身加1，同红色相邻花色互加1。","l":"5373–5385","j":651,"r":["搭配对象","数量联动"],"o":["clubs","diamonds","hearts","spades"],"i":["clubs","diamonds","hearts","spades","card_shark","joker"],"b":[24]},"diver":{"n":"潜水员","t":2,"v":2,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes","反复成长的成员 · scaler"],"x":"移长位","d":"移除相邻poslikes成员，每个永久加1。","l":"5433–5436","j":700,"r":["搭配对象","清除其他符号","永久加值"],"o":["anchor","crab","goldfish","oyster","pearl","snail","turtle","jellyfish","pufferfish","sand_dollar"],"i":["dog","general_zaroff"],"b":[40,41]},"dog":{"n":"狗","t":0,"v":1,"g":["生物 · organism","动物 · animal","喜剧演员可放大 · funny"],"x":"位","d":"邻近至少一名doglikes成员时加2，只算一次。","l":"4721–4723","j":716,"r":["搭配对象","自身条件计酬"],"o":["bounty_hunter","cultist","dwarf","gambler","miner","toddler","hooligan","ninja","thief","archaeologist","bartender","beastmaster","card_shark","chef","comedian","dame","diver","farmer","general_zaroff","joker","king_midas","mrs_fruit","robin_hood","witch","pirate"],"i":["beastmaster","comedian"],"b":[29,42]},"dove":{"n":"鸽子","t":2,"v":2,"g":["生物 · organism","动物 · animal","鸟类 · bird","反复成长的成员 · scaler"],"x":"位改长","d":"阻止相邻符号被摧毁，成功保护可永久加1。无法阻止移除。","l":"2029–2043,5654–5656","j":732,"r":["搭配对象","永久加值","改规则或给资源"],"o":[],"i":["beastmaster"],"b":[42]},"dwarf":{"n":"矮人","t":0,"v":1,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes"],"x":"毁位","d":"摧毁相邻dwarflikes对象，按其当转价值的10倍加给自己。","l":"5134–5140","j":759,"r":["搭配对象","清除其他符号"],"o":["beer","wine"],"i":["dog","general_zaroff"],"b":[40,41]},"egg":{"n":"鸡蛋","t":0,"v":1,"g":["食物 · food","煎蛋卷的伙伴 · omelettestuff","鸡舍的目标 · chickenstuff","农夫可放大 · farmerlikes","带概率的生成或变形 · triggerchance"],"x":"变","d":"未在待毁等状态时，有10%机会孵成小鸡。","l":"5040–5044","j":775,"r":["搭配对象","产生或转化"],"o":[],"i":["chef","farmer","omelette"],"b":[28,38,39]},"eldritch_beast":{"n":"远古生物","t":3,"v":4,"g":["生物 · organism","动物 · animal","女巫可放大 · witchlikes"],"x":"毁位史","d":"摧毁相邻fossillikes成员，按整局相关毁移记录加值。","l":"5543–5546,696–697,2937","j":793,"r":["搭配对象","清除其他符号","自身条件计酬"],"o":["cultist","hex_of_destruction","hex_of_draining","hex_of_emptiness","hex_of_hoarding","hex_of_midas","hex_of_tedium","hex_of_thievery","witch"],"i":["beastmaster","witch"],"b":[37,42]},"emerald":{"n":"绿宝石","t":2,"v":3,"g":["宝石 · gem","计数登记 · counted"],"x":"数","d":"场上同名达到2颗时，每颗加1。","l":"5641–5642","j":808,"r":["搭配对象","数量联动"],"o":["emerald"],"i":["light_bulb","dame","emerald"],"b":[8,32,34]},"essence_capsule":{"n":"精华胶囊","t":1,"v":-12,"g":["胶囊 · capsule"],"x":"改","d":"支付12金的基础代价，自毁换精华代币。","l":"5586–5593","j":828,"r":["改规则或给资源"],"o":[],"i":[],"b":[]},"farmer":{"n":"农夫","t":2,"v":2,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes"],"x":"增位","d":"相邻farmerlikes成员乘2，给相邻种子的概率参数加50。","l":"5152–5155","j":841,"r":["搭配对象","提高他人收益"],"o":["banana","cheese","cherry","egg","flower","milk","seed","chick","coconut","orange","peach","void_fruit","apple","chicken","cow","golden_egg","pear","strawberry","watermelon"],"i":["dog","general_zaroff"],"b":[40,41]},"flower":{"n":"花","t":0,"v":1,"g":["植物 · plant","农夫可放大 · farmerlikes","蜜蜂的伙伴 · beelikes"],"x":"","d":"可接蜜蜂、雨、太阳等。其自身基础收入固定。","l":"4724–4726,4859–4861,4910","j":857,"r":["搭配对象"],"o":[],"i":["bee","rain","farmer","sun"],"b":[19,20,38]},"frozen_fossil":{"n":"冰冻化石","t":2,"v":0,"g":["时间机器的子集 · time_machine3","时间机器相关 · time_machine"],"x":"产时史","d":"基准20次上盘后碎裂并产生远古生物，相关历史能缩短等待。","l":"5533–5542","j":868,"r":["产生或转化"],"o":[],"i":[],"b":[]},"gambler":{"n":"赌徒","t":0,"v":1,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes","掠夺手套相关集合 · box"],"x":"兑时","d":"被摧毁时额外给上盘次数乘2，骰子掷1是其中一个触发来源。","l":"5652–5653,886–914","j":883,"r":["搭配对象","离场给钱"],"o":[],"i":["d3","dog","d5","general_zaroff"],"b":[6,40,41]},"general_zaroff":{"n":"扎罗夫将军","t":2,"v":1,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes"],"x":"毁位","d":"摧毁相邻human成员，每名额外给25。","l":"5017–5020","j":900,"r":["搭配对象","清除其他符号"],"o":["bounty_hunter","cultist","dwarf","gambler","miner","toddler","billionaire","hooligan","ninja","thief","archaeologist","bartender","beastmaster","card_shark","chef","comedian","dame","diver","farmer","general_zaroff","joker","king_midas","mrs_fruit","robin_hood","witch","pirate"],"i":["dog","general_zaroff"],"b":[40,41]},"golden_arrow":{"n":"金箭","t":3,"v":0,"g":["箭 · arrow","罗宾汉加币对象 · robinlikes"],"x":"增位毁","d":"随机方向射线上的收益乘4，摧毁指到的靶子。","l":"5437–5455","j":915,"r":["搭配对象","清除其他符号","提高他人收益"],"o":["target"],"i":["robin_hood"],"b":[31]},"golden_egg":{"n":"金蛋","t":2,"v":4,"g":["食物 · food","鸡舍的目标 · chickenstuff","农夫可放大 · farmerlikes","煎蛋卷的伙伴 · omelettestuff"],"x":"","d":"作为食物可被翻倍，不走普通蛋的孵化规则。","l":"4915–4917,5040–5044","j":929,"r":["搭配对象"],"o":[],"i":["chef","farmer","omelette"],"b":[28,38,39]},"goldfish":{"n":"金鱼","t":0,"v":1,"g":["生物 · organism","动物 · animal","潜水员可移除 · poslikes"],"x":"毁位","d":"摧毁邻近泡泡，每个额外给15。","l":"5648–5651","j":941,"r":["搭配对象","清除其他符号"],"o":["bubble"],"i":["beastmaster","diver"],"b":[36,42]},"golem":{"n":"魔像","t":1,"v":0,"g":["生物 · organism","套娃等可毁阶段 · destroyable_matryoshka","时间机器相关 · time_machine"],"x":"产时","d":"基准第5次上盘自毁，碎裂时添加5块矿石。","l":"5319–5329","j":956,"r":["产生或转化"],"o":[],"i":[],"b":[]},"goose":{"n":"鹅","t":0,"v":1,"g":["生物 · organism","动物 · animal","鸟类 · bird","传送带影响参数 0 的成员 · spawner0","带概率的生成或变形 · triggerchance"],"x":"产","d":"每次有1%机会添加金蛋。","l":"5226–5228","j":972,"r":["搭配对象","产生或转化"],"o":[],"i":["beastmaster"],"b":[42]},"hearts":{"n":"红桃","t":1,"v":1,"g":["扑克牌花色 · suit","计数登记 · counted"],"x":"数位","d":"场上总花色满3张自身加1，同红色相邻花色互加1。","l":"5373–5385","j":989,"r":["搭配对象","数量联动"],"o":["clubs","diamonds","hearts","spades"],"i":["clubs","diamonds","hearts","spades","card_shark","joker"],"b":[24]},"hex_of_destruction":{"n":"毁灭诅咒","t":1,"v":3,"g":["诅咒 · hex","女巫可放大 · witchlikes","远古生物的目标 · fossillikes","带触发判定的诅咒 · triggerhex"],"x":"毁位","d":"有30%机会摧毁一枚随机相邻符号。","l":"5104–5121","j":1003,"r":["搭配对象","清除其他符号"],"o":[],"i":["witch","eldritch_beast"],"b":[35,37]},"hex_of_draining":{"n":"汲取诅咒","t":1,"v":3,"g":["诅咒 · hex","女巫可放大 · witchlikes","远古生物的目标 · fossillikes","带触发判定的诅咒 · triggerhex"],"x":"位改","d":"有30%机会使一枚随机相邻符号本转不给钱。","l":"5250–5267","j":1019,"r":["搭配对象","改规则或给资源"],"o":[],"i":["witch","eldritch_beast"],"b":[35,37]},"hex_of_emptiness":{"n":"空虚诅咒","t":1,"v":3,"g":["诅咒 · hex","女巫可放大 · witchlikes","远古生物的目标 · fossillikes","带触发判定的诅咒 · triggerhex"],"x":"改","d":"常规非到期转有30%机会阻止一次选符号。","l":"5122–5133","j":1036,"r":["搭配对象","改规则或给资源"],"o":[],"i":["witch","eldritch_beast"],"b":[35,37]},"hex_of_hoarding":{"n":"囤积诅咒","t":1,"v":3,"g":["诅咒 · hex","女巫可放大 · witchlikes","远古生物的目标 · fossillikes","带触发判定的诅咒 · triggerhex"],"x":"改","d":"常规非到期转有30%机会让下一次选择不能跳过。","l":"5514–5521","j":1052,"r":["搭配对象","改规则或给资源"],"o":[],"i":["witch","eldritch_beast"],"b":[35,37]},"hex_of_midas":{"n":"迈达斯诅咒","t":1,"v":3,"g":["诅咒 · hex","女巫可放大 · witchlikes","远古生物的目标 · fossillikes","传送带影响参数 0 的成员 · spawner0","带触发判定的诅咒 · triggerhex"],"x":"产","d":"有30%机会添加一枚硬币，会占库存。","l":"5522–5529","j":1068,"r":["搭配对象","产生或转化"],"o":[],"i":["witch","eldritch_beast"],"b":[35,37]},"hex_of_tedium":{"n":"乏味诅咒","t":1,"v":3,"g":["诅咒 · hex","女巫可放大 · witchlikes","与稀有度调整有关 · raritymod","远古生物的目标 · fossillikes"],"x":"改","d":"使非普通及更高各档的自然概率乘0.7。","l":"5087–5095","j":1085,"r":["搭配对象","改规则或给资源"],"o":[],"i":["witch","eldritch_beast"],"b":[35,37]},"hex_of_thievery":{"n":"偷窃诅咒","t":1,"v":3,"g":["诅咒 · hex","女巫可放大 · witchlikes","远古生物的目标 · fossillikes","带触发判定的诅咒 · triggerhex"],"x":"","d":"30%机会额外扣6。正面值与风险同时存在。","l":"5096–5103","j":1099,"r":["搭配对象","自身条件计酬"],"o":[],"i":["witch","eldritch_beast"],"b":[35,37]},"highlander":{"n":"高地人","t":3,"v":6,"g":[],"x":"改","d":"库存已有时，普通发牌剔除同名候选。","l":"M3759–3764,P1247–1249","j":1116,"r":["改规则或给资源"],"o":[],"i":[],"b":[]},"honey":{"n":"蜂蜜","t":2,"v":3,"g":["食物 · food","蜜蜂的伙伴 · beelikes"],"x":"","d":"是熊的食物，也是蜜蜂和厨师的倍率目标。","l":"4855–4861,4915–4917","j":1125,"r":["搭配对象"],"o":[],"i":["bee","bear","chef"],"b":[0,20,39]},"hooligan":{"n":"流氓","t":1,"v":2,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes"],"x":"毁位","d":"摧毁相邻spiritbox对象，每个额外给6。","l":"5472–5475","j":1135,"r":["搭配对象","清除其他符号"],"o":["urn","big_urn","tomb"],"i":["dog","general_zaroff"],"b":[40,41]},"hustler":{"n":"诈财胶囊","t":1,"v":-7,"g":["胶囊 · capsule"],"x":"改","d":"自毁，基础代价7金，换取台球道具。","l":"5074–5083","j":1157,"r":["改规则或给资源"],"o":[],"i":[],"b":[]},"item_capsule":{"n":"道具胶囊","t":1,"v":0,"g":["胶囊 · capsule"],"x":"改","d":"自毁获得一件随机普通道具。","l":"5238–5247","j":1170,"r":["改规则或给资源"],"o":[],"i":[],"b":[]},"jellyfish":{"n":"水母","t":1,"v":2,"g":["生物 · organism","动物 · animal","潜水员可移除 · poslikes"],"x":"改","d":"被移除时给1枚移除代币。","l":"5659–5660","j":1183,"r":["搭配对象","改规则或给资源"],"o":[],"i":["beastmaster","diver"],"b":[36,42]},"joker":{"n":"小丑","t":2,"v":3,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes","喜剧演员可放大 · funny"],"x":"增位","d":"相邻花色乘2。","l":"4754–4756","j":1196,"r":["搭配对象","提高他人收益"],"o":["clubs","diamonds","hearts","spades"],"i":["dog","comedian","general_zaroff"],"b":[29,40,41]},"key":{"n":"钥匙","t":0,"v":1,"g":[],"x":"毁位","d":"开相邻chest组宝箱，成功后钥匙也会消失。","l":"5337–5339","j":1212,"r":["清除其他符号"],"o":["lockbox","safe","treasure_chest","mega_chest"],"i":[],"b":[]},"king_midas":{"n":"迈达斯国王","t":2,"v":1,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes"],"x":"产增位","d":"每次添加硬币，且相邻硬币乘3。","l":"5147–5151","j":1221,"r":["搭配对象","产生或转化","提高他人收益"],"o":["coin"],"i":["dog","general_zaroff"],"b":[40,41]},"light_bulb":{"n":"灯泡","t":0,"v":1,"g":[],"x":"增位时","d":"相邻宝石乘2，累计命中宝石达到5次后进入自毁判断。","l":"5611–5615","j":1237,"r":["提高他人收益"],"o":["pearl","shiny_pebble","sapphire","void_stone","amethyst","emerald","ruby","diamond"],"i":[],"b":[]},"lockbox":{"n":"锁箱","t":0,"v":1,"g":["掠夺手套相关集合 · box","可打开的箱子 · chest","海盗的目标 · piratelikes"],"x":"兑","d":"被摧毁时加15，另有本转基础值。","l":"4869–4870","j":1250,"r":["搭配对象","离场给钱"],"o":[],"i":["key","magic_key","pirate"],"b":[25,33]},"lucky_capsule":{"n":"财富胶囊","t":1,"v":0,"g":["掠夺手套相关集合 · box","胶囊 · capsule"],"x":"","d":"自毁给10。注意其内部ID容易和幸运胶囊混淆。","l":"4885–4892","j":1265,"r":["离场给钱"],"o":[],"i":[],"b":[]},"magic_key":{"n":"魔法钥匙","t":2,"v":2,"g":[],"x":"毁位增","d":"开相邻宝箱，并令该宝箱价值乘3，开锁后钥匙消失。","l":"5495–5498","j":1279,"r":["清除其他符号","提高他人收益"],"o":["lockbox","safe","treasure_chest","mega_chest"],"i":[],"b":[]},"magpie":{"n":"喜鹊","t":0,"v":-1,"g":["生物 · organism","动物 · animal","鸟类 · bird","慢速周期 · slow"],"x":"时","d":"每第4次上盘额外加9，基础为负1。","l":"5169–5178","j":1290,"r":["搭配对象","自身条件计酬"],"o":[],"i":["beastmaster"],"b":[42]},"martini":{"n":"马天尼","t":2,"v":3,"g":["食物 · food","酒类 · booze"],"x":"","d":"可被贵妇喝掉，属于食物。","l":"5330–5336","j":1305,"r":["搭配对象"],"o":[],"i":["chef","dame"],"b":[34,39]},"matryoshka_doll_1":{"n":"套娃","t":1,"v":0,"g":["套娃等可毁阶段 · destroyable_matryoshka","时间机器相关 · time_machine"],"x":"产时","d":"第一层默认第3次上盘自毁，逐层产生下一层套娃。","l":"5386–5425","j":1315,"r":["产生或转化"],"o":[],"i":[],"b":[]},"mega_chest":{"n":"超级宝箱","t":3,"v":3,"g":["掠夺手套相关集合 · box","可打开的箱子 · chest","海盗的目标 · piratelikes"],"x":"兑","d":"被摧毁时加100。","l":"4918–4919","j":1378,"r":["搭配对象","离场给钱"],"o":[],"i":["key","magic_key","pirate"],"b":[25,33]},"midas_bomb":{"n":"迈达斯炸弹","t":3,"v":0,"g":[],"x":"毁位增","d":"自毁并尝试摧毁邻居，符合待毁条件的邻居乘7。","l":"4821–4833","j":1393,"r":["清除其他符号","提高他人收益"],"o":[],"i":[],"b":[]},"milk":{"n":"牛奶","t":0,"v":1,"g":["食物 · food","煎蛋卷的伙伴 · omelettestuff","农夫可放大 · farmerlikes"],"x":"","d":"猫按具体类型找它，厨师按食物组找它。","l":"5006–5011,4915–4917","j":1404,"r":["搭配对象"],"o":[],"i":["cat","chef","farmer","omelette"],"b":[3,28,38,39]},"mine":{"n":"矿井","t":2,"v":4,"g":[],"x":"产时改","d":"产矿石，正常给钱到第4次时自毁，附带矿镐道具。","l":"5312–5318","j":1415,"r":["产生或转化","改规则或给资源"],"o":[],"i":[],"b":[]},"miner":{"n":"矿工","t":0,"v":1,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes"],"x":"毁位","d":"摧毁相邻矿石和大矿石，每块额外给20。","l":"5021–5024","j":1427,"r":["搭配对象","清除其他符号"],"o":["ore","big_ore"],"i":["dog","general_zaroff"],"b":[40,41]},"monkey":{"n":"猴子","t":0,"v":1,"g":["生物 · organism","动物 · animal","喜剧演员可放大 · funny"],"x":"毁位","d":"摧毁相邻monkeylikes成员，按目标当转价值的6倍加给自己。","l":"5229–5232","j":1449,"r":["搭配对象","清除其他符号"],"o":["banana","coconut","coconut_half"],"i":["beastmaster","comedian"],"b":[29,42]},"moon":{"n":"月亮","t":2,"v":3,"g":[],"x":"增产位","d":"相邻night成员乘3，自身被摧毁时产生3份奶酪。","l":"4893–4904","j":1464,"r":["产生或转化","提高他人收益"],"o":["owl","rabbit","wolf"],"i":[],"b":[]},"mouse":{"n":"老鼠","t":0,"v":1,"g":["生物 · organism","动物 · animal"],"x":"毁位","d":"摧毁相邻奶酪，每份额外给20。","l":"5050–5054","j":1475,"r":["搭配对象","清除其他符号"],"o":["cheese"],"i":["beastmaster"],"b":[42]},"mrs_fruit":{"n":"水果夫人","t":2,"v":2,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes","反复成长的成员 · scaler"],"x":"毁位长","d":"摧毁相邻fruitlikes成员，每个永久加1。梨不在这组。","l":"5356–5359","j":1489,"r":["搭配对象","清除其他符号","永久加值"],"o":["banana","cherry","coconut","coconut_half","orange","peach"],"i":["dog","general_zaroff"],"b":[40,41]},"ninja":{"n":"忍者","t":1,"v":2,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes","计数登记 · counted","与其他同名符号计数有关 · eachother"],"x":"数","d":"场上每名其他忍者令自己减1，诅咒武士刀能改变正负号。","l":"4836–4848","j":1506,"r":["搭配对象","数量联动"],"o":["ninja"],"i":["dog","ninja","general_zaroff"],"b":[12,40,41]},"omelette":{"n":"煎蛋卷","t":2,"v":3,"g":["食物 · food","煎蛋卷的伙伴 · omelettestuff"],"x":"位","d":"相邻至少一名omelettestuff成员时加2，只算一次。该组中也含煎蛋卷。","l":"4727–4729","j":1523,"r":["搭配对象","自身条件计酬"],"o":["cheese","egg","milk","golden_egg","omelette"],"i":["chef","omelette"],"b":[28,39]},"orange":{"n":"橙子","t":1,"v":2,"g":["植物 · plant","食物 · food","水果 · fruit","水果夫人能吃 · fruitlikes","农夫可放大 · farmerlikes","海盗的目标 · piratelikes"],"x":"","d":"水果夫人与海盗可共用的目标。","l":"5356–5359,5499–5504","j":1535,"r":["搭配对象"],"o":[],"i":["chef","farmer","mrs_fruit","pirate"],"b":[30,33,38,39]},"ore":{"n":"矿石","t":0,"v":1,"g":["矿工能开 · minerlikes","地质学家可处理 · archlikes","铁砧相关目标 · anvillikes","矿石 · ore","Kyle 道具的目标 · kyle"],"x":"产","d":"被摧毁时产生一颗宝石。","l":"4785–4797","j":1549,"r":["搭配对象","产生或转化"],"o":[],"i":["miner","archaeologist"],"b":[18,27]},"owl":{"n":"猫头鹰","t":0,"v":1,"g":["生物 · organism","动物 · animal","月亮可放大 · night","鸟类 · bird","女巫可放大 · witchlikes","慢速周期 · slow"],"x":"时","d":"每第3次上盘额外给1。","l":"5169–5178","j":1562,"r":["搭配对象","自身条件计酬"],"o":[],"i":["beastmaster","moon","witch"],"b":[23,37,42]},"oyster":{"n":"牡蛎","t":0,"v":1,"g":["生物 · organism","动物 · animal","潜水员可移除 · poslikes","传送带影响参数 0 的成员 · spawner0","带概率的生成或变形 · triggerchance"],"x":"产","d":"20%机会产珍珠，被移除也会产一枚。","l":"5426–5429","j":1579,"r":["搭配对象","产生或转化"],"o":[],"i":["beastmaster","diver"],"b":[36,42]},"peach":{"n":"桃子","t":1,"v":2,"g":["植物 · plant","食物 · food","水果 · fruit","水果夫人能吃 · fruitlikes","农夫可放大 · farmerlikes"],"x":"产","d":"被摧毁后产一颗种子。","l":"5629–5631","j":1596,"r":["搭配对象","产生或转化"],"o":[],"i":["chef","farmer","mrs_fruit"],"b":[30,38,39]},"pear":{"n":"梨","t":2,"v":1,"g":["植物 · plant","食物 · food","水果 · fruit","农夫可放大 · farmerlikes","反复成长的成员 · scaler"],"x":"长","d":"被其他符号加值或翻倍时永久加1。道具直接加成不写入这笔成长。","l":"2600–2602,2682–2694","j":1609,"r":["搭配对象","永久加值"],"o":[],"i":["chef","farmer"],"b":[38,39]},"pearl":{"n":"珍珠","t":0,"v":1,"g":["宝石 · gem","地质学家可处理 · archlikes","潜水员可移除 · poslikes"],"x":"","d":"宝石、地质学家目标、潜水员目标三组重叠。","l":"3298–3301,5350–5355,5433–5436","j":1624,"r":["搭配对象"],"o":[],"i":["light_bulb","archaeologist","dame","diver"],"b":[27,32,34,36]},"pinata":{"n":"皮纳塔","t":1,"v":1,"g":["幼儿的目标 · toddlerlikes"],"x":"产","d":"被摧毁后添加7颗糖果。","l":"4880–4884","j":1649,"r":["搭配对象","产生或转化"],"o":[],"i":["toddler"],"b":[26]},"pirate":{"n":"海盗","t":3,"v":2,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes","反复成长的成员 · scaler"],"x":"毁位长","d":"摧毁相邻piratelikes成员，也响应相关移除，每个永久加1。","l":"5499–5504","j":1660,"r":["搭配对象","清除其他符号","永久加值"],"o":["anchor","beer","coin","lockbox","orange","safe","treasure_chest","mega_chest"],"i":["dog","general_zaroff"],"b":[40,41]},"present":{"n":"礼物","t":0,"v":0,"g":["幼儿的目标 · toddlerlikes","掠夺手套相关集合 · box","时间机器的子集 · time_machine3","时间机器相关 · time_machine"],"x":"兑时","d":"基准第12次上盘自毁，被摧毁时加10。","l":"5572–5579","j":1683,"r":["搭配对象","离场给钱"],"o":[],"i":["toddler"],"b":[26]},"pufferfish":{"n":"河豚","t":1,"v":2,"g":["生物 · organism","动物 · animal","潜水员可移除 · poslikes"],"x":"改","d":"被移除时给1枚重掷代币。","l":"5661–5662","j":1700,"r":["搭配对象","改规则或给资源"],"o":[],"i":["beastmaster","diver"],"b":[36,42]},"rabbit":{"n":"兔子","t":1,"v":1,"g":["生物 · organism","动物 · animal","月亮可放大 · night","传送带影响参数 0 的成员 · spawner0"],"x":"长时","d":"第10次上盘永久加2，只跳一次。","l":"5561–5562","j":1720,"r":["搭配对象","永久加值"],"o":[],"i":["beastmaster","moon"],"b":[23,42]},"rabbit_fluff":{"n":"兔毛","t":1,"v":2,"g":["与稀有度调整有关 · raritymod"],"x":"改","d":"非普通及更高各档自然概率乘1.2。","l":"5025–5029","j":1737,"r":["改规则或给资源"],"o":[],"i":[],"b":[]},"rain":{"n":"雨","t":1,"v":2,"g":[],"x":"增位","d":"相邻花乘2，给相邻种子的概率参数加50。","l":"4865–4868","j":1748,"r":["提高他人收益"],"o":["flower","seed"],"i":[],"b":[]},"rarity_capsule":{"n":"幸运胶囊","t":1,"v":0,"g":["胶囊 · capsule"],"x":"改","d":"自毁后让下一组选项至少一个位置保底稀有。","l":"5209–5220","j":1760,"r":["改规则或给资源"],"o":[],"i":[],"b":[]},"removal_capsule":{"n":"移除胶囊","t":1,"v":0,"g":["胶囊 · capsule"],"x":"改","d":"自毁换1枚移除代币。","l":"5464–5471","j":1773,"r":["改规则或给资源"],"o":[],"i":[],"b":[]},"reroll_capsule":{"n":"重掷胶囊","t":1,"v":0,"g":["胶囊 · capsule"],"x":"改","d":"自毁换1枚重掷代币。","l":"5456–5463","j":1786,"r":["改规则或给资源"],"o":[],"i":[],"b":[]},"robin_hood":{"n":"罗宾汉","t":2,"v":-4,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes","慢速周期 · slow"],"x":"毁位增时","d":"每第4次上盘加25，邻近robinlikes加3，摧毁robinhates目标每个加15。","l":"5547–5560","j":1799,"r":["搭配对象","清除其他符号","提高他人收益","自身条件计酬"],"o":["billionaire","bronze_arrow","target","thief","apple","silver_arrow","golden_arrow"],"i":["dog","general_zaroff"],"b":[40,41]},"ruby":{"n":"红宝石","t":2,"v":3,"g":["宝石 · gem","计数登记 · counted"],"x":"数","d":"场上同名达到2颗时，每颗加1。","l":"5641–5642","j":1819,"r":["搭配对象","数量联动"],"o":["ruby"],"i":["light_bulb","dame","ruby"],"b":[13,32,34]},"safe":{"n":"保险箱","t":1,"v":1,"g":["掠夺手套相关集合 · box","可打开的箱子 · chest","海盗的目标 · piratelikes"],"x":"兑","d":"被摧毁时加30。","l":"4878–4879","j":1832,"r":["搭配对象","离场给钱"],"o":[],"i":["key","magic_key","pirate"],"b":[25,33]},"sand_dollar":{"n":"沙钱","t":1,"v":2,"g":["生物 · organism","动物 · animal","潜水员可移除 · poslikes"],"x":"兑","d":"被移除时加10。","l":"5657–5658","j":1847,"r":["搭配对象","离场给钱"],"o":[],"i":["beastmaster","diver"],"b":[36,42]},"sapphire":{"n":"蓝宝石","t":1,"v":2,"g":["宝石 · gem","地质学家可处理 · archlikes"],"x":"","d":"宝石，可给贵妇放大或供地质学家成长。","l":"5332,5350–5355","j":1860,"r":["搭配对象"],"o":[],"i":["light_bulb","archaeologist","dame"],"b":[27,32,34]},"seed":{"n":"种子","t":0,"v":1,"g":["农夫可放大 · farmerlikes"],"x":"变","d":"基础25%机会变成一种植物，植物种类另抽。","l":"4757–4784","j":1870,"r":["搭配对象","产生或转化"],"o":[],"i":["rain","farmer","sun"],"b":[19,38]},"shiny_pebble":{"n":"闪亮鹅卵石","t":0,"v":1,"g":["宝石 · gem","地质学家可处理 · archlikes","与稀有度调整有关 · raritymod","Kyle 道具的目标 · kyle"],"x":"改","d":"非普通及更高各档自然概率乘1.1。","l":"5221–5225","j":1883,"r":["搭配对象","改规则或给资源"],"o":[],"i":["light_bulb","archaeologist","dame"],"b":[27,32,34]},"silver_arrow":{"n":"银箭","t":2,"v":0,"g":["箭 · arrow","罗宾汉加币对象 · robinlikes"],"x":"增位毁","d":"随机方向射线上的收益乘3，摧毁指到的靶子。","l":"5437–5455","j":1897,"r":["搭配对象","清除其他符号","提高他人收益"],"o":["target"],"i":["robin_hood"],"b":[31]},"sloth":{"n":"树懒","t":1,"v":0,"g":["生物 · organism","动物 · animal","慢速周期 · slow"],"x":"时","d":"基准每第2次上盘额外给4。","l":"5179–5191","j":1911,"r":["搭配对象","自身条件计酬"],"o":[],"i":["beastmaster"],"b":[42]},"snail":{"n":"蜗牛","t":0,"v":0,"g":["生物 · organism","动物 · animal","慢速周期 · slow","潜水员可移除 · poslikes"],"x":"时","d":"基准每第4次上盘额外给5。","l":"5169–5178","j":1925,"r":["搭配对象","自身条件计酬"],"o":[],"i":["beastmaster","diver"],"b":[36,42]},"spades":{"n":"黑桃","t":1,"v":1,"g":["扑克牌花色 · suit","计数登记 · counted"],"x":"数位","d":"场上总花色满3张自身加1，同黑色相邻花色互加1。","l":"5360–5372","j":1940,"r":["搭配对象","数量联动"],"o":["clubs","diamonds","hearts","spades"],"i":["clubs","diamonds","hearts","spades","card_shark","joker"],"b":[24]},"spirit":{"n":"灵魂","t":2,"v":6,"g":["女巫可放大 · witchlikes","黑色幽默道具扩展对象 · darkhumor","计数登记 · counted"],"x":"时","d":"默认给钱4次后自毁，每次6。","l":"4923–4927","j":1954,"r":["搭配对象"],"o":[],"i":["witch"],"b":[37]},"strawberry":{"n":"草莓","t":2,"v":3,"g":["植物 · plant","食物 · food","水果 · fruit","农夫可放大 · farmerlikes","计数登记 · counted"],"x":"数","d":"同名达到2颗时，每颗加1。","l":"5635–5638","j":1969,"r":["搭配对象","数量联动"],"o":["strawberry"],"i":["chef","farmer","strawberry"],"b":[14,38,39]},"sun":{"n":"太阳","t":2,"v":3,"g":[],"x":"增位","d":"相邻花乘5，给相邻种子的概率参数加50。","l":"4905–4911","j":1985,"r":["提高他人收益"],"o":["flower","seed"],"i":[],"b":[]},"target":{"n":"靶子","t":1,"v":2,"g":["掠夺手套相关集合 · box","罗宾汉摧毁对象 · robinhates"],"x":"兑","d":"被摧毁时加10。箭能触发它。","l":"5489–5490","j":1997,"r":["搭配对象","离场给钱"],"o":[],"i":["bronze_arrow","robin_hood","silver_arrow","golden_arrow"],"b":[2,31]},"tedium_capsule":{"n":"乏味胶囊","t":1,"v":0,"g":["掠夺手套相关集合 · box","胶囊 · capsule"],"x":"改","d":"自毁给5，下一组一个位置固定普通。","l":"5476–5488","j":2011,"r":["离场给钱","改规则或给资源"],"o":[],"i":[],"b":[]},"thief":{"n":"小偷","t":1,"v":-1,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes","掠夺手套相关集合 · box","罗宾汉加币对象 · robinlikes"],"x":"时兑","d":"被摧毁时额外给上盘次数乘4，日常面值为负1。","l":"4834–4835","j":2026,"r":["搭配对象","离场给钱"],"o":[],"i":["banana_peel","bounty_hunter","dog","general_zaroff","robin_hood"],"b":[1,31,40,41]},"time_capsule":{"n":"时间胶囊","t":1,"v":0,"g":["胶囊 · capsule","时间胶囊处理范围 · time_capsule_effects"],"x":"产史","d":"自毁后尝试从已摧毁历史中带回一枚合格符号。","l":"5616–5628","j":2042,"r":["产生或转化"],"o":[],"i":[],"b":[]},"toddler":{"n":"幼儿","t":0,"v":1,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes","南瓜灯的目标 · halloween","喜剧演员可放大 · funny"],"x":"毁位","d":"摧毁相邻toddlerlikes目标，每个额外给6。","l":"5012–5016","j":2056,"r":["搭配对象","清除其他符号"],"o":["bubble","candy","present","pinata"],"i":["dog","comedian","general_zaroff"],"b":[29,40,41]},"tomb":{"n":"墓碑","t":2,"v":3,"g":["流氓可打碎 · spiritbox","传送带影响参数 0 的成员 · spawner0","黑色幽默道具扩展对象 · darkhumor","带概率的生成或变形 · triggerchance"],"x":"产","d":"每次有6%机会产灵魂，被摧毁时产生4个。","l":"4930–4950","j":2073,"r":["搭配对象","产生或转化"],"o":[],"i":["hooligan"],"b":[21]},"treasure_chest":{"n":"宝箱","t":2,"v":2,"g":["掠夺手套相关集合 · box","可打开的箱子 · chest","海盗的目标 · piratelikes"],"x":"兑","d":"被摧毁时加50。","l":"4876–4877","j":2097,"r":["搭配对象","离场给钱"],"o":[],"i":["key","magic_key","pirate"],"b":[25,33]},"turtle":{"n":"乌龟","t":0,"v":0,"g":["生物 · organism","动物 · animal","慢速周期 · slow","潜水员可移除 · poslikes"],"x":"时","d":"每第3次上盘额外给4。","l":"5192–5205","j":2112,"r":["搭配对象","自身条件计酬"],"o":[],"i":["beastmaster","diver"],"b":[36,42]},"urn":{"n":"骨灰瓮","t":0,"v":1,"g":["流氓可打碎 · spiritbox","黑色幽默道具扩展对象 · darkhumor"],"x":"产","d":"被摧毁后添加一个灵魂。","l":"4951–4969","j":2127,"r":["搭配对象","产生或转化"],"o":[],"i":["hooligan"],"b":[21]},"void_creature":{"n":"虚空生物","t":1,"v":0,"g":["生物 · organism","动物 · animal","掠夺手套相关集合 · box","虚空 · void"],"x":"增位兑","d":"使邻近空格各给1。无相邻空格时自毁，被摧毁时加8。","l":"5284–5292","j":2139,"r":["搭配对象","提高他人收益","离场给钱"],"o":[],"i":["beastmaster"],"b":[42]},"void_fruit":{"n":"虚空水果","t":1,"v":0,"g":["植物 · plant","食物 · food","水果 · fruit","掠夺手套相关集合 · box","农夫可放大 · farmerlikes","虚空 · void"],"x":"增位兑","d":"使邻近空格各给1。无相邻空格时自毁，被摧毁时加8。","l":"5302–5311","j":2157,"r":["搭配对象","提高他人收益","离场给钱"],"o":[],"i":["chef","farmer"],"b":[38,39]},"void_stone":{"n":"虚空石","t":1,"v":0,"g":["宝石 · gem","掠夺手套相关集合 · box","虚空 · void"],"x":"增位兑","d":"使邻近空格各给1。无相邻空格时自毁，被摧毁时加8。","l":"5293–5301","j":2177,"r":["搭配对象","提高他人收益","离场给钱"],"o":[],"i":["light_bulb","dame"],"b":[32,34]},"watermelon":{"n":"西瓜","t":3,"v":4,"g":["植物 · plant","食物 · food","水果 · fruit","农夫可放大 · farmerlikes","计数登记 · counted","与其他同名符号计数有关 · eachother"],"x":"数","d":"每个其他西瓜使它加1。","l":"5580–5583","j":2194,"r":["搭配对象","数量联动"],"o":["watermelon"],"i":["chef","farmer","watermelon"],"b":[15,38,39]},"wildcard":{"n":"万能符号","t":3,"v":0,"g":[],"x":"改位","d":"参照相邻非万能符号的最高收益。","l":"4874–4875,M4567–4573","j":2210,"r":["改规则或给资源"],"o":[],"i":[],"b":[]},"wine":{"n":"葡萄酒","t":1,"v":2,"g":["食物 · food","酒类 · booze","矮人的饮品 · dwarflikes","亿万富翁可放大 · richlikes","铁砧相关目标 · anvillikes","黑色幽默道具扩展对象 · darkhumor"],"x":"时长","d":"第8次上盘永久加1，只跳一次。","l":"5643–5645","j":2217,"r":["搭配对象","永久加值"],"o":[],"i":["dwarf","billionaire","chef"],"b":[16,17,39]},"witch":{"n":"女巫","t":2,"v":2,"g":["生物 · organism","人类 · human","能让狗触发 · doglikes","远古生物的目标 · fossillikes"],"x":"增位","d":"相邻witchlikes成员乘2。","l":"5084–5086","j":2236,"r":["搭配对象","提高他人收益"],"o":["cat","crow","owl","hex_of_destruction","hex_of_draining","hex_of_emptiness","hex_of_hoarding","hex_of_midas","hex_of_tedium","hex_of_thievery","apple","spirit","eldritch_beast"],"i":["dog","general_zaroff","eldritch_beast"],"b":[35,40,41]},"wolf":{"n":"狼","t":1,"v":2,"g":["生物 · organism","动物 · animal","月亮可放大 · night"],"x":"","d":"基础固定，属于月亮会加成的night组。","l":"4893–4898","j":2252,"r":["搭配对象"],"o":[],"i":["beastmaster","moon"],"b":[23,42]}},"start":["coin","flower","pearl","cherry","cat"],"groups":["全部职责","留作材料","消耗与兑现","控制到账时间","生产与变形","等待被打开","邻接与集齐","倍率与发牌"],"desc":["","先给稳定的 1，等一个更好的用法。","是谁把另一枚变成奖金？吃完空出位置，还是多出别的东西？","对照下次交租前能上盘几次，收入相同也可能有不同结果。","区分额外添加和原位变形。指定产物可以跨过自然抽档。","等外力触发，提前兑现或继续积累。","相邻、同行、同盘是三个不同范围，数量多也可能只算一次。","用很小的改动，影响别人这一次或接下来的候选。"],"tiers":["普通","非普通","稀有","非常稀有"],"events":[{"choices":["chick","hearts","pearl"],"pick":"pearl","game":"61","turn":"38","seed":"R5V1AR8Z0G"},{"choices":["chick","pearl","oyster"],"pick":"oyster","game":"94","turn":"33","seed":"ZZJPZB5XSF"},{"choices":["chick","coconut","ninja"],"pick":"coconut","game":"64","turn":"16","seed":"AQG7MA3EHW"},{"choices":["card_shark","amethyst","rain"],"pick":"amethyst","game":"83","turn":"61","seed":"APZN3WYJAY"},{"choices":["coal","crow","present"],"pick":"coal","game":"7","turn":"51","seed":"BVFK64YJB7"}]};
+const $=i=>document.getElementById(i),{b:B,s:S,start,groups,desc,tiers,events}=D;
+const keys=Object.keys(B), ids=Object.keys(S), n=k=>S[k].n, nums=t=>String(t).padStart(2,'0'),no=x=>x.length>0, pct=x=>(x*100).toFixed(2)+'%';
+const chip=k=>`<button class="chip c${S[k].t}" data-pop="${k}"><i>${tiers[S[k].t]}</i>${n(k)}</button>`;
+const chips=a=>'<div class="chips">'+a.map(chip).join('')+'</div>';
+const showList=(id,l,selected,attr)=>$(id).innerHTML=l.map(([k,v])=>`<button data-${attr}="${k}" aria-pressed="${k===selected}">${v}</button>`).join('');
+const option=(x,y)=>`<option value="${x}">${y}</option>`;
+const refs=k=>`<p class="note">内部 ID　${k}　·　Symbols - JSON.json 第 ${S[k].j} 行<br>Slot Icon.tscn 相关行　${S[k].l}</p>`;
+let current='pearl', visible=keys, core='diver', t=0;
+function route(scroll=true){
+ let tab=location.hash.slice(1);
+ if(![...document.querySelectorAll('main>section')].some(e=>e.id===tab))tab='atlas';
+ document.querySelectorAll('main>section').forEach(e=>e.hidden=e.id!==tab);
+ document.querySelectorAll('#nav a').forEach(e=>e.setAttribute('aria-current',e.hash==='#'+tab?'page':'false'));
+ if(scroll)window.scrollTo(0,0)
+}
+function go(id){if(location.hash==='#'+id)route();else location.hash=id}
+window.addEventListener('hashchange',()=>route())
+$('group').innerHTML=groups.map((v,i)=>option(i,v+' · '+keys.filter(k=>!i||B[k].g===i).length)).join('');
+function match(k,q){
+ let a=S[k],b=B[k];
+ return [k,n(k),b.title,...a.g,...a.r,...a.i.map(n),...a.o.map(n),...b.h.map(n)].join(' ').toLowerCase().includes(q)
+}
+function refresh(resetScroll=false){
+ let q=$('search').value.trim().toLowerCase(),g=+$('group').value;
+ visible=keys.filter(k=>(!g||B[k].g===g)&&match(k,q));
+ if(!visible.includes(current))current=visible.find(k=>n(k)===q||k===q)||visible[0];
+ if(q)current=visible.find(k=>n(k)===q||k===q)||current;
+ $('count').textContent=visible.length+' / 43';
+ $('names').innerHTML=visible.map((k,i)=>{
+ const b=B[k];
+ return (i===0||b.g!==B[visible[i-1]].g?'<b>'+groups[b.g]+'</b>':'')+`<button data-pick="${k}" aria-pressed="${k===current}"><span>${nums(b.num)}</span>${n(k)}</button>`
+ }).join('');
+ if(resetScroll)$('names').scrollTop=0;
+ detail()
+}
+function sources(b){
+ if(!b.sources)return '';
+ return '<details class="src"><summary>作者谈过的改动<span>'+b.sources.length+' 条原文 ↗</span></summary>'+b.sources.map(([url,label,txt])=>'<div class="sourceitem">'+txt+'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a></div>').join('')+'</details>';
+}
+$('ledger').innerHTML=groups.slice(1).map((g,j)=>{
+ let l=keys.filter(k=>B[k].g===j+1);
+ return '<tr><th colspan="3">'+(j+1)+'　'+g+' · '+l.length+' 枚</th></tr>'+l.map(k=>{
+ let a=B[k],txt=[1,2,3].map(v=>a.h.filter(x=>S[x].t===v).map(n).join('、')).map((x,z)=>x?tiers[z+1]+' · '+x:'').filter(Boolean).join('　');
+ return '<tr><td><button data-key="'+k+'" class="goto">'+n(k)+' · '+S[k].v+'</button></td><td>'+a.title+'</td><td>'+txt+'</td></tr>'
+ }).join('')
+}).join('');
+$('overview').onclick=()=>{$('all').showModal();$('all').scrollTop=0}
+function detail(){
+ if(!current){$('detail').innerHTML='<h3>这组条件下没有结果</h3><p class="lead">试试搜“花”“地质学家”或游戏内部 ID。</p><button data-key="pearl">查看全部</button>';return}
+ const k=current,b=B[k],a=S[k],r=visible.indexOf(k);
+ document.querySelectorAll('#names button').forEach(e=>e.setAttribute('aria-pressed',String(e.dataset.pick===k)));
+ const active=$('names').querySelector('[aria-pressed=true]'),box=$('names'),bb=box.getBoundingClientRect(),ab=active.getBoundingClientRect();
+ if(ab.bottom>bb.bottom||ab.top<bb.top)box.scrollTop+=ab.top-bb.top-box.clientHeight/2+active.clientHeight/2;
+ let sub=(title,arr)=>`<div><b>${title} · ${arr.length}</b>${arr.length?chips(arr):'<p class="note">无指定关系</p>'}</div>`;
+ $('detail').innerHTML=`<div class="flex between indexbar"><span class="label">${nums(b.num)}　/　${groups[b.g]}</span><div class="flex"><button class="navbtn" data-move="-1" ${(r<1?'disabled':'')}>← 上一枚</button><button class="navbtn" data-move="1" ${(r===visible.length-1?'disabled':'')}>下一枚 →</button></div></div>
+ <div class="top"><div class="coin" title="底值">${a.v}</div><div><div><h2>${a.n}</h2>${start.includes(k)?'<span class="tag">开局自带</span>':''}</div><p>${b.title}</p></div></div>
+ <div class="step line"><h3>开局怎么用　·　底值 ${a.v}</h3><p>${b.play}</p></div>
+ <div class="step line"><h3>后面怎么接</h3>${chips(b.h)}<p>${b.higher}</p></div>
+ <div class="tip"><b>设计解读　</b>${b.design}</div>${sources(b)}
+ <div class="line"><div class="backs">${sub('它会检查谁',a.o)}${sub('谁会检查它',a.i)}</div><p class="note">点搭档看具体效果。这里按指定对象统计，补货、变形、道具和通用加成另算。</p></div>
+ <details><summary>查看规则分组、职责标签与依据</summary><p class="dim">原作分组　${a.g.join('，')||'无'}</p><p class="dim">分析标签　${a.r.join('、')}</p><p class="dim">这一组的设计问题　${desc[b.g]}</p>${refs(k)}</details>`
+}
+function reset(k='pearl'){$('group').value=0;$('search').value='';current=k;refresh(true)}
+$('reset').onclick=()=>reset();$('search').oninput=()=>refresh(true);$('group').onchange=()=>refresh(true);
+function openPartner(k){
+ const a=S[k],b=B[k],list=a.o.filter(i=>B[i]),p=$('pop');
+ $('popbody').innerHTML=`<div class="label">${tiers[a.t]}　·　底值 ${a.v}</div><h2>${a.n}</h2><p>${b?b.play:a.d}</p>${b?'<p>'+b.higher+'</p>':''}${list.length?'<div class="line"><b>会检查的普通符号</b>'+chips(list)+'</div>':''}${refs(k)}<div class="flex line">${b?'<button class="primary" data-key="'+k+'">读这枚普通符号</button>':list.length?'<button data-core="'+k+'" class="primary">反查这条路线 →</button>':''}</div>`;
+ if(!p.open)p.showModal();p.scrollTop=0;
+}
+const cores=ids.filter(k=>S[k].t&&S[k].o.some(i=>B[i])).sort((a,b)=>S[a].t-S[b].t||S[b].o.filter(i=>B[i]).length-S[a].o.filter(i=>B[i]).length);
+$('core').innerHTML=cores.map(k=>option(k,tiers[S[k].t]+' · '+n(k)+'　/　'+S[k].o.filter(i=>B[i]).length+' 种普通')).join('');
+const routes={
+ diver:'起手珍珠就能换第一次成长。牡蛎被移除时再生一颗珍珠，两次都被收走就永久 +2。水母、河豚与沙钱还有移除附奖。已经靠同行吃饭的螃蟹，未必舍得交出去。',
+ archaeologist:'对照矿工。矿工每破一块矿另给 20，地质学家吃一块永久 +1。只比较这两笔，后者累计兑现 20 次才追平 20。如果还能吃掉产物，追平会更快。这里没有扣除底值、位置或替换成本。',
+ mrs_fruit:'起手樱桃是第一次成长。普通香蕉被吃掉还会留下香蕉皮，非普通椰子碎成两半，整颗和两份半椰子合计能换永久 +3。梨不在她的名单。',
+ beastmaster:'能翻倍 14 种普通动物。猫喝一瓶奶当转自身是 10，若贴着驯兽师就变 20。喜鹊亏钱的那几转不会把亏损也翻倍。',
+ chef:'让普通食物翻倍。把啤酒翻到 2，还能让矮人的额外钱从 10 变 20。奶酪翻倍，老鼠拿的固定 20 不变。先判断加成传不传到下一个环节。',
+ farmer:'与厨师的普通对象共有香蕉、奶酪、樱桃、鸡蛋、牛奶。农夫多花和种子，厨师多糖果和啤酒。同是 ×2，只换掉两个对象就改变了后续想拿的牌。',
+ comedian:'喜剧演员自己也能触发狗。猴子、香蕉与香蕉皮都在名单里，吃之前、吃的时候、吃完之后可以先后受益。仍然要看各自是否相邻。',
+ dame:'可以马上放大起手珍珠。灯泡有寿命，贵妇可以持续工作。紫水晶还能把本轮的加成变成以后保留的数值。',
+ sun:'花负责收钱，种子负责补后续植物。太阳让种子更快生长，却不保证长成花。多放大同一朵花时，各个倍率连乘。',
+ witch:'开局自带的猫、周期到账的乌鸦和猫头鹰，都能接这张牌。后面可继续放大灵魂和多种诅咒。负收益不翻倍。',
+ general_zaroff:'能拿 +25 也会清掉还在用的矿工、幼儿或矮人。正因为名单很宽，使用前先数一遍不想失去的角色。',
+ king_midas:'直接目标只有硬币，但国王自己每次上盘都生产一枚。观察新增量和清掉硬币的速度，可判断未来是否会挤掉更高的收入。',
+ magic_key:'普通锁箱通常给 1，被打开另给 15，若由魔法钥匙打开就是 48。库存还有更大箱子时，先遇到小箱子可能提前消耗掉它。',
+ moon:'猫头鹰接受月亮 ×3，乌鸦、喜鹊不在夜间名单。月亮被毁还会产 3 份奶酪，这是一条与老鼠相连的间接路径。',
+ omelette:'奶酪、鸡蛋、牛奶都能让它 +2，同时贴到三种仍然只是 +2。多个目标提高的是触发机会。',
+ pirate:'硬币和啤酒都能变成海盗的长期成长，锁箱还可以给开箱奖金。留着矮人或普通钥匙时，消耗顺序会改变结果。',
+ eldritch_beast:'这里按直接指定的对象计数。成长还会读此前整局的相关摧毁、移除历史，不能从现有邪教徒数量反推全部收益。',
+ rain:'雨让花的 1 变 2，也把种子的 25% 提到 75%。先有花，效果是钱。先有种子，效果是更快地改变盘面。',
+ hooligan:'普通骨灰瓮打开后能产灵魂。流氓的 6 和灵魂后续的 4×6 是两笔账。若只剩一转，可用的钱取决于灵魂有没有马上上盘。',
+ billionaire:'相邻奶酪 ×2。老鼠的固定奖金不变，若换成葡萄酒喂矮人，翻倍就能传到矮人的奖金。',
+ d5:'均值从三面骰的 2 提高至 3，掷 1 的频率却降低。赌徒需要掷 1 触发，可能会等更久。'
+};
+function reverse(k){
+ core=k;$('core').value=k;
+ showList('hot',['diver','archaeologist','mrs_fruit','beastmaster','chef','farmer'].map(i=>[i,n(i)]),k,'core');
+ let a=S[k],l=a.o.filter(x=>B[x]),u=l.filter(x=>start.includes(x)),other=a.o.filter(x=>!B[x]),p=1-(43-l.length)*(42-l.length)*(41-l.length)/(43*42*41);
+ $('result').innerHTML=`<div class="label">${tiers[a.t]}　/　底值 ${a.v}</div><h2>${a.n}</h2><p>${a.d}</p><div class="soft">${routes[k]}</div><div><h3>直接检查 ${l.length} 种普通</h3>${chips(l)}<p class="note">开局自带其中 ${u.length} 种　${u.map(n).join('、')}</p></div><div class="measure"><div class="flex between"><b>假设下一手全是普通</b><div class="stat">${pct(p)}</div></div><div class="meter"><i style="width:${100*p}%"></i></div><p class="note">三选一中至少出现一个上述对象的概率，1−C(${43-l.length},3)/C(43,3)。用于同条件比较名单宽度。实际后期会混档，出现也不保证适合拿。</p></div>${other.length?'<details><summary>还会检查的高档符号 · '+other.length+' 种</summary>'+chips(other)+'</details>':''}${refs(k)}`
+}
+$('core').onchange=e=>reverse(e.target.value);
+$('matrix').innerHTML=tiers.map((v,i)=>'<tr><td>'+v+'</td>'+tiers.map((_,j)=>'<td>'+ids.filter(k=>S[k].t===i).reduce((m,k)=>m+S[k].o.filter(a=>S[a].t===j).length,0)+'</td>').join('')+'</tr>').join('');
+const incomes={coin:[1,1,1,1],crow:[2,2,2,-1],magpie:[-1,-1,-1,8],snail:[0,0,0,5],owl:[1,1,2,1],turtle:[0,0,4,0],bubble:[2,2,2,0],coal:[0,0,0,0]};
+function when(x){
+ showList('when',[1,2,3,4].map(i=>[i,'第 '+i+' 转后']),x,'when');
+ let tr=Object.entries(incomes).map(([k,a])=>{
+ let v=Array(x-1).fill(null).concat(a.slice(0,5-x)),sum=v.reduce((x,y)=>x+y,0);
+ return '<tr><td>'+n(k)+'</td>'+v.map(z=>z===null?'<td class="muted">·</td>':'<td>'+z+'</td>').join('')+`<td>${21+sum}</td><td class="${sum>=4?'good':'bad'}" style="color:var(--${sum>=4?'fern':'br'})">${sum>=4?'够':'缺 '+(4-sum)}</td></tr>`
+ }).join('');
+ $('balance').innerHTML='<table class="nums"><thead><tr><th>符号</th><th>转 2</th><th>转 3</th><th>转 4</th><th>转 5</th><th>余额</th><th>租金</th></tr></thead><tbody>'+tr+'</tbody></table><div class="tip">'+['','乌鸦、喜鹊、蜗牛的四次合计都是 5，交租前都有 26。','还剩三次。乌鸦净加 6，喜鹊净减 3，蜗牛还没付款。完全相同的四次均值，在交租前最多差 9。','还剩两次。乌鸦和泡泡各能给 4，乌龟差一次才会付款。','只剩一次。这里单补任何一枚都赶不上 25。早几转跳过，也等于放弃随后几次收入。'][x]+'</div>'
+}
+function prob(){
+ let N=+$('n').value,p=3/N,q=1-(N-3)*(N-4)/(N*(N-1));
+ $('size').textContent=N;
+ document.querySelectorAll('[data-n]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===N));
+ $('prob').innerHTML=[0,1].map(i=>{
+ let A=i,C=1-i,E=0,H=0;
+ for(let r=0;r<4;r++){[A,C,E]=[A*(1-q),C*(1-p)+q*A,E+C*p];H+=(E-H)*11/38}
+ return `<div class="measure"><b>${i?'老鼠 ＋ 奶酪':'起手猫 ＋ 牛奶'}</b><p class="note">四手内拿齐</p><div class="stat">${pct(E)}</div><div class="meter"><i style="width:${E*100}%"></i></div><p class="note">交租前相邻过</p><div class="stat">${pct(H)}</div><div class="meter alt"><i style="width:${H*100}%"></i></div><p class="note">首次奖金期望<br>${i?20:9} × ${pct(H)} ≈ <b>${((i?20:9)*H).toFixed(2)}</b></p></div>`
+ }).join('');
+ $('extra').innerHTML=`在 ${N} 种里，再加一枚也能被猫喝掉的普通符号，四手见到任意饮品的概率会从 <b>${pct(1-(1-p)**4)}</b> 变为 <b>${pct(1-((N-2)*(N-3)/((N+1)*N))**4)}</b>。但其他指定单卡只剩 ${pct(1-(1-3/(N+1))**4)}。`
+}
+$('n').oninput=prob;
+let buffs=[true,true,false];
+function flower(){
+ let m=1;
+ $('boost').innerHTML=['雨 ×2','太阳 ×5','农夫 ×2'].map((v,i)=>{
+ if(buffs[i])m*=[2,5,2][i];return `<button data-buff="${i}" aria-pressed="${buffs[i]}">${buffs[i]?'✓ ':'＋ '}${v}</button>`
+ }).join('');
+ const values=[2*m+2,2.5*m+1],delta=values[1]-values[0];
+ $('flower').innerHTML=values.map((z,i)=>`<div class="measure"><b>${i?'试算 · 倍率 2.5':'现版 · 倍率 2'}</b><p class="note">花 ${i?2.5:2} × ${m} ＋ 蜂 ${i?1:2}</p><div class="stat">${z} 币</div></div>`).join('');
+ $('lesson').textContent='两格合计，试算方案'+(delta?'比现版'+(delta>0?'多 ':'少 ')+Math.abs(delta)+' 币。':'和现版一样。')+'每提高花的倍率，其他倍率也会放大这笔改动。给蜜蜂自身加 1，花的连乘保持不变。'
+}
+const quiz=[
+['地质学家已永久 +4。矿工还在，你想让地质学家继续成长。','珍珠是这手唯一能被直接利用的符号。两枚非普通的档位更高，却不会让地质学家多赚。','pearl'],
+['潜水员已永久 +11。哪一枚能让他有机会连续成长两次？','珍珠能贡献一次。牡蛎被移除时还会添一颗珍珠，有机会把一次选择变成两次成长。','oyster'],
+['水果夫人已永久 +2。想再用一个位置多喂她几次。','整颗椰子和碎出的两半都合格。这局里三次成长跨了两次结算。','cherry'],
+['已有一枚灯泡。你想在灯泡消失后，仍然保留一部分收益。','灯泡的倍率可以让紫水晶永久 +1。灯泡用完，已经长出的数值还在。','light_bulb'],
+['之前已经选过两块煤。想让多颗钻石的同名加成继续提高，愿意为此再等一段时间。','这一手选择了继续等。第 76 转有三颗钻石同时在场，首次直接拿到钻石却在第 77 转结束后。','coal']
+];
+function scenario(i){
+ t=i;const e=events[i];$('answer').hidden=true;
+ showList('trtabs',events.map((a,j)=>[j,'第 '+a.game+' 局']),i,'case');
+ $('quiz').innerHTML=`<div class="soft"><b>第 ${e.turn} 转结算后</b><p>${quiz[i][0]}</p></div><div class="offers flex">${e.choices.map(k=>`<button data-answer="${k}"><small>${tiers[S[k].t]} · 底值 ${S[k].v}</small>${n(k)}</button>`).join('')}<button data-answer="skip">跳过</button></div><div class="flex between"><small>种子 ${e.seed}</small><button class="navbtn" data-answer="view">直接看记录</button></div>`
+}
+function answer(k){
+ const e=events[t];document.querySelectorAll('[data-answer]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.answer===k));
+ $('reaction').innerHTML='<b>'+(k==='view'?'':k==='skip'?'你选了跳过。':'你选了'+n(k)+'。')+'这局 AI 选了'+n(e.pick)+'。</b><p>'+quiz[t][1]+'</p>';
+ for(let j=0;j<5;j++)$('tr'+j).hidden=j!==t;
+ $('answer').hidden=false;$('answer').scrollIntoView({block:'nearest'})
+}
+$('related').onclick=()=>{reset(quiz[t][2]);go('atlas')};
+$('more').onclick=()=>{scenario((t+1)%5);$('cases').scrollIntoView()};
+document.addEventListener('click',e=>{
+ let bt=e.target.closest('button');if(!bt)return;
+ let d=bt.dataset;
+ if(d.pop){openPartner(d.pop);return}
+ if(d.go)go(d.go);
+ if(d.pick||d.move){current=d.pick||visible[visible.indexOf(current)+Number(d.move)];detail()}
+ if(d.key){$('all').close();$('pop').close();reset(d.key);go('atlas')}
+ if(d.core){$('pop').close();reverse(d.core);if(location.hash!=='#reverse')go('reverse')}
+ if(d.n){$('n').value=d.n;prob()}
+ if(d.when)when(+d.when);
+ if('buff'in d){buffs[+d.buff]=!buffs[+d.buff];flower()}
+ if('case'in d)scenario(+d.case);
+ if(d.answer)answer(d.answer)
+});
+document.querySelectorAll('.article table').forEach(a=>{let cols=[...a.querySelectorAll('th')].map(c=>c.textContent);a.querySelectorAll('td').forEach(c=>c.dataset.title=cols[c.cellIndex]||'')});
+document.querySelectorAll('a[href^="https"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
+route(false);refresh();reverse(core);when(2);prob();flower();scenario(0);
+
+</script></body></html>

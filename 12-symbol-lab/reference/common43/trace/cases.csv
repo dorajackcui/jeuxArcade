@@ -1,0 +1,69 @@
+局号,种子,事件序号,转数,动作,选择或移除,候选,动作后阶段,相关库存前,相关库存后,新增摧毁,新增移除,计数对象,上盘次数,给钱次数,核心永久加值,灯泡命中计数,煤上盘次数,动作后相关格号
+61,R5V1AR8Z0G,4,2,take,miner,miner coin urn,spin,pearl×1,miner×1 pearl×1,,,miner,无→0,无→0,无→无,,,pearl@8 miner@14
+61,R5V1AR8Z0G,8,4,take,shiny_pebble,dwarf pearl shiny_pebble,spin,miner×1 pearl×1,miner×1 shiny_pebble×1 pearl×1,,,shiny_pebble,无→0,无→0,无→无,,,pearl@10 miner@11 shiny_pebble@20
+61,R5V1AR8Z0G,13,6,take,ore,ore shiny_pebble coconut,spin,miner×1 shiny_pebble×1 pearl×1,miner×1 ore×1 shiny_pebble×1 pearl×1,,,ore,无→0,无→0,无→无,,,shiny_pebble@1 pearl@9 ore@10 miner@15
+61,R5V1AR8Z0G,14,7,spin,,,add_tile,miner×1 ore×1 shiny_pebble×1 pearl×1,miner×1 shiny_pebble×1 pearl×2,ore,,miner,4→5,4→5,无→无,,,pearl@2 miner@3 pearl@6 shiny_pebble@19
+61,R5V1AR8Z0G,54,23,take,ore,dog cheese ore,spin,miner×1 shiny_pebble×1 pearl×2,miner×1 ore×1 shiny_pebble×1 pearl×2,,,ore,无→0,无→0,无→无,,,pearl@4 miner@8 shiny_pebble@9 ore@15 pearl@18
+61,R5V1AR8Z0G,55,24,spin,,,add_tile,miner×1 ore×1 shiny_pebble×1 pearl×2,miner×1 shiny_pebble×2 pearl×2,ore,,miner,21→22,21→22,无→无,,,pearl@5 shiny_pebble@7 miner@13 shiny_pebble@14 pearl@17
+61,R5V1AR8Z0G,84,36,take,archaeologist,reroll_capsule archaeologist bronze_arrow,add_item,miner×1 shiny_pebble×2 pearl×2,archaeologist×1 miner×1 shiny_pebble×2 pearl×2,,,archaeologist,无→0,无→0,无→0,,,pearl@1 pearl@2 miner@6 shiny_pebble@18
+61,R5V1AR8Z0G,86,37,spin,,,add_tile,archaeologist×1 miner×1 shiny_pebble×2 pearl×2,archaeologist×1 miner×1 shiny_pebble×1 pearl×2,shiny_pebble,,archaeologist,0→1,0→1,0→1,,,shiny_pebble@2 pearl@3 miner@7 archaeologist@12 pearl@20
+61,R5V1AR8Z0G,88,38,spin,,,add_tile,archaeologist×1 miner×1 shiny_pebble×1 pearl×2,archaeologist×1 miner×1,pearl pearl shiny_pebble,,archaeologist,1→2,1→2,1→4,,,archaeologist@12 miner@20
+61,R5V1AR8Z0G,89,38,take,pearl,chick hearts pearl,spin,archaeologist×1 miner×1,archaeologist×1 miner×1 pearl×1,,,pearl,无→0,无→0,4→4,,,archaeologist@12 pearl@13 miner@20
+61,R5V1AR8Z0G,92,40,spin,,,add_tile,archaeologist×1 miner×1 pearl×1,archaeologist×1 miner×1,pearl removal_capsule,,archaeologist,3→4,3→4,4→5,,,archaeologist@9 miner@14
+61,R5V1AR8Z0G,105,44,remove,miner,,spin,archaeologist×1 miner×1,archaeologist×1,,miner,miner,41→无,41→无,5→5,,,archaeologist@1
+61,R5V1AR8Z0G,109,44,take,sapphire,turtle sapphire banana_peel,add_tile,archaeologist×1,archaeologist×1 sapphire×1,,,sapphire,无→0,无→0,5→5,,,archaeologist@1
+61,R5V1AR8Z0G,134,53,spin,,,add_tile,archaeologist×1 sapphire×1,archaeologist×1,candy sapphire,,archaeologist,13→14,13→14,5→6,,,archaeologist@16
+94,ZZJPZB5XSF,22,9,take,anchor,crab goose anchor,spin,pearl×1 jellyfish×1,pearl×1 anchor×1 jellyfish×1,,,anchor,无→0,无→0,无→无,,,pearl@14 jellyfish@16 anchor@17
+94,ZZJPZB5XSF,29,12,take,diver,banana diver cat,spin,pearl×1 anchor×1 jellyfish×1,diver×1 pearl×1 anchor×1 jellyfish×1,,,diver,无→0,无→0,无→0,,,diver@1 jellyfish@3 anchor@7 pearl@15
+94,ZZJPZB5XSF,30,13,spin,,,add_tile,diver×1 pearl×1 anchor×1 jellyfish×1,diver×1 anchor×1,,jellyfish pearl,diver,0→1,0→1,0→2,,,anchor@7 diver@14
+94,ZZJPZB5XSF,34,15,spin,,,add_tile,diver×1 anchor×1 sand_dollar×1,diver×1 anchor×1,,sand_dollar,diver,2→3,2→3,2→3,,,anchor@6 diver@17
+94,ZZJPZB5XSF,41,17,take,oyster,lucky_capsule chemical_seven oyster,spin,diver×1 anchor×1,diver×1 anchor×1 oyster×1,,,oyster,无→0,无→0,3→3,,,diver@2 anchor@4 oyster@17
+94,ZZJPZB5XSF,44,19,spin,,,add_tile,diver×1 anchor×1 oyster×1,diver×1,void_fruit,anchor oyster pearl,diver,6→7,6→7,3→6,,,diver@7
+94,ZZJPZB5XSF,45,19,take,pearl,coin flower pearl,spin,diver×1,diver×1 pearl×1,,,pearl,无→0,无→0,6→6,,,pearl@2 diver@7
+94,ZZJPZB5XSF,49,21,take,snail,snail candy spades,spin,diver×1 pearl×1,diver×1 pearl×1 snail×1,,,snail,无→0,无→0,6→6,,,diver@4 pearl@11
+94,ZZJPZB5XSF,55,23,take,turtle,turtle void_fruit rarity_capsule,spin,diver×1 pearl×1 snail×1,diver×1 pearl×1 snail×1 turtle×1,,,turtle,无→0,无→0,6→6,,,turtle@5 snail@10 pearl@11
+94,ZZJPZB5XSF,63,27,take,crab,crab dwarf snail,spin,diver×1 pearl×1 snail×1 turtle×1,diver×1 pearl×1 snail×1 turtle×1 crab×1,,,crab,无→0,无→0,6→6,,,pearl@1 turtle@5 crab@9 diver@16
+94,ZZJPZB5XSF,64,28,spin,,,add_tile,diver×1 pearl×1 snail×1 turtle×1 crab×1,diver×1 pearl×1 crab×1,matryoshka_doll_2,snail turtle,diver,13→14,13→14,6→8,,,diver@10 pearl@17 crab@18
+94,ZZJPZB5XSF,71,31,spin,,,add_tile,diver×1 pearl×1 crab×1,diver×1 crab×1,,pearl,diver,16→17,16→17,8→9,,,diver@13
+94,ZZJPZB5XSF,72,31,take,oyster,hex_of_destruction essence_capsule oyster,spin,diver×1 crab×1,diver×1 oyster×1 crab×1,,,oyster,无→0,无→0,9→9,,,oyster@9 diver@13
+94,ZZJPZB5XSF,75,33,spin,,,add_tile,diver×1 oyster×1 crab×1,diver×1 crab×1,,oyster pearl,diver,18→19,18→19,9→11,,,crab@2 diver@9
+94,ZZJPZB5XSF,76,33,take,oyster,chick pearl oyster,spin,diver×1 crab×1,diver×1 oyster×1 crab×1,,,oyster,无→0,无→0,11→11,,,crab@2 oyster@4 diver@9
+94,ZZJPZB5XSF,86,37,spin,,,add_tile,diver×1 oyster×1 crab×1,diver×1 oyster×1,matryoshka_doll_3 matryoshka_doll_4 matryoshka_doll_4,crab,diver,21→22,21→22,11→12,,,diver@1 oyster@17
+94,ZZJPZB5XSF,87,37,take,snail,snail oyster present,spin,diver×1 oyster×1,diver×1 oyster×1 snail×1,,,snail,无→0,无→0,12→12,,,diver@1 snail@12 oyster@17
+94,ZZJPZB5XSF,90,39,spin,,,add_tile,diver×1 oyster×1 snail×1,diver×1 oyster×1,,snail,diver,22→23,22→23,12→13,,,diver@4 oyster@20
+94,ZZJPZB5XSF,94,41,spin,,,add_tile,diver×1 oyster×1,diver×1 pearl×1,big_urn,oyster,diver,24→25,24→25,13→14,,,diver@14
+94,ZZJPZB5XSF,96,42,spin,,,add_tile,diver×1 pearl×1,diver×1,,pearl,diver,25→26,25→26,14→15,,,diver@13
+64,AQG7MA3EHW,13,6,take,mrs_fruit,mrs_fruit shiny_pebble goose,spin,cherry×1,mrs_fruit×1 cherry×1,,,mrs_fruit,无→0,无→0,无→0,,,mrs_fruit@4 cherry@8
+64,AQG7MA3EHW,14,7,spin,,,add_tile,mrs_fruit×1 cherry×1,mrs_fruit×1 cherry×1,,,mrs_fruit,0→1,0→1,0→0,,,mrs_fruit@4 cherry@13
+64,AQG7MA3EHW,15,7,take,coconut_half,milk cultist coconut_half,spin,mrs_fruit×1 cherry×1,mrs_fruit×1 cherry×1 coconut_half×1,,,coconut_half,无→0,无→0,0→0,,,coconut_half@2 mrs_fruit@4 cherry@13
+64,AQG7MA3EHW,16,8,spin,,,add_tile,mrs_fruit×1 cherry×1 coconut_half×1,mrs_fruit×1 coconut_half×1,cherry,,mrs_fruit,1→2,1→2,0→1,,,mrs_fruit@2 coconut_half@14
+64,AQG7MA3EHW,23,11,spin,,,add_tile,mrs_fruit×1 coconut_half×1,mrs_fruit×1,bubble coconut_half,,mrs_fruit,4→5,4→5,1→2,,,mrs_fruit@8
+64,AQG7MA3EHW,34,16,take,coconut,chick coconut ninja,add_item,mrs_fruit×1,mrs_fruit×1 coconut×1,,,coconut,无→0,无→0,2→2,,,mrs_fruit@5 coconut@19
+64,AQG7MA3EHW,36,17,spin,,,add_tile,mrs_fruit×1 coconut×1,mrs_fruit×1 coconut_half×1,coconut coconut_half,,mrs_fruit,10→11,10→11,2→4,,,coconut_half@11 mrs_fruit@13
+64,AQG7MA3EHW,43,20,spin,,,add_tile,mrs_fruit×1 coconut_half×1,mrs_fruit×1,coconut_half,,mrs_fruit,13→14,13→14,4→5,,,mrs_fruit@3
+64,AQG7MA3EHW,65,29,take,coconut,hex_of_tedium hearts coconut,add_item,mrs_fruit×1,mrs_fruit×1 coconut×1,,,coconut,无→0,无→0,5→5,,,mrs_fruit@5
+64,AQG7MA3EHW,77,33,spin,,,add_tile,mrs_fruit×1 coconut×1,mrs_fruit×1 coconut_half×1,coconut coconut_half dud matryoshka_doll_2,,mrs_fruit,23→24,23→24,5→7,,,coconut_half@2 mrs_fruit@19
+64,AQG7MA3EHW,81,35,spin,,,add_tile,mrs_fruit×1 coconut_half×1,mrs_fruit×1,coconut_half gambler,,mrs_fruit,25→26,25→26,7→8,,,mrs_fruit@10
+83,APZN3WYJAY,19,9,take,light_bulb,light_bulb miner magpie,spin,pearl×1,light_bulb×1 pearl×1,,,light_bulb,无→0,无→0,无→无,无→0,,light_bulb@8 pearl@14
+83,APZN3WYJAY,129,52,spin,,,add_item,light_bulb×1,light_bulb×1 pearl×1,,oyster pearl,light_bulb,36→37,36→37,无→无,0→1,,pearl@14 light_bulb@15
+83,APZN3WYJAY,151,61,take,amethyst,card_shark amethyst rain,add_item,light_bulb×1,amethyst×1 light_bulb×1,,,amethyst,无→0,无→0,无→0,1→1,,amethyst@9 light_bulb@19
+83,APZN3WYJAY,153,62,spin,,,add_tile,amethyst×1 light_bulb×1,amethyst×1 light_bulb×1,,,amethyst,0→1,0→1,0→1,1→2,,light_bulb@5 amethyst@10
+83,APZN3WYJAY,155,63,spin,,,add_tile,amethyst×1 light_bulb×1,amethyst×1 light_bulb×1,,,amethyst,1→2,1→2,1→1,2→2,,light_bulb@2 amethyst@13
+83,APZN3WYJAY,157,64,spin,,,add_tile,amethyst×1 light_bulb×1,amethyst×1 light_bulb×1,bubble,,amethyst,2→3,2→3,1→1,2→2,,light_bulb@12 amethyst@14
+83,APZN3WYJAY,159,65,spin,,,add_tile,amethyst×1 light_bulb×1,amethyst×1 light_bulb×1,rarity_capsule,,amethyst,3→4,3→4,1→1,2→2,,light_bulb@2 amethyst@12
+83,APZN3WYJAY,162,66,spin,,,add_tile,amethyst×1 light_bulb×1,amethyst×1 light_bulb×1,,,amethyst,4→5,4→5,1→2,2→3,,amethyst@2 light_bulb@7
+83,APZN3WYJAY,182,73,spin,,,add_tile,amethyst×1 light_bulb×1,amethyst×1 light_bulb×1,,oyster pearl,amethyst,11→12,11→12,2→3,3→5,,amethyst@11 light_bulb@12
+83,APZN3WYJAY,184,74,spin,,,add_tile,amethyst×1 light_bulb×1,amethyst×1,light_bulb,,amethyst,12→13,12→13,3→4,5→无,,amethyst@14
+83,APZN3WYJAY,186,75,spin,,,add_tile,amethyst×1,amethyst×1,,,amethyst,13→14,13→14,4→4,无→无,,amethyst@12
+83,APZN3WYJAY,191,77,take,golden_arrow,golden_arrow present hearts,spin,amethyst×1,amethyst×1 golden_arrow×1,,,golden_arrow,无→0,无→0,4→4,无→无,,amethyst@11
+83,APZN3WYJAY,193,78,take,dame,beer dame owl,spin,amethyst×1 golden_arrow×1,amethyst×1 dame×1 golden_arrow×1,,,dame,无→0,无→0,4→4,无→无,,amethyst@12 golden_arrow@16
+83,APZN3WYJAY,205,83,spin,,,add_tile,amethyst×1 dame×1 golden_arrow×1,amethyst×1 dame×1 golden_arrow×1,,,amethyst,21→22,21→22,6→7,无→无,,amethyst@6 dame@11
+7,BVFK64YJB7,30,14,take,coal,coal gambler shiny_pebble,spin,,coal×1,,,coal,无→0,无→0,无→无,,无→0,coal@18
+7,BVFK64YJB7,73,32,take,coal,coal monkey pearl,spin,coal×1,coal×2,,,coal,"18→0,18","0→0,0",无→无,,"18→0,18",coal@2
+7,BVFK64YJB7,76,34,spin,,,add_tile,coal×2,diamond×1 coal×1,dud dud,,diamond,无→1,无→1,无→0,,"1,19→2",diamond@8 coal@9
+7,BVFK64YJB7,128,51,take,coal,coal crow present,spin,diamond×1 coal×1,diamond×1 coal×2,,,coal,"17→0,17","0→0,0",0→0,,"17→0,17",coal@4 diamond@9
+7,BVFK64YJB7,137,55,spin,,,add_tile,diamond×1 coal×2,diamond×2 coal×1,,,diamond,"20→1,21","20→1,21","0→0,0",,"3,19→4",diamond@8 coal@16 diamond@19
+7,BVFK64YJB7,166,67,take,coal,big_urn d3 coal,spin,diamond×2 coal×1,diamond×2 coal×2,,,coal,"12→0,12","0→0,0","0,0→0,0",,"12→0,12",coal@5 diamond@16
+7,BVFK64YJB7,183,75,spin,,,add_tile,diamond×2 coal×2,diamond×3 coal×1,,,diamond,"18,38→1,19,39","18,38→1,19,39","0,0→0,0,0",,"7,19→8",diamond@2 coal@5 diamond@6 diamond@10
+7,BVFK64YJB7,185,76,spin,,,add_tile,diamond×3 coal×1,diamond×3 coal×1,,,diamond,"1,19,39→2,20,40","1,19,39→2,20,40","0,0,0→0,0,0",,8→9,diamond@2 coal@13 diamond@14 diamond@18
+7,BVFK64YJB7,188,77,take,diamond,coconut diamond hex_of_hoarding,spin,diamond×3 coal×1,diamond×4 coal×1,,,diamond,"3,21,41→0,3,21,41","3,21,41→0,3,21,41","0,0,0→0,0,0,0",,10→10,diamond@1 diamond@4 diamond@9 coal@10 diamond@17

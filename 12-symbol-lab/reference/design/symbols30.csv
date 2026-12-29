@@ -1,0 +1,31 @@
+﻿文中译名,内部ID,稀有度,基础字段,行为节选,原包分组,Symbols表起始行,场景与行号
+硬币,coin,common,1,一层初始盘面之一，基础给1。,piratelikes,482,Reel:587–607
+樱桃,cherry,common,1,初始给1，同时是食物、水果夫人的目标。,plant food fruit fruitlikes farmerlikes,376,Slot Icon:5356–5359
+珍珠,pearl,common,1,初始给1，属于宝石组。,gem archlikes poslikes,1624,Reel:587–607
+花,flower,common,1,初始给1，带有蜜蜂和农夫识别的标签。,plant farmerlikes beelikes,857,Reel:587–607
+猫,cat,common,1,摧毁相邻牛奶，每份额外给9。,organism animal witchlikes raritymod,317,Slot Icon:5006–5011
+狗,dog,common,1,挨到一个或多个合格邻居，本转共多给2。,organism animal funny,716,Slot Icon:4721–4723
+狼,wolf,uncommon,2,有Quigley道具时，基础2另加1。,organism animal night,2252,Item:2838–2840
+赏金猎人,bounty_hunter,common,1,摧毁相邻小偷，通常每个额外给20。,organism human doglikes,237,Slot Icon:4808–4820
+邪教徒,cultist,common,0,每个其他同伴加1，同盘至少三枚再各加1。,organism human doglikes fossillikes counted eachother,558,Slot Icon:4920–4922
+矮人,dwarf,common,1,摧毁相邻匹配饮品，按目标价值的10倍获额外奖励。,organism human doglikes,759,Slot Icon:5134–5140
+赌徒,gambler,common,1,被摧毁时，按累计上盘次数乘2计算额外奖励。,organism human doglikes box,883,Slot Icon:5652–5653
+矿工,miner,common,1,摧毁相邻合格矿物，每个额外给20。,organism human doglikes,1427,Slot Icon:5021–5024
+幼儿,toddler,common,1,摧毁相邻合格目标如糖果，每个额外给6。,organism human doglikes halloween funny,2056,Slot Icon:5012–5016
+忍者,ninja,uncommon,2,能触发相邻狗。第73局的早期搭档。,organism human doglikes counted eachother,1506,Slot Icon:4721–4723
+五面骰,d5,uncommon,0,通常加1至5点。幸运骰子使它取5。,,609,Slot Icon:4745–4753
+老千,card_shark,rare,3,自身基础3，让相邻花色获得百搭效果。,organism human doglikes,304,Slot Icon:5430–5432
+红心,hearts,uncommon,1,相邻红心或方块可互相加1，三枚门槛看全部花色。,suit counted,989,Slot Icon:5373–5385
+方块,diamonds,uncommon,1,与红心同色，也能参与四种花色的总数判断。,suit counted,651,Slot Icon:5373–5385
+梅花,clubs,uncommon,1,相邻黑桃或梅花可互相加1，三枚门槛看全部花色。,suit counted,428,Slot Icon:5360–5372
+黑桃,spades,uncommon,1,与梅花同色，也能参与四种花色的总数判断。,suit counted,1940,Slot Icon:5360–5372
+猴子,monkey,common,1,相邻香蕉、椰子和半颗椰子被它摧毁时，按目标价值的6倍奖励。,organism animal funny,1449,Slot Icon:5230–5232
+椰子,coconut,uncommon,1,摧毁后加入两枚半颗椰子，整颗没有food标签。,plant fruit fruitlikes monkeylikes farmerlikes,455,Slot Icon:5340–5344
+半颗椰子,coconut_half,uncommon,2,猴子和水果夫人都能吃。它也带有food标签。,fruit food fruitlikes monkeylikes,470,Slot Icon:5230–5232、5356–5359
+香蕉,banana,common,1,摧毁后加入一枚香蕉皮。,plant food fruit monkeylikes fruitlikes farmerlikes funny,56,Slot Icon:5248–5249
+香蕉皮,banana_peel,common,1,摧毁相邻小偷，成功后自身也摧毁。,funny,71,Slot Icon:5233–5235
+小偷,thief,uncommon,-1,基础负1。被摧毁时，按累计上盘次数乘4计算额外奖励。,organism human doglikes box robinlikes,2026,Slot Icon:4834–4835
+水果夫人,mrs_fruit,rare,2,每摧毁一枚相邻的合格水果，自身永久加1。,organism human doglikes scaler,1489,Slot Icon:5356–5359
+调酒师,bartender,rare,3,有10%概率添加一种酒类。,organism human doglikes spawner0 darkhumor triggerchance,93,Slot Icon:5144–5146
+女巫,witch,rare,2,使相邻合格目标如猫的收益翻倍。,organism human doglikes fossillikes,2236,Slot Icon:5084–5086
+厌倦诅咒,hex_of_tedium,uncommon,3,降低获得高档候选的机会，也能受仪式蜡烛加成。,hex witchlikes raritymod fossillikes,1085,Slot Icon:5087–5099、Item:2809–2810

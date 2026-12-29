@@ -1,0 +1,23 @@
+﻿规则归属,对象,原作条件,效果摘要,Slot Icon 行号,中文搭配
+dwarf,beer,@dwarflikes,摧毁并按价值兑奖,5139,矮人 × 啤酒
+monkey,banana,@monkeylikes,摧毁并按价值兑奖,5231,猴子 × 香蕉
+toddler,bubble,@toddlerlikes,摧毁后加6,5015,幼儿 × 泡泡
+toddler,candy,@toddlerlikes,摧毁后加6,5015,幼儿 × 糖果
+toddler,present,@toddlerlikes,摧毁后加6,5015,幼儿 × 礼物
+goldfish,bubble,bubble,摧毁后加15,5650,金鱼 × 泡泡
+cat,milk,milk,摧毁后加9,5010,猫 × 牛奶
+mouse,cheese,cheese,摧毁后加20,5052,老鼠 × 奶酪
+miner,ore,@minerlikes,摧毁后加20,5023,矿工 × 矿石
+key,lockbox,@chest,开箱并消耗自身,5339,钥匙 × 锁箱
+light_bulb,pearl,@gem,乘2并累计命中数,5614,灯泡 × 珍珠
+light_bulb,shiny_pebble,@gem,乘2并累计命中数,5614,灯泡 × 闪亮鹅卵石
+bee,flower,@beelikes,乘2并回馈蜜蜂,4861,蜜蜂 × 花
+dog,bounty_hunter,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗 × 赏金猎人
+dog,cultist,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗 × 邪教徒
+dog,dwarf,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗 × 矮人
+dog,gambler,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗 × 赌徒
+dog,miner,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗 × 矿工
+dog,toddler,@doglikes,至少一位相邻，自身合计加 2,4721–4723,狗 × 幼儿
+crab,crab,crab,同行每一只其他螃蟹使它加3，彼此都算。,5345–5349,螃蟹 × 螃蟹
+cultist,cultist,cultist,每名其他邪教徒加1，合计达到3名后每名再加1。,4920–4922,邪教徒 × 邪教徒
+d3,gambler,gambler,掷出 1 可令同盘赌徒自毁,886–914,三面骰 × 赌徒
