@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>首店的 +0，如何打到 392,403 分｜构筑研究手册</title><style>/*STYLE*/</style></head><body>
+<header><div><b><i></i>构筑研究手册　/　01</b><span>BALATRO　 ×　 DICE A MILLION　　实局 · 规则 · 复算</span></div></header>
+<nav><div id="nav"><a href="#start">01　从首店到通关</a><a href="#runs">02　逐手复盘</a><a href="#shops">03　800 家首店</a><a href="#rules">04　发牌规则</a><a href="#dice">05　骰子实局</a><a href="#lib">06　查牌与效果</a><a href="#sources">07　拆解文章与证据</a></div></nav>
+<main>
+<section id="start" class="on">
+<div class="eyebrow">01 / 录像复算　　蓝色牌组 · 18 分 13 秒</div>
+<h1>首店那张 <em>+0</em>，怎么打到 392,403 分？</h1>
+<p class="sub">第一家店只有 $10。玩家先花 $4 让同花立刻多 10 倍率，再花 $4 开包，选了一张当时加 0 的闪示卡。到最终 Boss，第一张已经卖掉，第二张独自贡献 +54 倍率。</p>
+<div class="stamp"><a href="https://www.bilibili.com/video/BV1HgqQYUEbH/?t=80">↗ 原录像 01:20</a><a href="#runs">另两局 · 看发牌记录</a><a href="#shops">比较其他首店</a><a href="#sources">读 16 篇资料</a></div>
+<div class="panel"><div class="dual"><div><div class="eyebrow">动手复算　/　只改变闪示卡的成长</div>
+<div class="num" id="total">392,403</div><div class="scorebar" id="bars"></div><small id="gap"></small></div>
+<div><div class="row space"><label for="rerolls">有效重掷次数</label><b id="mult"></b></div><input type="range" min="0" max="34" value="27" id="rerolls"><div class="row"><button data-r="0">没有成长</button><button data-r="22">进末店前</button><button data-r="27">恢复实局</button></div></div></div></div>
+<p class="muted">拖动滑块，固定决战的牌面、牌型等级和其他小丑。四段代表四手，白线为 300,000 分。27 次来自分数和余额的交叉反推。公开进度条每 5 秒一帧，无法逐一看到 27 次点击。</p>
+<h2>五张牌里，只有一张从首店留到最后</h2>
+<div class="block">
+<div class="trace"><b><a data-t="55">00:55　起手</a></b><div>蓝色牌组多一次出牌，开局 5 手、3 弃、$4。黑桃 Q、10、7、5、4 同花只得 (35 + 36) × 4 = <b>284</b>，还差 16。再打一手方片同花，累计 564。小盲奖励 $3、剩余 3 手各 $1，带 $10 进店。</div></div>
+<div class="trace"><b><a data-t="80">01:20　买当下</a></b><div>货架有叠加态、滑稽小丑。买后者，$10 → $6。只要含同花就 +10 倍率。用起手牌举例，原来的 71 × 4 会变成 <b>71 × 14 = 994</b>。这是同牌对照，之前的 284 不会重算。</div></div>
+<div class="trace"><b><a data-t="90">01:30　买未来</a></b><div>再花 $4 开普通小丑包，从两张里选闪示卡，余 $2。每次商店重掷永久 +2 倍率。到 <a data-t="240">04:00</a>，五槽已满，抽象小丑贡献 +15，一手同花 68 × (14 + <b>4</b> + 15) = 2,244。<a data-t="285">04:45</a> 变为 71 × (14 + <b>6</b> + 15) = 2,485。</div></div>
+<div class="trace"><b><a data-t="480">08:00　养成长</a></b><div>混沌小丑每店送一次免费重掷。<a data-t="485">08:05</a> 货架换了，$21 没动，按钮由 $0 变 $5。<a data-t="495">08:15</a> 又换了一批，$21 → $16，下次 $6。两次共养出永久 <b>+4</b>，同时看到了新商品。</div></div>
+<div class="trace"><b><a data-t="560">09:20　换位置</a></b><div>混沌小丑让位给拉面。<a data-t="580">09:40</a> 滑稽小丑离场，换棒球卡。<a data-t="655">10:55</a> 幻觉换成全息叠加态。<a data-t="815">13:35</a> 至 <a data-t="845">14:05</a> 抽象小丑换成斐波那契。之前的重掷收益留在闪示卡上。</div></div>
+<div class="trace"><b><a data-t="1000">16:40　花光钱</a></b><div>两对 105,159 分反推闪示卡 <b>+44</b>。末店 $37 → $32 → $26 → $19，随后看到升级四条的火星和余款 $9、$0。$5 + 6 + 7 + 8 + 9 的五次重掷和 $2 火星刚好花尽，增量 +10 与终局 <b>+54</b> 一致。后两次的次序靠画面对账推断。</div></div>
+</div>
+<h2>用第二手解出未知量，再拿另外三手验算</h2>
+<p>下面的 C 是筹码，M 是逐张计分之后、独立小丑结算之前的倍率。点时间可回看原录像。滑块只改推算列。</p><div id="finalhands" class="score"></div>
+<div class="formula">单手得分 = 向下取整 [ C × ((M + F) × 1.5 + 10) × 1.95 × 1.5² ]</div>
+<p>棒球卡在每张罕见小丑结算后追加 ×1.5。闪示卡先加 F，再吃第一个 ×1.5。全息叠加态通过版本加 10，拉面此刻 ×1.95，拉面与斐波那契再各触发一次棒球卡。斐波那契对 A、2、3、5、8 的逐张 +8 已计入 M。</p>
+<div class="callout"><b>为什么能反推？</b> 第二手的实机分差是 244,142 − 162,798 = 81,344。代入 C = 180、M = 8，F 只能是 +54 这个非负偶数。五张小丑与四手牌都不变时，F = 0 总计只有 157,491 分。保留一张没成长的闪示卡，仍然享受棒球卡加成。</div>
+<details><summary>展开原录像的 29 组时间点与观察记录</summary><div id="vb"></div></details>
+<h2>这局给我们的三个问题</h2><div class="tri"><div class="block"><span class="tag">现在</span><h3>什么让玩家活过下一关？</h3>同花 +10 的好处可以立刻用上一手复算。玩家有余钱和时间去养一张暂时无用的牌。</div><div class="block"><span class="tag">中间</span><h3>玩家会重复哪一个动作？</h3>刷新本来就能找牌。闪示卡让每次重掷都有确定收益。即使一张都没买，玩家仍能看见成长。</div><div class="block"><span class="tag">最后</span><h3>换掉旧牌后，积累留在哪里？</h3>卖掉混沌，闪示卡仍然 +54。接下来值得购买的东西变成能放大这个数的牌。新牌可以改变目标，玩家不用推倒重来。</div></div>
+<p class="muted">以上是对 5需多言《小丑牌普通通关全流程》的观察和分析。动机属于解读。下一节换成另两局红色牌组金注的录像事件，逐手看发牌与商店。</p><div class="stamp"><a href="#runs">下一节　看玩家留什么、弃什么　→</a></div></section>
+<section id="runs"><div class="eyebrow">02 / 录像事件　　两局红色牌组 · 金注</div><h1>同样开一包，构筑从哪里分叉？</h1><p class="sub">第一局在两家店拿到三张功能不同的小丑。第二局先把槽位填起来，随后卖掉两张，把一次随机复制变成确定结果。每一步都能展开当时识别出的手牌、余额和货架。</p>
+<div class="gridbar" id="pickrun"><button data-run="a">A　两家店，三张小丑</button><button data-run="b">B　从模具到通关</button></div>
+<div class="block"><div class="row space"><b id="rtitle"></b><span class="meta" id="rmeta"></span></div><div class="gridbar" id="jump"></div><div id="rstory" class="callout"></div><div class="row space"><button id="prev">← 上一步</button><label>步骤 <input id="step" type="number" aria-label="记录步骤" min="0" style="width:92px"></label><button id="next">下一步 →</button></div><input type="range" id="walk" min="0" aria-label="浏览全部动作"><div id="event"></div></div>
+<p class="muted">读取 Marco Costa 公开数据的 run_events。画面常捕获在动作发生前，请向后走一步确认持有物和钱。空白可能是未识别，选中标记可能滞后。原始记录有缺帧，保留歧义。跳转按钮只精选关键动作。</p>
+<div id="lessonA"><h2>A　3 次弃牌，实际补了 13 张</h2>
+<p>首手 8 张，保留 ♣J、♣10、♣8，扔掉 5 张。44 张未见里还剩 10 张梅花，一次补 5 张至少中 2 张梅花的概率为 <b>31.67%</b>。偏偏全没中，下一次从 39 张里补 5 张，概率升到 <b>38.12%</b>。这是按均匀无放回抽样算的条件概率，只算凑齐同花。</p>
+<div class="formula">P(至少 2 张) = 1 − [C(N−10,5) + 10 × C(N−10,4)] / C(N,5)</div>
+<p>第三次弃牌前已经有 ♣K、J、10、8、6、5。取前五张就有 (35 + 44) × 4 = 316，已够小盲。玩家仍换掉 3 张，补到 ♣Q，实际出牌推得 <b>332</b>。记录能说明当时还有更优结果可追，无法说明玩家动机。</p>
+<div class="tri"><div class="block"><span class="tag">首店 · 打开包</span><h3>火箭　$4 包内二选一</h3>回合结束给 $1。每击败一次 Boss，之后单次收益再加 $2，当次结算起算。放弃的交易卡能在首次只弃 1 张时毁牌并赚 $3。</div><div class="block"><span class="tag">次店 · 买明牌</span><h3>奸诈小丑　$3</h3>打出的牌含对子时 +50 筹码。两对、葫芦也能触发。买之前第一局已经打过葫芦，但这张牌只作用于之后的手。</div><div class="block"><span class="tag">次店 · 用塔罗</span><h3>审判　$4 包内三选一</h3>在愚者、恶魔、审判中选审判，现场生成抽象小丑。每张小丑 +3 倍率，连本身与火箭也算，所以现在是 +9。</div></div>
+<h3>把 Boss 这手拆到单张</h3><p>「支柱」让本底注已打过的牌失效。♣10、♣8 在小盲用过，这次仍能凑两对，但不给点数。♦4 是多出的第五张。数据集的两张失效标记与出牌历史一致。</p>
+<div class="block"><div class="row"><label><input type="checkbox" id="sly" checked>持有奸诈小丑</label><label><input type="checkbox" id="abstract" checked>持有抽象小丑</label><label><input type="checkbox" id="rocket" checked>持有火箭</label></div><div id="bossmath" class="formula"></div><small>目标 600。按一级两对复算，终分未直接读到。下一条事件是进入底注 2、结算 $11。移除一张牌时，抽象小丑的贡献也随之改变。</small></div></div>
+<div id="lessonB" hidden><h2>B　五槽，为什么卖掉两张以后更强？</h2><div class="block"><div class="row space"><b>只算模具与特里布莱两项</b><span class="tag">固定 5 槽 · 无负片</span></div><div class="gridbar" id="plans"></div><div class="dual"><div id="slots"></div><div><label for="kings">参与计分的 K 或 Q 次数 <b id="kc"></b></label><input type="range" id="kings" min="0" max="5" value="1"><span id="stencil" class="num"></span></div></div><div class="formula" id="stformula"></div><small>每个模具把所有模具也视为空槽。只列这两种小丑的乘数，未加牌型、牌面、额外触发、闪箔等奖励，不能读成实际总分。</small></div>
+<p>第 5 轮碰到 Ankh 时，笑脸、蓝色小丑和永恒模具都可能被复制。均匀选择下，想复制模具的概率是 1/3。先卖掉另两张，收回 $4，目标变成唯一。永恒阻止原件被摧毁，下一帧确实显示两个永恒模具。此时乘数 ×25。</p>
+<p>灵魂给出特里布莱，模具部分降成 ×16。只要一张 K 或 Q 参与计分，16 × 2 = 32 就超过 25。拿马戏团长后模具部分从 16 降至 9，同名牌却能再进池。找到第三张模具后回到 27，四次 K 触发可到 <b>27 × 16 = 432</b>。</p>
+<div class="callout"><b>有一手尤其值得看。</b> 步骤 191 用力量把两张 Q 升成 K，步骤 193 打出五张 K。Q 和 K 在特里布莱眼中都能翻倍，统一点数另有收益，可以从不同点数凑出五条。步骤 257 的最后四条在另一轮，步骤 258 已进入底注 9。</div></div>
+<div class="stamp"><a href="#shops">下一节　这两家店有多典型　→</a></div></section>
+<section id="shops"><div class="eyebrow">03 / 观察统计　　123 段视频 · 800 个首店</div><h1>为什么首店总有小丑可选？</h1>
+<p class="sub">普通货架会落空，第一包提供了另一个入口。800 家店里，70 家两张明牌都没有小丑，但所有 800 家的第一个包都是普通小丑包。开包要花 $4，看到选择不等于免费获得。</p>
+<div class="tri"><div class="block">第一包是普通小丑包<b class="num">800 / 800</b><small>有保底的包位</small></div><div class="block">第二包是任意大小小丑包<b class="num">66 / 800</b><small>普通 44，大型 18，超大 4</small></div><div class="block">首个识别动作是开普通小丑包<b class="num">498 / 800</b><small>62.25% · 不含稍后才打开</small></div></div>
+<h2>明牌、选择和放弃，一起看</h2><div class="row"><select id="deck" aria-label="牌组"></select><select id="stake" aria-label="赌注"></select><select id="face" aria-label="明牌小丑"><option value="">明牌小丑不限</option><option value="0">0 张</option><option value="1">1 张</option><option value="2">2 张</option></select><input id="findshop" type="search" placeholder="找明牌、包内牌或视频编号" aria-label="搜索首店"></div>
+<div id="shopstats"></div><div id="shoplist"></div>
+<details><summary>这 800 家是怎么选出来的？</summary><p>Marco Costa 数据集的 run_events 共 352,147 条事件。按视频和局号分出 1,965 段，980 段识别到商店。首个商店在底注 1 第一轮的有 891 段，结算先于进店且之前无跳盲的 853 段，能识别两明牌、两包、一券的 809 段，结算前余额加奖金等于入店钱的 806 段。排除 6 个挑战后剩 800 段。筛选不要求第一包是什么。</p><p>696 条为金注、92 条白注、1 条黑注、11 条赌注未读到。同一玩家或视频可能出现多次，来自熟练玩家录像。固定两格会排除三格开局。只描述这个样本，不能外推所有玩家，也不能把差异归因于某一因素。</p><p>498 次先开包中，紧邻下一步能读到 2 个小丑候选、余额正好少 $4、明确选中其一或跳过的有 458 次。其中 425 次选牌，33 次跳过。其余 40 次不判。两个同种包并列时无法分辨点击的是哪一个。</p></details>
+<!--TIMING-->
+<h2>为什么过渡牌值得做得很强？</h2><p>在 458 次能复核的二选一中，爆米花出现 17 次，选了 14 次。它刚拿到就 +20 倍率，每轮末减 4。冰淇淋也是 17 次中选 11 次，初始 +100 筹码，每出一手少 5。即使最后都消失，它们也能替成长牌争取时间。样本小，不能用这两组数排强度榜。</p>
+<div class="stamp"><a href="#rules">下一节　看抽样权重与扩池　→</a></div></section>
+<!--MORE-->
+</main><footer><div>独立研究笔记　·　仅讨论机制与数值。录像观察、社区资料与模型推演按节注明。<a href="#sources">来源与许可</a></div></footer>
+<script type="application/json" id="data">/*DATA*/</script><script>/*CODE*/</script></body></html>

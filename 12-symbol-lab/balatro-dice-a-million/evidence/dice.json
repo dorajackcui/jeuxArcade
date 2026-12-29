@@ -1,0 +1,2506 @@
+[
+  {
+    "type": "Dice",
+    "name": "2-faced coin",
+    "effect": "掷出 1 时奇数面 ×2，掷出 2 时偶数面 ×2。实际按奇偶判定。",
+    "src": "https://diceamillion.miraheze.org/wiki/2-faced_coin?oldid=2140",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "5 Volt Die",
+    "effect": "满 5 层充能投出时，桌上每骰额外值 +25。",
+    "src": "https://diceamillion.miraheze.org/wiki/5_Volt_Die?oldid=1134",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Alpha",
+    "effect": "自身面值和额外值都改为扣分，仍受倍率影响。",
+    "src": "https://diceamillion.miraheze.org/wiki/Alpha?oldid=2273",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Dice",
+    "name": "Alphabet Block",
+    "effect": "空白面永久抄录极近处骰子的面。",
+    "src": "https://diceamillion.miraheze.org/wiki/Alphabet_Block?oldid=2164",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Amber",
+    "effect": "自身带倍率，本投每有其他多面骰掷出最高面，自身倍率 +0.05。",
+    "src": "https://diceamillion.miraheze.org/wiki/Amber?oldid=2091",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Amethyst",
+    "effect": "桌上所有骰子 ×1.5。",
+    "src": "https://diceamillion.miraheze.org/wiki/Amethyst?oldid=1997",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Anchor",
+    "effect": "留手时全场 ×2，随后往袋里加一颗空心骰。",
+    "src": "https://diceamillion.miraheze.org/wiki/Anchor?oldid=1892",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Ancient Die",
+    "effect": "满 8 层充能投出时自毁并给一颗随机传说骰。",
+    "src": "https://diceamillion.miraheze.org/wiki/Ancient_Die?oldid=2096",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Angelical Die",
+    "effect": "掷出 1、2 或 3 时，将其他同面骰的值分别设为 111、222、333。",
+    "src": "https://diceamillion.miraheze.org/wiki/Angelical_Die?oldid=2156",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Dice",
+    "name": "Aquarium",
+    "effect": "留手时投一颗鱼骰。投出时自毁并掷 5 颗鱼骰。鱼骰复制桌上随机一骰的值。",
+    "src": "https://diceamillion.miraheze.org/wiki/Aquarium?oldid=2215",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Ascendant Die",
+    "effect": "掷出 3 时，把其他骰子的总值加到自身额外值。关末失去全部额外值。",
+    "src": "https://diceamillion.miraheze.org/wiki/Ascendant_Die?oldid=2300",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Atom Die",
+    "effect": "附近骰子充能 +2，随后自身耗竭。",
+    "src": "https://diceamillion.miraheze.org/wiki/Atom_Die?oldid=2142",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Author's Die",
+    "effect": "复制并重投与它同面的骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Author%27s_Die?oldid=2001",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Beta",
+    "effect": "从总分扣去自身面值。",
+    "src": "https://diceamillion.miraheze.org/wiki/Beta?oldid=2002",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Dice",
+    "name": "Bone Die",
+    "effect": "掷出 6 时获得 Choose face 卡，然后耗竭。",
+    "src": "https://diceamillion.miraheze.org/wiki/Bone_Die?oldid=2036",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Bottle Cap",
+    "effect": "瓶盖只有 1 和 2 两种结果。",
+    "src": "https://diceamillion.miraheze.org/wiki/Bottle_Cap?oldid=2038",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "Bottle of Caps",
+    "effect": "按面值投出等量瓶盖。掷出 15 时自毁，并永久向袋中加入 1 至 15 枚瓶盖。",
+    "src": "https://diceamillion.miraheze.org/wiki/Bottle_of_Caps?oldid=1646",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Carlos's Die",
+    "effect": "全场乘自身面值，掷出 0 则归零。",
+    "src": "https://diceamillion.miraheze.org/wiki/Carlos%27s_Die?oldid=1807",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Casino Die",
+    "effect": "掷出 1 时，其他骰子改成各自的最高面。",
+    "src": "https://diceamillion.miraheze.org/wiki/Casino_Die?oldid=1945",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Cherub's Die",
+    "effect": "每颗附近骰子让自身额外值 +10，随后使它们耗竭。",
+    "src": "https://diceamillion.miraheze.org/wiki/Cherub%27s_Die?oldid=2061",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Copper Die",
+    "effect": "满 3 层充能投出时全场 ×4。",
+    "src": "https://diceamillion.miraheze.org/wiki/Copper_Die?oldid=2062",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Cosmic Die",
+    "effect": "掷出 42 时全场 ×42。",
+    "src": "https://diceamillion.miraheze.org/wiki/Cosmic_Die?oldid=2154",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Dice",
+    "name": "Cupidie",
+    "effect": "附近恰好只有一颗骰子时，自己和它都 ×5。",
+    "src": "https://diceamillion.miraheze.org/wiki/Cupidie?oldid=2201",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "D Diablo",
+    "effect": "桌上每有一颗六面骰，自身获得 ×6。",
+    "src": "https://diceamillion.miraheze.org/wiki/D_Diablo?oldid=1949",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "D10",
+    "effect": "桌上每颗骰子令自身额外值 +2，含自己。",
+    "src": "https://diceamillion.miraheze.org/wiki/D10?oldid=1597",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "D100",
+    "effect": "百面骰，无附加效果。",
+    "src": "https://diceamillion.miraheze.org/wiki/D100?oldid=2003",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "D12",
+    "effect": "极近处骰子按本骰面值获得 1 至 12 额外值，且 ×2。",
+    "src": "https://diceamillion.miraheze.org/wiki/D12?oldid=2004",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "D20",
+    "effect": "面值 1 至 20，无附加效果。",
+    "src": "https://diceamillion.miraheze.org/wiki/D20?oldid=1725",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "D3",
+    "effect": "面值 1 至 3，无附加效果。",
+    "src": "https://diceamillion.miraheze.org/wiki/D3?oldid=1600",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "D4",
+    "effect": "面值 1 至 4，无附加效果。",
+    "src": "https://diceamillion.miraheze.org/wiki/D4?oldid=1601",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "D6",
+    "effect": "面值 1 至 6，无附加效果。",
+    "src": "https://diceamillion.miraheze.org/wiki/D6?oldid=1602",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "D666",
+    "effect": "面值 1 至 666，投出 666 时自毁。",
+    "src": "https://diceamillion.miraheze.org/wiki/D666?oldid=1878",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Dice",
+    "name": "D7",
+    "effect": "附近骰子按本骰面值获得 1 至 7 额外值。",
+    "src": "https://diceamillion.miraheze.org/wiki/D7?oldid=1627",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "D8",
+    "effect": "桌上每有一颗面值至少为 8 的骰子，自身额外值 +8。",
+    "src": "https://diceamillion.miraheze.org/wiki/D8?oldid=1769",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "Dada Die",
+    "effect": "其他与它同面的骰子 ×3。",
+    "src": "https://diceamillion.miraheze.org/wiki/Dada_Die?oldid=2143",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "Dark Matter D4",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Dark_Matter_D4?oldid=2241",
+    "cost": "",
+    "rarity": "",
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Decimal Die",
+    "effect": "各骰的值上调至下一个 10 的倍数，本投均视作偶数。",
+    "src": "https://diceamillion.miraheze.org/wiki/Decimal_Die?oldid=1886",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Dice",
+    "name": "Delta",
+    "effect": "自身面值为附近骰子数量的相反数。",
+    "src": "https://diceamillion.miraheze.org/wiki/Delta?oldid=2141",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Dice",
+    "name": "Diamond Die",
+    "effect": "全场 ×5，掷出 3 时自毁。",
+    "src": "https://diceamillion.miraheze.org/wiki/Diamond_Die?oldid=1742",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Dice",
+    "name": "Dicecoin",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Dicecoin?oldid=2242",
+    "cost": "",
+    "rarity": "",
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Die of Cthulhu",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Die_of_Cthulhu?oldid=2243",
+    "cost": "",
+    "rarity": "",
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Die of Dice",
+    "effect": "投出当前面所示的那种骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Die_of_Dice?oldid=1631",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Die of Fortune",
+    "effect": "掷出 6 时，获得一颗稀有或传说骰的临时副本。",
+    "src": "https://diceamillion.miraheze.org/wiki/Die_of_Fortune?oldid=2133",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "Die of Lament",
+    "effect": "桌面存在即将破碎的骰子时，自身 ×10。",
+    "src": "https://diceamillion.miraheze.org/wiki/Die_of_Lament?oldid=2176",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Double Dice",
+    "effect": "自身乘以内部骰面，两面都参与面值效果判定。",
+    "src": "https://diceamillion.miraheze.org/wiki/Double_Dice?oldid=1606",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Dumbbell",
+    "effect": "固定面 5，自身乘以桌上骰子总数。",
+    "src": "https://diceamillion.miraheze.org/wiki/Dumbbell?oldid=1921",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "E.T. Die",
+    "effect": "储存附近骰子的副本，下次投出时一起掷出。每颗最多存一份。",
+    "src": "https://diceamillion.miraheze.org/wiki/E.T._Die?oldid=2208",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Echo Cube",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Echo_Cube?oldid=2244",
+    "cost": "",
+    "rarity": "",
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Electric Die",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Electric_Die?oldid=2245",
+    "cost": "",
+    "rarity": "",
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Emerald",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Emerald?oldid=2246",
+    "cost": "",
+    "rarity": "",
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Epsilon",
+    "effect": "自身面值为桌上全部额外值之和的相反数。",
+    "src": "https://diceamillion.miraheze.org/wiki/Epsilon?oldid=2090",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Dice",
+    "name": "Even Die",
+    "effect": "只有 2、4、6、8、10、12 六种面值（实录图 17）。",
+    "src": "https://diceamillion.miraheze.org/wiki/Even_Die?oldid=2247",
+    "cost": "",
+    "rarity": "Common",
+    "supplement": [
+      "https://images.steamusercontent.com/ugc/15034816567206944747/22E144797AC23B06BAD70E08FA5053FD3A482C89/"
+    ],
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Even of Dice",
+    "effect": "其他骰子全偶则值 40，否则弃置自身（实录图 7）。1.1 只检查主动投出的骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Even_of_Dice?oldid=2248",
+    "cost": "",
+    "rarity": "Uncommon",
+    "supplement": [
+      "https://images.steamusercontent.com/ugc/13606408554819986204/7B63598D8488D361F4680D933BE38168FEFBF516/",
+      "https://store.steampowered.com/news/app/3430340/view/685264090267911209"
+    ],
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Evil Eye",
+    "effect": "在桌上时骰子不能被弃置或摧毁，投出时自身有 1/3 概率自毁。",
+    "src": "https://diceamillion.miraheze.org/wiki/Evil_Eye?oldid=2064",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Exodie",
+    "effect": "附近骰子额外值翻倍，通常上限 1000。",
+    "src": "https://diceamillion.miraheze.org/wiki/Exodie?oldid=1971",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Fibonacci's Die",
+    "effect": "掷出最高面时，所有面永久上移到斐波那契数列的下一项。",
+    "src": "https://diceamillion.miraheze.org/wiki/Fibonacci%27s_Die?oldid=2268",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Fire Die",
+    "effect": "投后在落点留下火，自身免疫灼烧。",
+    "src": "https://diceamillion.miraheze.org/wiki/Fire_Die?oldid=2048",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "First Dime",
+    "effect": "掷出 1 时给随机卡，否则自毁。",
+    "src": "https://diceamillion.miraheze.org/wiki/First_Dime?oldid=2162",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Foam Die",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Gamma",
+    "effect": "全场除以自身面值。",
+    "src": "https://diceamillion.miraheze.org/wiki/Gamma?oldid=2131",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Dice",
+    "name": "Glass Die",
+    "effect": "桌上全部骰子 ×2，掷出 6 时自毁。",
+    "src": "https://diceamillion.miraheze.org/wiki/Glass_Die?oldid=1633",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Glitched Die",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Golden Die",
+    "effect": "与本骰同面的骰子 ×5。",
+    "src": "https://diceamillion.miraheze.org/wiki/Golden_Die?oldid=2258",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Granite Die",
+    "effect": "面值固定 0，获得的额外值翻倍。",
+    "src": "https://diceamillion.miraheze.org/wiki/Granite_Die?oldid=1634",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Gray Die",
+    "effect": "投满 10 次后自毁，其他方式无法摧毁或变形。",
+    "src": "https://diceamillion.miraheze.org/wiki/Gray_Die?oldid=1913",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "Haunted Die",
+    "effect": "本投每空出一个手位，便生成一颗自身副本。",
+    "src": "https://diceamillion.miraheze.org/wiki/Haunted_Die?oldid=2236",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Hollow Die",
+    "effect": "无得分效果，掷出即自毁。",
+    "src": "https://diceamillion.miraheze.org/wiki/Hollow_Die?oldid=2197",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "Hourglass",
+    "effect": "消耗所有剩余投数，每消耗一投给全场一次 ×2。",
+    "src": "https://diceamillion.miraheze.org/wiki/Hourglass?oldid=1809",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Ice Die",
+    "effect": "降低下一投的投掷力度。",
+    "src": "https://diceamillion.miraheze.org/wiki/Ice_Die?oldid=1987",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Incubus Die",
+    "effect": "每颗附近骰子令本骰面值 +10，随后摧毁它们。",
+    "src": "https://diceamillion.miraheze.org/wiki/Incubus_die?oldid=2231",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Ink Die",
+    "effect": "1.0.14 将印章倍率增量从 +0.2 提高为 +0.5，触发条件未核。",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "supplement": [
+      "https://store.steampowered.com/news/app/3430340/view/499473486646870767"
+    ],
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Iota",
+    "effect": "按面值向袋中加入等量空心骰。",
+    "src": "https://diceamillion.miraheze.org/wiki/Iota?oldid=2049",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Dice",
+    "name": "Iron Die",
+    "effect": "与它同面的骰子 ×3，含自己。",
+    "src": "https://diceamillion.miraheze.org/wiki/Iron_Die?oldid=1636",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Isaac's Die",
+    "effect": "重投掷出最低面的多面骰，可影响自己。掷出 5 时耗竭并增加 1 投。",
+    "src": "https://diceamillion.miraheze.org/wiki/Isaac%27s_Die?oldid=2161",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Ivory Die",
+    "effect": "所掷面对应的印章倍率 +0.2，随后耗竭。",
+    "src": "https://diceamillion.miraheze.org/wiki/Ivory_Die?oldid=2097",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "J.'s Die",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Jacks",
+    "effect": "根据同面骰数量生成更多 Jacks。",
+    "src": "https://diceamillion.miraheze.org/wiki/Jacks?oldid=2237",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Dice",
+    "name": "Jet",
+    "effect": "附近骰子额外触发一次。",
+    "src": "https://diceamillion.miraheze.org/wiki/Jet?oldid=2270",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Dice",
+    "name": "Joined Dice",
+    "effect": "六个面分别为 1、3、12、13、23、31。",
+    "src": "https://diceamillion.miraheze.org/wiki/Joined_Dice?oldid=2304",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Lambda",
+    "effect": "附近骰子失去全部额外值。",
+    "src": "https://diceamillion.miraheze.org/wiki/Lambda?oldid=2030",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Dice",
+    "name": "Lucky 7!",
+    "effect": "掷出 0 时弃置本投其他骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Lucky_7%21?oldid=1920",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Lucky Block",
+    "effect": "随机变成本关已投出过的另一颗骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Lucky_Block?oldid=1980",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Magic 8 Ball",
+    "effect": "将低于 8 的面抬到 8（玩家攻略记载）。",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "Rare",
+    "supplement": [
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3708947050",
+      "https://store.steampowered.com/news/app/3430340/view/509607220045940201"
+    ],
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Magic Scroll",
+    "effect": "随机附魔附近骰子，然后自毁。",
+    "src": "https://diceamillion.miraheze.org/wiki/Magic_Scroll?oldid=2252",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Magic Sponge",
+    "effect": "每吸收一颗附魔骰的附魔，自身面值永久 +20。吸收诅咒则移除诅咒并自毁。",
+    "src": "https://diceamillion.miraheze.org/wiki/Magic_Sponge?oldid=2177",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Magnetic Die",
+    "effect": "吸引桌上物体，充能骰 +1 层充能。",
+    "src": "https://diceamillion.miraheze.org/wiki/Magnetic_Die?oldid=2274",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "Mahjong Tile",
+    "effect": "自身面值等于你拥有的其他所有骰子的额外值总和，含袋内。",
+    "src": "https://diceamillion.miraheze.org/wiki/Mahjong_Tile?oldid=2163",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Marble",
+    "effect": "初值 1，袋内每颗弹珠再 +1。持有越多越易出现，出现机会有 80% 上限。",
+    "src": "https://diceamillion.miraheze.org/wiki/Marble?oldid=2053",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Matryoshka Doll",
+    "effect": "本关每次投出缩小一层，值依次为 2、20、50、100，关末重置。",
+    "src": "https://diceamillion.miraheze.org/wiki/Matryoshka_Doll?oldid=2296",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Megadie",
+    "effect": "全场 ×4，并按自身面值制造等量空心骰。",
+    "src": "https://diceamillion.miraheze.org/wiki/Megadie?oldid=2260",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Mimic Die",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Minidie",
+    "effect": "不占手位，被抽到时再抽一颗。",
+    "src": "https://diceamillion.miraheze.org/wiki/Minidie?oldid=2146",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Mirror Cube",
+    "effect": "满充能投出时，复制除自己外的整手骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Mirror_Cube?oldid=2107",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Mono Token",
+    "effect": "自身价值变为上一投所得的 1%，随后耗竭。",
+    "src": "https://diceamillion.miraheze.org/wiki/Mono_Token?oldid=2291",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Dice",
+    "name": "Moon Marble",
+    "effect": "固定面 2，自身乘以桌上其他骰子的额外值之和。",
+    "src": "https://diceamillion.miraheze.org/wiki/Moon_Marble?oldid=2288",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Dice",
+    "name": "Mystery Gift",
+    "effect": "获得 3 颗至少罕见的随机临时骰，随后耗竭（实录图 5）。",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "Uncommon",
+    "supplement": [
+      "https://images.steamusercontent.com/ugc/9561199643151191090/B831F924C57B310CDC25EDA7B8661D7DE330C1B8/"
+    ],
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Odd Die",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Odd of Dice",
+    "effect": "固定面 31，若其余骰子并非全奇则弃置自身。1.1 只检查主动投出的骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Odd_of_Dice?oldid=2271",
+    "cost": "",
+    "rarity": "Uncommon",
+    "supplement": [
+      "https://store.steampowered.com/news/app/3430340/view/685264090267911209"
+    ]
+  },
+  {
+    "type": "Dice",
+    "name": "Omega",
+    "effect": "附近骰子变为空心骰。",
+    "src": "https://diceamillion.miraheze.org/wiki/Omega?oldid=1919",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Dice",
+    "name": "Omicron",
+    "effect": "掷出火焰面时在落点留下一团火。",
+    "src": "https://diceamillion.miraheze.org/wiki/Omicron?oldid=2284",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Dice",
+    "name": "Ourodie",
+    "effect": "受到范围效果时自毁，手中剩余骰子 ×10。自毁后有 50% 概率回袋。",
+    "src": "https://diceamillion.miraheze.org/wiki/Ourodie?oldid=2232",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Oxidie",
+    "effect": "消耗一次剩余投掷令全场 ×4。若已无剩余投数则无加成。",
+    "src": "https://diceamillion.miraheze.org/wiki/Oxidie?oldid=2016",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Pandora's Box",
+    "effect": "满 8 层充能时全场 ×100，摧毁除自身外此次投出的全部骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Pandora%27s_Box?oldid=2199",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Paper Die",
+    "effect": "桌上留下纸条，提供 +5 额外值（开发者补丁记录）。",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "supplement": [
+      "https://store.steampowered.com/news/app/3430340/view/502832791470211479",
+      "https://store.steampowered.com/news/app/3430340/view/685264090267911209"
+    ],
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Peanut",
+    "effect": "有 1/10 概率裂开并变为 D666。",
+    "src": "https://diceamillion.miraheze.org/wiki/Peanut?oldid=2010",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Pearled D4",
+    "effect": "掷出 4 时 ×8 后耗竭（玩家实录自述）。",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "supplement": [
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3679799517"
+    ],
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Piggydie",
+    "effect": "摧毁后产出硬币，1.1.3 将 Silver Coin 加入该池。",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "supplement": [
+      "https://store.steampowered.com/news/app/3430340/view/698779328450664119"
+    ],
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Piñata",
+    "effect": "掷出 100 至 200，随后自毁。",
+    "src": "https://diceamillion.miraheze.org/wiki/Pi%C3%B1ata?oldid=1944",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Pocket Pencil",
+    "effect": "沿八个方向之一发射光线，碰到光线的骰子 ×6。",
+    "src": "https://diceamillion.miraheze.org/wiki/Pocket_Pencil?oldid=2076",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Pocket TV",
+    "effect": "下一店一格替换为屏幕所示稀有或传说骰。再投改结果，商店刷新会刷掉。",
+    "src": "https://diceamillion.miraheze.org/wiki/Pocket_TV?oldid=1993",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Poker Chip",
+    "effect": "掷出 2 时，下一投手容量 +1。",
+    "src": "https://diceamillion.miraheze.org/wiki/Poker_Chip?oldid=2280",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Porcelain figurine",
+    "effect": "附近骰子 ×2.5，投出后自毁。",
+    "src": "https://diceamillion.miraheze.org/wiki/Porcelain_figurine?oldid=2168",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "Prime Die",
+    "effect": "所有骰子的值上调到下一质数，本投视为质数。",
+    "src": "https://diceamillion.miraheze.org/wiki/Prime_Die?oldid=2277",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Prismatic D4",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Psi",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Psychodie",
+    "effect": "附近每骰按其自身面值获得等量额外值。",
+    "src": "https://diceamillion.miraheze.org/wiki/Psychodie?oldid=2110",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Pyramid",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Red Giant",
+    "effect": "受光环影响时值 +3，免疫灼烧。",
+    "src": "https://diceamillion.miraheze.org/wiki/Red_Giant?oldid=2134",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Rho",
+    "effect": "面值 −1 至 −20。给极近处骰子加随机诅咒，覆盖附魔。",
+    "src": "https://diceamillion.miraheze.org/wiki/Rho?oldid=2200",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Dice",
+    "name": "Rubik's Cube",
+    "effect": "分裂成六块与本骰同面的碎片。",
+    "src": "https://diceamillion.miraheze.org/wiki/Rubik%27s_Cube?oldid=1908",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Ruby",
+    "effect": "本投所有乘数翻倍，可叠加。",
+    "src": "https://diceamillion.miraheze.org/wiki/Ruby?oldid=2220",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Dice",
+    "name": "Sapphire",
+    "effect": "面值固定 25，无附加效果。",
+    "src": "https://diceamillion.miraheze.org/wiki/Sapphire?oldid=1874",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Schrödinger's Die",
+    "effect": "掷出后在 0 和 10 中确定一个面值。",
+    "src": "https://diceamillion.miraheze.org/wiki/Schr%C3%B6dinger%27s_Die?oldid=2130",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "Shattered Die",
+    "effect": "投掷无额外效果。三层的剧情部件依次标价 500、50,000、1,000,000 点。",
+    "src": "https://diceamillion.miraheze.org/wiki/Shattered_Die?oldid=2287",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Dice",
+    "name": "Shirt Button",
+    "effect": "极近处的其他骰子留桌至关末。",
+    "src": "https://diceamillion.miraheze.org/wiki/Shirt_Button?oldid=2249",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Dice",
+    "name": "Shy Die",
+    "effect": "",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Spindown Die",
+    "effect": "初始值 20，每掷一次数值减 1。",
+    "src": "https://diceamillion.miraheze.org/wiki/Spindown_Die?oldid=2188",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Spintop",
+    "effect": "附近骰子 ×2。1.1 改为 1 至 5 的五面骰。",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+    "cost": "",
+    "rarity": "",
+    "supplement": [
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3708947050",
+      "https://store.steampowered.com/news/app/3430340/view/685264090267911209"
+    ],
+    "missingPage": true,
+    "wikiEffectMissing": true
+  },
+  {
+    "type": "Dice",
+    "name": "Static Die",
+    "effect": "掷出时临时变为随机骰，可抽到尚未解锁的种类，之后复原。",
+    "src": "https://diceamillion.miraheze.org/wiki/Static_Die?oldid=2014",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Sudoku",
+    "effect": "每有一颗合格同面骰就给全场一次 ×5，其他 Sudoku 不计。",
+    "src": "https://diceamillion.miraheze.org/wiki/Sudoku?oldid=1639",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Suit Die",
+    "effect": "黑桃将其他面值 1 的骰子设为 10，红桃自身值 11，梅花全场 ×3，方块给其他骰额外值 +6。",
+    "src": "https://diceamillion.miraheze.org/wiki/Suit_Die?oldid=2214",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Surprise Egg",
+    "effect": "掷出 4 时自毁，给一张随机卡。",
+    "src": "https://diceamillion.miraheze.org/wiki/Surprise_Egg?oldid=1640",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "Tainted Coin",
+    "effect": "全场乘以本骰面值，掷出 0 则归零。",
+    "src": "https://diceamillion.miraheze.org/wiki/Tainted_Coin?oldid=2206",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Tau",
+    "effect": "面值大于它的骰子改为 0。",
+    "src": "https://diceamillion.miraheze.org/wiki/Tau?oldid=2099",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Dice",
+    "name": "Tesseract",
+    "effect": "面值为 X 时，有 1/X 概率投出附近骰子的副本。",
+    "src": "https://diceamillion.miraheze.org/wiki/Tesseract?oldid=2022",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Dice",
+    "name": "The Pact",
+    "effect": "负值可被乘算。所有印章倍率 +0.1，随后耗竭。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Pact?oldid=2066",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Theta",
+    "effect": "弃置附近骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Theta?oldid=2089",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Dice",
+    "name": "Time Bomb",
+    "effect": "固定值 50，优先弃置附近其他骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Time_Bomb?oldid=2228",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Time Die",
+    "effect": "本投得分减半，下一投翻倍。",
+    "src": "https://diceamillion.miraheze.org/wiki/Time_Die?oldid=1855",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Translucid D20",
+    "effect": "极近处骰子乘以本骰面值，然后本骰耗竭。",
+    "src": "https://diceamillion.miraheze.org/wiki/Translucid_D20?oldid=1916",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Dice",
+    "name": "Translucid D4",
+    "effect": "附近骰子乘以本骰面值。",
+    "src": "https://diceamillion.miraheze.org/wiki/Translucid_D4?oldid=1934",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Translucid D6",
+    "effect": "极近处骰子乘以本骰面值。",
+    "src": "https://diceamillion.miraheze.org/wiki/Translucid_D6?oldid=2024",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Dice",
+    "name": "Unbalanced Die",
+    "effect": "六个面分别为 1、1、1、1、1、51。",
+    "src": "https://diceamillion.miraheze.org/wiki/Unbalanced_Die?oldid=2185",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Vampire Die",
+    "effect": "先弃置附近骰子，再按其中最高面值乘算其余骰子。早于 Incubus Die 触发。",
+    "src": "https://diceamillion.miraheze.org/wiki/Vampire_Die?oldid=1737",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Dice",
+    "name": "Wind-Up Die",
+    "effect": "满 4 层充能时，额外掷 4 颗随机普通骰和 1 颗随机罕见骰。",
+    "src": "https://diceamillion.miraheze.org/wiki/Wind-Up_Die?oldid=1649",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Dice",
+    "name": "Wooden Die",
+    "effect": "留在手中时额外值 +4。",
+    "src": "https://diceamillion.miraheze.org/wiki/Wooden_Die?oldid=2088",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Dice",
+    "name": "Xi",
+    "effect": "附近骰子的值除以 4。",
+    "src": "https://diceamillion.miraheze.org/wiki/Xi?oldid=2028",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Rings",
+    "name": "_r1ng",
+    "effect": "每关开始随机将袋中一骰提高一档稀有度，最高升到传说。",
+    "src": "https://diceamillion.miraheze.org/wiki/R1ng?oldid=1651",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Rings",
+    "name": "Ace up the finger",
+    "effect": "掷出 6 的骰子给一张随机卡，随后耗竭。",
+    "src": "https://diceamillion.miraheze.org/wiki/Ace_up_the_finger?oldid=1652",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "American Knuckle",
+    "effect": "选一颗已投骰子加重当前面，随后移除本戒指。",
+    "src": "https://diceamillion.miraheze.org/wiki/American_Knuckle?oldid=2301",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Analog Mini-Watch",
+    "effect": "每 6 投全场 ×6。",
+    "src": "https://diceamillion.miraheze.org/wiki/Analog_Mini-Watch?oldid=2150",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Rings",
+    "name": "Asteroid Ring",
+    "effect": "每投产点。每有一骰掷出 1、2 或 3，此戒指的产点值 +1。",
+    "src": "https://diceamillion.miraheze.org/wiki/Asteroid_Ring?oldid=1654",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Aura Ring",
+    "effect": "扩大骰子的范围效果。",
+    "src": "https://diceamillion.miraheze.org/wiki/Aura_Ring?oldid=1655",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Balance Ring",
+    "effect": "面数超过 2 的骰子避开最低面和最高面。",
+    "src": "https://diceamillion.miraheze.org/wiki/Balance_Ring?oldid=2149",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Bandage",
+    "effect": "桌上每骰额外值 +2，黄手 +4。",
+    "src": "https://diceamillion.miraheze.org/wiki/Bandage?oldid=1657",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Bicolor Ring",
+    "effect": "全奇或全偶时全场 ×3。",
+    "src": "https://diceamillion.miraheze.org/wiki/Bicolor_Ring?oldid=1659",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Black Ring",
+    "effect": "手容量 +2，每颗抽到的骰有 50% 概率被隐藏。",
+    "src": "https://diceamillion.miraheze.org/wiki/Black_Ring?oldid=1660",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Blank Ring",
+    "effect": "普通稀有度的骰子 ×5。",
+    "src": "https://diceamillion.miraheze.org/wiki/Blank_Ring?oldid=1661",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Bling Bling",
+    "effect": "商店半价，向上取整，碎骰部件除外。",
+    "src": "https://diceamillion.miraheze.org/wiki/Bling_Bling?oldid=2165",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Blood Ring",
+    "effect": "每投扣 1 分，同时掷出 D666 的机会累加 1 个百分点，成功后归零。",
+    "src": "https://diceamillion.miraheze.org/wiki/Blood_Ring?oldid=1663",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Bubble Wrap",
+    "effect": "每关开始，所有骰子额外值 +5。",
+    "src": "https://diceamillion.miraheze.org/wiki/Bubble_Wrap?oldid=1490",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Cell Ring",
+    "effect": "投掷中每加入一颗额外骰，就多掷一颗它的副本。",
+    "src": "https://diceamillion.miraheze.org/wiki/Cell_Ring?oldid=1738",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Conservative Ring",
+    "effect": "六面骰 ×3。",
+    "src": "https://diceamillion.miraheze.org/wiki/Conservative_Ring?oldid=1731",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Consolation Prize",
+    "effect": "每颗投出自身最低面的多面骰给 10 点。",
+    "src": "https://diceamillion.miraheze.org/wiki/Consolation_Prize?oldid=1243",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Rings",
+    "name": "Cursed Ring",
+    "effect": "全场按桌上最低面值乘算，掷出最低面的骰子归零。零面规则存在版本差异。",
+    "src": "https://diceamillion.miraheze.org/wiki/Cursed_Ring?oldid=1245",
+    "cost": "",
+    "rarity": "Legendary",
+    "supplement": [
+      "https://store.steampowered.com/news/app/3430340/view/502834694432228045"
+    ]
+  },
+  {
+    "type": "Rings",
+    "name": "Deja-Vu Ring",
+    "effect": "本关已投过的骰子 ×2.5。",
+    "src": "https://diceamillion.miraheze.org/wiki/Deja-Vu_Ring?oldid=1551",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Developer",
+    "effect": "面值 1 的骰子值 10。",
+    "src": "https://diceamillion.miraheze.org/wiki/Developer?oldid=2186",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Rings",
+    "name": "Dice Ring",
+    "effect": "每投按袋中每满 10 颗，额外掷一颗 Die of Dice。",
+    "src": "https://diceamillion.miraheze.org/wiki/Dice_Ring?oldid=1696",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Digital Mini-Watch",
+    "effect": "每 4 投，桌上每骰额外值 +8。",
+    "src": "https://diceamillion.miraheze.org/wiki/Digital_Mini-Watch?oldid=1349",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Dog Fang Ring",
+    "effect": "掷出最高面时，该面印章倍率 +0.1，该骰耗竭。",
+    "src": "https://diceamillion.miraheze.org/wiki/Dog_Fang_Ring?oldid=1413",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Donut",
+    "effect": "抽骰超过本回合额度时，手中每骰额外值 +5。",
+    "src": "https://diceamillion.miraheze.org/wiki/Donut?oldid=1521",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Electric Ring",
+    "effect": "骰子获得充能时多得 1 层。",
+    "src": "https://diceamillion.miraheze.org/wiki/Electric_Ring?oldid=1552",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Equity Ring",
+    "effect": "同种骰子总是掷出相同的面。",
+    "src": "https://diceamillion.miraheze.org/wiki/Equity_Ring?oldid=2178",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Rings",
+    "name": "Equivalent Link",
+    "effect": "同面骰有几颗，该组每颗就乘几倍。",
+    "src": "https://diceamillion.miraheze.org/wiki/Equivalent_Link?oldid=1761",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Eraser Ring",
+    "effect": "商店不出普通骰，镀金后也不出罕见骰。",
+    "src": "https://diceamillion.miraheze.org/wiki/Eraser_Ring?oldid=2276",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Even Ring",
+    "effect": "偶数面骰子 ×2。",
+    "src": "https://diceamillion.miraheze.org/wiki/Even_Ring?oldid=1553",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Rings",
+    "name": "Fire Ring",
+    "effect": "点燃随机一骰，然后全场 ×3。",
+    "src": "https://diceamillion.miraheze.org/wiki/Fire_Ring?oldid=2152",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Fishbone Charm",
+    "effect": "投后留在手里的骰子额外值 +4。",
+    "src": "https://diceamillion.miraheze.org/wiki/Fishbone_Charm?oldid=1493",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Rings",
+    "name": "Fission Ring",
+    "effect": "骰子耗竭时额外抽 5 颗，再给手中每骰额外值 +5。",
+    "src": "https://diceamillion.miraheze.org/wiki/Fission_Ring?oldid=1522",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Fool's Gold",
+    "effect": "印章变为金色，增加 0.5 倍率。原印章倍率仍为 1 的面归零。",
+    "src": "https://diceamillion.miraheze.org/wiki/Fool%27s_Gold?oldid=2067",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Rings",
+    "name": "Fractal Ring",
+    "effect": "掷出最高面时再掷一颗副本，副本可以继续触发。",
+    "src": "https://diceamillion.miraheze.org/wiki/Fractal_Ring?oldid=1865",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Rings",
+    "name": "Friendship Ring",
+    "effect": "指定一骰，每关开始必抽到。选定后不能改。",
+    "src": "https://diceamillion.miraheze.org/wiki/Friendship_Ring?oldid=1453",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Fusion Ring",
+    "effect": "每当一骰耗竭，获得一张随机卡。",
+    "src": "https://diceamillion.miraheze.org/wiki/Fusion_Ring?oldid=1454",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Glamorous Ring",
+    "effect": "每关首投全场 ×4。",
+    "src": "https://diceamillion.miraheze.org/wiki/Glamorous_Ring?oldid=1455",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Rings",
+    "name": "Glue Ring",
+    "effect": "印章包必含当前倍率最高的面。",
+    "src": "https://diceamillion.miraheze.org/wiki/Glue_Ring?oldid=1456",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Good Job Sticker",
+    "effect": "所有乘数翻倍。",
+    "src": "https://diceamillion.miraheze.org/wiki/Good_Job_Sticker?oldid=1866",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Rings",
+    "name": "Haste Ring",
+    "effect": "点数超过目标后可跳过剩余投掷。每次跳过令全局倍率 +0.1，初始 ×1。",
+    "src": "https://diceamillion.miraheze.org/wiki/Haste_Ring?oldid=2026",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Hermit's Stone",
+    "effect": "范围半径减半，并额外掷出范围骰的副本。",
+    "src": "https://diceamillion.miraheze.org/wiki/Hermit%27s_Stone?oldid=1690",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Hero's Mark",
+    "effect": "只投一颗时全场 ×4。",
+    "src": "https://diceamillion.miraheze.org/wiki/Hero%27s_Mark?oldid=1695",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Hexagonal Ring",
+    "effect": "每关开始获得一颗随机传说骰的临时副本。",
+    "src": "https://diceamillion.miraheze.org/wiki/Hexagonal_Ring?oldid=1462",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Hoarder Ring",
+    "effect": "每回合候选骰数 +5。",
+    "src": "https://diceamillion.miraheze.org/wiki/Hoarder_Ring?oldid=1555",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Hollow Ring",
+    "effect": "每投额外掷一颗 Hollow Die。",
+    "src": "https://diceamillion.miraheze.org/wiki/Hollow_Ring?oldid=1464",
+    "cost": "",
+    "rarity": "Occult"
+  },
+  {
+    "type": "Rings",
+    "name": "Hungry Ring",
+    "effect": "抽到面为 0 或问号的骰子时再抽 1 颗，可连续触发。",
+    "src": "https://diceamillion.miraheze.org/wiki/Hungry_Ring?oldid=1465",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Illusionist's Wand",
+    "effect": "每次抽完整袋获得一张随机卡。",
+    "src": "https://diceamillion.miraheze.org/wiki/Illusionist%27s_Wand?oldid=1691",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Jewel of Calm",
+    "effect": "每关多 1 投。",
+    "src": "https://diceamillion.miraheze.org/wiki/Jewel_of_Calm?oldid=1470",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Keygen",
+    "effect": "随机改变桌上一颗骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Keygen?oldid=2253",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Knockoff Ring",
+    "effect": "有 10% 机会遇到袋中已有的骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Knockoff_Ring?oldid=1469",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Last Breath",
+    "effect": "每关最后一投全场 ×4。",
+    "src": "https://diceamillion.miraheze.org/wiki/Last_Breath?oldid=1471",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Rings",
+    "name": "Lithium Ring",
+    "effect": "骰子充能时额外值 +9。",
+    "src": "https://diceamillion.miraheze.org/wiki/Lithium_Ring?oldid=1650",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Lucky Ring",
+    "effect": "每次关末奖励有一次免费刷新。",
+    "src": "https://diceamillion.miraheze.org/wiki/Lucky_Ring?oldid=1473",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Lucky Tooth",
+    "effect": "每次购买让此戒指永久增加 3 点产出。",
+    "src": "https://diceamillion.miraheze.org/wiki/Lucky_Tooth?oldid=1475",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Magic Ring",
+    "effect": "附魔骰 ×2。",
+    "src": "https://diceamillion.miraheze.org/wiki/Magic_Ring?oldid=1476",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Mimic",
+    "effect": "初始全场 ×1，每在桌上摧毁一骰，倍率 +0.2。",
+    "src": "https://diceamillion.miraheze.org/wiki/Mimic?oldid=1477",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Mini-AWP",
+    "effect": "主动选择并弃置桌上一骰。",
+    "src": "https://diceamillion.miraheze.org/wiki/Mini-AWP?oldid=1478",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Noble Ring",
+    "effect": "手容量 +1。",
+    "src": "https://diceamillion.miraheze.org/wiki/Noble_Ring?oldid=1480",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Odd Ring",
+    "effect": "奇数面骰子 ×2。",
+    "src": "https://diceamillion.miraheze.org/wiki/Odd_Ring?oldid=1540",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Rings",
+    "name": "One Ring",
+    "effect": "可以掷出 1 的骰子必定掷出 1。",
+    "src": "https://diceamillion.miraheze.org/wiki/One_Ring?oldid=2303",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Rings",
+    "name": "Onion Ring",
+    "effect": "投掷过程中加入的额外骰子额外值 +15。",
+    "src": "https://diceamillion.miraheze.org/wiki/Onion_Ring?oldid=1524",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Parity Interchanger",
+    "effect": "指定一骰，颠倒本投的奇偶判定。",
+    "src": "https://diceamillion.miraheze.org/wiki/Parity_Interchanger?oldid=2202",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Pearl Ring",
+    "effect": "每次获得额外值时再 +2。",
+    "src": "https://diceamillion.miraheze.org/wiki/Pearl_Ring?oldid=1496",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Philatelist's Ring",
+    "effect": "关末奖励改为印章。",
+    "src": "https://diceamillion.miraheze.org/wiki/Philatelist%27s_Ring?oldid=1704",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Platinum Ring",
+    "effect": "每次提升面值倍率时再 +0.2。",
+    "src": "https://diceamillion.miraheze.org/wiki/Platinum_Ring?oldid=1703",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Popular Ring",
+    "effect": "袋中每颗骰子贡献 0.1 倍全局倍率。",
+    "src": "https://diceamillion.miraheze.org/wiki/Popular_Ring?oldid=1499",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Prime Ring",
+    "effect": "质数面骰子 ×3。",
+    "src": "https://diceamillion.miraheze.org/wiki/Prime_Ring?oldid=2299",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Radio Wave",
+    "effect": "投出满充能骰时，额外投一颗副本。",
+    "src": "https://diceamillion.miraheze.org/wiki/Radio_Wave?oldid=1995",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Reinforcement Ring",
+    "effect": "每关开始多抽 10 颗。",
+    "src": "https://diceamillion.miraheze.org/wiki/Reinforcement_Ring?oldid=1508",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Reroll Ring",
+    "effect": "指定一骰重投。",
+    "src": "https://diceamillion.miraheze.org/wiki/Reroll_Ring?oldid=1509",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Rubber Band",
+    "effect": "所有额外值减半并向上取整。桌上骰子得到额外值时，手中一骰也得到同样数值。",
+    "src": "https://diceamillion.miraheze.org/wiki/Rubber_Band?oldid=1510",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Rusty Gear",
+    "effect": "全场 ×4，每回合候选骰数 −4。",
+    "src": "https://diceamillion.miraheze.org/wiki/Rusty_Gear?oldid=1511",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Shiny Ring",
+    "effect": "初始全场 ×1。离开 Boss 店时每剩 1 星，倍率 +0.5。",
+    "src": "https://diceamillion.miraheze.org/wiki/Shiny_Ring?oldid=1504",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Slate Ring",
+    "effect": "初始全场 ×1。每次跳过奖励，倍率 +0.05。",
+    "src": "https://diceamillion.miraheze.org/wiki/Slate_Ring?oldid=1512",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Smiley Medal",
+    "effect": "多面骰掷出最高面时额外值 +8。",
+    "src": "https://diceamillion.miraheze.org/wiki/Smiley_Medal?oldid=1513",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Solar Mini-Watch",
+    "effect": "定期在一投内增加 3 个手位。图鉴记为每 7 投，1.1 补丁改为每 6 投。",
+    "src": "https://diceamillion.miraheze.org/wiki/Solar_Mini-Watch?oldid=1515",
+    "cost": "",
+    "rarity": "Uncommon",
+    "supplement": [
+      "https://store.steampowered.com/news/app/3430340/view/685264090267911209"
+    ]
+  },
+  {
+    "type": "Rings",
+    "name": "Sports Band",
+    "effect": "指定一骰的额外值翻倍，最多增加 1000。",
+    "src": "https://diceamillion.miraheze.org/wiki/Sports_Band?oldid=1517",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Spring",
+    "effect": "主动将桌上一骰弹开。",
+    "src": "https://diceamillion.miraheze.org/wiki/Spring?oldid=1519",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Square Ring",
+    "effect": "每关开始给一张随机卡。",
+    "src": "https://diceamillion.miraheze.org/wiki/Square_Ring?oldid=1247",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Rings",
+    "name": "Stained Chain",
+    "effect": "掷出一颗随机 Boss 骰，再给桌上每骰额外值 +10。",
+    "src": "https://diceamillion.miraheze.org/wiki/Stained_Chain?oldid=2169",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Star Ring",
+    "effect": "星星 +2。",
+    "src": "https://diceamillion.miraheze.org/wiki/Star_Ring?oldid=1502",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Surge Jewel",
+    "effect": "多 3 投，全部得分减半。",
+    "src": "https://diceamillion.miraheze.org/wiki/Surge_Jewel?oldid=1191",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "The Halo",
+    "effect": "骰子被摧毁时，手中每骰额外值 +11。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Halo?oldid=1770",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "The Third Eye",
+    "effect": "将一骰改成自身最高面。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Third_Eye?oldid=1666",
+    "cost": "",
+    "rarity": "Legendary"
+  },
+  {
+    "type": "Rings",
+    "name": "The Tower",
+    "effect": "初始全场 ×1，每次满容量投掷使倍率 +0.1。未满投掷立即重置。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Tower?oldid=1683",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Thorn Ring",
+    "effect": "指定一骰，锁定当前面至关末。",
+    "src": "https://diceamillion.miraheze.org/wiki/Thorn_Ring?oldid=1709",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Treasure Ring",
+    "effect": "稀有和传说骰出现权重 +9。权重值不能直接换算成百分点。",
+    "src": "https://diceamillion.miraheze.org/wiki/Treasure_Ring?oldid=1705",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Ultra Even Ring",
+    "effect": "偶面 ×3，奇面归零。",
+    "src": "https://diceamillion.miraheze.org/wiki/Ultra_Even_Ring?oldid=2148",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Ultra Odd Ring",
+    "effect": "奇面 ×3，偶面归零。",
+    "src": "https://diceamillion.miraheze.org/wiki/Ultra_Odd_Ring?oldid=2147",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Void Ring",
+    "effect": "面值为 0 的骰子 ×5。",
+    "src": "https://diceamillion.miraheze.org/wiki/Void_Ring?oldid=1544",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Voodoo Charm",
+    "effect": "附魔骰 ×4，附魔失效。",
+    "src": "https://diceamillion.miraheze.org/wiki/Voodoo_Charm?oldid=1546",
+    "cost": "",
+    "rarity": "Rare"
+  },
+  {
+    "type": "Rings",
+    "name": "Water Ring",
+    "effect": "将所有骰子推向右侧。",
+    "src": "https://diceamillion.miraheze.org/wiki/Water_Ring?oldid=1981",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Rings",
+    "name": "Wedding Ring",
+    "effect": "每投获得目标点数的 1%，最多 1000 点。",
+    "src": "https://diceamillion.miraheze.org/wiki/Wedding_Ring?oldid=1548",
+    "cost": "",
+    "rarity": "Common"
+  },
+  {
+    "type": "Rings",
+    "name": "Witch's Ring",
+    "effect": "受诅咒骰子 ×5。未附魔骰有 6% 概率带诅咒出现。",
+    "src": "https://diceamillion.miraheze.org/wiki/Witch%27s_Ring?oldid=1693",
+    "cost": "",
+    "rarity": "Uncommon"
+  },
+  {
+    "type": "Cards",
+    "name": "Auto reward",
+    "effect": "地图下一次奖励免投掷、免付点数。",
+    "src": "https://diceamillion.miraheze.org/wiki/Auto_reward?oldid=1225",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Charge",
+    "effect": "手中所有能充能的骰子各充能 +1。",
+    "src": "https://diceamillion.miraheze.org/wiki/Charge?oldid=1065",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Choose face",
+    "effect": "指定一骰下次掷出的面，投出或关末失效。临时复制不继承锁面。",
+    "src": "https://diceamillion.miraheze.org/wiki/Choose_face?oldid=1414",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Clone",
+    "effect": "获得指定骰子的临时副本，继承额外值、附魔、充能，掷出或关末消失。",
+    "src": "https://diceamillion.miraheze.org/wiki/Clone?oldid=1060",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Double Rings",
+    "effect": "下一投让戒指额外触发一次。",
+    "src": "https://diceamillion.miraheze.org/wiki/Double_Rings?oldid=1977",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Draw",
+    "effect": "从袋中抽 5 颗。",
+    "src": "https://diceamillion.miraheze.org/wiki/Draw?oldid=1062",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Enchant",
+    "effect": "随机附魔手中一骰。",
+    "src": "https://diceamillion.miraheze.org/wiki/Enchant?oldid=1075",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Extra roll",
+    "effect": "本关增加 1 投。",
+    "src": "https://diceamillion.miraheze.org/wiki/Extra_roll?oldid=1076",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Invert",
+    "effect": "下一投交换全部骰面的奇偶判定。",
+    "src": "https://diceamillion.miraheze.org/wiki/Invert?oldid=1077",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Multiply",
+    "effect": "手中每骰 ×2，投出或关末失效。",
+    "src": "https://diceamillion.miraheze.org/wiki/Multiply?oldid=1084",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Power Up",
+    "effect": "手中每骰额外值 +8，持续本关。",
+    "src": "https://diceamillion.miraheze.org/wiki/Power_Up?oldid=1085",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Reroll",
+    "effect": "重抽手上骰子或重置正在挑选的物品。",
+    "src": "https://diceamillion.miraheze.org/wiki/Reroll?oldid=1081",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Transform",
+    "effect": "把手中一骰永久变成随机另一骰。",
+    "src": "https://diceamillion.miraheze.org/wiki/Transform?oldid=1082",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Ace of Stars",
+    "effect": "获得 1 星，仅限 Boss 商店。",
+    "src": "https://diceamillion.miraheze.org/wiki/Ace_of_Stars?oldid=2098",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Ace of Wands",
+    "effect": "本次投掷期间桌上骰子免于摧毁和弃置。",
+    "src": "https://diceamillion.miraheze.org/wiki/Ace_of_Wands?oldid=1252",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Black Lotus",
+    "effect": "随机 3 个面各增加 0.2 印章倍率。",
+    "src": "https://diceamillion.miraheze.org/wiki/Black_Lotus?oldid=1096",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Burnt Card",
+    "effect": "摧毁本关投出的所有骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Burnt_Card?oldid=1277",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Business Card",
+    "effect": "关末全部骰子保留额外值。",
+    "src": "https://diceamillion.miraheze.org/wiki/Business_Card?oldid=1100",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Gift Card",
+    "effect": "从袋中指定并抽取一骰。",
+    "src": "https://diceamillion.miraheze.org/wiki/Gift_Card?oldid=1202",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Golden Ticket",
+    "effect": "随机摧毁一枚戒指，将另一枚镀金。只有一枚时仅摧毁。",
+    "src": "https://diceamillion.miraheze.org/wiki/Golden_Ticket?oldid=1204",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Love Card",
+    "effect": "本投每骰有 50% 概率投后回手。",
+    "src": "https://diceamillion.miraheze.org/wiki/Love_Card?oldid=1104",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Resurrect",
+    "effect": "将桌上最后摧毁的骰子放回袋中，保留附魔和额外值。",
+    "src": "https://diceamillion.miraheze.org/wiki/Resurrect?oldid=1196",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Sealed Letter",
+    "effect": "最高印章倍率的面再 +0.4，并列随机选一。",
+    "src": "https://diceamillion.miraheze.org/wiki/Sealed_Letter?oldid=1851",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "Shadow Glass",
+    "effect": "永久复制手中一骰，原件与副本皆受诅咒。副本洗入袋中。",
+    "src": "https://diceamillion.miraheze.org/wiki/Shadow_Glass?oldid=1946",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "The Star",
+    "effect": "指定一骰，按其最高面值增加等量额外值。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Star?oldid=1117",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Cards",
+    "name": "White Card",
+    "effect": "将全部骰子永久随机变形，仅可在关外使用。",
+    "src": "https://diceamillion.miraheze.org/wiki/White_Card?oldid=1118",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Hands",
+    "name": "White Hand",
+    "effect": "白手每关 5 投，每轮 8 选至多 5。起始 8 颗 D3、5 颗 D4，带 Reroll。",
+    "src": "https://diceamillion.miraheze.org/wiki/White_Hand?oldid=1685",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Hands",
+    "name": "Red Hand",
+    "effect": "红手每关 5 投，每轮 7 选至多 5。起始 8 枚瓶盖，商店打七五折。",
+    "src": "https://diceamillion.miraheze.org/wiki/Red_Hand?oldid=1888",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Hands",
+    "name": "Green Hand",
+    "effect": "绿手每关 4 投，每轮 10 选至多 7，起始 30 颗 D6。",
+    "src": "https://diceamillion.miraheze.org/wiki/Green_Hand?oldid=2167",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Hands",
+    "name": "Purple Hand",
+    "effect": "紫手每关 6 投，容量 3，卡槽较多，更易找到附魔骰。图鉴对候选数记载不一致。",
+    "src": "https://diceamillion.miraheze.org/wiki/Purple_Hand?oldid=1986",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Hands",
+    "name": "Blue Hand",
+    "effect": "蓝手每关 5 投，每轮 8 选至多 4，最多持有 12 枚戒指。开局有普通戒指，稀有戒指出现机会更高。",
+    "src": "https://diceamillion.miraheze.org/wiki/Blue_Hand?oldid=1759",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Hands",
+    "name": "Yellow Hand",
+    "effect": "黄手每关 1 投，每轮 10 选至多 5，额外值翻倍，可在商店购买投数。",
+    "src": "https://diceamillion.miraheze.org/wiki/Yellow_Hand?oldid=2079",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Hands",
+    "name": "Pale Hand",
+    "effect": "苍白手每关 5 投，每轮 8 选至多 5。每关失去全部点数，按收益增加印章倍率。",
+    "src": "https://diceamillion.miraheze.org/wiki/Pale_Hand?oldid=2144",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Hands",
+    "name": "Bicolor Hand",
+    "effect": "双色手每关 5 投，每轮 6 选至多 6。必须全奇或全偶，否则弃置桌上全部骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Bicolor_Hand?oldid=2250",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Hands",
+    "name": "Static Hand",
+    "effect": "静电手每关 5 投，每轮 8 选至多 5。随机起始 10 颗普通骰和 5 颗至少罕见的骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/Static_Hand?oldid=2285",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Hands",
+    "name": "Black Hand",
+    "effect": "黑手每关 6 投，每轮 8 选至多 4。投出神秘骰提高全局倍率，每投及每颗留手神秘骰降低倍率。",
+    "src": "https://diceamillion.miraheze.org/wiki/Black_Hand?oldid=2058",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Hands",
+    "name": "Hollow Hand",
+    "effect": "空心手每关 5 投，每轮 8 选至多 5。骰子投出即毁，可用碎片锻造副本，禁用永恒附魔。",
+    "src": "https://diceamillion.miraheze.org/wiki/Hollow_Hand?oldid=2269",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Hands",
+    "name": "Cyan Hand",
+    "effect": "青手每关 8 投，每轮 12 选 1。按形状序列连击，符合要求的骰子留桌。",
+    "src": "https://diceamillion.miraheze.org/wiki/Cyan_Hand?oldid=2192",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Blackout",
+    "effect": "掷出前只见轮廓，名称、附魔及额外值均隐藏。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Blackout?oldid=2031",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Capricious",
+    "effect": "投出后骰子停用，直至击败本 Boss，复制体例外。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Capricious?oldid=2035",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Cautious",
+    "effect": "额外值改为扣分，每投手中骰的额外值 +1。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Cautious?oldid=2033",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Copycat",
+    "effect": "同面骰有几颗，该组每颗就除以几。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Copycat?oldid=2102",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Dusty",
+    "effect": "投出的每颗骰子会弃掉贴近自己的其他骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Dusty?oldid=2145",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Envious",
+    "effect": "掷出自身最高面的多面骰被弃置。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Envious?oldid=2265",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Even",
+    "effect": "偶数面 ×2，奇数面归零。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Even?oldid=2093",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Frost",
+    "effect": "全部骰子冻结在各自最低面。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Frost?oldid=2105",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Glutton",
+    "effect": "未满手投掷时得分归零，留在手中的骰子耗竭。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Glutton?oldid=2283",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Greedy",
+    "effect": "目标点数翻倍。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Greedy?oldid=2112",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Heretic",
+    "effect": "袋中每颗附魔骰令倍率降低 10%，最多降低 80%。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Heretic?oldid=2100",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Hermit",
+    "effect": "范围效果缩至最小，充能骰无法充能。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Hermit?oldid=2113",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Hollow",
+    "effect": "每投往袋里加入 2 颗空心骰。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Hollow?oldid=2114",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Modest",
+    "effect": "每回合停用一半戒指，数量向上取整，目标会变。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Modest?oldid=2115",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Negative",
+    "effect": "大于等于 3 的乘数减半，过关门槛为基础值的 0.75 倍。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Negative?oldid=2116",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Odd",
+    "effect": "奇数面 ×2，偶数面归零，0 不参与奇偶判定。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Odd?oldid=2281",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Patient",
+    "effect": "一半骰子停用，数量向上取整，投过才恢复。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Patient?oldid=2117",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Pyro",
+    "effect": "每回合在桌上加一团火，灼烧附近骰子。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Pyro?oldid=2118",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Serpentine",
+    "effect": "从第二投开始，每隔一投全场归零。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Serpentine?oldid=2119",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Sixth",
+    "effect": "大于 6 的面改成扣分，目标为基础值的 0.8 倍。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Sixth?oldid=2120",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Sloth",
+    "effect": "每轮少抽 3 颗，少 1 投。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Sloth?oldid=2121",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Starving",
+    "effect": "手容量 −1，抽取数每回合递减 1，最低 1 颗。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Starving?oldid=1853",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Witch",
+    "effect": "随机指定 1 至 6 中的一面。下一投若未掷出，给一颗已投骰施加诅咒。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Witch?oldid=2122",
+    "cost": "",
+    "rarity": ""
+  },
+  {
+    "type": "Bosses",
+    "name": "The Boss",
+    "effect": "对手随投掷骰，共 6 格生命。每次达标扣 1 格并恢复投数，后期叠加其他 Boss 效果。",
+    "src": "https://diceamillion.miraheze.org/wiki/The_Boss?oldid=2275",
+    "cost": "",
+    "rarity": ""
+  }
+]

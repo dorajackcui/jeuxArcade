@@ -10,11 +10,17 @@ jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试�
 
 [**风格迁移手记**](13-lanting/README.md) · [进入系列](13-lanting/index.html) · [四景校样台](13-lanting/lab.html) · [场景美术 Skill](.agents/skills/lanting-art/SKILL.md)
 
-## 12 · 《幸运房东》构筑设计研究
+## 12 · 构筑游戏研究
 
-为下一个构筑 Demo 留下的设计依据。从 43 种普通符号出发，查 145 种候选的用途、12 期发牌与交租概率，再用 100 局 AI 操作记录核对首次触发和后期转向。附可调参数、离线图谱和 Python 复算脚本。
+把三款游戏放在一起看。每轮能看到哪些选项？选中的东西什么时候生效？位置满了以后，玩家还会换掉什么？
 
-[**设计与数据总览**](12-symbol-lab/reference/) · [43 枚逐项拆解](12-symbol-lab/reference/common43/guide.md) · [概率与公式](12-symbol-lab/reference/probability/) · [早期交互教程](12-symbol-lab/)
+| 学习对象 | 研究入口 | 可以复核的记录 |
+| --- | --- | --- |
+| 幸运房东 · Luck be a Landlord | [43 种普通符号](12-symbol-lab/reference/common43/guide.md) · [概率与租金](12-symbol-lab/reference/probability/) | [100 局首租实验](12-symbol-lab/reference/first-rent/) |
+| 小丑牌 · Balatro | [从首店到通关](12-symbol-lab/balatro-dice-a-million/evidence/Balatro.md) · [150 张小丑与其他效果](12-symbol-lab/balatro-dice-a-million/evidence/Balatro-catalog.csv) | [800 个首店](12-symbol-lab/balatro-dice-a-million/evidence/first800.csv) |
+| 一掷百万 · Dice A Million | [投掷与商店](12-symbol-lab/balatro-dice-a-million/evidence/DiceAMillion.md) · [骰子、戒指与卡牌](12-symbol-lab/balatro-dice-a-million/evidence/DiceAMillion-catalog.csv) | [逐图观察](12-symbol-lab/balatro-dice-a-million/evidence/DiceAMillion-runs.csv) |
+
+[**研究总目录**](12-symbol-lab/) · [小丑牌与一掷百万交互手册、数据及复算方法](12-symbol-lab/balatro-dice-a-million/) · [幸运房东设计与数据总览](12-symbol-lab/reference/)
 
 ## 11 · 点钞机 K-100
 

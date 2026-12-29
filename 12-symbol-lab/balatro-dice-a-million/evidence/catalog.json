@@ -1,0 +1,6190 @@
+[
+ {
+  "type": "小丑牌",
+  "name": "Joker",
+  "effect": "倍率 +4。",
+  "src": "https://balatrowiki.org/w/Joker",
+  "game": "B",
+  "cn": "小丑",
+  "cost": "$2",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Greedy Joker",
+  "effect": "每张参与计分的方片使倍率 +3。",
+  "src": "https://balatrowiki.org/w/Greedy_Joker",
+  "game": "B",
+  "cn": "贪婪小丑",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Lusty Joker",
+  "effect": "每张参与计分的红桃使倍率 +3。",
+  "src": "https://balatrowiki.org/w/Lusty_Joker",
+  "game": "B",
+  "cn": "色欲小丑",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Wrathful Joker",
+  "effect": "每张参与计分的黑桃使倍率 +3。",
+  "src": "https://balatrowiki.org/w/Wrathful_Joker",
+  "game": "B",
+  "cn": "愤怒小丑",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Gluttonous Joker",
+  "effect": "每张参与计分的梅花使倍率 +3。",
+  "src": "https://balatrowiki.org/w/Gluttonous_Joker",
+  "game": "B",
+  "cn": "暴食小丑",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Jolly Joker",
+  "effect": "打出的牌中含对子时，倍率 +8。",
+  "src": "https://balatrowiki.org/w/Jolly_Joker",
+  "game": "B",
+  "cn": "开心小丑",
+  "cost": "$3",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Zany Joker",
+  "effect": "打出的牌中含三条时，倍率 +12。",
+  "src": "https://balatrowiki.org/w/Zany_Joker",
+  "game": "B",
+  "cn": "古怪小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Mad Joker",
+  "effect": "打出的牌中含两对时，倍率 +10。",
+  "src": "https://balatrowiki.org/w/Mad_Joker",
+  "game": "B",
+  "cn": "疯狂小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Crazy Joker",
+  "effect": "打出的牌中含顺子时，倍率 +12。",
+  "src": "https://balatrowiki.org/w/Crazy_Joker",
+  "game": "B",
+  "cn": "狂野小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Droll Joker",
+  "effect": "打出的牌中含同花时，倍率 +10。",
+  "src": "https://balatrowiki.org/w/Droll_Joker",
+  "game": "B",
+  "cn": "滑稽小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Sly Joker",
+  "effect": "打出的牌中含对子时，筹码 +50。",
+  "src": "https://balatrowiki.org/w/Sly_Joker",
+  "game": "B",
+  "cn": "奸诈小丑",
+  "cost": "$3",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Wily Joker",
+  "effect": "打出的牌中含三条时，筹码 +100。",
+  "src": "https://balatrowiki.org/w/Wily_Joker",
+  "game": "B",
+  "cn": "狡猾小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Clever Joker",
+  "effect": "打出的牌中含两对时，筹码 +80。",
+  "src": "https://balatrowiki.org/w/Clever_Joker",
+  "game": "B",
+  "cn": "聪敏小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Devious Joker",
+  "effect": "打出的牌中含顺子时，筹码 +100。",
+  "src": "https://balatrowiki.org/w/Devious_Joker",
+  "game": "B",
+  "cn": "阴险小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Crafty Joker",
+  "effect": "打出的牌中含同花时，筹码 +80。",
+  "src": "https://balatrowiki.org/w/Crafty_Joker",
+  "game": "B",
+  "cn": "精明小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Half Joker",
+  "effect": "一次打出不超过 3 张牌时，倍率 +20。",
+  "src": "https://balatrowiki.org/w/Half_Joker",
+  "game": "B",
+  "cn": "半张小丑",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Joker Stencil",
+  "effect": "倍率乘以空小丑槽数。所有模具小丑也算空槽，例如 5 槽只放两张模具时共 ×25。",
+  "src": "https://balatrowiki.org/w/Joker_Stencil",
+  "game": "B",
+  "cn": "模具小丑",
+  "cost": "$8",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Four Fingers",
+  "effect": "用 4 张牌即可组成顺子或同花。",
+  "src": "https://balatrowiki.org/w/Four_Fingers",
+  "game": "B",
+  "cn": "四指",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Mime",
+  "effect": "所有留在手中的牌的持有效果额外触发 1 次。",
+  "src": "https://balatrowiki.org/w/Mime",
+  "game": "B",
+  "cn": "哑剧演员",
+  "cost": "$5",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "On Held",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Credit Card",
+  "effect": "允许透支，余额最低可到 −$20。",
+  "src": "https://balatrowiki.org/w/Credit_Card",
+  "game": "B",
+  "cn": "信用卡",
+  "cost": "$1",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Ceremonial Dagger",
+  "effect": "选择盲注时摧毁右邻小丑，永久增加其卖价 2 倍的倍率加成，初始 +0。",
+  "src": "https://balatrowiki.org/w/Ceremonial_Dagger",
+  "game": "B",
+  "cn": "仪式匕首",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Banner",
+  "effect": "每剩 1 次弃牌，筹码 +30。",
+  "src": "https://balatrowiki.org/w/Banner",
+  "game": "B",
+  "cn": "旗帜",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Mystic Summit",
+  "effect": "没有剩余弃牌次数时，倍率 +15。",
+  "src": "https://balatrowiki.org/w/Mystic_Summit",
+  "game": "B",
+  "cn": "神秘之峰",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Marble Joker",
+  "effect": "每次选择盲注时向牌组加入 1 张石头牌。",
+  "src": "https://balatrowiki.org/w/Marble_Joker",
+  "game": "B",
+  "cn": "大理石小丑",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "On Blind Select",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Loyalty Card",
+  "effect": "每打出 6 手，第 6 手倍率 ×4，跨回合累计。",
+  "src": "https://balatrowiki.org/w/Loyalty_Card",
+  "game": "B",
+  "cn": "积分卡",
+  "cost": "$5",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "8 Ball",
+  "effect": "每张 8 计分时有 1/4 概率生成 1 张塔罗牌，需有空位。",
+  "src": "https://balatrowiki.org/w/8_Ball",
+  "game": "B",
+  "cn": "八号球",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Misprint",
+  "effect": "每手随机获得 +0 至 +23 倍率。",
+  "src": "https://balatrowiki.org/w/Misprint",
+  "game": "B",
+  "cn": "印错小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Dusk",
+  "effect": "本回合最后一次出牌时，每张计分牌额外触发 1 次。",
+  "src": "https://balatrowiki.org/w/Dusk",
+  "game": "B",
+  "cn": "黄昏",
+  "cost": "$5",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Raised Fist",
+  "effect": "取留在手中点数最低的牌，将其点值的 2 倍加到倍率上。J、Q、K 算 10，A 算 11。",
+  "src": "https://balatrowiki.org/w/Raised_Fist",
+  "game": "B",
+  "cn": "致胜之拳",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Held",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Chaos the Clown",
+  "effect": "每次进商店可免费刷新 1 次。",
+  "src": "https://balatrowiki.org/w/Chaos_the_Clown",
+  "game": "B",
+  "cn": "混沌小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Fibonacci",
+  "effect": "每张参与计分的 A、2、3、5 或 8 使倍率 +8。",
+  "src": "https://balatrowiki.org/w/Fibonacci",
+  "game": "B",
+  "cn": "斐波那契",
+  "cost": "$8",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Steel Joker",
+  "effect": "根据整副牌中的钢铁牌数 n，倍率 ×(1 + 0.2n)。",
+  "src": "https://balatrowiki.org/w/Steel_Joker",
+  "game": "B",
+  "cn": "钢铁小丑",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": "当前牌组中有钢铁牌。"
+ },
+ {
+  "type": "小丑牌",
+  "name": "Scary Face",
+  "effect": "每张参与计分的人头牌使筹码 +30。",
+  "src": "https://balatrowiki.org/w/Scary_Face",
+  "game": "B",
+  "cn": "恐怖面孔",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Abstract Joker",
+  "effect": "每持有 1 张小丑牌，倍率 +3，包括本牌。",
+  "src": "https://balatrowiki.org/w/Abstract_Joker",
+  "game": "B",
+  "cn": "抽象小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Delayed Gratification",
+  "effect": "若本回合未弃牌，回合结束时每剩 1 次弃牌赚 $2。",
+  "src": "https://balatrowiki.org/w/Delayed_Gratification",
+  "game": "B",
+  "cn": "延迟满足",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Hack",
+  "effect": "每张参与计分的 2、3、4 或 5 额外触发 1 次。",
+  "src": "https://balatrowiki.org/w/Hack",
+  "game": "B",
+  "cn": "烂脱口秀演员",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Pareidolia",
+  "effect": "所有扑克牌均视为人头牌。",
+  "src": "https://balatrowiki.org/w/Pareidolia",
+  "game": "B",
+  "cn": "幻视",
+  "cost": "$5",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Gros Michel",
+  "effect": "倍率 +15。每回合结束时有 1/6 概率自毁。",
+  "src": "https://balatrowiki.org/w/Gros_Michel",
+  "game": "B",
+  "cn": "大麦克香蕉",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": "本局大麦克香蕉尚未因自身效果灭绝。"
+ },
+ {
+  "type": "小丑牌",
+  "name": "Even Steven",
+  "effect": "每张参与计分的 2、4、6、8 或 10 使倍率 +4。",
+  "src": "https://balatrowiki.org/w/Even_Steven",
+  "game": "B",
+  "cn": "偶数史蒂文",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Odd Todd",
+  "effect": "每张参与计分的 A、3、5、7 或 9 使筹码 +31。",
+  "src": "https://balatrowiki.org/w/Odd_Todd",
+  "game": "B",
+  "cn": "奇数托德",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Scholar",
+  "effect": "每张 A 计分时，筹码 +20 且倍率 +4。",
+  "src": "https://balatrowiki.org/w/Scholar",
+  "game": "B",
+  "cn": "学者",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Business Card",
+  "effect": "每张人头牌计分时有 1/2 概率赚 $2。",
+  "src": "https://balatrowiki.org/w/Business_Card",
+  "game": "B",
+  "cn": "名片",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Supernova",
+  "effect": "倍率加上本局打出当前牌型的累计次数，含本手。",
+  "src": "https://balatrowiki.org/w/Supernova",
+  "game": "B",
+  "cn": "超新星",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Ride the Bus",
+  "effect": "每连续打出 1 手没有人头牌计分的牌，倍率加成累积 +1。有人头牌计分时清零。",
+  "src": "https://balatrowiki.org/w/Ride_the_Bus",
+  "game": "B",
+  "cn": "搭乘巴士",
+  "cost": "$6",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Mixed",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Space Joker",
+  "effect": "每次出牌有 1/4 概率使所打牌型升 1 级。",
+  "src": "https://balatrowiki.org/w/Space_Joker",
+  "game": "B",
+  "cn": "太空小丑",
+  "cost": "$5",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "On Played",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Egg",
+  "effect": "每回合结束时，本牌卖价增加 $3。",
+  "src": "https://balatrowiki.org/w/Egg",
+  "game": "B",
+  "cn": "鸡蛋",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Burglar",
+  "effect": "选择盲注时，本回合出牌次数 +3，失去全部弃牌次数。",
+  "src": "https://balatrowiki.org/w/Burglar",
+  "game": "B",
+  "cn": "窃贼",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "On Blind Select",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Blackboard",
+  "effect": "若留在手中的牌全是黑桃或梅花，倍率 ×3。",
+  "src": "https://balatrowiki.org/w/Blackboard",
+  "game": "B",
+  "cn": "黑板",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Runner",
+  "effect": "每次打出的牌中含顺子，本牌永久增加 15 筹码，初始 +0。",
+  "src": "https://balatrowiki.org/w/Runner",
+  "game": "B",
+  "cn": "跑步选手",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Mixed",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Ice Cream",
+  "effect": "初始筹码 +100，每打出 1 手后加成减少 5。",
+  "src": "https://balatrowiki.org/w/Ice_Cream",
+  "game": "B",
+  "cn": "冰淇淋",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "DNA",
+  "effect": "若本回合首次只打出 1 张牌，向牌组永久加入 1 张复制牌，并将其抽入手中。",
+  "src": "https://balatrowiki.org/w/DNA",
+  "game": "B",
+  "cn": "DNA",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Available from start.",
+  "phase": "On Played",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Splash",
+  "effect": "打出的每一张牌都参与计分。",
+  "src": "https://balatrowiki.org/w/Splash",
+  "game": "B",
+  "cn": "飞溅",
+  "cost": "$3",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Blue Joker",
+  "effect": "牌堆中每剩 1 张尚未抽出的牌，筹码 +2。",
+  "src": "https://balatrowiki.org/w/Blue_Joker",
+  "game": "B",
+  "cn": "蓝色小丑",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Sixth Sense",
+  "effect": "若本回合首次仅打出 1 张 6，摧毁它并生成 1 张幻灵牌，生成需有空位。",
+  "src": "https://balatrowiki.org/w/Sixth_Sense",
+  "game": "B",
+  "cn": "第六感",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Constellation",
+  "effect": "初始倍率 ×1，每使用 1 张星球牌，本牌的乘数增加 0.1。",
+  "src": "https://balatrowiki.org/w/Constellation",
+  "game": "B",
+  "cn": "星座",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Hiker",
+  "effect": "每张参与计分的扑克牌在计分时永久增加 5 筹码。",
+  "src": "https://balatrowiki.org/w/Hiker",
+  "game": "B",
+  "cn": "徒步者",
+  "cost": "$5",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Faceless Joker",
+  "effect": "一次弃掉至少 3 张人头牌，赚 $5。",
+  "src": "https://balatrowiki.org/w/Faceless_Joker",
+  "game": "B",
+  "cn": "无面小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Discard",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Green Joker",
+  "effect": "初始倍率 +0。每次出牌加成增加 1，每次弃牌减少 1，最低为 0。",
+  "src": "https://balatrowiki.org/w/Green_Joker",
+  "game": "B",
+  "cn": "绿色小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Mixed",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Superposition",
+  "effect": "若打出的牌中含顺子且有 A 参与计分，生成 1 张塔罗牌，需有空位。",
+  "src": "https://balatrowiki.org/w/Superposition",
+  "game": "B",
+  "cn": "叠加态",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "To Do List",
+  "effect": "每次打出指定牌型赚 $4。每回合结束时更换目标。",
+  "src": "https://balatrowiki.org/w/To_Do_List",
+  "game": "B",
+  "cn": "待办清单",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Played",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Cavendish",
+  "effect": "倍率 ×3。每回合结束时有 1/1000 概率自毁。",
+  "src": "https://balatrowiki.org/w/Cavendish",
+  "game": "B",
+  "cn": "卡文迪什",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": "本局大麦克香蕉已因自身效果灭绝。"
+ },
+ {
+  "type": "小丑牌",
+  "name": "Card Sharp",
+  "effect": "若本回合之前已打出过同一牌型，本手倍率 ×3。",
+  "src": "https://balatrowiki.org/w/Card_Sharp",
+  "game": "B",
+  "cn": "老千小丑",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Red Card",
+  "effect": "每次在已打开的补充包中选择跳过，本牌倍率加成永久增加 3，初始 +0。",
+  "src": "https://balatrowiki.org/w/Red_Card",
+  "game": "B",
+  "cn": "红牌",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Madness",
+  "effect": "选择小盲注或大盲注时，本牌乘数增加 0.5，并尝试随机摧毁 1 张其他小丑牌。初始 ×1，没有目标也会增长。",
+  "src": "https://balatrowiki.org/w/Madness",
+  "game": "B",
+  "cn": "疯狂",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Square Joker",
+  "effect": "每次恰好打出 4 张牌，本牌永久增加 4 筹码，初始 +0。",
+  "src": "https://balatrowiki.org/w/Square_Joker",
+  "game": "B",
+  "cn": "方形小丑",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Mixed",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Séance",
+  "effect": "打出同花顺时生成 1 张随机幻灵牌，需有空位。",
+  "src": "https://balatrowiki.org/w/S%C3%A9ance",
+  "game": "B",
+  "cn": "通灵",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Riff-Raff",
+  "effect": "选择盲注时生成 2 张普通小丑牌，受空槽数限制。",
+  "src": "https://balatrowiki.org/w/Riff-Raff",
+  "game": "B",
+  "cn": "乌合之众",
+  "cost": "$6",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Blind Select",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Vampire",
+  "effect": "每张参与计分的增强牌使本牌乘数增加 0.1，并失去增强。初始 ×1。",
+  "src": "https://balatrowiki.org/w/Vampire",
+  "game": "B",
+  "cn": "吸血鬼",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Mixed",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Shortcut",
+  "effect": "组成顺子时，相邻两张之间可跳过 1 个点数，如 10、8、6、5、3。",
+  "src": "https://balatrowiki.org/w/Shortcut",
+  "game": "B",
+  "cn": "捷径",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Hologram",
+  "effect": "每向牌组加入 1 张扑克牌，本牌乘数增加 0.25，初始 ×1。",
+  "src": "https://balatrowiki.org/w/Hologram",
+  "game": "B",
+  "cn": "全息影像",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Vagabond",
+  "effect": "出牌时若余额不超过 $4，生成 1 张塔罗牌，需有空位。",
+  "src": "https://balatrowiki.org/w/Vagabond",
+  "game": "B",
+  "cn": "流浪者",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Baron",
+  "effect": "每张留在手中的 K 使倍率 ×1.5。",
+  "src": "https://balatrowiki.org/w/Baron",
+  "game": "B",
+  "cn": "男爵",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Available from start.",
+  "phase": "On Held",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Cloud 9",
+  "effect": "回合结束时，整副牌中每有 1 张 9 就赚 $1。",
+  "src": "https://balatrowiki.org/w/Cloud_9",
+  "game": "B",
+  "cn": "9霄云外",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Rocket",
+  "effect": "每回合结算时初始赚 $1。每击败 1 个首领盲注，单次收益永久增加 $2，当次结算即生效。",
+  "src": "https://balatrowiki.org/w/Rocket",
+  "game": "B",
+  "cn": "火箭",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Obelisk",
+  "effect": "初始 ×1。每手避开本局最常打出的牌型，乘数累积增加 0.2。打出最常用牌型时重置。",
+  "src": "https://balatrowiki.org/w/Obelisk",
+  "game": "B",
+  "cn": "方尖石塔",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Available from start.",
+  "phase": "Mixed",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Midas Mask",
+  "effect": "每张参与计分的人头牌变成黄金牌。",
+  "src": "https://balatrowiki.org/w/Midas_Mask",
+  "game": "B",
+  "cn": "迈达斯面具",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "On Played",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Luchador",
+  "effect": "卖掉本牌，禁用当前首领盲注的特殊能力。",
+  "src": "https://balatrowiki.org/w/Luchador",
+  "game": "B",
+  "cn": "摔跤手",
+  "cost": "$5",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Photograph",
+  "effect": "打出的第一张参与计分的人头牌在计分时使倍率 ×2。",
+  "src": "https://balatrowiki.org/w/Photograph",
+  "game": "B",
+  "cn": "照片",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Gift Card",
+  "effect": "每回合结束时，所有持有的小丑牌和消耗牌的卖价各增加 $1。",
+  "src": "https://balatrowiki.org/w/Gift_Card",
+  "game": "B",
+  "cn": "礼品卡",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Turtle Bean",
+  "effect": "手牌上限初始 +5，每回合结束后加成减少 1。",
+  "src": "https://balatrowiki.org/w/Turtle_Bean",
+  "game": "B",
+  "cn": "黑龟豆",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Erosion",
+  "effect": "与本牌组起始张数相比，整副牌每少 1 张，倍率 +4。",
+  "src": "https://balatrowiki.org/w/Erosion",
+  "game": "B",
+  "cn": "侵蚀",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Reserved Parking",
+  "effect": "每张留在手中的人头牌有 1/2 概率赚 $1。",
+  "src": "https://balatrowiki.org/w/Reserved_Parking",
+  "game": "B",
+  "cn": "私人车位",
+  "cost": "$6",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Held",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Mail-In Rebate",
+  "effect": "每弃掉 1 张指定点数的牌赚 $5。目标点数每回合更换。",
+  "src": "https://balatrowiki.org/w/Mail-In_Rebate",
+  "game": "B",
+  "cn": "邮件回扣",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Discard",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "To the Moon",
+  "effect": "回合结束时，每满 $5 余额额外赚 $1 利息，受计息本金上限约束。",
+  "src": "https://balatrowiki.org/w/To_the_Moon",
+  "game": "B",
+  "cn": "冲向月球",
+  "cost": "$5",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Hallucination",
+  "effect": "每次打开补充包有 1/2 概率生成 1 张塔罗牌，需有空位。",
+  "src": "https://balatrowiki.org/w/Hallucination",
+  "game": "B",
+  "cn": "幻觉",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Fortune Teller",
+  "effect": "本局每使用过 1 张塔罗牌，倍率 +1。",
+  "src": "https://balatrowiki.org/w/Fortune_Teller",
+  "game": "B",
+  "cn": "占卜师",
+  "cost": "$6",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Juggler",
+  "effect": "手牌上限 +1。",
+  "src": "https://balatrowiki.org/w/Juggler",
+  "game": "B",
+  "cn": "杂耍师",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Drunkard",
+  "effect": "每回合弃牌次数 +1。",
+  "src": "https://balatrowiki.org/w/Drunkard",
+  "game": "B",
+  "cn": "醉汉",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Stone Joker",
+  "effect": "整副牌中每有 1 张石头牌，筹码 +25。",
+  "src": "https://balatrowiki.org/w/Stone_Joker",
+  "game": "B",
+  "cn": "石头小丑",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": "当前牌组中有石头牌。"
+ },
+ {
+  "type": "小丑牌",
+  "name": "Golden Joker",
+  "effect": "每回合结束时赚 $4。",
+  "src": "https://balatrowiki.org/w/Golden_Joker",
+  "game": "B",
+  "cn": "黄金小丑",
+  "cost": "$6",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Lucky Cat",
+  "effect": "幸运牌每次成功触发时，本牌乘数增加 0.25，初始 ×1。",
+  "src": "https://balatrowiki.org/w/Lucky_Cat",
+  "game": "B",
+  "cn": "招财猫",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Mixed",
+  "spawn": "当前牌组中有幸运牌。"
+ },
+ {
+  "type": "小丑牌",
+  "name": "Baseball Card",
+  "effect": "每张罕见（Uncommon）小丑牌各使倍率 ×1.5。",
+  "src": "https://balatrowiki.org/w/Baseball_Card",
+  "game": "B",
+  "cn": "棒球卡",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Available from start.",
+  "phase": "On Other Jokers",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Bull",
+  "effect": "每持有 $1，筹码 +2。",
+  "src": "https://balatrowiki.org/w/Bull",
+  "game": "B",
+  "cn": "斗牛",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Diet Cola",
+  "effect": "卖掉本牌，获得 1 枚双倍标签。",
+  "src": "https://balatrowiki.org/w/Diet_Cola",
+  "game": "B",
+  "cn": "零糖可乐",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Trading Card",
+  "effect": "若本回合首次弃牌只弃 1 张，摧毁该牌并赚 $3。",
+  "src": "https://balatrowiki.org/w/Trading_Card",
+  "game": "B",
+  "cn": "交易卡",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "On Discard",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Flash Card",
+  "effect": "每在商店刷新 1 次，本牌倍率加成永久增加 2，初始 +0。",
+  "src": "https://balatrowiki.org/w/Flash_Card",
+  "game": "B",
+  "cn": "闪示卡",
+  "cost": "$5",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Popcorn",
+  "effect": "初始倍率 +20，每回合结束后加成减少 4。",
+  "src": "https://balatrowiki.org/w/Popcorn",
+  "game": "B",
+  "cn": "爆米花",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Spare Trousers",
+  "effect": "每次打出的牌中含两对，本牌倍率加成永久增加 2，初始 +0。",
+  "src": "https://balatrowiki.org/w/Spare_Trousers",
+  "game": "B",
+  "cn": "备用裤子",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Mixed",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Ancient Joker",
+  "effect": "每张参与计分的指定花色牌使倍率 ×1.5。每回合结束时更换目标花色。",
+  "src": "https://balatrowiki.org/w/Ancient_Joker",
+  "game": "B",
+  "cn": "古老小丑",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Ramen",
+  "effect": "初始倍率 ×2，每弃掉 1 张牌，乘数减少 0.01。",
+  "src": "https://balatrowiki.org/w/Ramen",
+  "game": "B",
+  "cn": "拉面",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Mixed",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Walkie Talkie",
+  "effect": "每张 10 或 4 计分时，筹码 +10 且倍率 +4。",
+  "src": "https://balatrowiki.org/w/Walkie_Talkie",
+  "game": "B",
+  "cn": "对讲机",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Seltzer",
+  "effect": "接下来 10 手，每张计分牌额外触发 1 次。",
+  "src": "https://balatrowiki.org/w/Seltzer",
+  "game": "B",
+  "cn": "苏打水",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Castle",
+  "effect": "每弃掉 1 张指定花色的牌，本牌永久增加 3 筹码，初始 +0。每回合更换花色。",
+  "src": "https://balatrowiki.org/w/Castle",
+  "game": "B",
+  "cn": "城堡",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Available from start.",
+  "phase": "Mixed",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Smiley Face",
+  "effect": "每张参与计分的人头牌使倍率 +5。",
+  "src": "https://balatrowiki.org/w/Smiley_Face",
+  "game": "B",
+  "cn": "微笑表情",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Available from start.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Campfire",
+  "effect": "每卖出 1 张牌，本牌乘数增加 0.25。击败首领盲注后重置为初始 ×1。",
+  "src": "https://balatrowiki.org/w/Campfire",
+  "game": "B",
+  "cn": "篝火",
+  "cost": "$9",
+  "rarity": "Rare",
+  "unlock": "Available from start.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Golden Ticket",
+  "effect": "每张黄金牌计分时赚 $4。",
+  "src": "https://balatrowiki.org/w/Golden_Ticket",
+  "game": "B",
+  "cn": "黄金门票",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Play a 5 card hand that contains only Gold cards",
+  "phase": "On Scored",
+  "spawn": "当前牌组中有黄金牌。"
+ },
+ {
+  "type": "小丑牌",
+  "name": "Mr. Bones",
+  "effect": "出牌次数用尽时若已达到目标的至少 25%，可免除本次失败，本牌随即自毁。",
+  "src": "https://balatrowiki.org/w/Mr._Bones",
+  "game": "B",
+  "cn": "骷髅先生",
+  "cost": "$5",
+  "rarity": "Uncommon",
+  "unlock": "Lose 5 runs",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Acrobat",
+  "effect": "使用本回合最后一次出牌机会时，倍率 ×3。",
+  "src": "https://balatrowiki.org/w/Acrobat",
+  "game": "B",
+  "cn": "杂技演员",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Play 200 hands",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Sock and Buskin",
+  "effect": "每张参与计分的人头牌额外触发 1 次。",
+  "src": "https://balatrowiki.org/w/Sock_and_Buskin",
+  "game": "B",
+  "cn": "喜与悲",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Play a total of 300 face cards",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Swashbuckler",
+  "effect": "倍率加上所持其他所有小丑牌的卖价总和。",
+  "src": "https://balatrowiki.org/w/Swashbuckler",
+  "game": "B",
+  "cn": "侠盗",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Sell a total of 20 Joker cards",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Troubadour",
+  "effect": "手牌上限 +2，每回合出牌次数 −1。",
+  "src": "https://balatrowiki.org/w/Troubadour",
+  "game": "B",
+  "cn": "游吟诗人",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Win 5 consecutive rounds by playing only 1 hand",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Certificate",
+  "effect": "每回合开始时，向手中加入 1 张带随机蜡封的随机扑克牌。",
+  "src": "https://balatrowiki.org/w/Certificate",
+  "game": "B",
+  "cn": "证书",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Have a Gold playing card with a Gold Seal",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Smeared Joker",
+  "effect": "红桃和方片视为同一花色，黑桃和梅花视为同一花色。",
+  "src": "https://balatrowiki.org/w/Smeared_Joker",
+  "game": "B",
+  "cn": "模糊小丑",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Have at least 3 Wild Card in your deck",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Throwback",
+  "effect": "本局每跳过 1 个盲注，乘数增加 0.25，初始 ×1。",
+  "src": "https://balatrowiki.org/w/Throwback",
+  "game": "B",
+  "cn": "回溯",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Continue a saved run from the main menu",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Hanging Chad",
+  "effect": "打出的第一张参与计分的牌额外触发 2 次。",
+  "src": "https://balatrowiki.org/w/Hanging_Chad",
+  "game": "B",
+  "cn": "未断选票",
+  "cost": "$4",
+  "rarity": "Common",
+  "unlock": "Beat a Boss Blind with a High Card",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Rough Gem",
+  "effect": "每张方片计分时赚 $1。",
+  "src": "https://balatrowiki.org/w/Rough_Gem",
+  "game": "B",
+  "cn": "璞玉",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Have at least 30 cards with Diamond suit in your deck",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Bloodstone",
+  "effect": "每张红桃计分时有 1/2 概率使倍率 ×1.5。",
+  "src": "https://balatrowiki.org/w/Bloodstone",
+  "game": "B",
+  "cn": "血石",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Have at least 30 cards with Heart suit in your deck",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Arrowhead",
+  "effect": "每张参与计分的黑桃使筹码 +50。",
+  "src": "https://balatrowiki.org/w/Arrowhead",
+  "game": "B",
+  "cn": "箭头",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Have at least 30 cards with Spade suit in your deck",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Onyx Agate",
+  "effect": "每张参与计分的梅花使倍率 +7。",
+  "src": "https://balatrowiki.org/w/Onyx_Agate",
+  "game": "B",
+  "cn": "缟玛瑙",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Have at least 30 cards with Club suit in your deck",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Glass Joker",
+  "effect": "每摧毁 1 张玻璃牌，本牌乘数增加 0.75，初始 ×1。",
+  "src": "https://balatrowiki.org/w/Glass_Joker",
+  "game": "B",
+  "cn": "玻璃小丑",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Have at least 5 Glass Cards in your deck",
+  "phase": "Indep.",
+  "spawn": "当前牌组中有玻璃牌。"
+ },
+ {
+  "type": "小丑牌",
+  "name": "Showman",
+  "effect": "小丑牌、塔罗牌、星球牌、幻灵牌允许重复出现，包括已持有的牌。",
+  "src": "https://balatrowiki.org/w/Showman",
+  "game": "B",
+  "cn": "马戏团长",
+  "cost": "$5",
+  "rarity": "Uncommon",
+  "unlock": "Reach Ante level 4",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Flower Pot",
+  "effect": "计分牌中四种花色各有至少 1 张时，倍率 ×3。",
+  "src": "https://balatrowiki.org/w/Flower_Pot",
+  "game": "B",
+  "cn": "花盆",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Reach Ante level 8",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Blueprint",
+  "effect": "复制紧邻右侧小丑牌的可复制能力。",
+  "src": "https://balatrowiki.org/w/Blueprint",
+  "game": "B",
+  "cn": "蓝图",
+  "cost": "$10",
+  "rarity": "Rare",
+  "unlock": "Win a run",
+  "phase": "Copied ability",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Wee Joker",
+  "effect": "每张 2 计分时，本牌永久增加 8 筹码，初始 +0。",
+  "src": "https://balatrowiki.org/w/Wee_Joker",
+  "game": "B",
+  "cn": "小小丑",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Win a run in 18 or fewer rounds",
+  "phase": "Mixed",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Merry Andy",
+  "effect": "每回合弃牌次数 +3，手牌上限 −1。",
+  "src": "https://balatrowiki.org/w/Merry_Andy",
+  "game": "B",
+  "cn": "快乐安迪",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Win a run in 12 or fewer rounds",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Oops! All 6s",
+  "effect": "所有明确标出的概率翻倍，例如 1/3 变为 2/3。",
+  "src": "https://balatrowiki.org/w/Oops!_All_6s",
+  "game": "B",
+  "cn": "六六大顺",
+  "cost": "$4",
+  "rarity": "Uncommon",
+  "unlock": "In one hand, earn at least 10,000 chips",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "The Idol",
+  "effect": "每张符合指定点数和花色的牌计分时使倍率 ×2。每回合更换目标。",
+  "src": "https://balatrowiki.org/w/The_Idol",
+  "game": "B",
+  "cn": "偶像",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "In one hand, earn at least 1,000,000 chips",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Seeing Double",
+  "effect": "若计分牌中有 1 张梅花和至少 1 张其他花色的牌，倍率 ×2。",
+  "src": "https://balatrowiki.org/w/Seeing_Double",
+  "game": "B",
+  "cn": "重影",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Play a hand that contains four 7 of Clubs",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Matador",
+  "effect": "打出的牌触发首领盲注的能力时赚 $8。",
+  "src": "https://balatrowiki.org/w/Matador",
+  "game": "B",
+  "cn": "斗牛士",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Defeat a Boss Blind in 1 hand without using any discards",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Hit the Road",
+  "effect": "本回合每弃掉 1 张 J，本牌乘数增加 0.5。下回合重置为 ×1。",
+  "src": "https://balatrowiki.org/w/Hit_the_Road",
+  "game": "B",
+  "cn": "上路吧杰克",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Discard 5 Jacks at the same time.",
+  "phase": "Mixed",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "The Duo",
+  "effect": "打出的牌中含对子时，倍率 ×2。",
+  "src": "https://balatrowiki.org/w/The_Duo",
+  "game": "B",
+  "cn": "二重奏",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Win a run without playing a Pair .",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "The Trio",
+  "effect": "打出的牌中含三条时，倍率 ×3。",
+  "src": "https://balatrowiki.org/w/The_Trio",
+  "game": "B",
+  "cn": "三重奏",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Win a run without playing a Three of a Kind .",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "The Family",
+  "effect": "打出的牌中含四条时，倍率 ×4。",
+  "src": "https://balatrowiki.org/w/The_Family",
+  "game": "B",
+  "cn": "一家人",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Win a run without playing a Four of a Kind .",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "The Order",
+  "effect": "打出的牌中含顺子时，倍率 ×3。",
+  "src": "https://balatrowiki.org/w/The_Order",
+  "game": "B",
+  "cn": "秩序",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Win a run without playing a Straight .",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "The Tribe",
+  "effect": "打出的牌中含同花时，倍率 ×2。",
+  "src": "https://balatrowiki.org/w/The_Tribe",
+  "game": "B",
+  "cn": "部落",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Win a run without playing a Flush .",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Stuntman",
+  "effect": "筹码 +250，手牌上限 −2。",
+  "src": "https://balatrowiki.org/w/Stuntman",
+  "game": "B",
+  "cn": "特技演员",
+  "cost": "$7",
+  "rarity": "Rare",
+  "unlock": "Earn at least 100 million (100,000,000) Chips in a single hand.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Invisible Joker",
+  "effect": "持有满 2 回合后卖掉本牌，随机复制 1 张其他小丑牌，复制品不保留负片版本。",
+  "src": "https://balatrowiki.org/w/Invisible_Joker",
+  "game": "B",
+  "cn": "隐形小丑",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Win a run without ever having more than 4 Jokers",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Brainstorm",
+  "effect": "复制最左侧小丑牌的可复制能力。",
+  "src": "https://balatrowiki.org/w/Brainstorm",
+  "game": "B",
+  "cn": "头脑风暴",
+  "cost": "$10",
+  "rarity": "Rare",
+  "unlock": "Discard a Royal Flush .",
+  "phase": "Copied ability",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Satellite",
+  "effect": "每回合结束时，本局使用过的星球牌每有 1 种就赚 $1。",
+  "src": "https://balatrowiki.org/w/Satellite",
+  "game": "B",
+  "cn": "卫星",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Have at least $400 .",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Shoot the Moon",
+  "effect": "每张留在手中的 Q 使倍率 +13。",
+  "src": "https://balatrowiki.org/w/Shoot_the_Moon",
+  "game": "B",
+  "cn": "射月",
+  "cost": "$5",
+  "rarity": "Common",
+  "unlock": "Play every Heart card in your deck in one round.",
+  "phase": "On Held",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Driver's License",
+  "effect": "若整副牌中至少有 16 张增强牌，倍率 ×3。",
+  "src": "https://balatrowiki.org/w/Driver%27s_License",
+  "game": "B",
+  "cn": "驾驶执照",
+  "cost": "$7",
+  "rarity": "Rare",
+  "unlock": "Enhance 16 cards in your deck",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Cartomancer",
+  "effect": "选择盲注时生成 1 张塔罗牌，需有空位。",
+  "src": "https://balatrowiki.org/w/Cartomancer",
+  "game": "B",
+  "cn": "卡牌术士",
+  "cost": "$6",
+  "rarity": "Uncommon",
+  "unlock": "Discover every Tarot card.",
+  "phase": "On Blind Select",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Astronomer",
+  "effect": "商店中的所有星球牌和天体包均免费。",
+  "src": "https://balatrowiki.org/w/Astronomer",
+  "game": "B",
+  "cn": "天文学家",
+  "cost": "$8",
+  "rarity": "Uncommon",
+  "unlock": "Discover every Planet card",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Burnt Joker",
+  "effect": "本回合首次弃牌时，将弃掉的牌所组成的牌型升 1 级。",
+  "src": "https://balatrowiki.org/w/Burnt_Joker",
+  "game": "B",
+  "cn": "烧焦小丑",
+  "cost": "$8",
+  "rarity": "Rare",
+  "unlock": "Sell 50 cards.",
+  "phase": "On Discard",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Bootstraps",
+  "effect": "每持有满 $5，倍率 +2。",
+  "src": "https://balatrowiki.org/w/Bootstraps",
+  "game": "B",
+  "cn": "提靴带",
+  "cost": "$7",
+  "rarity": "Uncommon",
+  "unlock": "Have at least 2 Polychrome Jokers at the same time.",
+  "phase": "Indep.",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Canio",
+  "effect": "每摧毁 1 张人头牌，本牌乘数增加 1，初始 ×1。",
+  "src": "https://balatrowiki.org/w/Canio",
+  "game": "B",
+  "cn": "卡尼奥",
+  "cost": "N/A",
+  "rarity": "Legendary",
+  "unlock": "Find this Joker from the Soul card.",
+  "phase": "Mixed",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Triboulet",
+  "effect": "每张参与计分的 K 或 Q 使倍率 ×2。",
+  "src": "https://balatrowiki.org/w/Triboulet",
+  "game": "B",
+  "cn": "特里布莱",
+  "cost": "N/A",
+  "rarity": "Legendary",
+  "unlock": "Find this Joker from the Soul card.",
+  "phase": "On Scored",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Yorick",
+  "effect": "每累计弃掉 23 张牌，本牌乘数增加 1，初始 ×1。",
+  "src": "https://balatrowiki.org/w/Yorick",
+  "game": "B",
+  "cn": "约里克",
+  "cost": "N/A",
+  "rarity": "Legendary",
+  "unlock": "Find this Joker from the Soul card.",
+  "phase": "Mixed",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Chicot",
+  "effect": "禁用所有首领盲注的特殊能力。",
+  "src": "https://balatrowiki.org/w/Chicot",
+  "game": "B",
+  "cn": "希科",
+  "cost": "N/A",
+  "rarity": "Legendary",
+  "unlock": "Find this Joker from the Soul card.",
+  "phase": "On Blind Select",
+  "spawn": ""
+ },
+ {
+  "type": "小丑牌",
+  "name": "Perkeo",
+  "effect": "离开商店时，随机复制 1 张持有的消耗牌，复制品为负片版本。",
+  "src": "https://balatrowiki.org/w/Perkeo",
+  "game": "B",
+  "cn": "帕奇欧",
+  "cost": "N/A",
+  "rarity": "Legendary",
+  "unlock": "Find this Joker from the Soul card.",
+  "phase": "N/A",
+  "spawn": ""
+ },
+ {
+  "type": "塔罗",
+  "name": "The Fool",
+  "effect": "生成上一次用过的塔罗或星球牌，愚者本身除外。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Magician",
+  "effect": "将至多 2 张牌变幸运牌。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The High Priestess",
+  "effect": "在空位生成至多 2 张随机星球。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Empress",
+  "effect": "将至多 2 张牌变倍率牌。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Emperor",
+  "effect": "在空位生成至多 2 张随机塔罗。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Hierophant",
+  "effect": "将至多 2 张牌变奖励牌。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Lovers",
+  "effect": "将 1 张牌变万能牌。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Chariot",
+  "effect": "将 1 张牌变钢铁牌。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "Justice",
+  "effect": "将 1 张牌变玻璃牌。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Hermit",
+  "effect": "现金翻倍，最多增加 $20。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Wheel of Fortune",
+  "effect": "1/4 概率给随机可用小丑加闪箔、镭射或多彩。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "Strength",
+  "effect": "至多 2 张牌点数各升一级，A 后为 2。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Hanged Man",
+  "effect": "摧毁至多 2 张牌。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "Death",
+  "effect": "选 2 张，把左牌变成右牌的副本，可先拖动换位。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "Temperance",
+  "effect": "获得所持小丑总售价，最多 $50。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Devil",
+  "effect": "将 1 张牌变黄金牌。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Tower",
+  "effect": "将 1 张牌变石头牌。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Star",
+  "effect": "至多 3 张变方片。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Moon",
+  "effect": "至多 3 张变梅花。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The Sun",
+  "effect": "至多 3 张变红桃。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "Judgement",
+  "effect": "有空位时生成 1 张随机小丑。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "塔罗",
+  "name": "The World",
+  "effect": "至多 3 张变黑桃。",
+  "src": "https://balatrowiki.org/w/Tarot_Cards",
+  "game": "B"
+ },
+ {
+  "type": "星球",
+  "name": "Pluto",
+  "effect": "高牌 升一级。初始 5 × 1，每级筹码 +10、倍率 +1。",
+  "src": "https://balatrowiki.org/w/Planet_Cards",
+  "game": "B"
+ },
+ {
+  "type": "星球",
+  "name": "Mercury",
+  "effect": "对子 升一级。初始 10 × 2，每级筹码 +15、倍率 +1。",
+  "src": "https://balatrowiki.org/w/Planet_Cards",
+  "game": "B"
+ },
+ {
+  "type": "星球",
+  "name": "Uranus",
+  "effect": "两对 升一级。初始 20 × 2，每级筹码 +20、倍率 +1。",
+  "src": "https://balatrowiki.org/w/Planet_Cards",
+  "game": "B"
+ },
+ {
+  "type": "星球",
+  "name": "Venus",
+  "effect": "三条 升一级。初始 30 × 3，每级筹码 +20、倍率 +2。",
+  "src": "https://balatrowiki.org/w/Planet_Cards",
+  "game": "B"
+ },
+ {
+  "type": "星球",
+  "name": "Saturn",
+  "effect": "顺子 升一级。初始 30 × 4，每级筹码 +30、倍率 +3。",
+  "src": "https://balatrowiki.org/w/Planet_Cards",
+  "game": "B"
+ },
+ {
+  "type": "星球",
+  "name": "Jupiter",
+  "effect": "同花 升一级。初始 35 × 4，每级筹码 +15、倍率 +2。",
+  "src": "https://balatrowiki.org/w/Planet_Cards",
+  "game": "B"
+ },
+ {
+  "type": "星球",
+  "name": "Earth",
+  "effect": "葫芦 升一级。初始 40 × 4，每级筹码 +25、倍率 +2。",
+  "src": "https://balatrowiki.org/w/Planet_Cards",
+  "game": "B"
+ },
+ {
+  "type": "星球",
+  "name": "Mars",
+  "effect": "四条 升一级。初始 60 × 7，每级筹码 +30、倍率 +3。",
+  "src": "https://balatrowiki.org/w/Planet_Cards",
+  "game": "B"
+ },
+ {
+  "type": "星球",
+  "name": "Neptune",
+  "effect": "同花顺 升一级。初始 100 × 8，每级筹码 +40、倍率 +4。",
+  "src": "https://balatrowiki.org/w/Planet_Cards",
+  "game": "B"
+ },
+ {
+  "type": "星球",
+  "name": "Planet X",
+  "effect": "五条 升一级。初始 120 × 12，每级筹码 +35、倍率 +3。本局先打出此隐藏牌型。",
+  "src": "https://balatrowiki.org/w/Planet_Cards",
+  "game": "B"
+ },
+ {
+  "type": "星球",
+  "name": "Ceres",
+  "effect": "同花葫芦 升一级。初始 140 × 14，每级筹码 +40、倍率 +4。本局先打出此隐藏牌型。",
+  "src": "https://balatrowiki.org/w/Planet_Cards",
+  "game": "B"
+ },
+ {
+  "type": "星球",
+  "name": "Eris",
+  "effect": "同花五条 升一级。初始 160 × 16，每级筹码 +50、倍率 +3。本局先打出此隐藏牌型。",
+  "src": "https://balatrowiki.org/w/Planet_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Familiar",
+  "effect": "随机毁 1 张手牌，加入 3 张随机增强人头牌。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Grim",
+  "effect": "随机毁 1 张手牌，加入 2 张随机增强 A。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Incantation",
+  "effect": "随机毁 1 张手牌，加入 4 张随机增强数字牌。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Talisman",
+  "effect": "给 1 张手牌加金蜡封。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Aura",
+  "effect": "给 1 张手牌加闪箔、镭射或多彩。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Wraith",
+  "effect": "生成 1 张随机稀有小丑，现金归零。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Sigil",
+  "effect": "手牌全变同一随机花色。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Ouija",
+  "effect": "手牌全变同一随机点数，手牌上限 −1。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Ectoplasm",
+  "effect": "使随机合资格小丑变负片。首次手牌上限 −1，之后每次多减 1。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Immolate",
+  "effect": "随机毁 5 张手牌，获得 $20。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Ankh",
+  "effect": "随机复制 1 张小丑，摧毁其他可摧毁小丑。副本去掉负片。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Deja Vu",
+  "effect": "给 1 张手牌加红蜡封。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Hex",
+  "effect": "使随机合资格小丑变多彩，摧毁其他可摧毁小丑。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Trance",
+  "effect": "给 1 张手牌加蓝蜡封。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Medium",
+  "effect": "给 1 张手牌加紫蜡封。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Cryptid",
+  "effect": "为指定 1 张手牌造 2 份副本。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "The Soul",
+  "effect": "有空位时生成 1 张传奇小丑。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "幻灵",
+  "name": "Black Hole",
+  "effect": "所有牌型各升 1 级。",
+  "src": "https://balatrowiki.org/w/Spectral_Cards",
+  "game": "B"
+ },
+ {
+  "type": "优惠券",
+  "name": "Overstock",
+  "effect": "商店单牌位 +1。后续可买 Overstock Plus。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Overstock Plus",
+  "effect": "再加 1 个单牌位。本局需先买 Overstock。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Spend a total of $2500 at the shop"
+ },
+ {
+  "type": "优惠券",
+  "name": "Clearance Sale",
+  "effect": "商店卡及包打 75 折。后续可买 Liquidation。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Liquidation",
+  "effect": "折扣变 5 折。本局需先买 Clearance Sale。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Redeem at least 10 Voucher cards in one run"
+ },
+ {
+  "type": "优惠券",
+  "name": "Hone",
+  "effect": "闪箔、镭射、多彩出现频率 ×2。后续可买 Glow Up。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Glow Up",
+  "effect": "上述出现频率变 ×4。本局需先买 Hone。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Have at least 5 Joker cards with Foil, Holographic, or Polychrome (or Negative) effect"
+ },
+ {
+  "type": "优惠券",
+  "name": "Reroll Surplus",
+  "effect": "刷新减 $2。后续可买 Reroll Glut。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Reroll Glut",
+  "effect": "再减 $2。本局需先买 Reroll Surplus。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Reroll the shop a total of 100 times"
+ },
+ {
+  "type": "优惠券",
+  "name": "Crystal Ball",
+  "effect": "消耗牌槽 +1。后续可买 Omen Globe。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Omen Globe",
+  "effect": "秘术包可出幻灵。本局需先买 Crystal Ball。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Use a total of 25 Tarot cards from booster packs"
+ },
+ {
+  "type": "优惠券",
+  "name": "Telescope",
+  "effect": "天体包必含最常用牌型的星球。后续可买 Observatory。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Observatory",
+  "effect": "持有对应星球时该牌型每张 ×1.5。本局需先买 Telescope。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Use a total of 25 Planet cards from any Celestial Pack"
+ },
+ {
+  "type": "优惠券",
+  "name": "Grabber",
+  "effect": "每轮出牌次数 +1。后续可买 Nacho Tong。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Nacho Tong",
+  "effect": "再加 1 次出牌。本局需先买 Grabber。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Play a total of 2,500 cards"
+ },
+ {
+  "type": "优惠券",
+  "name": "Wasteful",
+  "effect": "每轮弃牌次数 +1。后续可买 Recyclomancy。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Recyclomancy",
+  "effect": "再加 1 次弃牌。本局需先买 Wasteful。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Discard a total of 2500 cards"
+ },
+ {
+  "type": "优惠券",
+  "name": "Tarot Merchant",
+  "effect": "塔罗在商店出现频率 ×2（牌面）。后续可买 Tarot Tycoon。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Tarot Tycoon",
+  "effect": "塔罗频率变 ×4（牌面）。本局需先买 Tarot Merchant。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Buy a total of 50 Tarot cards from the shop"
+ },
+ {
+  "type": "优惠券",
+  "name": "Planet Merchant",
+  "effect": "星球在商店出现频率 ×2（牌面）。后续可买 Planet Tycoon。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Planet Tycoon",
+  "effect": "星球频率变 ×4（牌面）。本局需先买 Planet Merchant。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Buy a total of 50 Planet cards from the shop"
+ },
+ {
+  "type": "优惠券",
+  "name": "Seed Money",
+  "effect": "每轮利息上限 $10。后续可买 Money Tree。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Money Tree",
+  "effect": "每轮利息上限 $20。本局需先买 Seed Money。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Max out the interest per round earnings for ten consecutive rounds"
+ },
+ {
+  "type": "优惠券",
+  "name": "Blank",
+  "effect": "无即时效果，通向反物质。后续可买 Antimatter。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Antimatter",
+  "effect": "小丑槽 +1。本局需先买 Blank。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Redeem Blank 10 total times"
+ },
+ {
+  "type": "优惠券",
+  "name": "Magic Trick",
+  "effect": "商店能买普通扑克牌。后续可买 Illusion。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Illusion",
+  "effect": "商店扑克牌可有增强、版本或蜡封。本局需先买 Magic Trick。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Buy a total of 20 Playing cards from the shop"
+ },
+ {
+  "type": "优惠券",
+  "name": "Hieroglyph",
+  "effect": "底注 −1，每轮出牌 −1。后续可买 Petroglyph。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Petroglyph",
+  "effect": "底注 −1，每轮弃牌 −1。本局需先买 Hieroglyph。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Reach Ante 12"
+ },
+ {
+  "type": "优惠券",
+  "name": "Director's Cut",
+  "effect": "每底注可花 $10 重掷 Boss 一次。后续可买 Retcon。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Retcon",
+  "effect": "不限次，每次 $10。本局需先买 Director's Cut。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Discover 25 Blinds"
+ },
+ {
+  "type": "优惠券",
+  "name": "Paint Brush",
+  "effect": "手牌上限 +1。后续可买 Palette。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10"
+ },
+ {
+  "type": "优惠券",
+  "name": "Palette",
+  "effect": "手牌上限再 +1。本局需先买 Paint Brush。",
+  "src": "https://balatrowiki.org/w/Vouchers",
+  "game": "B",
+  "cost": "$10",
+  "unlock": "Reduce your hand size down to five cards."
+ },
+ {
+  "type": "标签",
+  "name": "Uncommon Tag",
+  "effect": "商店提供 1 张免费罕见小丑。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "Rare Tag",
+  "effect": "商店提供 1 张免费稀有小丑。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "Negative Tag",
+  "effect": "商店下张基础版小丑免费且变负片。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "底注 2 起"
+ },
+ {
+  "type": "标签",
+  "name": "Foil Tag",
+  "effect": "商店下张基础版小丑免费且变闪箔。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "Holographic Tag",
+  "effect": "商店下张基础版小丑免费且变镭射。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "Polychrome Tag",
+  "effect": "商店下张基础版小丑免费且变多彩。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "Investment Tag",
+  "effect": "击败 Boss 获 $25。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "Voucher Tag",
+  "effect": "下一商店多 1 张优惠券。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "Boss Tag",
+  "effect": "重掷当前 Boss。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "Standard Tag",
+  "effect": "免费超大标准包。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "底注 2 起"
+ },
+ {
+  "type": "标签",
+  "name": "Charm Tag",
+  "effect": "免费超大秘术包。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "Meteor Tag",
+  "effect": "免费超大天体包。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "底注 2 起"
+ },
+ {
+  "type": "标签",
+  "name": "Buffoon Tag",
+  "effect": "免费超大丑角包。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "底注 2 起"
+ },
+ {
+  "type": "标签",
+  "name": "Handy Tag",
+  "effect": "本局每次已出牌获 $1。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "底注 2 起"
+ },
+ {
+  "type": "标签",
+  "name": "Garbage Tag",
+  "effect": "本局每次未用弃牌获 $1。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "底注 2 起"
+ },
+ {
+  "type": "标签",
+  "name": "Ethereal Tag",
+  "effect": "免费幻灵包。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "底注 2 起"
+ },
+ {
+  "type": "标签",
+  "name": "Coupon Tag",
+  "effect": "下一店初始单牌和包免费。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "Double Tag",
+  "effect": "复制下一个所选标签，双倍标签除外。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "Juggle Tag",
+  "effect": "下轮手牌上限 +3。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "D6 Tag",
+  "effect": "下一店刷新从 $0 起。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "Top-up Tag",
+  "effect": "有空位时生成至多 2 张普通小丑。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "底注 2 起"
+ },
+ {
+  "type": "标签",
+  "name": "Speed Tag",
+  "effect": "本局每跳 1 盲获 $5。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "标签",
+  "name": "Orbital Tag",
+  "effect": "指定牌型升 3 级。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "底注 2 起"
+ },
+ {
+  "type": "标签",
+  "name": "Economy Tag",
+  "effect": "现金翻倍，最多增加 $40。",
+  "src": "https://balatrowiki.org/w/Tags",
+  "game": "B",
+  "phase": "任意底注"
+ },
+ {
+  "type": "牌组",
+  "name": "Red Deck",
+  "effect": "每轮弃牌 +1。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Blue Deck",
+  "effect": "每轮出牌 +1。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Yellow Deck",
+  "effect": "起始资金多 $10。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Green Deck",
+  "effect": "每剩一次出牌得 $2，每剩一次弃牌得 $1，无利息。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Black Deck",
+  "effect": "小丑槽 +1，每轮出牌 −1。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Magic Deck",
+  "effect": "开局水晶球优惠券与 2 张愚者。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Nebula Deck",
+  "effect": "开局望远镜优惠券，消耗牌槽 −1。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Ghost Deck",
+  "effect": "商店可卖幻灵，开局有 Hex。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Abandoned Deck",
+  "effect": "移除所有人头牌，40 张起。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Checkered Deck",
+  "effect": "26 张黑桃与 26 张红桃。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Zodiac Deck",
+  "effect": "开局塔罗商人、星球商人和 Overstock。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Painted Deck",
+  "effect": "手牌上限 +2，小丑槽 −1。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Anaglyph Deck",
+  "effect": "击败每个 Boss 后得双倍标签。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Plasma Deck",
+  "effect": "筹码与倍率先平均再相乘，基础目标翻倍。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "牌组",
+  "name": "Erratic Deck",
+  "effect": "起始牌点数和花色随机。",
+  "src": "https://balatrowiki.org/w/Decks",
+  "game": "B"
+ },
+ {
+  "type": "赌注",
+  "name": "White Stake",
+  "effect": "基本难度。",
+  "src": "https://balatrowiki.org/w/Stakes",
+  "game": "B",
+  "phase": "难度累加"
+ },
+ {
+  "type": "赌注",
+  "name": "Red Stake",
+  "effect": "小盲无基础奖金。",
+  "src": "https://balatrowiki.org/w/Stakes",
+  "game": "B",
+  "phase": "难度累加"
+ },
+ {
+  "type": "赌注",
+  "name": "Green Stake",
+  "effect": "底注目标上升更快。",
+  "src": "https://balatrowiki.org/w/Stakes",
+  "game": "B",
+  "phase": "难度累加"
+ },
+ {
+  "type": "赌注",
+  "name": "Black Stake",
+  "effect": "可出永恒小丑，不可卖、不可摧毁。",
+  "src": "https://balatrowiki.org/w/Stakes",
+  "game": "B",
+  "phase": "难度累加"
+ },
+ {
+  "type": "赌注",
+  "name": "Blue Stake",
+  "effect": "每轮少 1 次弃牌。",
+  "src": "https://balatrowiki.org/w/Stakes",
+  "game": "B",
+  "phase": "难度累加"
+ },
+ {
+  "type": "赌注",
+  "name": "Purple Stake",
+  "effect": "底注目标再次提高。",
+  "src": "https://balatrowiki.org/w/Stakes",
+  "game": "B",
+  "phase": "难度累加"
+ },
+ {
+  "type": "赌注",
+  "name": "Orange Stake",
+  "effect": "可出易腐小丑，5 轮后失效。",
+  "src": "https://balatrowiki.org/w/Stakes",
+  "game": "B",
+  "phase": "难度累加"
+ },
+ {
+  "type": "赌注",
+  "name": "Gold Stake",
+  "effect": "可出租赁小丑，买价 $1，每轮租金 $3。",
+  "src": "https://balatrowiki.org/w/Stakes",
+  "game": "B",
+  "phase": "难度累加"
+ },
+ {
+  "type": "增强",
+  "name": "Bonus card",
+  "effect": "计分 +30 筹码。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "增强",
+  "name": "Mult card",
+  "effect": "计分 +4 倍率。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "增强",
+  "name": "Wild card",
+  "effect": "可作任意花色。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "增强",
+  "name": "Glass card",
+  "effect": "计分 ×2 倍率，有 1/4 概率破碎。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "增强",
+  "name": "Steel card",
+  "effect": "留在手上 ×1.5 倍率。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "增强",
+  "name": "Stone card",
+  "effect": "无点数、无花色，出牌计分 +50 筹码。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "增强",
+  "name": "Gold card",
+  "effect": "回合末留手获 $3。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "增强",
+  "name": "Lucky card",
+  "effect": "计分时 1/5 概率 +20 倍率，1/15 概率获 $20。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "蜡封",
+  "name": "Gold Seal",
+  "effect": "打出并计分获 $3。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "蜡封",
+  "name": "Red Seal",
+  "effect": "额外触发 1 次。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "蜡封",
+  "name": "Blue Seal",
+  "effect": "回合末留手，有空位则给最后打出牌型的星球。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "蜡封",
+  "name": "Purple Seal",
+  "effect": "被弃时若有空位，生成塔罗。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "版本",
+  "name": "Base",
+  "effect": "无额外效果。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "版本",
+  "name": "Foil",
+  "effect": "筹码 +50。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "版本",
+  "name": "Holographic",
+  "effect": "倍率 +10。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "版本",
+  "name": "Polychrome",
+  "effect": "倍率 ×1.5。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "版本",
+  "name": "Negative",
+  "effect": "相应的小丑槽或消耗牌槽 +1。",
+  "src": "https://balatrowiki.org/w/Enhancements",
+  "game": "B"
+ },
+ {
+  "type": "首领",
+  "name": "The Hook",
+  "effect": "每次出牌随机弃 2 张。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 1"
+ },
+ {
+  "type": "首领",
+  "name": "The Ox",
+  "effect": "打出指定的常用牌型时钱归零。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 6"
+ },
+ {
+  "type": "首领",
+  "name": "The House",
+  "effect": "第一手背面朝上。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 2"
+ },
+ {
+  "type": "首领",
+  "name": "The Wall",
+  "effect": "目标加大。 目标为基础 ×4，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 2"
+ },
+ {
+  "type": "首领",
+  "name": "The Wheel",
+  "effect": "抽牌 1/7 概率背面朝上。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 2"
+ },
+ {
+  "type": "首领",
+  "name": "The Arm",
+  "effect": "打出的牌型降 1 级，最低 1 级。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 2"
+ },
+ {
+  "type": "首领",
+  "name": "The Club",
+  "effect": "梅花失效。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 1"
+ },
+ {
+  "type": "首领",
+  "name": "The Fish",
+  "effect": "出牌后的补牌背面朝上。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 2"
+ },
+ {
+  "type": "首领",
+  "name": "The Psychic",
+  "effect": "每次必须出 5 张。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 1"
+ },
+ {
+  "type": "首领",
+  "name": "The Goad",
+  "effect": "黑桃失效。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 1"
+ },
+ {
+  "type": "首领",
+  "name": "The Water",
+  "effect": "本轮 0 弃牌。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 2"
+ },
+ {
+  "type": "首领",
+  "name": "The Window",
+  "effect": "方片失效。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 1"
+ },
+ {
+  "type": "首领",
+  "name": "The Manacle",
+  "effect": "手牌上限 −1。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 1"
+ },
+ {
+  "type": "首领",
+  "name": "The Eye",
+  "effect": "本轮不可重复牌型。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 3"
+ },
+ {
+  "type": "首领",
+  "name": "The Mouth",
+  "effect": "本轮只能用同一种牌型。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 2"
+ },
+ {
+  "type": "首领",
+  "name": "The Plant",
+  "effect": "人头牌失效。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 4"
+ },
+ {
+  "type": "首领",
+  "name": "The Serpent",
+  "effect": "出牌或弃牌后只补 3 张，可超上限。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 5"
+ },
+ {
+  "type": "首领",
+  "name": "The Pillar",
+  "effect": "本底注此前打过的牌失效。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 1"
+ },
+ {
+  "type": "首领",
+  "name": "The Needle",
+  "effect": "只能出 1 手。 目标为基础 ×1，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 2"
+ },
+ {
+  "type": "首领",
+  "name": "The Head",
+  "effect": "红桃失效。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 1"
+ },
+ {
+  "type": "首领",
+  "name": "The Tooth",
+  "effect": "每打出 1 张损失 $1。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 3"
+ },
+ {
+  "type": "首领",
+  "name": "The Flint",
+  "effect": "牌型基础筹码与倍率减半。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 2"
+ },
+ {
+  "type": "首领",
+  "name": "The Mark",
+  "effect": "人头牌背面朝上。 目标为基础 ×2，奖金 $5。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 2"
+ },
+ {
+  "type": "首领",
+  "name": "Amber Acorn",
+  "effect": "小丑翻面打乱。 目标为基础 ×2，奖金 $8。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 8"
+ },
+ {
+  "type": "首领",
+  "name": "Verdant Leaf",
+  "effect": "所有扑克牌失效，直到卖 1 张小丑。 目标为基础 ×2，奖金 $8。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 8"
+ },
+ {
+  "type": "首领",
+  "name": "Violet Vessel",
+  "effect": "目标大幅提高。 目标为基础 ×6，奖金 $8。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 8"
+ },
+ {
+  "type": "首领",
+  "name": "Crimson Heart",
+  "effect": "每手随机禁用 1 张小丑。 目标为基础 ×2，奖金 $8。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 8"
+ },
+ {
+  "type": "首领",
+  "name": "Cerulean Bell",
+  "effect": "强制选中 1 张牌。 目标为基础 ×2，奖金 $8。",
+  "src": "https://balatrowiki.org/w/Blinds",
+  "game": "B",
+  "phase": "最早底注 8"
+ },
+ {
+  "type": "骰子",
+  "name": "2-faced coin",
+  "effect": "掷出 1 时奇数面 ×2，掷出 2 时偶数面 ×2。实际按奇偶判定。",
+  "src": "https://diceamillion.miraheze.org/wiki/2-faced_coin?oldid=2140",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "5 Volt Die",
+  "effect": "满 5 层充能投出时，桌上每骰额外值 +25。",
+  "src": "https://diceamillion.miraheze.org/wiki/5_Volt_Die?oldid=1134",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Alpha",
+  "effect": "自身面值和额外值都改为扣分，仍受倍率影响。",
+  "src": "https://diceamillion.miraheze.org/wiki/Alpha?oldid=2273",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Alphabet Block",
+  "effect": "空白面永久抄录极近处骰子的面。",
+  "src": "https://diceamillion.miraheze.org/wiki/Alphabet_Block?oldid=2164",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Amber",
+  "effect": "自身带倍率，本投每有其他多面骰掷出最高面，自身倍率 +0.05。",
+  "src": "https://diceamillion.miraheze.org/wiki/Amber?oldid=2091",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Amethyst",
+  "effect": "桌上所有骰子 ×1.5。",
+  "src": "https://diceamillion.miraheze.org/wiki/Amethyst?oldid=1997",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Anchor",
+  "effect": "留手时全场 ×2，随后往袋里加一颗空心骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/Anchor?oldid=1892",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Ancient Die",
+  "effect": "满 8 层充能投出时自毁并给一颗随机传说骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/Ancient_Die?oldid=2096",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Angelical Die",
+  "effect": "掷出 1、2 或 3 时，将其他同面骰的值分别设为 111、222、333。",
+  "src": "https://diceamillion.miraheze.org/wiki/Angelical_Die?oldid=2156",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Aquarium",
+  "effect": "留手时投一颗鱼骰。投出时自毁并掷 5 颗鱼骰。鱼骰复制桌上随机一骰的值。",
+  "src": "https://diceamillion.miraheze.org/wiki/Aquarium?oldid=2215",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Ascendant Die",
+  "effect": "掷出 3 时，把其他骰子的总值加到自身额外值。关末失去全部额外值。",
+  "src": "https://diceamillion.miraheze.org/wiki/Ascendant_Die?oldid=2300",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Atom Die",
+  "effect": "附近骰子充能 +2，随后自身耗竭。",
+  "src": "https://diceamillion.miraheze.org/wiki/Atom_Die?oldid=2142",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Author's Die",
+  "effect": "复制并重投与它同面的骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Author%27s_Die?oldid=2001",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Beta",
+  "effect": "从总分扣去自身面值。",
+  "src": "https://diceamillion.miraheze.org/wiki/Beta?oldid=2002",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Bone Die",
+  "effect": "掷出 6 时获得 Choose face 卡，然后耗竭。",
+  "src": "https://diceamillion.miraheze.org/wiki/Bone_Die?oldid=2036",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Bottle Cap",
+  "effect": "瓶盖只有 1 和 2 两种结果。",
+  "src": "https://diceamillion.miraheze.org/wiki/Bottle_Cap?oldid=2038",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Bottle of Caps",
+  "effect": "按面值投出等量瓶盖。掷出 15 时自毁，并永久向袋中加入 1 至 15 枚瓶盖。",
+  "src": "https://diceamillion.miraheze.org/wiki/Bottle_of_Caps?oldid=1646",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Carlos's Die",
+  "effect": "全场乘自身面值，掷出 0 则归零。",
+  "src": "https://diceamillion.miraheze.org/wiki/Carlos%27s_Die?oldid=1807",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Casino Die",
+  "effect": "掷出 1 时，其他骰子改成各自的最高面。",
+  "src": "https://diceamillion.miraheze.org/wiki/Casino_Die?oldid=1945",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Cherub's Die",
+  "effect": "每颗附近骰子让自身额外值 +10，随后使它们耗竭。",
+  "src": "https://diceamillion.miraheze.org/wiki/Cherub%27s_Die?oldid=2061",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Copper Die",
+  "effect": "满 3 层充能投出时全场 ×4。",
+  "src": "https://diceamillion.miraheze.org/wiki/Copper_Die?oldid=2062",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Cosmic Die",
+  "effect": "掷出 42 时全场 ×42。",
+  "src": "https://diceamillion.miraheze.org/wiki/Cosmic_Die?oldid=2154",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Cupidie",
+  "effect": "附近恰好只有一颗骰子时，自己和它都 ×5。",
+  "src": "https://diceamillion.miraheze.org/wiki/Cupidie?oldid=2201",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "D Diablo",
+  "effect": "桌上每有一颗六面骰，自身获得 ×6。",
+  "src": "https://diceamillion.miraheze.org/wiki/D_Diablo?oldid=1949",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "D10",
+  "effect": "桌上每颗骰子令自身额外值 +2，含自己。",
+  "src": "https://diceamillion.miraheze.org/wiki/D10?oldid=1597",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "D100",
+  "effect": "百面骰，无附加效果。",
+  "src": "https://diceamillion.miraheze.org/wiki/D100?oldid=2003",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "D12",
+  "effect": "极近处骰子按本骰面值获得 1 至 12 额外值，且 ×2。",
+  "src": "https://diceamillion.miraheze.org/wiki/D12?oldid=2004",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "D20",
+  "effect": "面值 1 至 20，无附加效果。",
+  "src": "https://diceamillion.miraheze.org/wiki/D20?oldid=1725",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "D3",
+  "effect": "面值 1 至 3，无附加效果。",
+  "src": "https://diceamillion.miraheze.org/wiki/D3?oldid=1600",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "D4",
+  "effect": "面值 1 至 4，无附加效果。",
+  "src": "https://diceamillion.miraheze.org/wiki/D4?oldid=1601",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "D6",
+  "effect": "面值 1 至 6，无附加效果。",
+  "src": "https://diceamillion.miraheze.org/wiki/D6?oldid=1602",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "D666",
+  "effect": "面值 1 至 666，投出 666 时自毁。",
+  "src": "https://diceamillion.miraheze.org/wiki/D666?oldid=1878",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "D7",
+  "effect": "附近骰子按本骰面值获得 1 至 7 额外值。",
+  "src": "https://diceamillion.miraheze.org/wiki/D7?oldid=1627",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "D8",
+  "effect": "桌上每有一颗面值至少为 8 的骰子，自身额外值 +8。",
+  "src": "https://diceamillion.miraheze.org/wiki/D8?oldid=1769",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Dada Die",
+  "effect": "其他与它同面的骰子 ×3。",
+  "src": "https://diceamillion.miraheze.org/wiki/Dada_Die?oldid=2143",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Dark Matter D4",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Dark_Matter_D4?oldid=2241",
+  "cost": "",
+  "rarity": "",
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Decimal Die",
+  "effect": "各骰的值上调至下一个 10 的倍数，本投均视作偶数。",
+  "src": "https://diceamillion.miraheze.org/wiki/Decimal_Die?oldid=1886",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Delta",
+  "effect": "自身面值为附近骰子数量的相反数。",
+  "src": "https://diceamillion.miraheze.org/wiki/Delta?oldid=2141",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Diamond Die",
+  "effect": "全场 ×5，掷出 3 时自毁。",
+  "src": "https://diceamillion.miraheze.org/wiki/Diamond_Die?oldid=1742",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Dicecoin",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Dicecoin?oldid=2242",
+  "cost": "",
+  "rarity": "",
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Die of Cthulhu",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Die_of_Cthulhu?oldid=2243",
+  "cost": "",
+  "rarity": "",
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Die of Dice",
+  "effect": "投出当前面所示的那种骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Die_of_Dice?oldid=1631",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Die of Fortune",
+  "effect": "掷出 6 时，获得一颗稀有或传说骰的临时副本。",
+  "src": "https://diceamillion.miraheze.org/wiki/Die_of_Fortune?oldid=2133",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Die of Lament",
+  "effect": "桌面存在即将破碎的骰子时，自身 ×10。",
+  "src": "https://diceamillion.miraheze.org/wiki/Die_of_Lament?oldid=2176",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Double Dice",
+  "effect": "自身乘以内部骰面，两面都参与面值效果判定。",
+  "src": "https://diceamillion.miraheze.org/wiki/Double_Dice?oldid=1606",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Dumbbell",
+  "effect": "固定面 5，自身乘以桌上骰子总数。",
+  "src": "https://diceamillion.miraheze.org/wiki/Dumbbell?oldid=1921",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "E.T. Die",
+  "effect": "储存附近骰子的副本，下次投出时一起掷出。每颗最多存一份。",
+  "src": "https://diceamillion.miraheze.org/wiki/E.T._Die?oldid=2208",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Echo Cube",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Echo_Cube?oldid=2244",
+  "cost": "",
+  "rarity": "",
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Electric Die",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Electric_Die?oldid=2245",
+  "cost": "",
+  "rarity": "",
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Emerald",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Emerald?oldid=2246",
+  "cost": "",
+  "rarity": "",
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Epsilon",
+  "effect": "自身面值为桌上全部额外值之和的相反数。",
+  "src": "https://diceamillion.miraheze.org/wiki/Epsilon?oldid=2090",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Even Die",
+  "effect": "只有 2、4、6、8、10、12 六种面值（实录图 17）。",
+  "src": "https://diceamillion.miraheze.org/wiki/Even_Die?oldid=2247",
+  "cost": "",
+  "rarity": "Common",
+  "supplement": [
+   "https://images.steamusercontent.com/ugc/15034816567206944747/22E144797AC23B06BAD70E08FA5053FD3A482C89/"
+  ],
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Even of Dice",
+  "effect": "其他骰子全偶则值 40，否则弃置自身（实录图 7）。1.1 只检查主动投出的骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Even_of_Dice?oldid=2248",
+  "cost": "",
+  "rarity": "Uncommon",
+  "supplement": [
+   "https://images.steamusercontent.com/ugc/13606408554819986204/7B63598D8488D361F4680D933BE38168FEFBF516/",
+   "https://store.steampowered.com/news/app/3430340/view/685264090267911209"
+  ],
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Evil Eye",
+  "effect": "在桌上时骰子不能被弃置或摧毁，投出时自身有 1/3 概率自毁。",
+  "src": "https://diceamillion.miraheze.org/wiki/Evil_Eye?oldid=2064",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Exodie",
+  "effect": "附近骰子额外值翻倍，通常上限 1000。",
+  "src": "https://diceamillion.miraheze.org/wiki/Exodie?oldid=1971",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Fibonacci's Die",
+  "effect": "掷出最高面时，所有面永久上移到斐波那契数列的下一项。",
+  "src": "https://diceamillion.miraheze.org/wiki/Fibonacci%27s_Die?oldid=2268",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Fire Die",
+  "effect": "投后在落点留下火，自身免疫灼烧。",
+  "src": "https://diceamillion.miraheze.org/wiki/Fire_Die?oldid=2048",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "First Dime",
+  "effect": "掷出 1 时给随机卡，否则自毁。",
+  "src": "https://diceamillion.miraheze.org/wiki/First_Dime?oldid=2162",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Foam Die",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Gamma",
+  "effect": "全场除以自身面值。",
+  "src": "https://diceamillion.miraheze.org/wiki/Gamma?oldid=2131",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Glass Die",
+  "effect": "桌上全部骰子 ×2，掷出 6 时自毁。",
+  "src": "https://diceamillion.miraheze.org/wiki/Glass_Die?oldid=1633",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Glitched Die",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Golden Die",
+  "effect": "与本骰同面的骰子 ×5。",
+  "src": "https://diceamillion.miraheze.org/wiki/Golden_Die?oldid=2258",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Granite Die",
+  "effect": "面值固定 0，获得的额外值翻倍。",
+  "src": "https://diceamillion.miraheze.org/wiki/Granite_Die?oldid=1634",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Gray Die",
+  "effect": "投满 10 次后自毁，其他方式无法摧毁或变形。",
+  "src": "https://diceamillion.miraheze.org/wiki/Gray_Die?oldid=1913",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Haunted Die",
+  "effect": "本投每空出一个手位，便生成一颗自身副本。",
+  "src": "https://diceamillion.miraheze.org/wiki/Haunted_Die?oldid=2236",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Hollow Die",
+  "effect": "无得分效果，掷出即自毁。",
+  "src": "https://diceamillion.miraheze.org/wiki/Hollow_Die?oldid=2197",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Hourglass",
+  "effect": "消耗所有剩余投数，每消耗一投给全场一次 ×2。",
+  "src": "https://diceamillion.miraheze.org/wiki/Hourglass?oldid=1809",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Ice Die",
+  "effect": "降低下一投的投掷力度。",
+  "src": "https://diceamillion.miraheze.org/wiki/Ice_Die?oldid=1987",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Incubus Die",
+  "effect": "每颗附近骰子令本骰面值 +10，随后摧毁它们。",
+  "src": "https://diceamillion.miraheze.org/wiki/Incubus_die?oldid=2231",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Ink Die",
+  "effect": "1.0.14 将印章倍率增量从 +0.2 提高为 +0.5，触发条件未核。",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "supplement": [
+   "https://store.steampowered.com/news/app/3430340/view/499473486646870767"
+  ],
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Iota",
+  "effect": "按面值向袋中加入等量空心骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/Iota?oldid=2049",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Iron Die",
+  "effect": "与它同面的骰子 ×3，含自己。",
+  "src": "https://diceamillion.miraheze.org/wiki/Iron_Die?oldid=1636",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Isaac's Die",
+  "effect": "重投掷出最低面的多面骰，可影响自己。掷出 5 时耗竭并增加 1 投。",
+  "src": "https://diceamillion.miraheze.org/wiki/Isaac%27s_Die?oldid=2161",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Ivory Die",
+  "effect": "所掷面对应的印章倍率 +0.2，随后耗竭。",
+  "src": "https://diceamillion.miraheze.org/wiki/Ivory_Die?oldid=2097",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "J.'s Die",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Jacks",
+  "effect": "根据同面骰数量生成更多 Jacks。",
+  "src": "https://diceamillion.miraheze.org/wiki/Jacks?oldid=2237",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Jet",
+  "effect": "附近骰子额外触发一次。",
+  "src": "https://diceamillion.miraheze.org/wiki/Jet?oldid=2270",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Joined Dice",
+  "effect": "六个面分别为 1、3、12、13、23、31。",
+  "src": "https://diceamillion.miraheze.org/wiki/Joined_Dice?oldid=2304",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Lambda",
+  "effect": "附近骰子失去全部额外值。",
+  "src": "https://diceamillion.miraheze.org/wiki/Lambda?oldid=2030",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Lucky 7!",
+  "effect": "掷出 0 时弃置本投其他骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Lucky_7%21?oldid=1920",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Lucky Block",
+  "effect": "随机变成本关已投出过的另一颗骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Lucky_Block?oldid=1980",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Magic 8 Ball",
+  "effect": "将低于 8 的面抬到 8（玩家攻略记载）。",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "Rare",
+  "supplement": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3708947050",
+   "https://store.steampowered.com/news/app/3430340/view/509607220045940201"
+  ],
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Magic Scroll",
+  "effect": "随机附魔附近骰子，然后自毁。",
+  "src": "https://diceamillion.miraheze.org/wiki/Magic_Scroll?oldid=2252",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Magic Sponge",
+  "effect": "每吸收一颗附魔骰的附魔，自身面值永久 +20。吸收诅咒则移除诅咒并自毁。",
+  "src": "https://diceamillion.miraheze.org/wiki/Magic_Sponge?oldid=2177",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Magnetic Die",
+  "effect": "吸引桌上物体，充能骰 +1 层充能。",
+  "src": "https://diceamillion.miraheze.org/wiki/Magnetic_Die?oldid=2274",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Mahjong Tile",
+  "effect": "自身面值等于你拥有的其他所有骰子的额外值总和，含袋内。",
+  "src": "https://diceamillion.miraheze.org/wiki/Mahjong_Tile?oldid=2163",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Marble",
+  "effect": "初值 1，袋内每颗弹珠再 +1。持有越多越易出现，出现机会有 80% 上限。",
+  "src": "https://diceamillion.miraheze.org/wiki/Marble?oldid=2053",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Matryoshka Doll",
+  "effect": "本关每次投出缩小一层，值依次为 2、20、50、100，关末重置。",
+  "src": "https://diceamillion.miraheze.org/wiki/Matryoshka_Doll?oldid=2296",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Megadie",
+  "effect": "全场 ×4，并按自身面值制造等量空心骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/Megadie?oldid=2260",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Mimic Die",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Minidie",
+  "effect": "不占手位，被抽到时再抽一颗。",
+  "src": "https://diceamillion.miraheze.org/wiki/Minidie?oldid=2146",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Mirror Cube",
+  "effect": "满充能投出时，复制除自己外的整手骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Mirror_Cube?oldid=2107",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Mono Token",
+  "effect": "自身价值变为上一投所得的 1%，随后耗竭。",
+  "src": "https://diceamillion.miraheze.org/wiki/Mono_Token?oldid=2291",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Moon Marble",
+  "effect": "固定面 2，自身乘以桌上其他骰子的额外值之和。",
+  "src": "https://diceamillion.miraheze.org/wiki/Moon_Marble?oldid=2288",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Mystery Gift",
+  "effect": "获得 3 颗至少罕见的随机临时骰，随后耗竭（实录图 5）。",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "Uncommon",
+  "supplement": [
+   "https://images.steamusercontent.com/ugc/9561199643151191090/B831F924C57B310CDC25EDA7B8661D7DE330C1B8/"
+  ],
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Odd Die",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Odd of Dice",
+  "effect": "固定面 31，若其余骰子并非全奇则弃置自身。1.1 只检查主动投出的骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Odd_of_Dice?oldid=2271",
+  "cost": "",
+  "rarity": "Uncommon",
+  "supplement": [
+   "https://store.steampowered.com/news/app/3430340/view/685264090267911209"
+  ],
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Omega",
+  "effect": "附近骰子变为空心骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/Omega?oldid=1919",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Omicron",
+  "effect": "掷出火焰面时在落点留下一团火。",
+  "src": "https://diceamillion.miraheze.org/wiki/Omicron?oldid=2284",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Ourodie",
+  "effect": "受到范围效果时自毁，手中剩余骰子 ×10。自毁后有 50% 概率回袋。",
+  "src": "https://diceamillion.miraheze.org/wiki/Ourodie?oldid=2232",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Oxidie",
+  "effect": "消耗一次剩余投掷令全场 ×4。若已无剩余投数则无加成。",
+  "src": "https://diceamillion.miraheze.org/wiki/Oxidie?oldid=2016",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Pandora's Box",
+  "effect": "满 8 层充能时全场 ×100，摧毁除自身外此次投出的全部骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Pandora%27s_Box?oldid=2199",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Paper Die",
+  "effect": "桌上留下纸条，提供 +5 额外值（开发者补丁记录）。",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "supplement": [
+   "https://store.steampowered.com/news/app/3430340/view/502832791470211479",
+   "https://store.steampowered.com/news/app/3430340/view/685264090267911209"
+  ],
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Peanut",
+  "effect": "有 1/10 概率裂开并变为 D666。",
+  "src": "https://diceamillion.miraheze.org/wiki/Peanut?oldid=2010",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Pearled D4",
+  "effect": "掷出 4 时 ×8 后耗竭（玩家实录自述）。",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "supplement": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3679799517"
+  ],
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Piggydie",
+  "effect": "摧毁后产出硬币，1.1.3 将 Silver Coin 加入该池。",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "supplement": [
+   "https://store.steampowered.com/news/app/3430340/view/698779328450664119"
+  ],
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Piñata",
+  "effect": "掷出 100 至 200，随后自毁。",
+  "src": "https://diceamillion.miraheze.org/wiki/Pi%C3%B1ata?oldid=1944",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Pocket Pencil",
+  "effect": "沿八个方向之一发射光线，碰到光线的骰子 ×6。",
+  "src": "https://diceamillion.miraheze.org/wiki/Pocket_Pencil?oldid=2076",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Pocket TV",
+  "effect": "下一店一格替换为屏幕所示稀有或传说骰。再投改结果，商店刷新会刷掉。",
+  "src": "https://diceamillion.miraheze.org/wiki/Pocket_TV?oldid=1993",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Poker Chip",
+  "effect": "掷出 2 时，下一投手容量 +1。",
+  "src": "https://diceamillion.miraheze.org/wiki/Poker_Chip?oldid=2280",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Porcelain figurine",
+  "effect": "附近骰子 ×2.5，投出后自毁。",
+  "src": "https://diceamillion.miraheze.org/wiki/Porcelain_figurine?oldid=2168",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Prime Die",
+  "effect": "所有骰子的值上调到下一质数，本投视为质数。",
+  "src": "https://diceamillion.miraheze.org/wiki/Prime_Die?oldid=2277",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Prismatic D4",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Psi",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Psychodie",
+  "effect": "附近每骰按其自身面值获得等量额外值。",
+  "src": "https://diceamillion.miraheze.org/wiki/Psychodie?oldid=2110",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Pyramid",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Red Giant",
+  "effect": "受光环影响时值 +3，免疫灼烧。",
+  "src": "https://diceamillion.miraheze.org/wiki/Red_Giant?oldid=2134",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Rho",
+  "effect": "面值 −1 至 −20。给极近处骰子加随机诅咒，覆盖附魔。",
+  "src": "https://diceamillion.miraheze.org/wiki/Rho?oldid=2200",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Rubik's Cube",
+  "effect": "分裂成六块与本骰同面的碎片。",
+  "src": "https://diceamillion.miraheze.org/wiki/Rubik%27s_Cube?oldid=1908",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Ruby",
+  "effect": "本投所有乘数翻倍，可叠加。",
+  "src": "https://diceamillion.miraheze.org/wiki/Ruby?oldid=2220",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Sapphire",
+  "effect": "面值固定 25，无附加效果。",
+  "src": "https://diceamillion.miraheze.org/wiki/Sapphire?oldid=1874",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Schrödinger's Die",
+  "effect": "掷出后在 0 和 10 中确定一个面值。",
+  "src": "https://diceamillion.miraheze.org/wiki/Schr%C3%B6dinger%27s_Die?oldid=2130",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Shattered Die",
+  "effect": "投掷无额外效果。三层的剧情部件依次标价 500、50,000、1,000,000 点。",
+  "src": "https://diceamillion.miraheze.org/wiki/Shattered_Die?oldid=2287",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Shirt Button",
+  "effect": "极近处的其他骰子留桌至关末。",
+  "src": "https://diceamillion.miraheze.org/wiki/Shirt_Button?oldid=2249",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Shy Die",
+  "effect": "",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Spindown Die",
+  "effect": "初始值 20，每掷一次数值减 1。",
+  "src": "https://diceamillion.miraheze.org/wiki/Spindown_Die?oldid=2188",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Spintop",
+  "effect": "附近骰子 ×2。1.1 改为 1 至 5 的五面骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice?oldid=2279",
+  "cost": "",
+  "rarity": "",
+  "supplement": [
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3708947050",
+   "https://store.steampowered.com/news/app/3430340/view/685264090267911209"
+  ],
+  "missingPage": true,
+  "wikiEffectMissing": true,
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Static Die",
+  "effect": "掷出时临时变为随机骰，可抽到尚未解锁的种类，之后复原。",
+  "src": "https://diceamillion.miraheze.org/wiki/Static_Die?oldid=2014",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Sudoku",
+  "effect": "每有一颗合格同面骰就给全场一次 ×5，其他 Sudoku 不计。",
+  "src": "https://diceamillion.miraheze.org/wiki/Sudoku?oldid=1639",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Suit Die",
+  "effect": "黑桃将其他面值 1 的骰子设为 10，红桃自身值 11，梅花全场 ×3，方块给其他骰额外值 +6。",
+  "src": "https://diceamillion.miraheze.org/wiki/Suit_Die?oldid=2214",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Surprise Egg",
+  "effect": "掷出 4 时自毁，给一张随机卡。",
+  "src": "https://diceamillion.miraheze.org/wiki/Surprise_Egg?oldid=1640",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Tainted Coin",
+  "effect": "全场乘以本骰面值，掷出 0 则归零。",
+  "src": "https://diceamillion.miraheze.org/wiki/Tainted_Coin?oldid=2206",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Tau",
+  "effect": "面值大于它的骰子改为 0。",
+  "src": "https://diceamillion.miraheze.org/wiki/Tau?oldid=2099",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Tesseract",
+  "effect": "面值为 X 时，有 1/X 概率投出附近骰子的副本。",
+  "src": "https://diceamillion.miraheze.org/wiki/Tesseract?oldid=2022",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "The Pact",
+  "effect": "负值可被乘算。所有印章倍率 +0.1，随后耗竭。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Pact?oldid=2066",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Theta",
+  "effect": "弃置附近骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Theta?oldid=2089",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Time Bomb",
+  "effect": "固定值 50，优先弃置附近其他骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Time_Bomb?oldid=2228",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Time Die",
+  "effect": "本投得分减半，下一投翻倍。",
+  "src": "https://diceamillion.miraheze.org/wiki/Time_Die?oldid=1855",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Translucid D20",
+  "effect": "极近处骰子乘以本骰面值，然后本骰耗竭。",
+  "src": "https://diceamillion.miraheze.org/wiki/Translucid_D20?oldid=1916",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Translucid D4",
+  "effect": "附近骰子乘以本骰面值。",
+  "src": "https://diceamillion.miraheze.org/wiki/Translucid_D4?oldid=1934",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Translucid D6",
+  "effect": "极近处骰子乘以本骰面值。",
+  "src": "https://diceamillion.miraheze.org/wiki/Translucid_D6?oldid=2024",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Unbalanced Die",
+  "effect": "六个面分别为 1、1、1、1、1、51。",
+  "src": "https://diceamillion.miraheze.org/wiki/Unbalanced_Die?oldid=2185",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Vampire Die",
+  "effect": "先弃置附近骰子，再按其中最高面值乘算其余骰子。早于 Incubus Die 触发。",
+  "src": "https://diceamillion.miraheze.org/wiki/Vampire_Die?oldid=1737",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Wind-Up Die",
+  "effect": "满 4 层充能时，额外掷 4 颗随机普通骰和 1 颗随机罕见骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/Wind-Up_Die?oldid=1649",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Wooden Die",
+  "effect": "留在手中时额外值 +4。",
+  "src": "https://diceamillion.miraheze.org/wiki/Wooden_Die?oldid=2088",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "骰子",
+  "name": "Xi",
+  "effect": "附近骰子的值除以 4。",
+  "src": "https://diceamillion.miraheze.org/wiki/Xi?oldid=2028",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "_r1ng",
+  "effect": "每关开始随机将袋中一骰提高一档稀有度，最高升到传说。",
+  "src": "https://diceamillion.miraheze.org/wiki/R1ng?oldid=1651",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Ace up the finger",
+  "effect": "掷出 6 的骰子给一张随机卡，随后耗竭。",
+  "src": "https://diceamillion.miraheze.org/wiki/Ace_up_the_finger?oldid=1652",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "American Knuckle",
+  "effect": "选一颗已投骰子加重当前面，随后移除本戒指。",
+  "src": "https://diceamillion.miraheze.org/wiki/American_Knuckle?oldid=2301",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Analog Mini-Watch",
+  "effect": "每 6 投全场 ×6。",
+  "src": "https://diceamillion.miraheze.org/wiki/Analog_Mini-Watch?oldid=2150",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Asteroid Ring",
+  "effect": "每投产点。每有一骰掷出 1、2 或 3，此戒指的产点值 +1。",
+  "src": "https://diceamillion.miraheze.org/wiki/Asteroid_Ring?oldid=1654",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Aura Ring",
+  "effect": "扩大骰子的范围效果。",
+  "src": "https://diceamillion.miraheze.org/wiki/Aura_Ring?oldid=1655",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Balance Ring",
+  "effect": "面数超过 2 的骰子避开最低面和最高面。",
+  "src": "https://diceamillion.miraheze.org/wiki/Balance_Ring?oldid=2149",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Bandage",
+  "effect": "桌上每骰额外值 +2，黄手 +4。",
+  "src": "https://diceamillion.miraheze.org/wiki/Bandage?oldid=1657",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Bicolor Ring",
+  "effect": "全奇或全偶时全场 ×3。",
+  "src": "https://diceamillion.miraheze.org/wiki/Bicolor_Ring?oldid=1659",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Black Ring",
+  "effect": "手容量 +2，每颗抽到的骰有 50% 概率被隐藏。",
+  "src": "https://diceamillion.miraheze.org/wiki/Black_Ring?oldid=1660",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Blank Ring",
+  "effect": "普通稀有度的骰子 ×5。",
+  "src": "https://diceamillion.miraheze.org/wiki/Blank_Ring?oldid=1661",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Bling Bling",
+  "effect": "商店半价，向上取整，碎骰部件除外。",
+  "src": "https://diceamillion.miraheze.org/wiki/Bling_Bling?oldid=2165",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Blood Ring",
+  "effect": "每投扣 1 分，同时掷出 D666 的机会累加 1 个百分点，成功后归零。",
+  "src": "https://diceamillion.miraheze.org/wiki/Blood_Ring?oldid=1663",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Bubble Wrap",
+  "effect": "每关开始，所有骰子额外值 +5。",
+  "src": "https://diceamillion.miraheze.org/wiki/Bubble_Wrap?oldid=1490",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Cell Ring",
+  "effect": "投掷中每加入一颗额外骰，就多掷一颗它的副本。",
+  "src": "https://diceamillion.miraheze.org/wiki/Cell_Ring?oldid=1738",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Conservative Ring",
+  "effect": "六面骰 ×3。",
+  "src": "https://diceamillion.miraheze.org/wiki/Conservative_Ring?oldid=1731",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Consolation Prize",
+  "effect": "每颗投出自身最低面的多面骰给 10 点。",
+  "src": "https://diceamillion.miraheze.org/wiki/Consolation_Prize?oldid=1243",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Cursed Ring",
+  "effect": "全场按桌上最低面值乘算，掷出最低面的骰子归零。零面规则存在版本差异。",
+  "src": "https://diceamillion.miraheze.org/wiki/Cursed_Ring?oldid=1245",
+  "cost": "",
+  "rarity": "Legendary",
+  "supplement": [
+   "https://store.steampowered.com/news/app/3430340/view/502834694432228045"
+  ],
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Deja-Vu Ring",
+  "effect": "本关已投过的骰子 ×2.5。",
+  "src": "https://diceamillion.miraheze.org/wiki/Deja-Vu_Ring?oldid=1551",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Developer",
+  "effect": "面值 1 的骰子值 10。",
+  "src": "https://diceamillion.miraheze.org/wiki/Developer?oldid=2186",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Dice Ring",
+  "effect": "每投按袋中每满 10 颗，额外掷一颗 Die of Dice。",
+  "src": "https://diceamillion.miraheze.org/wiki/Dice_Ring?oldid=1696",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Digital Mini-Watch",
+  "effect": "每 4 投，桌上每骰额外值 +8。",
+  "src": "https://diceamillion.miraheze.org/wiki/Digital_Mini-Watch?oldid=1349",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Dog Fang Ring",
+  "effect": "掷出最高面时，该面印章倍率 +0.1，该骰耗竭。",
+  "src": "https://diceamillion.miraheze.org/wiki/Dog_Fang_Ring?oldid=1413",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Donut",
+  "effect": "抽骰超过本回合额度时，手中每骰额外值 +5。",
+  "src": "https://diceamillion.miraheze.org/wiki/Donut?oldid=1521",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Electric Ring",
+  "effect": "骰子获得充能时多得 1 层。",
+  "src": "https://diceamillion.miraheze.org/wiki/Electric_Ring?oldid=1552",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Equity Ring",
+  "effect": "同种骰子总是掷出相同的面。",
+  "src": "https://diceamillion.miraheze.org/wiki/Equity_Ring?oldid=2178",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Equivalent Link",
+  "effect": "同面骰有几颗，该组每颗就乘几倍。",
+  "src": "https://diceamillion.miraheze.org/wiki/Equivalent_Link?oldid=1761",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Eraser Ring",
+  "effect": "商店不出普通骰，镀金后也不出罕见骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/Eraser_Ring?oldid=2276",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Even Ring",
+  "effect": "偶数面骰子 ×2。",
+  "src": "https://diceamillion.miraheze.org/wiki/Even_Ring?oldid=1553",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Fire Ring",
+  "effect": "点燃随机一骰，然后全场 ×3。",
+  "src": "https://diceamillion.miraheze.org/wiki/Fire_Ring?oldid=2152",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Fishbone Charm",
+  "effect": "投后留在手里的骰子额外值 +4。",
+  "src": "https://diceamillion.miraheze.org/wiki/Fishbone_Charm?oldid=1493",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Fission Ring",
+  "effect": "骰子耗竭时额外抽 5 颗，再给手中每骰额外值 +5。",
+  "src": "https://diceamillion.miraheze.org/wiki/Fission_Ring?oldid=1522",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Fool's Gold",
+  "effect": "印章变为金色，增加 0.5 倍率。原印章倍率仍为 1 的面归零。",
+  "src": "https://diceamillion.miraheze.org/wiki/Fool%27s_Gold?oldid=2067",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Fractal Ring",
+  "effect": "掷出最高面时再掷一颗副本，副本可以继续触发。",
+  "src": "https://diceamillion.miraheze.org/wiki/Fractal_Ring?oldid=1865",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Friendship Ring",
+  "effect": "指定一骰，每关开始必抽到。选定后不能改。",
+  "src": "https://diceamillion.miraheze.org/wiki/Friendship_Ring?oldid=1453",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Fusion Ring",
+  "effect": "每当一骰耗竭，获得一张随机卡。",
+  "src": "https://diceamillion.miraheze.org/wiki/Fusion_Ring?oldid=1454",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Glamorous Ring",
+  "effect": "每关首投全场 ×4。",
+  "src": "https://diceamillion.miraheze.org/wiki/Glamorous_Ring?oldid=1455",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Glue Ring",
+  "effect": "印章包必含当前倍率最高的面。",
+  "src": "https://diceamillion.miraheze.org/wiki/Glue_Ring?oldid=1456",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Good Job Sticker",
+  "effect": "所有乘数翻倍。",
+  "src": "https://diceamillion.miraheze.org/wiki/Good_Job_Sticker?oldid=1866",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Haste Ring",
+  "effect": "点数超过目标后可跳过剩余投掷。每次跳过令全局倍率 +0.1，初始 ×1。",
+  "src": "https://diceamillion.miraheze.org/wiki/Haste_Ring?oldid=2026",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Hermit's Stone",
+  "effect": "范围半径减半，并额外掷出范围骰的副本。",
+  "src": "https://diceamillion.miraheze.org/wiki/Hermit%27s_Stone?oldid=1690",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Hero's Mark",
+  "effect": "只投一颗时全场 ×4。",
+  "src": "https://diceamillion.miraheze.org/wiki/Hero%27s_Mark?oldid=1695",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Hexagonal Ring",
+  "effect": "每关开始获得一颗随机传说骰的临时副本。",
+  "src": "https://diceamillion.miraheze.org/wiki/Hexagonal_Ring?oldid=1462",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Hoarder Ring",
+  "effect": "每回合候选骰数 +5。",
+  "src": "https://diceamillion.miraheze.org/wiki/Hoarder_Ring?oldid=1555",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Hollow Ring",
+  "effect": "每投额外掷一颗 Hollow Die。",
+  "src": "https://diceamillion.miraheze.org/wiki/Hollow_Ring?oldid=1464",
+  "cost": "",
+  "rarity": "Occult",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Hungry Ring",
+  "effect": "抽到面为 0 或问号的骰子时再抽 1 颗，可连续触发。",
+  "src": "https://diceamillion.miraheze.org/wiki/Hungry_Ring?oldid=1465",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Illusionist's Wand",
+  "effect": "每次抽完整袋获得一张随机卡。",
+  "src": "https://diceamillion.miraheze.org/wiki/Illusionist%27s_Wand?oldid=1691",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Jewel of Calm",
+  "effect": "每关多 1 投。",
+  "src": "https://diceamillion.miraheze.org/wiki/Jewel_of_Calm?oldid=1470",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Keygen",
+  "effect": "随机改变桌上一颗骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Keygen?oldid=2253",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Knockoff Ring",
+  "effect": "有 10% 机会遇到袋中已有的骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Knockoff_Ring?oldid=1469",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Last Breath",
+  "effect": "每关最后一投全场 ×4。",
+  "src": "https://diceamillion.miraheze.org/wiki/Last_Breath?oldid=1471",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Lithium Ring",
+  "effect": "骰子充能时额外值 +9。",
+  "src": "https://diceamillion.miraheze.org/wiki/Lithium_Ring?oldid=1650",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Lucky Ring",
+  "effect": "每次关末奖励有一次免费刷新。",
+  "src": "https://diceamillion.miraheze.org/wiki/Lucky_Ring?oldid=1473",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Lucky Tooth",
+  "effect": "每次购买让此戒指永久增加 3 点产出。",
+  "src": "https://diceamillion.miraheze.org/wiki/Lucky_Tooth?oldid=1475",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Magic Ring",
+  "effect": "附魔骰 ×2。",
+  "src": "https://diceamillion.miraheze.org/wiki/Magic_Ring?oldid=1476",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Mimic",
+  "effect": "初始全场 ×1，每在桌上摧毁一骰，倍率 +0.2。",
+  "src": "https://diceamillion.miraheze.org/wiki/Mimic?oldid=1477",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Mini-AWP",
+  "effect": "主动选择并弃置桌上一骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/Mini-AWP?oldid=1478",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Noble Ring",
+  "effect": "手容量 +1。",
+  "src": "https://diceamillion.miraheze.org/wiki/Noble_Ring?oldid=1480",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Odd Ring",
+  "effect": "奇数面骰子 ×2。",
+  "src": "https://diceamillion.miraheze.org/wiki/Odd_Ring?oldid=1540",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "One Ring",
+  "effect": "可以掷出 1 的骰子必定掷出 1。",
+  "src": "https://diceamillion.miraheze.org/wiki/One_Ring?oldid=2303",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Onion Ring",
+  "effect": "投掷过程中加入的额外骰子额外值 +15。",
+  "src": "https://diceamillion.miraheze.org/wiki/Onion_Ring?oldid=1524",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Parity Interchanger",
+  "effect": "指定一骰，颠倒本投的奇偶判定。",
+  "src": "https://diceamillion.miraheze.org/wiki/Parity_Interchanger?oldid=2202",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Pearl Ring",
+  "effect": "每次获得额外值时再 +2。",
+  "src": "https://diceamillion.miraheze.org/wiki/Pearl_Ring?oldid=1496",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Philatelist's Ring",
+  "effect": "关末奖励改为印章。",
+  "src": "https://diceamillion.miraheze.org/wiki/Philatelist%27s_Ring?oldid=1704",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Platinum Ring",
+  "effect": "每次提升面值倍率时再 +0.2。",
+  "src": "https://diceamillion.miraheze.org/wiki/Platinum_Ring?oldid=1703",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Popular Ring",
+  "effect": "袋中每颗骰子贡献 0.1 倍全局倍率。",
+  "src": "https://diceamillion.miraheze.org/wiki/Popular_Ring?oldid=1499",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Prime Ring",
+  "effect": "质数面骰子 ×3。",
+  "src": "https://diceamillion.miraheze.org/wiki/Prime_Ring?oldid=2299",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Radio Wave",
+  "effect": "投出满充能骰时，额外投一颗副本。",
+  "src": "https://diceamillion.miraheze.org/wiki/Radio_Wave?oldid=1995",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Reinforcement Ring",
+  "effect": "每关开始多抽 10 颗。",
+  "src": "https://diceamillion.miraheze.org/wiki/Reinforcement_Ring?oldid=1508",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Reroll Ring",
+  "effect": "指定一骰重投。",
+  "src": "https://diceamillion.miraheze.org/wiki/Reroll_Ring?oldid=1509",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Rubber Band",
+  "effect": "所有额外值减半并向上取整。桌上骰子得到额外值时，手中一骰也得到同样数值。",
+  "src": "https://diceamillion.miraheze.org/wiki/Rubber_Band?oldid=1510",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Rusty Gear",
+  "effect": "全场 ×4，每回合候选骰数 −4。",
+  "src": "https://diceamillion.miraheze.org/wiki/Rusty_Gear?oldid=1511",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Shiny Ring",
+  "effect": "初始全场 ×1。离开 Boss 店时每剩 1 星，倍率 +0.5。",
+  "src": "https://diceamillion.miraheze.org/wiki/Shiny_Ring?oldid=1504",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Slate Ring",
+  "effect": "初始全场 ×1。每次跳过奖励，倍率 +0.05。",
+  "src": "https://diceamillion.miraheze.org/wiki/Slate_Ring?oldid=1512",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Smiley Medal",
+  "effect": "多面骰掷出最高面时额外值 +8。",
+  "src": "https://diceamillion.miraheze.org/wiki/Smiley_Medal?oldid=1513",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Solar Mini-Watch",
+  "effect": "定期在一投内增加 3 个手位。图鉴记为每 7 投，1.1 补丁改为每 6 投。",
+  "src": "https://diceamillion.miraheze.org/wiki/Solar_Mini-Watch?oldid=1515",
+  "cost": "",
+  "rarity": "Uncommon",
+  "supplement": [
+   "https://store.steampowered.com/news/app/3430340/view/685264090267911209"
+  ],
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Sports Band",
+  "effect": "指定一骰的额外值翻倍，最多增加 1000。",
+  "src": "https://diceamillion.miraheze.org/wiki/Sports_Band?oldid=1517",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Spring",
+  "effect": "主动将桌上一骰弹开。",
+  "src": "https://diceamillion.miraheze.org/wiki/Spring?oldid=1519",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Square Ring",
+  "effect": "每关开始给一张随机卡。",
+  "src": "https://diceamillion.miraheze.org/wiki/Square_Ring?oldid=1247",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Stained Chain",
+  "effect": "掷出一颗随机 Boss 骰，再给桌上每骰额外值 +10。",
+  "src": "https://diceamillion.miraheze.org/wiki/Stained_Chain?oldid=2169",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Star Ring",
+  "effect": "星星 +2。",
+  "src": "https://diceamillion.miraheze.org/wiki/Star_Ring?oldid=1502",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Surge Jewel",
+  "effect": "多 3 投，全部得分减半。",
+  "src": "https://diceamillion.miraheze.org/wiki/Surge_Jewel?oldid=1191",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "The Halo",
+  "effect": "骰子被摧毁时，手中每骰额外值 +11。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Halo?oldid=1770",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "The Third Eye",
+  "effect": "将一骰改成自身最高面。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Third_Eye?oldid=1666",
+  "cost": "",
+  "rarity": "Legendary",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "The Tower",
+  "effect": "初始全场 ×1，每次满容量投掷使倍率 +0.1。未满投掷立即重置。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Tower?oldid=1683",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Thorn Ring",
+  "effect": "指定一骰，锁定当前面至关末。",
+  "src": "https://diceamillion.miraheze.org/wiki/Thorn_Ring?oldid=1709",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Treasure Ring",
+  "effect": "稀有和传说骰出现权重 +9。权重值不能直接换算成百分点。",
+  "src": "https://diceamillion.miraheze.org/wiki/Treasure_Ring?oldid=1705",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Ultra Even Ring",
+  "effect": "偶面 ×3，奇面归零。",
+  "src": "https://diceamillion.miraheze.org/wiki/Ultra_Even_Ring?oldid=2148",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Ultra Odd Ring",
+  "effect": "奇面 ×3，偶面归零。",
+  "src": "https://diceamillion.miraheze.org/wiki/Ultra_Odd_Ring?oldid=2147",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Void Ring",
+  "effect": "面值为 0 的骰子 ×5。",
+  "src": "https://diceamillion.miraheze.org/wiki/Void_Ring?oldid=1544",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Voodoo Charm",
+  "effect": "附魔骰 ×4，附魔失效。",
+  "src": "https://diceamillion.miraheze.org/wiki/Voodoo_Charm?oldid=1546",
+  "cost": "",
+  "rarity": "Rare",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Water Ring",
+  "effect": "将所有骰子推向右侧。",
+  "src": "https://diceamillion.miraheze.org/wiki/Water_Ring?oldid=1981",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Wedding Ring",
+  "effect": "每投获得目标点数的 1%，最多 1000 点。",
+  "src": "https://diceamillion.miraheze.org/wiki/Wedding_Ring?oldid=1548",
+  "cost": "",
+  "rarity": "Common",
+  "game": "D"
+ },
+ {
+  "type": "戒指",
+  "name": "Witch's Ring",
+  "effect": "受诅咒骰子 ×5。未附魔骰有 6% 概率带诅咒出现。",
+  "src": "https://diceamillion.miraheze.org/wiki/Witch%27s_Ring?oldid=1693",
+  "cost": "",
+  "rarity": "Uncommon",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Auto reward",
+  "effect": "地图下一次奖励免投掷、免付点数。",
+  "src": "https://diceamillion.miraheze.org/wiki/Auto_reward?oldid=1225",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Charge",
+  "effect": "手中所有能充能的骰子各充能 +1。",
+  "src": "https://diceamillion.miraheze.org/wiki/Charge?oldid=1065",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Choose face",
+  "effect": "指定一骰下次掷出的面，投出或关末失效。临时复制不继承锁面。",
+  "src": "https://diceamillion.miraheze.org/wiki/Choose_face?oldid=1414",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Clone",
+  "effect": "获得指定骰子的临时副本，继承额外值、附魔、充能，掷出或关末消失。",
+  "src": "https://diceamillion.miraheze.org/wiki/Clone?oldid=1060",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Double Rings",
+  "effect": "下一投让戒指额外触发一次。",
+  "src": "https://diceamillion.miraheze.org/wiki/Double_Rings?oldid=1977",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Draw",
+  "effect": "从袋中抽 5 颗。",
+  "src": "https://diceamillion.miraheze.org/wiki/Draw?oldid=1062",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Enchant",
+  "effect": "随机附魔手中一骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/Enchant?oldid=1075",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Extra roll",
+  "effect": "本关增加 1 投。",
+  "src": "https://diceamillion.miraheze.org/wiki/Extra_roll?oldid=1076",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Invert",
+  "effect": "下一投交换全部骰面的奇偶判定。",
+  "src": "https://diceamillion.miraheze.org/wiki/Invert?oldid=1077",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Multiply",
+  "effect": "手中每骰 ×2，投出或关末失效。",
+  "src": "https://diceamillion.miraheze.org/wiki/Multiply?oldid=1084",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Power Up",
+  "effect": "手中每骰额外值 +8，持续本关。",
+  "src": "https://diceamillion.miraheze.org/wiki/Power_Up?oldid=1085",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Reroll",
+  "effect": "重抽手上骰子或重置正在挑选的物品。",
+  "src": "https://diceamillion.miraheze.org/wiki/Reroll?oldid=1081",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Transform",
+  "effect": "把手中一骰永久变成随机另一骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/Transform?oldid=1082",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Ace of Stars",
+  "effect": "获得 1 星，仅限 Boss 商店。",
+  "src": "https://diceamillion.miraheze.org/wiki/Ace_of_Stars?oldid=2098",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Ace of Wands",
+  "effect": "本次投掷期间桌上骰子免于摧毁和弃置。",
+  "src": "https://diceamillion.miraheze.org/wiki/Ace_of_Wands?oldid=1252",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Black Lotus",
+  "effect": "随机 3 个面各增加 0.2 印章倍率。",
+  "src": "https://diceamillion.miraheze.org/wiki/Black_Lotus?oldid=1096",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Burnt Card",
+  "effect": "摧毁本关投出的所有骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Burnt_Card?oldid=1277",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Business Card",
+  "effect": "关末全部骰子保留额外值。",
+  "src": "https://diceamillion.miraheze.org/wiki/Business_Card?oldid=1100",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Gift Card",
+  "effect": "从袋中指定并抽取一骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/Gift_Card?oldid=1202",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Golden Ticket",
+  "effect": "随机摧毁一枚戒指，将另一枚镀金。只有一枚时仅摧毁。",
+  "src": "https://diceamillion.miraheze.org/wiki/Golden_Ticket?oldid=1204",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Love Card",
+  "effect": "本投每骰有 50% 概率投后回手。",
+  "src": "https://diceamillion.miraheze.org/wiki/Love_Card?oldid=1104",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Resurrect",
+  "effect": "将桌上最后摧毁的骰子放回袋中，保留附魔和额外值。",
+  "src": "https://diceamillion.miraheze.org/wiki/Resurrect?oldid=1196",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Sealed Letter",
+  "effect": "最高印章倍率的面再 +0.4，并列随机选一。",
+  "src": "https://diceamillion.miraheze.org/wiki/Sealed_Letter?oldid=1851",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "Shadow Glass",
+  "effect": "永久复制手中一骰，原件与副本皆受诅咒。副本洗入袋中。",
+  "src": "https://diceamillion.miraheze.org/wiki/Shadow_Glass?oldid=1946",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "The Star",
+  "effect": "指定一骰，按其最高面值增加等量额外值。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Star?oldid=1117",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "卡牌",
+  "name": "White Card",
+  "effect": "将全部骰子永久随机变形，仅可在关外使用。",
+  "src": "https://diceamillion.miraheze.org/wiki/White_Card?oldid=1118",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "手掌",
+  "name": "White Hand",
+  "effect": "白手每关 5 投，每轮 8 选至多 5。起始 8 颗 D3、5 颗 D4，带 Reroll。",
+  "src": "https://diceamillion.miraheze.org/wiki/White_Hand?oldid=1685",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "手掌",
+  "name": "Red Hand",
+  "effect": "红手每关 5 投，每轮 7 选至多 5。起始 8 枚瓶盖，商店打七五折。",
+  "src": "https://diceamillion.miraheze.org/wiki/Red_Hand?oldid=1888",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "手掌",
+  "name": "Green Hand",
+  "effect": "绿手每关 4 投，每轮 10 选至多 7，起始 30 颗 D6。",
+  "src": "https://diceamillion.miraheze.org/wiki/Green_Hand?oldid=2167",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "手掌",
+  "name": "Purple Hand",
+  "effect": "紫手每关 6 投，容量 3，卡槽较多，更易找到附魔骰。图鉴对候选数记载不一致。",
+  "src": "https://diceamillion.miraheze.org/wiki/Purple_Hand?oldid=1986",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "手掌",
+  "name": "Blue Hand",
+  "effect": "蓝手每关 5 投，每轮 8 选至多 4，最多持有 12 枚戒指。开局有普通戒指，稀有戒指出现机会更高。",
+  "src": "https://diceamillion.miraheze.org/wiki/Blue_Hand?oldid=1759",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "手掌",
+  "name": "Yellow Hand",
+  "effect": "黄手每关 1 投，每轮 10 选至多 5，额外值翻倍，可在商店购买投数。",
+  "src": "https://diceamillion.miraheze.org/wiki/Yellow_Hand?oldid=2079",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "手掌",
+  "name": "Pale Hand",
+  "effect": "苍白手每关 5 投，每轮 8 选至多 5。每关失去全部点数，按收益增加印章倍率。",
+  "src": "https://diceamillion.miraheze.org/wiki/Pale_Hand?oldid=2144",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "手掌",
+  "name": "Bicolor Hand",
+  "effect": "双色手每关 5 投，每轮 6 选至多 6。必须全奇或全偶，否则弃置桌上全部骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Bicolor_Hand?oldid=2250",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "手掌",
+  "name": "Static Hand",
+  "effect": "静电手每关 5 投，每轮 8 选至多 5。随机起始 10 颗普通骰和 5 颗至少罕见的骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Static_Hand?oldid=2285",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "手掌",
+  "name": "Black Hand",
+  "effect": "黑手每关 6 投，每轮 8 选至多 4。投出神秘骰提高全局倍率，每投及每颗留手神秘骰降低倍率。",
+  "src": "https://diceamillion.miraheze.org/wiki/Black_Hand?oldid=2058",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "手掌",
+  "name": "Hollow Hand",
+  "effect": "空心手每关 5 投，每轮 8 选至多 5。骰子投出即毁，可用碎片锻造副本，禁用永恒附魔。",
+  "src": "https://diceamillion.miraheze.org/wiki/Hollow_Hand?oldid=2269",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "手掌",
+  "name": "Cyan Hand",
+  "effect": "青手每关 8 投，每轮 12 选 1。按形状序列连击，符合要求的骰子留桌。",
+  "src": "https://diceamillion.miraheze.org/wiki/Cyan_Hand?oldid=2192",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Blackout",
+  "effect": "掷出前只见轮廓，名称、附魔及额外值均隐藏。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Blackout?oldid=2031",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Capricious",
+  "effect": "投出后骰子停用，直至击败本 Boss，复制体例外。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Capricious?oldid=2035",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Cautious",
+  "effect": "额外值改为扣分，每投手中骰的额外值 +1。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Cautious?oldid=2033",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Copycat",
+  "effect": "同面骰有几颗，该组每颗就除以几。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Copycat?oldid=2102",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Dusty",
+  "effect": "投出的每颗骰子会弃掉贴近自己的其他骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Dusty?oldid=2145",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Envious",
+  "effect": "掷出自身最高面的多面骰被弃置。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Envious?oldid=2265",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Even",
+  "effect": "偶数面 ×2，奇数面归零。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Even?oldid=2093",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Frost",
+  "effect": "全部骰子冻结在各自最低面。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Frost?oldid=2105",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Glutton",
+  "effect": "未满手投掷时得分归零，留在手中的骰子耗竭。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Glutton?oldid=2283",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Greedy",
+  "effect": "目标点数翻倍。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Greedy?oldid=2112",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Heretic",
+  "effect": "袋中每颗附魔骰令倍率降低 10%，最多降低 80%。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Heretic?oldid=2100",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Hermit",
+  "effect": "范围效果缩至最小，充能骰无法充能。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Hermit?oldid=2113",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Hollow",
+  "effect": "每投往袋里加入 2 颗空心骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Hollow?oldid=2114",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Modest",
+  "effect": "每回合停用一半戒指，数量向上取整，目标会变。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Modest?oldid=2115",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Negative",
+  "effect": "大于等于 3 的乘数减半，过关门槛为基础值的 0.75 倍。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Negative?oldid=2116",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Odd",
+  "effect": "奇数面 ×2，偶数面归零，0 不参与奇偶判定。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Odd?oldid=2281",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Patient",
+  "effect": "一半骰子停用，数量向上取整，投过才恢复。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Patient?oldid=2117",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Pyro",
+  "effect": "每回合在桌上加一团火，灼烧附近骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Pyro?oldid=2118",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Serpentine",
+  "effect": "从第二投开始，每隔一投全场归零。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Serpentine?oldid=2119",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Sixth",
+  "effect": "大于 6 的面改成扣分，目标为基础值的 0.8 倍。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Sixth?oldid=2120",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Sloth",
+  "effect": "每轮少抽 3 颗，少 1 投。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Sloth?oldid=2121",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Starving",
+  "effect": "手容量 −1，抽取数每回合递减 1，最低 1 颗。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Starving?oldid=1853",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Witch",
+  "effect": "随机指定 1 至 6 中的一面。下一投若未掷出，给一颗已投骰施加诅咒。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Witch?oldid=2122",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "首领",
+  "name": "The Boss",
+  "effect": "对手随投掷骰，共 6 格生命。每次达标扣 1 格并恢复投数，后期叠加其他 Boss 效果。",
+  "src": "https://diceamillion.miraheze.org/wiki/The_Boss?oldid=2275",
+  "cost": "",
+  "rarity": "",
+  "game": "D"
+ },
+ {
+  "type": "附魔",
+  "name": "Echo",
+  "effect": "效果触发两次。",
+  "src": "https://diceamillion.miraheze.org/wiki/Enchantments",
+  "game": "D"
+ },
+ {
+  "type": "附魔",
+  "name": "Eternal",
+  "effect": "在桌上不会被摧毁、弃置或耗竭。",
+  "src": "https://diceamillion.miraheze.org/wiki/Enchantments",
+  "game": "D"
+ },
+ {
+  "type": "附魔",
+  "name": "Laconism",
+  "effect": "选取时不占手容量。",
+  "src": "https://diceamillion.miraheze.org/wiki/Enchantments",
+  "game": "D"
+ },
+ {
+  "type": "附魔",
+  "name": "Loyalty",
+  "effect": "投后 1/2 概率回手。",
+  "src": "https://diceamillion.miraheze.org/wiki/Enchantments",
+  "game": "D"
+ },
+ {
+  "type": "附魔",
+  "name": "Perennial",
+  "effect": "关末仅失去一半额外值。",
+  "src": "https://diceamillion.miraheze.org/wiki/Enchantments",
+  "game": "D"
+ },
+ {
+  "type": "附魔",
+  "name": "Wealth",
+  "effect": "自身价值 ×2。",
+  "src": "https://diceamillion.miraheze.org/wiki/Enchantments",
+  "game": "D"
+ },
+ {
+  "type": "附魔",
+  "name": "Gilded",
+  "effect": "戒指效果翻倍。",
+  "src": "https://diceamillion.miraheze.org/wiki/Enchantments",
+  "game": "D"
+ },
+ {
+  "type": "诅咒",
+  "name": "Deciduous",
+  "effect": "额外值改为扣除。",
+  "src": "https://diceamillion.miraheze.org/wiki/Curses",
+  "game": "D"
+ },
+ {
+  "type": "诅咒",
+  "name": "Explosive",
+  "effect": "弃置极近的其他骰子。",
+  "src": "https://diceamillion.miraheze.org/wiki/Curses",
+  "game": "D"
+ },
+ {
+  "type": "诅咒",
+  "name": "Fragile",
+  "effect": "掷出后自毁。",
+  "src": "https://diceamillion.miraheze.org/wiki/Curses",
+  "game": "D"
+ },
+ {
+  "type": "诅咒",
+  "name": "Negative",
+  "effect": "自身价值改为扣除。",
+  "src": "https://diceamillion.miraheze.org/wiki/Curses",
+  "game": "D"
+ },
+ {
+  "type": "诅咒",
+  "name": "Parasite",
+  "effect": "投后往袋里加入空心骰。",
+  "src": "https://diceamillion.miraheze.org/wiki/Curses",
+  "game": "D"
+ },
+ {
+  "type": "诅咒",
+  "name": "Weak",
+  "effect": "自身给出或收到的至少 ×2 的乘数减半。",
+  "src": "https://diceamillion.miraheze.org/wiki/Curses",
+  "game": "D"
+ }
+]

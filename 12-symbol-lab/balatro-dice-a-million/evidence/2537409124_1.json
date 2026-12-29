@@ -1,0 +1,4584 @@
+[
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 0,
+  "frame_idx": 1676,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": null,
+  "ante": 1,
+  "round": 0,
+  "action": "StartNewRun",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 4,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [],
+  "joker_editions": [],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 1,
+  "frame_idx": 1830,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 1,
+  "action": "DiscardHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 44,
+  "round_score": 0,
+  "dollars": 4,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "4_spades",
+   "2_spades",
+   "4_hearts",
+   "jack_clubs",
+   "10_clubs",
+   "8_clubs",
+   "king_diamonds",
+   "jack_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "4_spades",
+   "2_spades",
+   "4_hearts",
+   "king_diamonds",
+   "jack_diamonds"
+  ],
+  "joker_stickers": [],
+  "joker_editions": [],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 2,
+  "frame_idx": 1930,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 1,
+  "action": "DiscardHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 2,
+  "deck_remaining": 39,
+  "round_score": 0,
+  "dollars": 4,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "ace_spades",
+   "queen_spades",
+   "3_spades",
+   "5_hearts",
+   "jack_clubs",
+   "10_clubs",
+   "8_clubs",
+   "7_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "ace_spades",
+   "queen_spades",
+   "3_spades",
+   "5_hearts",
+   "7_diamonds"
+  ],
+  "joker_stickers": [],
+  "joker_editions": [],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 3,
+  "frame_idx": 2060,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 1,
+  "action": "DiscardHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 1,
+  "deck_remaining": 34,
+  "round_score": 0,
+  "dollars": 4,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "king_spades",
+   "king_clubs",
+   "jack_clubs",
+   "10_clubs",
+   "8_clubs",
+   "6_clubs",
+   "5_clubs",
+   "6_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "king_spades",
+   "5_clubs",
+   "6_diamonds"
+  ],
+  "joker_stickers": [],
+  "joker_editions": [],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 4,
+  "frame_idx": 2159,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 1,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 0,
+  "deck_remaining": 31,
+  "round_score": 0,
+  "dollars": 4,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "king_clubs",
+   "queen_clubs",
+   "jack_clubs",
+   "10_clubs",
+   "8_clubs",
+   "6_clubs",
+   "2_clubs",
+   "3_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "king_clubs",
+   "queen_clubs",
+   "jack_clubs",
+   "10_clubs",
+   "8_clubs"
+  ],
+  "joker_stickers": [],
+  "joker_editions": [],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 5,
+  "frame_idx": 2425,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 1,
+  "action": "CashOut",
+  "action_subtype": null,
+  "hands_left": 3,
+  "discards_left": 0,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 4,
+  "cash_out": 3,
+  "reroll_price": null,
+  "jokers": [],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [],
+  "joker_editions": [],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 6,
+  "frame_idx": 2530,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 1,
+  "action": "BuyShopItem",
+  "action_subtype": "buyandopenplanetstandardbuffoonpack",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 7,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_cloud_9",
+   "c_sun"
+  ],
+  "packs": [
+   "p_buffoon_normal",
+   "p_arcana_normal"
+  ],
+  "vouchers": [
+   "v_telescope"
+  ],
+  "packchoices": [],
+  "sel": [
+   "p_buffoon_normal"
+  ],
+  "joker_stickers": [],
+  "joker_editions": [],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 7,
+  "frame_idx": 2650,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 1,
+  "action": "SelectPackItem",
+  "action_subtype": "selectpackitemjoker",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 3,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [
+   "j_rocket",
+   "j_trading"
+  ],
+  "sel": [
+   "j_rocket"
+  ],
+  "joker_stickers": [],
+  "joker_editions": [],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 8,
+  "frame_idx": 2740,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 1,
+  "action": "BuyShopItem",
+  "action_subtype": "buytopshelfconsumable",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 3,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_rocket"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_cloud_9",
+   "c_sun"
+  ],
+  "packs": [
+   "p_arcana_normal"
+  ],
+  "vouchers": [
+   "v_telescope"
+  ],
+  "packchoices": [],
+  "sel": [
+   "c_sun"
+  ],
+  "joker_stickers": [
+   []
+  ],
+  "joker_editions": [
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 9,
+  "frame_idx": 2743,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 1,
+  "action": "LeaveShop",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 3,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_rocket"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_cloud_9",
+   "c_sun"
+  ],
+  "packs": [
+   "p_arcana_normal"
+  ],
+  "vouchers": [
+   "v_telescope"
+  ],
+  "packchoices": [],
+  "sel": [
+   "c_sun"
+  ],
+  "joker_stickers": [
+   []
+  ],
+  "joker_editions": [
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 10,
+  "frame_idx": 2789,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 1,
+  "action": "SelectBlind",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": 0,
+  "dollars": 0,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_rocket"
+  ],
+  "consumables": [
+   "c_sun"
+  ],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   []
+  ],
+  "joker_editions": [
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 11,
+  "frame_idx": 3178,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 2,
+  "action": "UseConsumable",
+  "action_subtype": "useconsumable",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 44,
+  "round_score": 0,
+  "dollars": 0,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_rocket"
+  ],
+  "consumables": [
+   "c_sun"
+  ],
+  "blind_token": [
+   "bl_big"
+  ],
+  "hand": [
+   "jack_spades",
+   "4_spades",
+   "3_spades",
+   "jack_hearts",
+   "9_hearts",
+   "queen_clubs",
+   "5_clubs",
+   "7_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "c_sun",
+   "jack_spades",
+   "4_spades",
+   "3_spades"
+  ],
+  "joker_stickers": [
+   []
+  ],
+  "joker_editions": [
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 12,
+  "frame_idx": 3259,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 2,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 44,
+  "round_score": 0,
+  "dollars": 0,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_rocket"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_big"
+  ],
+  "hand": [
+   "jack_hearts",
+   "4_hearts",
+   "3_hearts",
+   "jack_hearts",
+   "9_hearts",
+   "queen_clubs",
+   "5_clubs",
+   "7_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "jack_hearts",
+   "4_hearts",
+   "3_hearts",
+   "jack_hearts",
+   "9_hearts"
+  ],
+  "joker_stickers": [
+   []
+  ],
+  "joker_editions": [
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 13,
+  "frame_idx": 3440,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 2,
+  "action": "DiscardHand",
+  "action_subtype": null,
+  "hands_left": 3,
+  "discards_left": 3,
+  "deck_remaining": 39,
+  "round_score": 284,
+  "dollars": 0,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_rocket"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_big"
+  ],
+  "hand": [
+   "9_spades",
+   "8_hearts",
+   "5_hearts",
+   "queen_clubs",
+   "7_clubs",
+   "6_clubs",
+   "5_clubs",
+   "7_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "9_spades",
+   "8_hearts",
+   "5_hearts",
+   "7_diamonds"
+  ],
+  "joker_stickers": [
+   []
+  ],
+  "joker_editions": [
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 14,
+  "frame_idx": 3604,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 2,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 3,
+  "discards_left": 2,
+  "deck_remaining": 35,
+  "round_score": 284,
+  "dollars": 0,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_rocket"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_big"
+  ],
+  "hand": [
+   "queen_spades",
+   "queen_clubs",
+   "queen_diamonds",
+   "7_hearts",
+   "7_clubs",
+   "6_clubs",
+   "5_clubs",
+   "3_hearts"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "queen_spades",
+   "queen_clubs",
+   "queen_diamonds",
+   "7_hearts",
+   "7_clubs"
+  ],
+  "joker_stickers": [
+   []
+  ],
+  "joker_editions": [
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 15,
+  "frame_idx": 3825,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 2,
+  "action": "CashOut",
+  "action_subtype": null,
+  "hands_left": 2,
+  "discards_left": 2,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 0,
+  "cash_out": 7,
+  "reroll_price": null,
+  "jokers": [
+   "j_rocket"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   []
+  ],
+  "joker_editions": [
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 16,
+  "frame_idx": 3995,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 2,
+  "action": "BuyShopItem",
+  "action_subtype": "buytopshelfjoker",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 7,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_rocket"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "c_pluto",
+   "j_sly"
+  ],
+  "packs": [
+   "p_arcana_normal",
+   "p_celestial_normal"
+  ],
+  "vouchers": [
+   "v_telescope"
+  ],
+  "packchoices": [],
+  "sel": [
+   "j_sly"
+  ],
+  "joker_stickers": [
+   []
+  ],
+  "joker_editions": [
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 17,
+  "frame_idx": 4055,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 2,
+  "action": "BuyShopItem",
+  "action_subtype": "buyandopentarotspectralpack",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 4,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_rocket",
+   "j_sly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "c_pluto"
+  ],
+  "packs": [
+   "p_arcana_normal",
+   "p_celestial_normal"
+  ],
+  "vouchers": [
+   "v_telescope"
+  ],
+  "packchoices": [],
+  "sel": [
+   "p_arcana_normal"
+  ],
+  "joker_stickers": [
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 18,
+  "frame_idx": 4143,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 2,
+  "action": "SelectPackItem",
+  "action_subtype": "selectpackitemtarot",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 44,
+  "round_score": null,
+  "dollars": 0,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_rocket",
+   "j_sly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [
+   "c_fool",
+   "c_devil",
+   "c_judgement"
+  ],
+  "sel": [
+   "c_judgement"
+  ],
+  "joker_stickers": [
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 19,
+  "frame_idx": 4211,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 2,
+  "action": "LeaveShop",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 0,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "c_pluto"
+  ],
+  "packs": [
+   "p_celestial_normal"
+  ],
+  "vouchers": [
+   "v_telescope"
+  ],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 20,
+  "frame_idx": 4241,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 2,
+  "action": "SelectBlind",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": 0,
+  "dollars": 0,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 21,
+  "frame_idx": 4829,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 1,
+  "round": 3,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 44,
+  "round_score": 0,
+  "dollars": 0,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_pillar"
+  ],
+  "hand": [
+   "king_hearts",
+   "jack_diamonds",
+   "10_spades",
+   "10_clubs",
+   "9_spades",
+   "8_clubs",
+   "8_diamonds",
+   "4_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "10_spades",
+   "10_clubs",
+   "8_clubs",
+   "8_diamonds",
+   "4_diamonds"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 22,
+  "frame_idx": 5070,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 3,
+  "action": "CashOut",
+  "action_subtype": null,
+  "hands_left": 3,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 0,
+  "cash_out": 11,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 23,
+  "frame_idx": 5265,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 3,
+  "action": "BuyShopItem",
+  "action_subtype": "buytopshelfjoker",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 5,
+  "cash_out": null,
+  "reroll_price": 0,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_chaos"
+  ],
+  "packs": [
+   "p_standard_normal",
+   "p_standard_jumbo"
+  ],
+  "vouchers": [
+   "v_seed_money"
+  ],
+  "packchoices": [],
+  "sel": [
+   "j_chaos"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 24,
+  "frame_idx": 5303,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 3,
+  "action": "LeaveShop",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 1,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_idol",
+   "c_uranus"
+  ],
+  "packs": [
+   "p_standard_normal",
+   "p_standard_jumbo"
+  ],
+  "vouchers": [
+   "v_seed_money"
+  ],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 25,
+  "frame_idx": 5357,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 3,
+  "action": "SelectBlind",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": 0,
+  "dollars": 1,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 26,
+  "frame_idx": 5520,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 4,
+  "action": "DiscardHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 44,
+  "round_score": 0,
+  "dollars": 1,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "king_hearts",
+   "king_diamonds",
+   "queen_hearts",
+   "10_spades",
+   "9_spades",
+   "8_diamonds",
+   "5_hearts",
+   "3_clubs"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "king_hearts",
+   "king_diamonds",
+   "queen_hearts",
+   "5_hearts",
+   "3_clubs"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 27,
+  "frame_idx": 5709,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 4,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 2,
+  "deck_remaining": 39,
+  "round_score": 0,
+  "dollars": 1,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "10_spades",
+   "9_spades",
+   "9_clubs",
+   "9_diamonds",
+   "8_clubs",
+   "8_diamonds",
+   "6_spades",
+   "2_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "10_spades",
+   "6_spades",
+   "2_diamonds"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 28,
+  "frame_idx": 5859,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 4,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 3,
+  "discards_left": 2,
+  "deck_remaining": 36,
+  "round_score": 255,
+  "dollars": 1,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "king_spades",
+   "10_diamonds",
+   "9_spades",
+   "9_clubs",
+   "9_diamonds",
+   "8_clubs",
+   "8_diamonds",
+   "7_clubs"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "10_diamonds",
+   "7_clubs"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 29,
+  "frame_idx": 6275,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 4,
+  "action": "DiscardHand",
+  "action_subtype": null,
+  "hands_left": 2,
+  "discards_left": 2,
+  "deck_remaining": 34,
+  "round_score": 525,
+  "dollars": 1,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "king_spades",
+   "9_spades",
+   "9_clubs",
+   "9_diamonds",
+   "8_clubs",
+   "8_diamonds",
+   "7_diamonds",
+   "3_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "king_spades",
+   "7_diamonds",
+   "3_diamonds"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 30,
+  "frame_idx": 6359,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 4,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 2,
+  "discards_left": 1,
+  "deck_remaining": 31,
+  "round_score": 525,
+  "dollars": 1,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "10_hearts",
+   "9_spades",
+   "9_clubs",
+   "9_diamonds",
+   "8_spades",
+   "8_clubs",
+   "8_diamonds",
+   "2_hearts"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "10_hearts",
+   "2_hearts"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 31,
+  "frame_idx": 6499,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 4,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 1,
+  "discards_left": 1,
+  "deck_remaining": 29,
+  "round_score": 810,
+  "dollars": 1,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "jack_hearts",
+   "9_spades",
+   "9_clubs",
+   "9_diamonds",
+   "8_spades",
+   "8_clubs",
+   "8_diamonds",
+   "7_spades"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "9_spades",
+   "9_clubs",
+   "9_diamonds",
+   "8_spades",
+   "8_clubs"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 32,
+  "frame_idx": 6747,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 4,
+  "action": "CashOut",
+  "action_subtype": null,
+  "hands_left": 0,
+  "discards_left": 1,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 1,
+  "cash_out": 3,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 33,
+  "frame_idx": 7025,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 4,
+  "action": "LeaveShop",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 4,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_misprint",
+   "j_wily"
+  ],
+  "packs": [
+   "p_standard_jumbo",
+   "p_buffoon_mega"
+  ],
+  "vouchers": [
+   "v_seed_money"
+  ],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 34,
+  "frame_idx": 7065,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 4,
+  "action": "SelectBlind",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": 0,
+  "dollars": 4,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 35,
+  "frame_idx": 7214,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 5,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 44,
+  "round_score": 0,
+  "dollars": 4,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_big"
+  ],
+  "hand": [
+   "ace_diamonds",
+   "8_hearts",
+   "6_clubs",
+   "5_spades",
+   "5_clubs",
+   "4_hearts",
+   "3_hearts",
+   "3_clubs"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "ace_diamonds",
+   "8_hearts",
+   "6_clubs",
+   "4_hearts"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 36,
+  "frame_idx": 7389,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 5,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 3,
+  "discards_left": 3,
+  "deck_remaining": 40,
+  "round_score": 336,
+  "dollars": 4,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_big"
+  ],
+  "hand": [
+   "jack_hearts",
+   "5_spades",
+   "5_clubs",
+   "4_hearts",
+   "3_hearts",
+   "3_clubs",
+   "2_hearts",
+   "2_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "jack_hearts",
+   "4_hearts",
+   "2_hearts",
+   "2_diamonds"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 37,
+  "frame_idx": 7630,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 5,
+  "action": "CashOut",
+  "action_subtype": null,
+  "hands_left": 2,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 4,
+  "cash_out": 9,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 38,
+  "frame_idx": 7767,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 5,
+  "action": "LeaveShop",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 13,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_todo_list",
+   "j_shoot_the_moon"
+  ],
+  "packs": [
+   "p_standard_normal",
+   "p_standard_normal"
+  ],
+  "vouchers": [
+   "v_seed_money"
+  ],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 39,
+  "frame_idx": 7799,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 5,
+  "action": "SelectBlind",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": 0,
+  "dollars": 13,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 40,
+  "frame_idx": 8084,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 6,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 0,
+  "deck_remaining": 44,
+  "round_score": 0,
+  "dollars": 13,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_water"
+  ],
+  "hand": [
+   "king_clubs",
+   "queen_clubs",
+   "jack_hearts",
+   "9_diamonds",
+   "8_hearts",
+   "5_diamonds",
+   "4_hearts",
+   "3_hearts"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "9_diamonds",
+   "8_hearts",
+   "5_diamonds",
+   "4_hearts",
+   "3_hearts"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 41,
+  "frame_idx": 8324,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 6,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 3,
+  "discards_left": 0,
+  "deck_remaining": 39,
+  "round_score": 322,
+  "dollars": 13,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_water"
+  ],
+  "hand": [
+   "king_clubs",
+   "queen_clubs",
+   "queen_diamonds",
+   "jack_hearts",
+   "jack_clubs",
+   "8_clubs",
+   "6_diamonds",
+   "2_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "6_diamonds",
+   "2_diamonds"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 42,
+  "frame_idx": 8549,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 6,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 2,
+  "discards_left": 0,
+  "deck_remaining": 37,
+  "round_score": 586,
+  "dollars": 13,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_water"
+  ],
+  "hand": [
+   "ace_diamonds",
+   "king_clubs",
+   "queen_hearts",
+   "queen_clubs",
+   "queen_diamonds",
+   "jack_hearts",
+   "jack_clubs",
+   "8_clubs"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "ace_diamonds",
+   "king_clubs",
+   "queen_hearts",
+   "jack_hearts"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 43,
+  "frame_idx": 8759,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 2,
+  "round": 6,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 1,
+  "discards_left": 0,
+  "deck_remaining": 33,
+  "round_score": 986,
+  "dollars": 13,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_water"
+  ],
+  "hand": [
+   "queen_clubs",
+   "queen_diamonds",
+   "jack_clubs",
+   "10_spades",
+   "10_clubs",
+   "8_clubs",
+   "7_spades",
+   "7_hearts"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "10_spades",
+   "10_clubs",
+   "8_clubs",
+   "7_spades",
+   "7_hearts"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 44,
+  "frame_idx": 9025,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 6,
+  "action": "CashOut",
+  "action_subtype": null,
+  "hands_left": 0,
+  "discards_left": 0,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 13,
+  "cash_out": 12,
+  "reroll_price": null,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 45,
+  "frame_idx": 9164,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 6,
+  "action": "SellItem",
+  "action_subtype": "selljoker",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 25,
+  "cash_out": null,
+  "reroll_price": 0,
+  "jokers": [
+   "j_sly",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_blue_joker",
+   "j_sock_and_buskin"
+  ],
+  "packs": [
+   "p_arcana_jumbo",
+   "p_standard_jumbo"
+  ],
+  "vouchers": [
+   "v_crystal_ball"
+  ],
+  "packchoices": [],
+  "sel": [
+   "j_sly"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 7
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 46,
+  "frame_idx": 9205,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 6,
+  "action": "BuyShopItem",
+  "action_subtype": "buytopshelfjoker",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 26,
+  "cash_out": null,
+  "reroll_price": 0,
+  "jokers": [
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_blue_joker",
+   "j_sock_and_buskin"
+  ],
+  "packs": [
+   "p_arcana_jumbo",
+   "p_standard_jumbo"
+  ],
+  "vouchers": [
+   "v_crystal_ball"
+  ],
+  "packchoices": [],
+  "sel": [
+   "j_blue_joker"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 47,
+  "frame_idx": 9340,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 6,
+  "action": "BuyShopItem",
+  "action_subtype": "buytopshelfconsumable",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 21,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "c_fool",
+   "j_square"
+  ],
+  "packs": [
+   "p_arcana_jumbo",
+   "p_standard_jumbo"
+  ],
+  "vouchers": [
+   "v_crystal_ball"
+  ],
+  "packchoices": [],
+  "sel": [
+   "c_fool"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 48,
+  "frame_idx": 9564,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 6,
+  "action": "SellItem",
+  "action_subtype": "selljoker",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 44,
+  "round_score": null,
+  "dollars": 12,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_chaos"
+  ],
+  "consumables": [
+   "c_fool"
+  ],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [
+   "c_judgement",
+   "c_chariot",
+   "c_tower",
+   "c_lovers",
+   "c_star"
+  ],
+  "sel": [
+   "j_chaos"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 49,
+  "frame_idx": 9611,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 6,
+  "action": "SelectPackItem",
+  "action_subtype": "selectpackitemtarot",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 44,
+  "round_score": null,
+  "dollars": 14,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus"
+  ],
+  "consumables": [
+   "c_fool"
+  ],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [
+   "c_judgement",
+   "c_chariot",
+   "c_tower",
+   "c_lovers",
+   "c_star"
+  ],
+  "sel": [
+   "c_judgement"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 50,
+  "frame_idx": 9659,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": null,
+  "ante": 3,
+  "round": 6,
+  "action": "SellItem",
+  "action_subtype": "selljoker",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 14,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_8_ball"
+  ],
+  "consumables": [
+   "c_fool"
+  ],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "j_8_ball"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 51,
+  "frame_idx": 9684,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 6,
+  "action": "UseConsumable",
+  "action_subtype": "useconsumable",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 16,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus"
+  ],
+  "consumables": [
+   "c_fool"
+  ],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_square"
+  ],
+  "packs": [
+   "p_standard_jumbo"
+  ],
+  "vouchers": [
+   "v_crystal_ball"
+  ],
+  "packchoices": [],
+  "sel": [
+   "c_fool"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 52,
+  "frame_idx": 9728,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 6,
+  "action": "UseConsumable",
+  "action_subtype": "useconsumable",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 16,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus"
+  ],
+  "consumables": [
+   "c_judgement"
+  ],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_square"
+  ],
+  "packs": [
+   "p_standard_jumbo"
+  ],
+  "vouchers": [
+   "v_planet_merchant"
+  ],
+  "packchoices": [],
+  "sel": [
+   "c_judgement"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 53,
+  "frame_idx": 9777,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 6,
+  "action": "LeaveShop",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 16,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_square"
+  ],
+  "packs": [
+   "p_standard_jumbo"
+  ],
+  "vouchers": [
+   "v_crystal_ball"
+  ],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 54,
+  "frame_idx": 9813,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 6,
+  "action": "SelectBlind",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": 0,
+  "dollars": 16,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 55,
+  "frame_idx": 9959,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 7,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 44,
+  "round_score": 0,
+  "dollars": 16,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "king_clubs",
+   "king_diamonds",
+   "jack_diamonds",
+   "9_clubs",
+   "8_spades",
+   "6_clubs",
+   "2_spades",
+   "2_clubs"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "king_diamonds",
+   "jack_diamonds",
+   "9_clubs",
+   "2_spades",
+   "2_clubs"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 56,
+  "frame_idx": 10190,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 7,
+  "action": "CashOut",
+  "action_subtype": null,
+  "hands_left": 3,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 16,
+  "cash_out": 11,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 57,
+  "frame_idx": 10411,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 7,
+  "action": "LeaveShop",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 27,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_astronomer",
+   "c_earth"
+  ],
+  "packs": [
+   "p_celestial_normal",
+   "p_arcana_normal"
+  ],
+  "vouchers": [
+   "v_crystal_ball"
+  ],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 58,
+  "frame_idx": 10449,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 7,
+  "action": "SelectBlind",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": 0,
+  "dollars": 27,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 59,
+  "frame_idx": 10614,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 8,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 44,
+  "round_score": 0,
+  "dollars": 27,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_big"
+  ],
+  "hand": [
+   "ace_clubs",
+   "10_spades",
+   "10_diamonds",
+   "6_clubs",
+   "4_hearts",
+   "4_diamonds",
+   "3_clubs",
+   "2_clubs"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "ace_clubs",
+   "6_clubs",
+   "3_clubs",
+   "2_clubs"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 60,
+  "frame_idx": 10789,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 8,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 3,
+  "discards_left": 3,
+  "deck_remaining": 40,
+  "round_score": 2912,
+  "dollars": 27,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_big"
+  ],
+  "hand": [
+   "jack_hearts",
+   "10_spades",
+   "10_diamonds",
+   "7_spades",
+   "5_clubs",
+   "4_hearts",
+   "4_hearts",
+   "4_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "7_spades",
+   "5_clubs"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 61,
+  "frame_idx": 11005,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 8,
+  "action": "CashOut",
+  "action_subtype": null,
+  "hands_left": 2,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 27,
+  "cash_out": 16,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 62,
+  "frame_idx": 11070,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 8,
+  "action": "BuyShopItem",
+  "action_subtype": "buyandopentarotspectralpack",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 43,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_splash",
+   "c_justice"
+  ],
+  "packs": [
+   "p_arcana_normal",
+   "p_standard_normal"
+  ],
+  "vouchers": [
+   "v_crystal_ball"
+  ],
+  "packchoices": [],
+  "sel": [
+   "p_arcana_normal"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 63,
+  "frame_idx": 11477,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 8,
+  "action": "SelectPackItem",
+  "action_subtype": "selectpackitemtarot",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 44,
+  "round_score": null,
+  "dollars": 39,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [
+   "c_world",
+   "c_heirophant",
+   "c_empress"
+  ],
+  "sel": [
+   "c_world",
+   "8_hearts",
+   "6_spades",
+   "5_hearts",
+   "2_hearts"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 64,
+  "frame_idx": 11610,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 8,
+  "action": "BuyShopItem",
+  "action_subtype": "buyvoucher",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 39,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_splash",
+   "c_justice"
+  ],
+  "packs": [
+   "p_standard_normal"
+  ],
+  "vouchers": [
+   "v_crystal_ball"
+  ],
+  "packchoices": [],
+  "sel": [
+   "v_crystal_ball"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 65,
+  "frame_idx": 11713,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 8,
+  "action": "LeaveShop",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 29,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_splash",
+   "c_justice"
+  ],
+  "packs": [
+   "p_standard_normal"
+  ],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 66,
+  "frame_idx": 11751,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 8,
+  "action": "SelectBlind",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": 0,
+  "dollars": 29,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 67,
+  "frame_idx": 11899,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 9,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 44,
+  "round_score": 0,
+  "dollars": 29,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_flint"
+  ],
+  "hand": [
+   "ace_clubs",
+   "jack_diamonds",
+   "9_hearts",
+   "7_spades",
+   "5_spades",
+   "5_clubs",
+   "3_hearts",
+   "3_clubs"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "jack_diamonds",
+   "9_hearts",
+   "7_spades",
+   "5_spades",
+   "5_clubs"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 68,
+  "frame_idx": 12159,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 3,
+  "round": 9,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 3,
+  "discards_left": 3,
+  "deck_remaining": 39,
+  "round_score": 3914,
+  "dollars": 29,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_abstract",
+   "j_ride_the_bus",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_flint"
+  ],
+  "hand": [
+   "ace_clubs",
+   "king_spades",
+   "king_hearts",
+   "4_clubs",
+   "3_hearts",
+   "3_clubs",
+   "2_spades",
+   "2_diamonds"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "king_hearts",
+   "4_clubs",
+   "2_spades",
+   "2_diamonds"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 69,
+  "frame_idx": 12429,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 9,
+  "action": "CashOut",
+  "action_subtype": null,
+  "hands_left": 2,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 29,
+  "cash_out": 19,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 70,
+  "frame_idx": 12498,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 9,
+  "action": "BuyShopItem",
+  "action_subtype": "buyvoucher",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 48,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "c_star",
+   "j_chaos"
+  ],
+  "packs": [
+   "p_celestial_normal",
+   "p_standard_jumbo"
+  ],
+  "vouchers": [
+   "v_omen_globe"
+  ],
+  "packchoices": [],
+  "sel": [
+   "v_omen_globe"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 71,
+  "frame_idx": 12580,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 9,
+  "action": "BuyShopItem",
+  "action_subtype": "buyandopenplanetstandardbuffoonpack",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 38,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "c_star",
+   "j_chaos"
+  ],
+  "packs": [
+   "p_celestial_normal",
+   "p_standard_jumbo"
+  ],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "p_celestial_normal"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 72,
+  "frame_idx": 12662,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 9,
+  "action": "SelectPackItem",
+  "action_subtype": "selectpackitemplanet",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 34,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [
+   "c_venus",
+   "c_uranus",
+   "c_mars"
+  ],
+  "sel": [
+   "c_uranus"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 73,
+  "frame_idx": 12745,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 9,
+  "action": "BuyShopItem",
+  "action_subtype": "buyandopenplanetstandardbuffoonpack",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 34,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "c_star",
+   "j_chaos"
+  ],
+  "packs": [
+   "p_standard_jumbo"
+  ],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "p_standard_jumbo"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 74,
+  "frame_idx": 13057,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 9,
+  "action": "SelectPackItem",
+  "action_subtype": "selectpackitemcard",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 52,
+  "round_score": null,
+  "dollars": 28,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [
+   "jack_spades",
+   "ace_spades",
+   "4_clubs",
+   "king_diamonds",
+   "5_spades"
+  ],
+  "sel": [
+   "4_clubs"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 75,
+  "frame_idx": 13207,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 9,
+  "action": "LeaveShop",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 53,
+  "round_score": null,
+  "dollars": 28,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "c_star",
+   "j_chaos"
+  ],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 76,
+  "frame_idx": 13241,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 9,
+  "action": "SelectBlind",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 53,
+  "round_score": 0,
+  "dollars": 28,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 77,
+  "frame_idx": 13404,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 10,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 45,
+  "round_score": 0,
+  "dollars": 28,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "king_spades",
+   "jack_clubs",
+   "10_diamonds",
+   "9_hearts",
+   "7_hearts",
+   "7_clubs",
+   "6_spades",
+   "3_hearts"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "10_diamonds",
+   "9_hearts",
+   "6_spades",
+   "3_hearts"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 78,
+  "frame_idx": 13674,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 10,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 3,
+  "discards_left": 3,
+  "deck_remaining": 41,
+  "round_score": 3360,
+  "dollars": 28,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "king_spades",
+   "jack_clubs",
+   "9_clubs",
+   "7_hearts",
+   "7_clubs",
+   "6_hearts",
+   "4_hearts",
+   "4_clubs"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "king_spades",
+   "jack_clubs",
+   "9_clubs",
+   "7_hearts",
+   "7_clubs"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 79,
+  "frame_idx": 13974,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 10,
+  "action": "PlayHand",
+  "action_subtype": null,
+  "hands_left": 2,
+  "discards_left": 3,
+  "deck_remaining": 36,
+  "round_score": 7812,
+  "dollars": 28,
+  "cash_out": null,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [
+   "bl_small"
+  ],
+  "hand": [
+   "king_clubs",
+   "queen_hearts",
+   "jack_hearts",
+   "6_hearts",
+   "6_clubs",
+   "4_hearts",
+   "4_hearts",
+   "4_clubs"
+  ],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "king_clubs",
+   "queen_hearts",
+   "jack_hearts",
+   "6_hearts",
+   "6_clubs"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 80,
+  "frame_idx": 14484,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 10,
+  "action": "UseConsumable",
+  "action_subtype": "useconsumable",
+  "hands_left": 1,
+  "discards_left": 3,
+  "deck_remaining": 53,
+  "round_score": null,
+  "dollars": 28,
+  "cash_out": 13,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [
+   "c_mercury"
+  ],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "c_mercury"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 81,
+  "frame_idx": 14555,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 10,
+  "action": "CashOut",
+  "action_subtype": null,
+  "hands_left": 1,
+  "discards_left": 3,
+  "deck_remaining": 53,
+  "round_score": null,
+  "dollars": 28,
+  "cash_out": 13,
+  "reroll_price": null,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [],
+  "packs": [],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "step_index": 82,
+  "frame_idx": 14630,
+  "filename": "data/run_events/train-00003-of-00008.parquet",
+  "deck": "b_red",
+  "stake": "stake_gold",
+  "ante": 4,
+  "round": 10,
+  "action": "BuyShopItem",
+  "action_subtype": "buyandopenplanetstandardbuffoonpack",
+  "hands_left": 4,
+  "discards_left": 3,
+  "deck_remaining": 53,
+  "round_score": null,
+  "dollars": 41,
+  "cash_out": null,
+  "reroll_price": 5,
+  "jokers": [
+   "j_blue_joker",
+   "j_rocket",
+   "j_ride_the_bus",
+   "j_abstract",
+   "j_jolly"
+  ],
+  "consumables": [],
+  "blind_token": [],
+  "hand": [],
+  "cards": [
+   "j_crafty",
+   "j_delayed_grat"
+  ],
+  "packs": [
+   "p_celestial_normal",
+   "p_buffoon_normal"
+  ],
+  "vouchers": [],
+  "packchoices": [],
+  "sel": [
+   "p_buffoon_normal"
+  ],
+  "joker_stickers": [
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "joker_editions": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "jokers_total": 5
+ }
+]

@@ -1,0 +1,33 @@
+﻿日期_北京时间,来源阶段,Steam公告,子系统,作者说明摘要,证据边界,公告URL
+2025-03-02,Demo,DEMO Patch Notes 0.136 (Balancing + LOTS of bugfixing),绿手,每轮额外抽取 2 颗，开袋多 10 颗 D6。,早期记录，不代表现版本初始表。,https://store.steampowered.com/news/app/3430340/view/502818210084554271
+2025-04-21,开发日志,April 2025 Development Update,扩充中的内容量,当时公开 Demo 57 颗骰子、36 枚戒指，内部版 91 颗、52 枚。,只对应 2025 年 4 月。,https://store.steampowered.com/news/app/3430340/view/502822644424376845
+2025-04-21,开发日志,April 2025 Development Update,印章,作用于指定面值，在骰子与戒指效果链末尾乘。作者想让成型后仍能成长。,作者阐述的设计目标及当时运算顺序。,https://store.steampowered.com/news/app/3430340/view/502822644424376845
+2025-04-21,开发日志,April 2025 Development Update,卡牌,刻意缩小标准池，让抗随机卡更易找到。强力或特殊卡计划放进独立池。,计划，不能据此认定发行版已经分池。,https://store.steampowered.com/news/app/3430340/view/502822644424376845
+2025-08-01,Demo 2,DEMO 2 IS OUT!,地图,可预见关后特殊奖励，用点数押自己袋中的骰子能否掷出要求的面。可在地图用卡。,示例图第一层中，第三关与第四关之间有戒指节点。,https://store.steampowered.com/news/app/3430340/view/502832157038739732
+2025-08-01,Demo 2,DEMO 2 IS OUT!,商店,撤下每层固定戒指，改为多一包。加入附魔骰包、印章包。标准商店骰包至少给罕见档。,历史商店规则，不适用于反推发行版每个包。,https://store.steampowered.com/news/app/3430340/view/502832157038739732
+2025-08-01,Demo 2,DEMO 2 IS OUT!,奖励,关末跳奖给点数。当时打 Boss 给稀有骰奖励和金印章。,发行版已有星星商店，见实录 B31。,https://store.steampowered.com/news/app/3430340/view/502832157038739732
+2025-08-01,Demo 2,DEMO 2 IS OUT!,印章,银印章 +0.2，金印章 +0.5。,银印章在 1.0.17 发生改动。,https://store.steampowered.com/news/app/3430340/view/502832157038739732
+2025-08-08,Demo,"DEMO 0.260 (Thanks for 5,000 wishlists!)",即投生效,桌上临时加的额外值计入本投，特别的后置效果另算。Paper Die 从 +10 改成 +5。商店开始预告下一次地图掷骰花费。,版本历史。,https://store.steampowered.com/news/app/3430340/view/502832791470211479
+2025-08-15,Demo,DEMO 0.262 (Starter Pack Update!),起手包,首关前增加任选起手包，允许跳过。当时排除了稀有骰包、戒指包等。,当时设计用于缓和初局难度，不能外推为正式版禁表。,https://store.steampowered.com/news/app/3430340/view/801196996387930360
+2025-08-19,Demo,DEMO 0.263 (Balance Update),起手包与戒指,起手包不再出传说骰和传说戒指。直接产点戒指也受全桌倍率影响。,与上条规则处在不同补丁。,https://store.steampowered.com/news/app/3430340/view/801196996387930734
+2025-09-02,Demo,DEMO 0.267,补抽,开发者改写每轮抽取逻辑，尽可能补到每轮应抽额度。,未说明无放回或弃堆洗回规则。,https://store.steampowered.com/news/app/3430340/view/502834694432228045
+2025-10-11,Demo,DEMO Next Fest Update (0.312),经济,提高跳过戒指奖励所得，第二层起下调卡与包价。,变动方向，无价表。,https://store.steampowered.com/news/app/3430340/view/503964399479816550
+2025-12-01,发售前,November 2025 Diceletter,内容量与解锁,当时开发版为 126 骰、90 戒，多数开局未解锁。额外 8 枚戒指用来给协同不足的机制补组合。,开发版快照。,https://store.steampowered.com/news/app/3430340/view/536619939220423091
+2025-12-01,发售前,November 2025 Diceletter,白手,Power 0 选角图标注 5 投，手容量 5，每轮骰子数 8，Charm 1，带 1 张 Reroll。,预发布图，手上候选与总库存不同。,https://store.steampowered.com/news/app/3430340/view/536619939220423091
+2025-12-01,发售前,November 2025 Diceletter,难度,通关 Face 3 后，为对应手解锁下一 Power，难度逐级叠加。Power I 例图为 -1 投。,预发布设计。,https://store.steampowered.com/news/app/3430340/view/536619939220423091
+2026-03-01,正式版,Dice A Million 1.0.14: Balance Update (Part 1),奖励和商店过滤,起始物 Bottlecap、D3、D4、D6 不再进入局中奖励和商店。进程越深，骰子略偏向更高稀有度。白手起始 D3 减 2。,未公布进度权重曲线。,https://store.steampowered.com/news/app/3430340/view/499473486646870767
+2026-03-05,正式版,Dice A Million 1.0.17,印章,银印章变成倍率 +0.3，Sealed Letter 从 +0.2 改为 +0.4。,参照实录 A15。,https://store.steampowered.com/news/app/3430340/view/509607220045938861
+2026-03-18,正式版,1.0.22 Changelog: Boss Reroll + Bicolor Hand Balance + Optimizations!,手与卡,双色手容量和每轮骰子数均调至 6。Reroll 卡可在起手包和 Dice Rush 入场奖励中使用。,同篇的 Boss 换选当时仍限测试分支。,https://store.steampowered.com/news/app/3430340/view/528748148995130452
+2026-03-26,开发日志,Dice A Million: A Month Later (March 2026 Diceletter),原型灵感,作者直接点名 Balatro、The Binding of Isaac、Inscryption。,开发者回顾。,https://store.steampowered.com/news/app/3430340/view/521993383330187163
+2026-04-01,正式版,Dice A Million 1.0.23 Changelog,特定骰的正反馈,Marble 出现率的提升设 80% 上限，以保留遇到其他骰子的机会。,只说明 Marble，未说明适用槽位或通用加权。,https://store.steampowered.com/news/app/3430340/view/494972600821220488
+2026-05-19,正式版,Dice A Million 1.0.25 Changelog,换 Boss,可更换并在本局移除即将遭遇的 Boss，本局首次免费，其后每次永久损失 2 个戒指容量。,主分支。不要套用测试期的首换惩罚。,https://store.steampowered.com/news/app/3430340/view/684128147677906164
+2026-08-01,1.1 预告,1.1 is coming | Diceletter July 2026,骰面加重,加重独立于附魔。面数不超过 4 时内部掷两次争取目标面，更多面时目标面机会写作 25%。,预告数学，未核对成品执行细节。,https://store.steampowered.com/news/app/3430340/view/697645818486720246
+2026-09-04,正式版,"1.1: ""Uncommon Shapes"" is OUT",1.1 增量,增加 Cyan Hand、17 颗骰子、12 枚戒指、1 张 Punch Card。新增加重，可从地图事件和 Boss 店获得。,未说明当前确切总量。,https://store.steampowered.com/news/app/3430340/view/685264090267911209
+2026-09-04,正式版,"1.1: ""Uncommon Shapes"" is OUT",物理边界,改用自写物理。实体骰不会离桌或彼此重叠，额外掷入的实体也碰撞。火、纸等例外固定，不弹开其他骰子，允许被覆盖。,不等同于物理碰撞决定朝上的面。,https://store.steampowered.com/news/app/3430340/view/685264090267911209
+2026-09-04,正式版,"1.1: ""Uncommon Shapes"" is OUT",触发范围,Odd of Dice 和 Even of Dice 只检查此次玩家掷出的骰子。旧留桌骰和额外骰不计。,1.1 的后续改动，不倒推 3 月实录。,https://store.steampowered.com/news/app/3430340/view/685264090267911209
+2026-09-04,正式版,"1.1: ""Uncommon Shapes"" is OUT",额外抽取,Fortune Die 和 Mystery Gift 触发时补抽，临时骰不再吃掉正常抽取机会。,开发者称为 Fortune Die，实录 UI 为 Die of Fortune。,https://store.steampowered.com/news/app/3430340/view/685264090267911209
+2026-09-04,正式版,"1.1: ""Uncommon Shapes"" is OUT",对象变化,陀螺从固定 2 变为 1–5，纽扣从 0 改为固定 4。,区分发售时与更新后版本。,https://store.steampowered.com/news/app/3430340/view/685264090267911209
+2026-09-11,正式版,1.1.2 Changelog,加重定价,Boss 店追加骰面加重从 1 星涨至 2 星。,实录 B31 比此功能早。,https://store.steampowered.com/news/app/3430340/view/697649623690379616
+2026-10-05,开发日志,A month after 1.1 | Diceletter September 2026,1.1 复盘,开发者观察到加重使 Carlos Die 等旧物变强，同时推荐社区模组工具 Hands A Million。,定性观察。,https://store.steampowered.com/news/app/3430340/view/668378128507209573
+2026-10-24,正式版,1.1.3 Changelog,地图判定,修复 Double Die 两个面未各自计入地图奖励掷骰的问题。,特例说明匹配按面计。,https://store.steampowered.com/news/app/3430340/view/698779328450664119
+2026-11-10,正式版,1.1.4 Changelog,地图跳关,在地图上动态检查余额。卖卡或戒指使点数达标即开放跳关，掷骰后余额不足会再次锁定。,与跳过剩余投数、跳过奖励是三个不同动作。,https://store.steampowered.com/news/app/3430340/view/687521869930169039

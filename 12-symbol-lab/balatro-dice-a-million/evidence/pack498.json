@@ -1,0 +1,8756 @@
+[
+ {
+  "video_id": "2426724416",
+  "run_index": 1,
+  "frame_idx": 1390,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_mystic_summit",
+   "j_droll"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mystic_summit"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2426724416",
+  "run_index": 3,
+  "frame_idx": 45020,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 9,
+  "after_cash": 5,
+  "choices": [
+   "j_popcorn",
+   "j_hallucination"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hallucination"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2426724416",
+  "run_index": 5,
+  "frame_idx": 50125,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_faceless",
+   "j_golden"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_golden"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2426724416",
+  "run_index": 9,
+  "frame_idx": 134955,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_superposition",
+   "j_lusty_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_lusty_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2426724416",
+  "run_index": 11,
+  "frame_idx": 245000,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_lusty_joker",
+   "j_luchador"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_lusty_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2426724416",
+  "run_index": 13,
+  "frame_idx": 380605,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_half",
+   "j_credit_card"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2430185303",
+  "run_index": 6,
+  "frame_idx": 217210,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 16,
+  "after_cash": 12,
+  "choices": [
+   "j_clever",
+   "j_obelisk"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_clever"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2432878891",
+  "run_index": 1,
+  "frame_idx": 2345,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_business",
+   "j_greedy_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_business"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2432878891",
+  "run_index": 3,
+  "frame_idx": 13140,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_vampire",
+   "j_fibonacci"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_vampire"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2432878891",
+  "run_index": 12,
+  "frame_idx": 103955,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_juggler",
+   "j_acrobat"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_acrobat"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2432878891",
+  "run_index": 14,
+  "frame_idx": 111490,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_order",
+   "j_scary_face"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_scary_face"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2432878891",
+  "run_index": 18,
+  "frame_idx": 184225,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_devious",
+   "j_square"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_square"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2432878891",
+  "run_index": 21,
+  "frame_idx": 262325,
+  "shop_step": 8,
+  "next_step": 9,
+  "before_cash": 4,
+  "after_cash": 0,
+  "choices": [
+   "j_castle",
+   "j_faceless"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_castle"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2432878891",
+  "run_index": 32,
+  "frame_idx": 430975,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_wily",
+   "j_half"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_wily"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2432878891",
+  "run_index": 34,
+  "frame_idx": 449515,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_gros_michel",
+   "j_mystic_summit"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mystic_summit"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2432878891",
+  "run_index": 36,
+  "frame_idx": 455065,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_even_steven",
+   "j_mime"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mime"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2432878891",
+  "run_index": 38,
+  "frame_idx": 471150,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 4,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2432878891",
+  "run_index": 40,
+  "frame_idx": 490450,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_zany",
+   "j_turtle_bean"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_turtle_bean"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2434623153",
+  "run_index": 1,
+  "frame_idx": 1095,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_jolly",
+   "j_drunkard"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_jolly"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2434623153",
+  "run_index": 8,
+  "frame_idx": 130666,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_red_card",
+   "j_walkie_talkie"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_walkie_talkie"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2434623153",
+  "run_index": 15,
+  "frame_idx": 218230,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_riff_raff",
+   "j_chaos"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_chaos"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2434623153",
+  "run_index": 23,
+  "frame_idx": 313920,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_green_joker",
+   "j_gros_michel"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gros_michel"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2436432185",
+  "run_index": 1,
+  "frame_idx": 1425,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_zany",
+   "j_wee"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_zany"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2439851788",
+  "run_index": 1,
+  "frame_idx": 2160,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_runner",
+   "j_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_runner"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2439851788",
+  "run_index": 9,
+  "frame_idx": 257115,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_runner",
+   "j_cartomancer"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_cartomancer"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2439851788",
+  "run_index": 11,
+  "frame_idx": 297695,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [],
+  "action": "PlayHand",
+  "selection": [
+   "ace_spades",
+   "ace_hearts",
+   "7_spades",
+   "7_hearts"
+  ],
+  "ok": false
+ },
+ {
+  "video_id": "2441610592",
+  "run_index": 1,
+  "frame_idx": 1970,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_ring_master",
+   "j_vampire"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_vampire"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2441610592",
+  "run_index": 3,
+  "frame_idx": 27245,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_baseball",
+   "j_burglar"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_baseball"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2441610592",
+  "run_index": 5,
+  "frame_idx": 89010,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_zany",
+   "j_cloud_9"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_zany"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2441610592",
+  "run_index": 9,
+  "frame_idx": 157765,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 4,
+  "after_cash": 0,
+  "choices": [
+   "j_raised_fist",
+   "j_fortune_teller"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_fortune_teller"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2441610592",
+  "run_index": 11,
+  "frame_idx": 168650,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_abstract",
+   "j_gluttenous_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gluttenous_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2441610592",
+  "run_index": 19,
+  "frame_idx": 250250,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_hanging_chad",
+   "j_certificate"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_certificate"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2441610592",
+  "run_index": 31,
+  "frame_idx": 401835,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_raised_fist",
+   "j_devious"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_devious"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2441610592",
+  "run_index": 39,
+  "frame_idx": 446380,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_fibonacci",
+   "j_walkie_talkie"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_fibonacci"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2442455772",
+  "run_index": 1,
+  "frame_idx": 1760,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_mystic_summit",
+   "j_gift"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gift"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2442455772",
+  "run_index": 3,
+  "frame_idx": 27770,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_gluttenous_joker",
+   "j_sly"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gluttenous_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2442455772",
+  "run_index": 5,
+  "frame_idx": 96835,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_gluttenous_joker",
+   "j_banner"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_banner"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2442455772",
+  "run_index": 7,
+  "frame_idx": 98290,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 9,
+  "after_cash": 5,
+  "choices": [
+   "j_lusty_joker",
+   "j_swashbuckler"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_swashbuckler"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2442455772",
+  "run_index": 9,
+  "frame_idx": 176135,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2442455772",
+  "run_index": 11,
+  "frame_idx": 254785,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_superposition",
+   "j_seeing_double"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_superposition"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2445146713",
+  "run_index": 3,
+  "frame_idx": 17105,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_banner",
+   "j_wrathful_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_wrathful_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2445146713",
+  "run_index": 11,
+  "frame_idx": 281085,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_rough_gem",
+   "j_merry_andy"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_rough_gem"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2445146713",
+  "run_index": 13,
+  "frame_idx": 291620,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_abstract",
+   "j_wrathful_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_wrathful_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2445146713",
+  "run_index": 15,
+  "frame_idx": 305365,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_matador",
+   "j_misprint"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_misprint"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2445146713",
+  "run_index": 17,
+  "frame_idx": 314435,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_gluttenous_joker",
+   "j_odd_todd"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gluttenous_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2446775931",
+  "run_index": 3,
+  "frame_idx": 112880,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_supernova",
+   "j_square"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_supernova"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2446775931",
+  "run_index": 7,
+  "frame_idx": 213585,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_greedy_joker",
+   "j_abstract"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_greedy_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2446775931",
+  "run_index": 9,
+  "frame_idx": 225790,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_scholar",
+   "j_space"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_space"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2446775931",
+  "run_index": 11,
+  "frame_idx": 239920,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_wrathful_joker",
+   "j_mime"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mime"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2447726553",
+  "run_index": 1,
+  "frame_idx": 2230,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_ice_cream",
+   "j_drunkard"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ice_cream"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2447726553",
+  "run_index": 3,
+  "frame_idx": 74745,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_luchador",
+   "j_scholar"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_scholar"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2447726553",
+  "run_index": 5,
+  "frame_idx": 94750,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 8,
+  "after_cash": 4,
+  "choices": [
+   "j_popcorn",
+   "j_vampire"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2447726553",
+  "run_index": 7,
+  "frame_idx": 193775,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_blackboard",
+   "j_popcorn"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2447726553",
+  "run_index": 9,
+  "frame_idx": 209490,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 11,
+  "after_cash": 7,
+  "choices": [
+   "j_vampire",
+   "j_merry_andy"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_vampire"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2447726553",
+  "run_index": 11,
+  "frame_idx": 218125,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_crafty",
+   "j_castle"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_crafty"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2447726553",
+  "run_index": 13,
+  "frame_idx": 230405,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_gift",
+   "j_superposition"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_superposition"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2447726553",
+  "run_index": 18,
+  "frame_idx": 292560,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_cartomancer",
+   "j_zany"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_cartomancer"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2452000399",
+  "run_index": 1,
+  "frame_idx": 3480,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_riff_raff",
+   "j_clever"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_riff_raff"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2452000399",
+  "run_index": 7,
+  "frame_idx": 89765,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_crafty",
+   "j_crazy"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_crafty"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2452000399",
+  "run_index": 13,
+  "frame_idx": 237920,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_mail",
+   "j_clever"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mail"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2452000399",
+  "run_index": 15,
+  "frame_idx": 247645,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_seeing_double",
+   "j_jolly"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_jolly"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2452000399",
+  "run_index": 17,
+  "frame_idx": 287975,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 8,
+  "after_cash": 4,
+  "choices": [
+   "j_mime",
+   "j_greedy_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mime"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2452000399",
+  "run_index": 19,
+  "frame_idx": 361075,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_selzer",
+   "j_even_steven"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_selzer"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2452000399",
+  "run_index": 21,
+  "frame_idx": 373395,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_hallucination",
+   "j_lusty_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_lusty_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2452000399",
+  "run_index": 23,
+  "frame_idx": 391950,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_burglar",
+   "j_wee"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_burglar"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2452000399",
+  "run_index": 25,
+  "frame_idx": 427075,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_onyx_agate",
+   "j_sly"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_onyx_agate"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2457093945",
+  "run_index": 5,
+  "frame_idx": 90910,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_bloodstone",
+   "j_invisible"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_invisible"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2457093945",
+  "run_index": 10,
+  "frame_idx": 134620,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 8,
+  "after_cash": 4,
+  "choices": [
+   "j_credit_card",
+   "j_ramen"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ramen"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2457093945",
+  "run_index": 12,
+  "frame_idx": 141250,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_credit_card",
+   "j_gluttenous_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gluttenous_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2457093945",
+  "run_index": 14,
+  "frame_idx": 231785,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2457093945",
+  "run_index": 16,
+  "frame_idx": 247635,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_bootstraps",
+   "j_smeared"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_smeared"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2457093945",
+  "run_index": 20,
+  "frame_idx": 273735,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_blue_joker",
+   "j_sly"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2457093945",
+  "run_index": 22,
+  "frame_idx": 276870,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_popcorn",
+   "j_wily"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2457093945",
+  "run_index": 24,
+  "frame_idx": 289770,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_sock_and_buskin",
+   "j_popcorn"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_sock_and_buskin"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2459594873",
+  "run_index": 3,
+  "frame_idx": 30140,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2459594873",
+  "run_index": 17,
+  "frame_idx": 360095,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2459594873",
+  "run_index": 19,
+  "frame_idx": 377110,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_stencil",
+   "j_hack"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_stencil"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2463069715",
+  "run_index": 9,
+  "frame_idx": 307675,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_juggler",
+   "j_baseball"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_baseball"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2463909420",
+  "run_index": 1,
+  "frame_idx": 1820,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_red_card",
+   "j_wily"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_red_card"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2463909420",
+  "run_index": 4,
+  "frame_idx": 63630,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 8,
+  "after_cash": 4,
+  "choices": [
+   "j_raised_fist",
+   "j_green_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_green_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2463909420",
+  "run_index": 6,
+  "frame_idx": 84690,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_blueprint",
+   "j_mail"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_blueprint"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2463909420",
+  "run_index": 8,
+  "frame_idx": 236995,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_ride_the_bus",
+   "j_matador"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_matador"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2463909420",
+  "run_index": 10,
+  "frame_idx": 307060,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 4,
+  "after_cash": 0,
+  "choices": [
+   "j_burglar",
+   "j_dusk"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_burglar"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2463909420",
+  "run_index": 12,
+  "frame_idx": 313245,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_madness",
+   "j_shoot_the_moon"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_madness"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2465596400",
+  "run_index": 3,
+  "frame_idx": 117440,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_half",
+   "j_runner"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_runner"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2465596400",
+  "run_index": 7,
+  "frame_idx": 192925,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_faceless",
+   "j_crazy"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_faceless"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2469107843",
+  "run_index": 3,
+  "frame_idx": 79830,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2469107843",
+  "run_index": 13,
+  "frame_idx": 318410,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_mad",
+   "j_mr_bones"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mad"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2469107843",
+  "run_index": 15,
+  "frame_idx": 340335,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_delayed_grat",
+   "j_scholar"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_delayed_grat"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2469107843",
+  "run_index": 17,
+  "frame_idx": 380865,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_credit_card",
+   "j_sly"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_credit_card"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2475381824",
+  "run_index": 3,
+  "frame_idx": 150825,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 8,
+  "after_cash": 4,
+  "choices": [
+   "j_crazy",
+   "j_burnt"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_burnt"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2475381824",
+  "run_index": 5,
+  "frame_idx": 188935,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_credit_card",
+   "j_sixth_sense"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_sixth_sense"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2475381824",
+  "run_index": 7,
+  "frame_idx": 199785,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 12,
+  "after_cash": 8,
+  "choices": [
+   "j_pareidolia",
+   "j_drunkard"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_drunkard"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2475381824",
+  "run_index": 15,
+  "frame_idx": 278365,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_sock_and_buskin",
+   "j_smiley"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_sock_and_buskin"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2475381824",
+  "run_index": 17,
+  "frame_idx": 309655,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_todo_list",
+   "j_hanging_chad"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hanging_chad"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2476223480",
+  "run_index": 3,
+  "frame_idx": 14470,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_delayed_grat",
+   "j_golden"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_golden"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2476223480",
+  "run_index": 10,
+  "frame_idx": 113065,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_misprint",
+   "j_seance"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_seance"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2476223480",
+  "run_index": 12,
+  "frame_idx": 151445,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_hanging_chad",
+   "j_half"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2476223480",
+  "run_index": 14,
+  "frame_idx": 176145,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_flower_pot",
+   "j_jolly"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_flower_pot"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2476223480",
+  "run_index": 16,
+  "frame_idx": 204935,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_riff_raff",
+   "j_crazy"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_riff_raff"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2477985806",
+  "run_index": 3,
+  "frame_idx": 11565,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [
+   "c_neptune"
+  ],
+  "ok": false
+ },
+ {
+  "video_id": "2477985806",
+  "run_index": 5,
+  "frame_idx": 20440,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 8,
+  "after_cash": 4,
+  "choices": [
+   "j_drunkard",
+   "j_mystic_summit"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mystic_summit"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2477985806",
+  "run_index": 8,
+  "frame_idx": 34260,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_mail",
+   "j_shoot_the_moon"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_shoot_the_moon"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2477985806",
+  "run_index": 10,
+  "frame_idx": 59360,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 11,
+  "after_cash": 7,
+  "choices": [
+   "j_ice_cream",
+   "j_walkie_talkie"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ice_cream"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2477985806",
+  "run_index": 12,
+  "frame_idx": 96750,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_turtle_bean",
+   "j_burglar"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_burglar"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2477985806",
+  "run_index": 14,
+  "frame_idx": 102615,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "SellItem",
+  "selection": [
+   "c_fool"
+  ],
+  "ok": false
+ },
+ {
+  "video_id": "2477985806",
+  "run_index": 16,
+  "frame_idx": 146880,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_blackboard",
+   "j_todo_list"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_blackboard"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2477985806",
+  "run_index": 20,
+  "frame_idx": 259465,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_bootstraps",
+   "j_gros_michel"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gros_michel"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2477985806",
+  "run_index": 22,
+  "frame_idx": 317455,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_swashbuckler",
+   "j_marble"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_swashbuckler"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2477985806",
+  "run_index": 24,
+  "frame_idx": 380020,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_supernova",
+   "j_cartomancer"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_cartomancer"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2477985806",
+  "run_index": 28,
+  "frame_idx": 416285,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_bootstraps",
+   "j_acrobat"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_acrobat"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2481623518",
+  "run_index": 3,
+  "frame_idx": 57810,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_gluttenous_joker",
+   "j_egg"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_egg"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2481623518",
+  "run_index": 5,
+  "frame_idx": 134440,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_blueprint",
+   "j_golden"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_blueprint"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2481623518",
+  "run_index": 7,
+  "frame_idx": 224090,
+  "shop_step": 8,
+  "next_step": 9,
+  "before_cash": 4,
+  "after_cash": 0,
+  "choices": [
+   "j_droll",
+   "j_sly"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_sly"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2483356384",
+  "run_index": 4,
+  "frame_idx": 33735,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_red_card",
+   "j_odd_todd"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2483356384",
+  "run_index": 8,
+  "frame_idx": 149740,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_juggler",
+   "j_astronomer"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_astronomer"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2483356384",
+  "run_index": 10,
+  "frame_idx": 214650,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_jolly"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2483356384",
+  "run_index": 13,
+  "frame_idx": 272450,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_mail",
+   "j_rough_gem"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2487756774",
+  "run_index": 9,
+  "frame_idx": 180930,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_mime",
+   "j_hallucination"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mime"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2487756774",
+  "run_index": 13,
+  "frame_idx": 311420,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_walkie_talkie",
+   "j_drunkard"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_walkie_talkie"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2488625861",
+  "run_index": 12,
+  "frame_idx": 161925,
+  "shop_step": 2,
+  "next_step": 3,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_oops",
+   "j_delayed_grat"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_oops"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2488625861",
+  "run_index": 16,
+  "frame_idx": 197715,
+  "shop_step": 2,
+  "next_step": 3,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_chaos",
+   "j_constellation"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_chaos"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2488625861",
+  "run_index": 18,
+  "frame_idx": 208365,
+  "shop_step": 2,
+  "next_step": 3,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_devious",
+   "j_smiley"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_smiley"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2488625861",
+  "run_index": 23,
+  "frame_idx": 266435,
+  "shop_step": 2,
+  "next_step": 3,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_runner",
+   "j_hologram"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hologram"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2488625861",
+  "run_index": 25,
+  "frame_idx": 362260,
+  "shop_step": 2,
+  "next_step": 3,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_half",
+   "j_juggler"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_juggler"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2488625861",
+  "run_index": 27,
+  "frame_idx": 381255,
+  "shop_step": 2,
+  "next_step": 3,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_misprint",
+   "j_loyalty_card"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_loyalty_card"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2488625861",
+  "run_index": 29,
+  "frame_idx": 411860,
+  "shop_step": 2,
+  "next_step": 3,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_smiley",
+   "j_wily"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_wily"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2488625861",
+  "run_index": 31,
+  "frame_idx": 451145,
+  "shop_step": 2,
+  "next_step": 3,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_faceless"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2488625861",
+  "run_index": 43,
+  "frame_idx": 521805,
+  "shop_step": 2,
+  "next_step": 3,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_troubadour",
+   "j_odd_todd"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_troubadour"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2491323231",
+  "run_index": 11,
+  "frame_idx": 358470,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_hallucination",
+   "j_lusty_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hallucination"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2494894353",
+  "run_index": 11,
+  "frame_idx": 103565,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_idol",
+   "j_8_ball"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2494894353",
+  "run_index": 13,
+  "frame_idx": 247510,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_photograph",
+   "j_turtle_bean"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_turtle_bean"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2494894353",
+  "run_index": 15,
+  "frame_idx": 261380,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_seance",
+   "j_todo_list"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_todo_list"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2494894353",
+  "run_index": 19,
+  "frame_idx": 343540,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_ice_cream",
+   "j_wily"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ice_cream"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2494894353",
+  "run_index": 21,
+  "frame_idx": 355090,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_half",
+   "j_scholar"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_scholar"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2494894353",
+  "run_index": 23,
+  "frame_idx": 388120,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_smiley",
+   "j_abstract"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_abstract"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2494894353",
+  "run_index": 25,
+  "frame_idx": 402610,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_mystic_summit"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2495741371",
+  "run_index": 1,
+  "frame_idx": 2030,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_madness",
+   "j_ceremonial"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_madness"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2495741371",
+  "run_index": 12,
+  "frame_idx": 177586,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_dusk",
+   "j_8_ball"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_dusk"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2495741371",
+  "run_index": 16,
+  "frame_idx": 197675,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_supernova",
+   "j_mad"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_supernova"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2495741371",
+  "run_index": 20,
+  "frame_idx": 318895,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_blue_joker",
+   "j_arrowhead"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_arrowhead"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2495741371",
+  "run_index": 22,
+  "frame_idx": 401095,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_golden",
+   "j_gluttenous_joker"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2495741371",
+  "run_index": 24,
+  "frame_idx": 443655,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_tribe",
+   "j_ice_cream"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_tribe"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2495741371",
+  "run_index": 26,
+  "frame_idx": 450520,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_pareidolia",
+   "j_arrowhead"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_pareidolia"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2500206323",
+  "run_index": 5,
+  "frame_idx": 34385,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_faceless",
+   "j_hiker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hiker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2500206323",
+  "run_index": 7,
+  "frame_idx": 43000,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_to_the_moon",
+   "j_certificate"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_certificate"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2500206323",
+  "run_index": 17,
+  "frame_idx": 175050,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_cloud_9",
+   "j_ice_cream"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_cloud_9"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2500206323",
+  "run_index": 19,
+  "frame_idx": 197105,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_abstract",
+   "j_banner"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_abstract"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2500206323",
+  "run_index": 21,
+  "frame_idx": 224190,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_misprint",
+   "j_smiley"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_misprint"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2500206323",
+  "run_index": 23,
+  "frame_idx": 283180,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_chaos",
+   "j_8_ball"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2501885463",
+  "run_index": 3,
+  "frame_idx": 69990,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2501885463",
+  "run_index": 5,
+  "frame_idx": 88005,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_merry_andy",
+   "j_blue_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_merry_andy"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2501885463",
+  "run_index": 7,
+  "frame_idx": 146135,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_smiley",
+   "j_banner"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_banner"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2501885463",
+  "run_index": 11,
+  "frame_idx": 203135,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_banner",
+   "j_faceless"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_banner"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2501885463",
+  "run_index": 15,
+  "frame_idx": 281435,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_odd_todd",
+   "j_runner"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_runner"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2501885463",
+  "run_index": 23,
+  "frame_idx": 431055,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_obelisk",
+   "j_mail"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_obelisk"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2502866889",
+  "run_index": 1,
+  "frame_idx": 2760,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 22,
+  "after_cash": 18,
+  "choices": [
+   "j_luchador",
+   "j_to_the_moon"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_to_the_moon"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2502866889",
+  "run_index": 3,
+  "frame_idx": 42040,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_ring_master",
+   "j_tribe"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_tribe"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2502866889",
+  "run_index": 5,
+  "frame_idx": 61355,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_cartomancer",
+   "j_fortune_teller"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_cartomancer"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2502866889",
+  "run_index": 7,
+  "frame_idx": 72105,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_smiley",
+   "j_rocket"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_rocket"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2502866889",
+  "run_index": 9,
+  "frame_idx": 78990,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_popcorn",
+   "j_crazy"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2502866889",
+  "run_index": 11,
+  "frame_idx": 91590,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_burnt",
+   "j_riff_raff"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_burnt"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2502866889",
+  "run_index": 13,
+  "frame_idx": 180250,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_business",
+   "j_devious"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_business"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2506290580",
+  "run_index": 3,
+  "frame_idx": 13985,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 8,
+  "after_cash": 4,
+  "choices": [
+   "j_photograph",
+   "j_smiley"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2506290580",
+  "run_index": 6,
+  "frame_idx": 31735,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2506290580",
+  "run_index": 10,
+  "frame_idx": 162585,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_lusty_joker",
+   "j_bloodstone"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_lusty_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2506290580",
+  "run_index": 12,
+  "frame_idx": 167805,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_ride_the_bus",
+   "j_droll"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ride_the_bus"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2506290580",
+  "run_index": 18,
+  "frame_idx": 286185,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_jolly",
+   "j_lusty_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_lusty_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2506290580",
+  "run_index": 22,
+  "frame_idx": 362475,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_gros_michel",
+   "j_crafty"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gros_michel"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2506290580",
+  "run_index": 24,
+  "frame_idx": 373280,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_bootstraps",
+   "j_selzer"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_bootstraps"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2507136956",
+  "run_index": 5,
+  "frame_idx": 15075,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_reserved_parking",
+   "j_selzer"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_reserved_parking"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2507136956",
+  "run_index": 9,
+  "frame_idx": 113705,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_walkie_talkie",
+   "j_midas_mask"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_midas_mask"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2508905861",
+  "run_index": 1,
+  "frame_idx": 1555,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_mail",
+   "j_rocket"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2508905861",
+  "run_index": 3,
+  "frame_idx": 105920,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 12,
+  "after_cash": 8,
+  "choices": [
+   "j_jolly",
+   "j_trousers"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_trousers"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2508905861",
+  "run_index": 7,
+  "frame_idx": 175410,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_constellation",
+   "j_ice_cream"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_constellation"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2508905861",
+  "run_index": 9,
+  "frame_idx": 181360,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 9,
+  "after_cash": 5,
+  "choices": [
+   "j_flower_pot",
+   "j_raised_fist"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_raised_fist"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2508905861",
+  "run_index": 15,
+  "frame_idx": 278465,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_abstract",
+   "j_egg"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_egg"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2508905861",
+  "run_index": 17,
+  "frame_idx": 360355,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_certificate",
+   "j_todo_list"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_todo_list"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2512428128",
+  "run_index": 2,
+  "frame_idx": 1785,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 21,
+  "after_cash": 17,
+  "choices": [
+   "j_idol",
+   "j_luchador"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_luchador"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2512428128",
+  "run_index": 4,
+  "frame_idx": 137920,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_superposition",
+   "j_blueprint"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_blueprint"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2512428128",
+  "run_index": 6,
+  "frame_idx": 143905,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_clever",
+   "j_swashbuckler"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_swashbuckler"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2512428128",
+  "run_index": 8,
+  "frame_idx": 172790,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_greedy_joker",
+   "j_riff_raff"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_greedy_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2512428128",
+  "run_index": 10,
+  "frame_idx": 241045,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_diet_cola",
+   "j_lusty_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_diet_cola"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2512428128",
+  "run_index": 12,
+  "frame_idx": 244685,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_misprint",
+   "j_swashbuckler"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_swashbuckler"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2512428128",
+  "run_index": 22,
+  "frame_idx": 369200,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_splash",
+   "j_certificate"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2512428128",
+  "run_index": 28,
+  "frame_idx": 436680,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_ceremonial",
+   "j_popcorn"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2512428128",
+  "run_index": 31,
+  "frame_idx": 441275,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_mad",
+   "j_acrobat"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2515107702",
+  "run_index": 1,
+  "frame_idx": 1235,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_lusty_joker",
+   "j_rocket"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_rocket"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2518671649",
+  "run_index": 1,
+  "frame_idx": 1295,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_lusty_joker",
+   "j_sly"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_lusty_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2518671649",
+  "run_index": 3,
+  "frame_idx": 49185,
+  "shop_step": 8,
+  "next_step": 9,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_delayed_grat",
+   "j_photograph"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2518671649",
+  "run_index": 5,
+  "frame_idx": 121000,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 17,
+  "after_cash": 13,
+  "choices": [
+   "j_square",
+   "j_mystic_summit"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2518671649",
+  "run_index": 9,
+  "frame_idx": 147360,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_even_steven",
+   "j_gluttenous_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_even_steven"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2518671649",
+  "run_index": 11,
+  "frame_idx": 153530,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_rough_gem",
+   "j_bull"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_rough_gem"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2518671649",
+  "run_index": 13,
+  "frame_idx": 178950,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_merry_andy",
+   "j_even_steven"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_even_steven"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2518671649",
+  "run_index": 15,
+  "frame_idx": 188120,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_mystic_summit",
+   "j_sly"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2518671649",
+  "run_index": 17,
+  "frame_idx": 206470,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_sixth_sense",
+   "j_hallucination"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_sixth_sense"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2518671649",
+  "run_index": 19,
+  "frame_idx": 308335,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_marble",
+   "j_drivers_license"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_drivers_license"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2520448197",
+  "run_index": 5,
+  "frame_idx": 41720,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_odd_todd",
+   "j_mail"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_odd_todd"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2520448197",
+  "run_index": 7,
+  "frame_idx": 70616,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_midas_mask",
+   "j_space"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_midas_mask"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2520448197",
+  "run_index": 10,
+  "frame_idx": 117980,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_four_fingers",
+   "j_reserved_parking"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_reserved_parking"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2525744008",
+  "run_index": 1,
+  "frame_idx": 1395,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_mail",
+   "j_jolly"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mail"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2525744008",
+  "run_index": 3,
+  "frame_idx": 80356,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 8,
+  "after_cash": 4,
+  "choices": [
+   "j_card_sharp",
+   "j_banner"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_card_sharp"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2525744008",
+  "run_index": 5,
+  "frame_idx": 92156,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_egg",
+   "j_delayed_grat"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_delayed_grat"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2525744008",
+  "run_index": 9,
+  "frame_idx": 135512,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 4,
+  "after_cash": 0,
+  "choices": [
+   "j_bloodstone",
+   "j_merry_andy"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_bloodstone"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2525744008",
+  "run_index": 11,
+  "frame_idx": 148080,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_misprint",
+   "j_erosion"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_erosion"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2525744008",
+  "run_index": 15,
+  "frame_idx": 170905,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_droll",
+   "j_ice_cream"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ice_cream"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2525744008",
+  "run_index": 17,
+  "frame_idx": 191745,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_dusk",
+   "j_popcorn"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2525744008",
+  "run_index": 19,
+  "frame_idx": 201675,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_madness",
+   "j_lusty_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_madness"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2525744008",
+  "run_index": 21,
+  "frame_idx": 280925,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_reserved_parking",
+   "j_shortcut"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_shortcut"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2525744008",
+  "run_index": 25,
+  "frame_idx": 378010,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_credit_card",
+   "j_vagabond"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_vagabond"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2526755649",
+  "run_index": 1,
+  "frame_idx": 2720,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2527539920",
+  "run_index": 5,
+  "frame_idx": 74670,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_wee",
+   "j_drivers_license"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2527539920",
+  "run_index": 20,
+  "frame_idx": 226535,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 8,
+  "after_cash": 4,
+  "choices": [
+   "j_even_steven",
+   "j_card_sharp"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_card_sharp"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2527539920",
+  "run_index": 22,
+  "frame_idx": 285902,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_red_card",
+   "j_matador"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_red_card"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2527539920",
+  "run_index": 24,
+  "frame_idx": 314625,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [],
+  "action": "UseConsumable",
+  "selection": [
+   "c_hex"
+  ],
+  "ok": false
+ },
+ {
+  "video_id": "2527539920",
+  "run_index": 26,
+  "frame_idx": 377440,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_clever",
+   "j_crafty"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_crafty"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2527539920",
+  "run_index": 28,
+  "frame_idx": 401780,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_diet_cola",
+   "j_ceremonial"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_diet_cola"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2527539920",
+  "run_index": 30,
+  "frame_idx": 420050,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_ice_cream",
+   "j_devious"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ice_cream"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2527539920",
+  "run_index": 33,
+  "frame_idx": 429825,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_mystic_summit",
+   "j_ride_the_bus"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mystic_summit"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531054647",
+  "run_index": 3,
+  "frame_idx": 29965,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_flash",
+   "j_acrobat"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_flash"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531054647",
+  "run_index": 5,
+  "frame_idx": 52715,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_shortcut",
+   "j_business"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_business"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531054647",
+  "run_index": 7,
+  "frame_idx": 108030,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_gift",
+   "j_crafty"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_crafty"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531054647",
+  "run_index": 11,
+  "frame_idx": 217235,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_rocket",
+   "j_smiley"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_rocket"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531054647",
+  "run_index": 25,
+  "frame_idx": 380385,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 9,
+  "after_cash": 5,
+  "choices": [
+   "j_wrathful_joker",
+   "j_egg"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_wrathful_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531934980",
+  "run_index": 1,
+  "frame_idx": 1290,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_satellite",
+   "j_business"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_business"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531934980",
+  "run_index": 6,
+  "frame_idx": 29695,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_zany",
+   "j_popcorn"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531934980",
+  "run_index": 8,
+  "frame_idx": 47990,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_ramen",
+   "j_greedy_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_greedy_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531934980",
+  "run_index": 10,
+  "frame_idx": 72610,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_shortcut",
+   "j_lusty_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_shortcut"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531934980",
+  "run_index": 14,
+  "frame_idx": 146985,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2531934980",
+  "run_index": 16,
+  "frame_idx": 180760,
+  "shop_step": 8,
+  "next_step": 9,
+  "before_cash": 4,
+  "after_cash": 0,
+  "choices": [
+   "j_photograph",
+   "j_merry_andy"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_merry_andy"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531934980",
+  "run_index": 20,
+  "frame_idx": 220015,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_superposition",
+   "j_rough_gem"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_rough_gem"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531934980",
+  "run_index": 22,
+  "frame_idx": 226545,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_luchador",
+   "j_credit_card"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_credit_card"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531934980",
+  "run_index": 28,
+  "frame_idx": 265235,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_constellation",
+   "j_rough_gem"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_constellation"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2531934980",
+  "run_index": 34,
+  "frame_idx": 420130,
+  "shop_step": 8,
+  "next_step": 9,
+  "before_cash": 8,
+  "after_cash": 4,
+  "choices": [
+   "j_zany",
+   "j_walkie_talkie"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_zany"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2532840678",
+  "run_index": 1,
+  "frame_idx": 2285,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2533780249",
+  "run_index": 1,
+  "frame_idx": 1665,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_zany",
+   "j_golden"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_golden"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2533780249",
+  "run_index": 5,
+  "frame_idx": 51900,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_astronomer",
+   "j_baron"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_astronomer"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2533780249",
+  "run_index": 7,
+  "frame_idx": 55425,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_scholar",
+   "j_superposition"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_scholar"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2533780249",
+  "run_index": 9,
+  "frame_idx": 155195,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_ice_cream",
+   "j_gros_michel"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gros_michel"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2533780249",
+  "run_index": 11,
+  "frame_idx": 167160,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_devious",
+   "j_rocket"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_rocket"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2533780249",
+  "run_index": 13,
+  "frame_idx": 192976,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_matador",
+   "j_8_ball"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_matador"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2533780249",
+  "run_index": 17,
+  "frame_idx": 254740,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_abstract",
+   "j_sock_and_buskin"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_sock_and_buskin"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2533780249",
+  "run_index": 19,
+  "frame_idx": 309210,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_ice_cream",
+   "j_runner"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_runner"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2533780249",
+  "run_index": 21,
+  "frame_idx": 382765,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 9,
+  "after_cash": 5,
+  "choices": [
+   "j_smiley",
+   "j_todo_list"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_smiley"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 1,
+  "frame_idx": 2530,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_rocket",
+   "j_trading"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_rocket"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 8,
+  "frame_idx": 145745,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_midas_mask",
+   "j_duo"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_midas_mask"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 10,
+  "frame_idx": 172795,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_ice_cream",
+   "j_stuntman"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_stuntman"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 12,
+  "frame_idx": 182200,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_crafty",
+   "j_wily"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_crafty"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 14,
+  "frame_idx": 186680,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_hanging_chad",
+   "j_green_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_green_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 16,
+  "frame_idx": 254120,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_mystic_summit",
+   "j_ride_the_bus"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ride_the_bus"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2537409124",
+  "run_index": 18,
+  "frame_idx": 336725,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_mystic_summit",
+   "j_hit_the_road"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mystic_summit"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2539171836",
+  "run_index": 11,
+  "frame_idx": 78470,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_luchador",
+   "j_reserved_parking"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_reserved_parking"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2539171836",
+  "run_index": 15,
+  "frame_idx": 253260,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_green_joker",
+   "j_cartomancer"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_green_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2539171836",
+  "run_index": 17,
+  "frame_idx": 285840,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 8,
+  "after_cash": 4,
+  "choices": [
+   "j_selzer",
+   "j_astronomer"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_astronomer"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2539171836",
+  "run_index": 19,
+  "frame_idx": 296985,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_stencil",
+   "j_smeared"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_stencil"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2539171836",
+  "run_index": 23,
+  "frame_idx": 356740,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_bull",
+   "j_supernova"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_supernova"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2543588027",
+  "run_index": 13,
+  "frame_idx": 82350,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_mystic_summit",
+   "j_wrathful_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mystic_summit"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2545296778",
+  "run_index": 8,
+  "frame_idx": 282290,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_golden",
+   "j_splash"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_splash"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2549600292",
+  "run_index": 1,
+  "frame_idx": 1630,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_order",
+   "j_cloud_9"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_cloud_9"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2549600292",
+  "run_index": 5,
+  "frame_idx": 179800,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_acrobat",
+   "j_popcorn"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2549600292",
+  "run_index": 9,
+  "frame_idx": 222825,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_tribe",
+   "j_scholar"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_scholar"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2549600292",
+  "run_index": 11,
+  "frame_idx": 309395,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_even_steven",
+   "j_shortcut"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_even_steven"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2549600292",
+  "run_index": 13,
+  "frame_idx": 330365,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_idol",
+   "j_reserved_parking"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_idol"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2549600292",
+  "run_index": 17,
+  "frame_idx": 357070,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2551355369",
+  "run_index": 5,
+  "frame_idx": 54695,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 17,
+  "after_cash": 13,
+  "choices": [
+   "j_gift",
+   "j_greedy_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gift"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2551355369",
+  "run_index": 9,
+  "frame_idx": 237350,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 4,
+  "after_cash": 0,
+  "choices": [
+   "j_hiker"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2551355369",
+  "run_index": 11,
+  "frame_idx": 247105,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_golden",
+   "j_ring_master"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_golden"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2551355369",
+  "run_index": 13,
+  "frame_idx": 315360,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_cartomancer",
+   "j_swashbuckler"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_cartomancer"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2552141299",
+  "run_index": 1,
+  "frame_idx": 1525,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_mail",
+   "j_crazy"
+  ],
+  "action": "SellItem",
+  "selection": [
+   "c_hex"
+  ],
+  "ok": false
+ },
+ {
+  "video_id": "2552141299",
+  "run_index": 7,
+  "frame_idx": 53305,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_family",
+   "j_devious"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_devious"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2552141299",
+  "run_index": 11,
+  "frame_idx": 162545,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_oops",
+   "j_flash"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_oops"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2552141299",
+  "run_index": 13,
+  "frame_idx": 165372,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_raised_fist",
+   "j_marble"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_marble"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2552141299",
+  "run_index": 27,
+  "frame_idx": 486895,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_riff_raff",
+   "j_scary_face"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_riff_raff"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2555658974",
+  "run_index": 1,
+  "frame_idx": 1410,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_juggler",
+   "j_lusty_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_lusty_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2555658974",
+  "run_index": 5,
+  "frame_idx": 71625,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 11,
+  "after_cash": 7,
+  "choices": [
+   "j_todo_list",
+   "j_shoot_the_moon"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_shoot_the_moon"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2555658974",
+  "run_index": 7,
+  "frame_idx": 153425,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_campfire",
+   "j_greedy_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_greedy_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2555658974",
+  "run_index": 9,
+  "frame_idx": 160215,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_sly",
+   "j_jolly"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_jolly"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2599415219",
+  "run_index": 1,
+  "frame_idx": 1485,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_walkie_talkie"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2599415219",
+  "run_index": 3,
+  "frame_idx": 16385,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_devious",
+   "j_odd_todd"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_odd_todd"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2599415219",
+  "run_index": 12,
+  "frame_idx": 145375,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2599415219",
+  "run_index": 14,
+  "frame_idx": 152115,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_wily",
+   "j_troubadour"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_troubadour"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2599415219",
+  "run_index": 16,
+  "frame_idx": 183690,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_droll",
+   "j_scary_face"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_droll"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2599415219",
+  "run_index": 20,
+  "frame_idx": 249750,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_photograph",
+   "j_supernova"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2599415219",
+  "run_index": 22,
+  "frame_idx": 303595,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_gluttenous_joker",
+   "j_mad"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mad"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2599415219",
+  "run_index": 24,
+  "frame_idx": 307140,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_merry_andy",
+   "j_smiley"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_smiley"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2602906776",
+  "run_index": 1,
+  "frame_idx": 1130,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_mystic_summit",
+   "j_ride_the_bus"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ride_the_bus"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2602906776",
+  "run_index": 7,
+  "frame_idx": 59225,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_tribe",
+   "j_shoot_the_moon"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_tribe"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2602906776",
+  "run_index": 9,
+  "frame_idx": 63085,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_gift",
+   "j_mail"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mail"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2602906776",
+  "run_index": 18,
+  "frame_idx": 396160,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_even_steven",
+   "j_rocket"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_rocket"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2605407177",
+  "run_index": 1,
+  "frame_idx": 1185,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_abstract",
+   "j_golden",
+   "j_stencil"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_abstract"
+  ],
+  "ok": false
+ },
+ {
+  "video_id": "2605407177",
+  "run_index": 3,
+  "frame_idx": 170200,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2605407177",
+  "run_index": 5,
+  "frame_idx": 230485,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_crafty",
+   "j_fortune_teller"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_crafty"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2606265217",
+  "run_index": 5,
+  "frame_idx": 151110,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 9,
+  "after_cash": 5,
+  "choices": [
+   "j_green_joker",
+   "j_shoot_the_moon"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_shoot_the_moon"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2608949913",
+  "run_index": 1,
+  "frame_idx": 1915,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_banner",
+   "j_tribe"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_tribe"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2608949913",
+  "run_index": 4,
+  "frame_idx": 44476,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 8,
+  "after_cash": 4,
+  "choices": [
+   "j_hiker",
+   "j_crazy"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hiker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2608949913",
+  "run_index": 8,
+  "frame_idx": 118600,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 11,
+  "after_cash": 7,
+  "choices": [
+   "j_scholar",
+   "j_certificate"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_certificate"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2608949913",
+  "run_index": 12,
+  "frame_idx": 207465,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_lusty_joker",
+   "j_red_card"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_lusty_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2608949913",
+  "run_index": 14,
+  "frame_idx": 248862,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_luchador",
+   "j_supernova"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_supernova"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2608949913",
+  "run_index": 16,
+  "frame_idx": 258250,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_square",
+   "j_gros_michel"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gros_michel"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2609783696",
+  "run_index": 7,
+  "frame_idx": 69900,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_banner",
+   "j_mr_bones"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_banner"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2609783696",
+  "run_index": 9,
+  "frame_idx": 82640,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_luchador",
+   "j_madness"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_madness"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2609783696",
+  "run_index": 15,
+  "frame_idx": 116910,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_gluttenous_joker",
+   "j_castle"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2609783696",
+  "run_index": 17,
+  "frame_idx": 122735,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_order",
+   "j_delayed_grat"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_order"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2609783696",
+  "run_index": 19,
+  "frame_idx": 144068,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_clever",
+   "j_raised_fist"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_raised_fist"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2609783696",
+  "run_index": 23,
+  "frame_idx": 194665,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_sly",
+   "j_business"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_sly"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2609783696",
+  "run_index": 25,
+  "frame_idx": 203535,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_joker",
+   "j_wee",
+   "j_wily"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_joker"
+  ],
+  "ok": false
+ },
+ {
+  "video_id": "2609783696",
+  "run_index": 27,
+  "frame_idx": 223300,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_hallucination",
+   "j_blackboard"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hallucination"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2609783696",
+  "run_index": 29,
+  "frame_idx": 241165,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_bootstraps",
+   "j_mystic_summit"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mystic_summit"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2609783696",
+  "run_index": 33,
+  "frame_idx": 348520,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_abstract",
+   "j_greedy_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_greedy_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2610618763",
+  "run_index": 1,
+  "frame_idx": 1010,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_swashbuckler",
+   "j_ride_the_bus"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ride_the_bus"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2610618763",
+  "run_index": 5,
+  "frame_idx": 205465,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_devious",
+   "j_crafty"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_crafty"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2610618763",
+  "run_index": 7,
+  "frame_idx": 220915,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_greedy_joker",
+   "j_madness"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_madness"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2610618763",
+  "run_index": 9,
+  "frame_idx": 241145,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_matador",
+   "j_reserved_parking"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_matador"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2610618763",
+  "run_index": 16,
+  "frame_idx": 361615,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_square",
+   "j_scary_face"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_square"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2610618763",
+  "run_index": 18,
+  "frame_idx": 375130,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_marble",
+   "j_blue_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_blue_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2610618763",
+  "run_index": 20,
+  "frame_idx": 390580,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2610618763",
+  "run_index": 22,
+  "frame_idx": 393665,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_delayed_grat",
+   "j_abstract"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_abstract"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2610618763",
+  "run_index": 24,
+  "frame_idx": 395505,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_ride_the_bus",
+   "j_photograph"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_photograph"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2615865922",
+  "run_index": 1,
+  "frame_idx": 1830,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_half",
+   "j_abstract"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_abstract"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2616747144",
+  "run_index": 1,
+  "frame_idx": 1305,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_midas_mask",
+   "j_devious"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_devious"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2616747144",
+  "run_index": 3,
+  "frame_idx": 49400,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_jolly",
+   "j_greedy_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_jolly"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2616747144",
+  "run_index": 7,
+  "frame_idx": 137305,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_crafty",
+   "j_golden"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_crafty"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2616747144",
+  "run_index": 9,
+  "frame_idx": 155470,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_credit_card",
+   "j_superposition"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_credit_card"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2617580445",
+  "run_index": 1,
+  "frame_idx": 1440,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_greedy_joker",
+   "j_drunkard"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_drunkard"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2617580445",
+  "run_index": 5,
+  "frame_idx": 140105,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2621127634",
+  "run_index": 1,
+  "frame_idx": 3005,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_mime",
+   "j_mail"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mime"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2621127634",
+  "run_index": 7,
+  "frame_idx": 141090,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_8_ball",
+   "j_mad"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_8_ball"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2621127634",
+  "run_index": 9,
+  "frame_idx": 253225,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_wily",
+   "j_juggler"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_wily"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2621127634",
+  "run_index": 11,
+  "frame_idx": 263850,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_hanging_chad",
+   "j_troubadour"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hanging_chad"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2621127634",
+  "run_index": 13,
+  "frame_idx": 283680,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2621127634",
+  "run_index": 15,
+  "frame_idx": 323255,
+  "shop_step": 8,
+  "next_step": 9,
+  "before_cash": 20,
+  "after_cash": 16,
+  "choices": [
+   "j_popcorn",
+   "j_hallucination"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2623628007",
+  "run_index": 1,
+  "frame_idx": 2075,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_family",
+   "j_even_steven"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2623628007",
+  "run_index": 3,
+  "frame_idx": 9080,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_hanging_chad",
+   "j_odd_todd"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hanging_chad"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2623628007",
+  "run_index": 5,
+  "frame_idx": 24515,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_drivers_license",
+   "j_supernova"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_supernova"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2623628007",
+  "run_index": 7,
+  "frame_idx": 71150,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_zany",
+   "j_droll"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2623628007",
+  "run_index": 9,
+  "frame_idx": 74145,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_mail",
+   "j_vampire"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_vampire"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2623628007",
+  "run_index": 13,
+  "frame_idx": 121380,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_business",
+   "j_droll"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_business"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2623628007",
+  "run_index": 15,
+  "frame_idx": 125495,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_arrowhead",
+   "j_zany"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_arrowhead"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2623628007",
+  "run_index": 21,
+  "frame_idx": 264940,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_hanging_chad",
+   "j_popcorn"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2627082549",
+  "run_index": 7,
+  "frame_idx": 343465,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_swashbuckler",
+   "j_wily"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_swashbuckler"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2627082549",
+  "run_index": 9,
+  "frame_idx": 367415,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_splash",
+   "j_diet_cola"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_splash"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2641325811",
+  "run_index": 7,
+  "frame_idx": 73705,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_misprint",
+   "j_juggler"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2641325811",
+  "run_index": 13,
+  "frame_idx": 302130,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_droll",
+   "j_egg"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_egg"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2641325811",
+  "run_index": 15,
+  "frame_idx": 331420,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_dna",
+   "j_swashbuckler"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_dna"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2641325811",
+  "run_index": 17,
+  "frame_idx": 351425,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_ice_cream",
+   "j_golden"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ice_cream"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2644763451",
+  "run_index": 1,
+  "frame_idx": 1055,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_misprint",
+   "j_even_steven"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_even_steven"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2644763451",
+  "run_index": 3,
+  "frame_idx": 4580,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_mime",
+   "j_cartomancer"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_cartomancer"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2644763451",
+  "run_index": 8,
+  "frame_idx": 32165,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_droll",
+   "j_crafty"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_crafty"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2644763451",
+  "run_index": 10,
+  "frame_idx": 57655,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_photograph",
+   "j_selzer"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2644763451",
+  "run_index": 12,
+  "frame_idx": 199195,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_ring_master",
+   "j_swashbuckler"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_swashbuckler"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2644763451",
+  "run_index": 16,
+  "frame_idx": 285225,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_walkie_talkie",
+   "j_hallucination"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hallucination"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2644763451",
+  "run_index": 20,
+  "frame_idx": 375110,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_pareidolia",
+   "j_mystic_summit"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_pareidolia"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2645591625",
+  "run_index": 1,
+  "frame_idx": 1095,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_misprint",
+   "j_hanging_chad"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hanging_chad"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2645591625",
+  "run_index": 5,
+  "frame_idx": 38000,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2645591625",
+  "run_index": 7,
+  "frame_idx": 113540,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_square",
+   "j_seance"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2645591625",
+  "run_index": 10,
+  "frame_idx": 148845,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 10,
+  "after_cash": 6,
+  "choices": [
+   "j_delayed_grat",
+   "j_joker"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2646363830",
+  "run_index": 8,
+  "frame_idx": 127575,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_lusty_joker",
+   "j_8_ball"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_lusty_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2646363830",
+  "run_index": 14,
+  "frame_idx": 160910,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_bootstraps",
+   "j_misprint"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_bootstraps"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2646363830",
+  "run_index": 16,
+  "frame_idx": 231315,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_supernova",
+   "j_scholar"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_supernova"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2646363830",
+  "run_index": 18,
+  "frame_idx": 276455,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2650561911",
+  "run_index": 3,
+  "frame_idx": 46280,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_sly",
+   "j_gluttenous_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gluttenous_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2650561911",
+  "run_index": 5,
+  "frame_idx": 51625,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_photograph",
+   "j_flower_pot"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_flower_pot"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2650561911",
+  "run_index": 9,
+  "frame_idx": 88435,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_half",
+   "j_wrathful_joker"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2650561911",
+  "run_index": 15,
+  "frame_idx": 297465,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_ice_cream",
+   "j_egg"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ice_cream"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2650561911",
+  "run_index": 19,
+  "frame_idx": 353725,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_even_steven",
+   "j_bloodstone"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_bloodstone"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2650561911",
+  "run_index": 24,
+  "frame_idx": 397455,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_scary_face",
+   "j_banner"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_scary_face"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2651391453",
+  "run_index": 1,
+  "frame_idx": 1080,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [],
+  "action": "LeaveShop",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2651391453",
+  "run_index": 7,
+  "frame_idx": 138760,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_ramen",
+   "j_reserved_parking"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_reserved_parking"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2651391453",
+  "run_index": 9,
+  "frame_idx": 143555,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_clever",
+   "j_misprint"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_misprint"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2656115042",
+  "run_index": 1,
+  "frame_idx": 1100,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_raised_fist",
+   "j_brainstorm"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_brainstorm"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2656115042",
+  "run_index": 5,
+  "frame_idx": 46535,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_obelisk",
+   "j_sly"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_obelisk"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2656115042",
+  "run_index": 7,
+  "frame_idx": 77680,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_crazy",
+   "j_faceless"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_faceless"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2656115042",
+  "run_index": 9,
+  "frame_idx": 129490,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_gros_michel",
+   "j_supernova"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gros_michel"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2656115042",
+  "run_index": 11,
+  "frame_idx": 135880,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 9,
+  "after_cash": 5,
+  "choices": [
+   "j_credit_card",
+   "j_seance"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2656115042",
+  "run_index": 13,
+  "frame_idx": 152750,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_business",
+   "j_mail"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_business"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2656115042",
+  "run_index": 22,
+  "frame_idx": 275045,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_to_the_moon",
+   "j_walkie_talkie"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_to_the_moon"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2656115042",
+  "run_index": 24,
+  "frame_idx": 367125,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 9,
+  "after_cash": 5,
+  "choices": [
+   "j_todo_list",
+   "j_trousers"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_todo_list"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2656984054",
+  "run_index": 3,
+  "frame_idx": 91460,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_green_joker",
+   "j_mad"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mad"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2656984054",
+  "run_index": 5,
+  "frame_idx": 119510,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_madness",
+   "j_trousers"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_trousers"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2656984054",
+  "run_index": 7,
+  "frame_idx": 175340,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_greedy_joker",
+   "j_mail"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mail"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2656984054",
+  "run_index": 9,
+  "frame_idx": 379098,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_mr_bones",
+   "j_drunkard"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_drunkard"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2658571280",
+  "run_index": 1,
+  "frame_idx": 1205,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_business",
+   "j_superposition"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_superposition"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2658571280",
+  "run_index": 3,
+  "frame_idx": 17166,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_dusk",
+   "j_8_ball"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_8_ball"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2658571280",
+  "run_index": 5,
+  "frame_idx": 137380,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_runner",
+   "j_mystic_summit"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_runner"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2658571280",
+  "run_index": 9,
+  "frame_idx": 167400,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_trio",
+   "j_hit_the_road"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hit_the_road"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2658571280",
+  "run_index": 13,
+  "frame_idx": 209325,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_popcorn",
+   "j_selzer"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_selzer"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2658571280",
+  "run_index": 15,
+  "frame_idx": 285115,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_devious",
+   "j_gros_michel"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gros_michel"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2658571280",
+  "run_index": 17,
+  "frame_idx": 305690,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_mad",
+   "j_cartomancer"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mad"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2658571280",
+  "run_index": 19,
+  "frame_idx": 330510,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_stencil",
+   "j_baseball"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_stencil"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2662082065",
+  "run_index": 1,
+  "frame_idx": 1205,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_popcorn",
+   "j_pareidolia"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2662082065",
+  "run_index": 3,
+  "frame_idx": 143395,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_trio",
+   "j_odd_todd"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_trio"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2662082065",
+  "run_index": 5,
+  "frame_idx": 228140,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_fortune_teller",
+   "j_runner"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_fortune_teller"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2662082065",
+  "run_index": 7,
+  "frame_idx": 231635,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_seeing_double",
+   "j_chaos"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_chaos"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2662082065",
+  "run_index": 9,
+  "frame_idx": 241490,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_crazy",
+   "j_space"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_space"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2662082065",
+  "run_index": 11,
+  "frame_idx": 263315,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_baron",
+   "j_walkie_talkie"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_baron"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2662082065",
+  "run_index": 13,
+  "frame_idx": 386875,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_turtle_bean",
+   "j_sixth_sense"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_sixth_sense"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2662949862",
+  "run_index": 1,
+  "frame_idx": 1070,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_riff_raff",
+   "j_chaos"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_riff_raff"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2662949862",
+  "run_index": 3,
+  "frame_idx": 34960,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_ramen",
+   "j_hanging_chad"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hanging_chad"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2662949862",
+  "run_index": 5,
+  "frame_idx": 69990,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_burnt",
+   "j_chaos"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_burnt"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2662949862",
+  "run_index": 9,
+  "frame_idx": 177180,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_droll",
+   "j_marble"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_marble"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2662949862",
+  "run_index": 11,
+  "frame_idx": 209800,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "PlayHand",
+  "selection": [
+   "king_hearts",
+   "10_hearts",
+   "7_hearts",
+   "7_hearts",
+   "5_hearts"
+  ],
+  "ok": false
+ },
+ {
+  "video_id": "2662949862",
+  "run_index": 13,
+  "frame_idx": 255400,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_mystic_summit",
+   "j_lusty_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mystic_summit"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2662949862",
+  "run_index": 15,
+  "frame_idx": 262940,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_swashbuckler",
+   "j_runner"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_swashbuckler"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2664672361",
+  "run_index": 3,
+  "frame_idx": 31495,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_faceless",
+   "j_space"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_space"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2664672361",
+  "run_index": 7,
+  "frame_idx": 86435,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_abstract",
+   "j_riff_raff"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_abstract"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2664672361",
+  "run_index": 14,
+  "frame_idx": 262590,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_square",
+   "j_devious"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_square"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2664672361",
+  "run_index": 18,
+  "frame_idx": 336790,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_red_card",
+   "j_chaos"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_chaos"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2664672361",
+  "run_index": 22,
+  "frame_idx": 373130,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_half"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2664672361",
+  "run_index": 26,
+  "frame_idx": 426930,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_wee",
+   "j_red_card"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2664672361",
+  "run_index": 28,
+  "frame_idx": 434440,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_vagabond",
+   "j_supernova"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_vagabond"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2668309017",
+  "run_index": 1,
+  "frame_idx": 2195,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 18,
+  "after_cash": 14,
+  "choices": [
+   "j_trousers",
+   "j_reserved_parking"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_trousers"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2668309017",
+  "run_index": 3,
+  "frame_idx": 58575,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_banner",
+   "j_order"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_banner"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2668309017",
+  "run_index": 5,
+  "frame_idx": 65665,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_even_steven",
+   "j_greedy_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_greedy_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2668309017",
+  "run_index": 7,
+  "frame_idx": 80910,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_wily",
+   "j_todo_list"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_todo_list"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2668309017",
+  "run_index": 9,
+  "frame_idx": 253300,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_business",
+   "j_luchador"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_business"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2668309017",
+  "run_index": 11,
+  "frame_idx": 401980,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_cloud_9",
+   "j_mail"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mail"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2669167439",
+  "run_index": 1,
+  "frame_idx": 1430,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_hologram",
+   "j_campfire"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hologram"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2669167439",
+  "run_index": 5,
+  "frame_idx": 111670,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_delayed_grat",
+   "j_onyx_agate"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_onyx_agate"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2669167439",
+  "run_index": 7,
+  "frame_idx": 152135,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_shoot_the_moon",
+   "j_square"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_square"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2669167439",
+  "run_index": 9,
+  "frame_idx": 173180,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_oops",
+   "j_superposition"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_oops"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2669167439",
+  "run_index": 11,
+  "frame_idx": 181205,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_merry_andy",
+   "j_popcorn"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2670913155",
+  "run_index": 1,
+  "frame_idx": 970,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_droll",
+   "j_greedy_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_droll"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2670913155",
+  "run_index": 3,
+  "frame_idx": 66330,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "SellItem",
+  "selection": [
+   "c_hex"
+  ],
+  "ok": false
+ },
+ {
+  "video_id": "2670913155",
+  "run_index": 5,
+  "frame_idx": 68480,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_half",
+   "j_todo_list"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2670913155",
+  "run_index": 9,
+  "frame_idx": 228575,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_gluttenous_joker",
+   "j_jolly"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_jolly"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2674595661",
+  "run_index": 1,
+  "frame_idx": 1170,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_ice_cream",
+   "j_cartomancer"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ice_cream"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2674595661",
+  "run_index": 3,
+  "frame_idx": 108705,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_golden",
+   "j_wrathful_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_golden"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2674595661",
+  "run_index": 5,
+  "frame_idx": 214840,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 17,
+  "after_cash": 13,
+  "choices": [
+   "j_misprint",
+   "j_popcorn"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2675466734",
+  "run_index": 1,
+  "frame_idx": 1520,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 17,
+  "after_cash": 13,
+  "choices": [],
+  "action": "BuyShopItem",
+  "selection": [
+   "j_constellation"
+  ],
+  "ok": false
+ },
+ {
+  "video_id": "2675466734",
+  "run_index": 3,
+  "frame_idx": 30085,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_gros_michel",
+   "j_wrathful_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gros_michel"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2675466734",
+  "run_index": 5,
+  "frame_idx": 48710,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_certificate",
+   "j_even_steven"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_even_steven"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2681021770",
+  "run_index": 1,
+  "frame_idx": 1375,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_splash",
+   "j_misprint"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_splash"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2681021770",
+  "run_index": 3,
+  "frame_idx": 19670,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_hanging_chad",
+   "j_ice_cream"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ice_cream"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2681021770",
+  "run_index": 5,
+  "frame_idx": 70550,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_acrobat",
+   "j_cloud_9"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_cloud_9"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2681021770",
+  "run_index": 7,
+  "frame_idx": 85020,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_greedy_joker",
+   "j_faceless"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2681021770",
+  "run_index": 9,
+  "frame_idx": 101200,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_baseball",
+   "j_vampire"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_vampire"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2681021770",
+  "run_index": 11,
+  "frame_idx": 121170,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_mail",
+   "j_mystic_summit"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mail"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2681021770",
+  "run_index": 16,
+  "frame_idx": 298485,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_mail",
+   "j_golden"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mail"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2683668937",
+  "run_index": 1,
+  "frame_idx": 1795,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_sock_and_buskin",
+   "j_even_steven"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_sock_and_buskin"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2683668937",
+  "run_index": 4,
+  "frame_idx": 106146,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_oops",
+   "j_photograph"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_photograph"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2683668937",
+  "run_index": 16,
+  "frame_idx": 307080,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_smiley",
+   "j_cartomancer"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_cartomancer"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2687344250",
+  "run_index": 6,
+  "frame_idx": 74715,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_erosion",
+   "j_supernova"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_supernova"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2687344250",
+  "run_index": 8,
+  "frame_idx": 136810,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_mystic_summit",
+   "j_jolly"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mystic_summit"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2687344250",
+  "run_index": 12,
+  "frame_idx": 262615,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_delayed_grat",
+   "j_greedy_joker"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2687344250",
+  "run_index": 14,
+  "frame_idx": 273140,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "UseConsumable",
+  "selection": [
+   "c_hex"
+  ],
+  "ok": false
+ },
+ {
+  "video_id": "2687344250",
+  "run_index": 18,
+  "frame_idx": 305230,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_hallucination",
+   "j_ride_the_bus"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ride_the_bus"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2687344250",
+  "run_index": 20,
+  "frame_idx": 310550,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_hanging_chad",
+   "j_droll"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_droll"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2693466020",
+  "run_index": 1,
+  "frame_idx": 1210,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_droll",
+   "j_green_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_droll"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2693466020",
+  "run_index": 3,
+  "frame_idx": 55060,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_fortune_teller",
+   "j_riff_raff"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_riff_raff"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2693466020",
+  "run_index": 5,
+  "frame_idx": 220555,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_seance",
+   "j_delayed_grat"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_delayed_grat"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2693466020",
+  "run_index": 9,
+  "frame_idx": 303050,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_abstract",
+   "j_mystic_summit"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mystic_summit"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2693466020",
+  "run_index": 11,
+  "frame_idx": 316140,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_bootstraps",
+   "j_madness"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_madness"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2699631772",
+  "run_index": 3,
+  "frame_idx": 65360,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_hanging_chad",
+   "j_mime"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hanging_chad"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2699631772",
+  "run_index": 5,
+  "frame_idx": 90865,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_swashbuckler",
+   "j_sly"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_sly"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2699631772",
+  "run_index": 7,
+  "frame_idx": 95620,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_ice_cream",
+   "j_odd_todd"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ice_cream"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2699631772",
+  "run_index": 11,
+  "frame_idx": 233285,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_burnt",
+   "j_dna"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_burnt"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2712956431",
+  "run_index": 3,
+  "frame_idx": 10625,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_dna",
+   "j_blueprint"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_blueprint"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2712956431",
+  "run_index": 5,
+  "frame_idx": 127655,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_egg",
+   "j_oops"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_egg"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2712956431",
+  "run_index": 7,
+  "frame_idx": 142015,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_space",
+   "j_riff_raff"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_riff_raff"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2712956431",
+  "run_index": 9,
+  "frame_idx": 255590,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_runner",
+   "j_dusk"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_runner"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2712956431",
+  "run_index": 11,
+  "frame_idx": 287920,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_hallucination",
+   "j_clever"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2719758514",
+  "run_index": 1,
+  "frame_idx": 59420,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_8_ball",
+   "j_walkie_talkie"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_8_ball"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2719758514",
+  "run_index": 3,
+  "frame_idx": 79590,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_hit_the_road",
+   "j_satellite"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_satellite"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2719758514",
+  "run_index": 5,
+  "frame_idx": 96140,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_mad",
+   "j_photograph"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_photograph"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2719758514",
+  "run_index": 7,
+  "frame_idx": 196610,
+  "shop_step": 7,
+  "next_step": 8,
+  "before_cash": 5,
+  "after_cash": 1,
+  "choices": [
+   "j_blue_joker",
+   "j_scary_face"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_scary_face"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2719758514",
+  "run_index": 9,
+  "frame_idx": 232410,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_mad",
+   "j_riff_raff"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_riff_raff"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2724049681",
+  "run_index": 3,
+  "frame_idx": 18110,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_baron",
+   "j_shoot_the_moon"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_baron"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2724049681",
+  "run_index": 7,
+  "frame_idx": 74885,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_todo_list",
+   "j_lusty_joker"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2724049681",
+  "run_index": 11,
+  "frame_idx": 83986,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_bootstraps",
+   "j_gluttenous_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_bootstraps"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2724049681",
+  "run_index": 13,
+  "frame_idx": 261565,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 19,
+  "after_cash": 15,
+  "choices": [
+   "j_jolly",
+   "j_seeing_double"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_seeing_double"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2726526327",
+  "run_index": 1,
+  "frame_idx": 1490,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_gros_michel",
+   "j_order"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_gros_michel"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2726526327",
+  "run_index": 3,
+  "frame_idx": 64730,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_crazy",
+   "j_scholar"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_crazy"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2726526327",
+  "run_index": 7,
+  "frame_idx": 96105,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_luchador",
+   "j_crafty"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_crafty"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2729936854",
+  "run_index": 1,
+  "frame_idx": 1255,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_greedy_joker",
+   "j_stuntman"
+  ],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": true
+ },
+ {
+  "video_id": "2729936854",
+  "run_index": 3,
+  "frame_idx": 19930,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_burglar",
+   "j_riff_raff"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_burglar"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2729936854",
+  "run_index": 7,
+  "frame_idx": 112030,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_sly",
+   "j_crazy"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_crazy"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2729936854",
+  "run_index": 9,
+  "frame_idx": 125780,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_greedy_joker",
+   "j_idol"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_greedy_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2729936854",
+  "run_index": 11,
+  "frame_idx": 158005,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_wrathful_joker",
+   "j_smiley"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_smiley"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2730761367",
+  "run_index": 1,
+  "frame_idx": 1390,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_sly",
+   "j_mystic_summit"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mystic_summit"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2730761367",
+  "run_index": 3,
+  "frame_idx": 22735,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_popcorn",
+   "j_photograph"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_popcorn"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2730761367",
+  "run_index": 5,
+  "frame_idx": 66400,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_smeared",
+   "j_onyx_agate"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_onyx_agate"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2730761367",
+  "run_index": 7,
+  "frame_idx": 202190,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_luchador",
+   "j_zany"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_luchador"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2736596684",
+  "run_index": 1,
+  "frame_idx": 1120,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_red_card",
+   "j_invisible"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_invisible"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2736596684",
+  "run_index": 3,
+  "frame_idx": 72110,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_hanging_chad",
+   "j_mystic_summit"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_hanging_chad"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2736596684",
+  "run_index": 5,
+  "frame_idx": 83895,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_odd_todd",
+   "j_certificate"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_certificate"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2736596684",
+  "run_index": 14,
+  "frame_idx": 211780,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [],
+  "action": "BuyShopItem",
+  "selection": [
+   "v_tarot_merchant"
+  ],
+  "ok": false
+ },
+ {
+  "video_id": "2737430660",
+  "run_index": 4,
+  "frame_idx": 26625,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_dusk",
+   "j_gift"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_dusk"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2741594825",
+  "run_index": 9,
+  "frame_idx": 319666,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_splash",
+   "j_square"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_splash"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2741594825",
+  "run_index": 13,
+  "frame_idx": 361745,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 8,
+  "after_cash": 4,
+  "choices": [
+   "j_crazy",
+   "j_blueprint"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_blueprint"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2741594825",
+  "run_index": 15,
+  "frame_idx": 390125,
+  "shop_step": 4,
+  "next_step": 5,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_ice_cream",
+   "j_bull"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_ice_cream"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2741594825",
+  "run_index": 17,
+  "frame_idx": 392015,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [],
+  "action": "SkipPack",
+  "selection": [],
+  "ok": false
+ },
+ {
+  "video_id": "2741594825",
+  "run_index": 19,
+  "frame_idx": 401160,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_hologram",
+   "j_blue_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_blue_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2743163655",
+  "run_index": 1,
+  "frame_idx": 1165,
+  "shop_step": 5,
+  "next_step": 6,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [
+   "j_crazy",
+   "j_green_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_green_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2743163655",
+  "run_index": 3,
+  "frame_idx": 45675,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_superposition",
+   "j_constellation"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_constellation"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2743163655",
+  "run_index": 6,
+  "frame_idx": 53830,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 11,
+  "after_cash": 7,
+  "choices": [
+   "j_wily",
+   "j_lusty_joker"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_lusty_joker"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2743163655",
+  "run_index": 14,
+  "frame_idx": 113870,
+  "shop_step": 3,
+  "next_step": 4,
+  "before_cash": 7,
+  "after_cash": 3,
+  "choices": [],
+  "action": "SellItem",
+  "selection": [
+   "j_luchador"
+  ],
+  "ok": false
+ },
+ {
+  "video_id": "2743163655",
+  "run_index": 16,
+  "frame_idx": 134946,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_scholar",
+   "j_golden"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_scholar"
+  ],
+  "ok": true
+ },
+ {
+  "video_id": "2743163655",
+  "run_index": 18,
+  "frame_idx": 204820,
+  "shop_step": 6,
+  "next_step": 7,
+  "before_cash": 6,
+  "after_cash": 2,
+  "choices": [
+   "j_diet_cola",
+   "j_mail"
+  ],
+  "action": "SelectPackItem",
+  "selection": [
+   "j_mail"
+  ],
+  "ok": true
+ }
+]

@@ -1,0 +1,45 @@
+<section id="rules"><div class="eyebrow">04 / 机制与概率　　默认规则 · 不计教程和特殊修正</div><h1>150 张小丑，分几次抽？</h1><p class="sub">一次发牌解决的是「这手怎么打」。一次进店解决的是「下几手靠什么赢」。扑克牌来自自己的牌库，小丑、塔罗、星球和包有各自的生成规则。</p>
+<div class="block"><div class="trace"><b>① 选盲</b><div>一个底注依次是小盲、大盲、Boss。前两个可跳，获得对应标签，放弃本次出牌、现金结算与随后的商店。第 8 个底注 Boss 通过即普通通关。全打共 24 轮，决战前最多 23 次常规进店，不计回退底注。</div></div>
+<div class="trace"><b>② 发牌</b><div>基准 52 张，回合开始洗牌，发 8 留 44。基准 4 次出牌、3 次弃牌。红组多 1 弃，金注继承蓝注少 1 弃，合起来仍是 3。蓝组多 1 手。开局 $4，5 小丑槽、2 消耗牌槽。牌组与赌注分别修改这些量。</div></div>
+<div class="trace"><b>③ 出牌或弃牌</b><div>每次选 1 至 5 张。正常情况从未抽的牌中补到上限，本轮已出、已弃的牌不立刻洗回。先判牌型，再看哪些牌计分，再算留手，处理独立小丑等效果。积分按手累加，达标就结束该轮，未用出牌通常每次值 $1。</div></div>
+<div class="trace"><b>④ 收钱</b><div>普通小盲 $3、大盲 $4、一般 Boss $5、决战 Boss $8。红注及以上小盲基础奖金 $0。通常每持 $5 结算得 $1 利息，默认上限 $5，另计剩余出牌和经济效果。多出的得分不会直接变成钱包余额。</div></div>
+<div class="trace"><b>⑤ 进店</b><div>默认 2 个单牌位、2 个包、1 张通常 $10 的优惠券。重掷默认 $5 起，同店每次加 $1，只换单牌。包随新店更换，优惠券通常随底注更换。买小丑立刻进入常驻区，普通扑克牌入牌库。单买的消耗牌可留或立即用，秘术包里选中的牌当场用。</div></div></div>
+<details><summary>展开 8 个底注目标与 5 类补充包</summary><div id="ante"></div><p>按小盲基数，大盲 ×1.5，普通 Boss ×2。围墙 ×4，针 ×1，靛紫之杯 ×6。录像中 300,000 正是 50,000 × 6。等离子牌组等另有修正。</p><div id="packs"></div><small>普通、大型、超大基准 $4 / $6 / $8。前 3 类的各规格权重为 4、2、0.5。小丑包为 1.2、0.6、0.15。幻灵包为 0.6、0.3、0.07。合计 22.42。首店保底位另算。</small></details>
+<h2>先决定给什么种类，再问是哪一张</h2><div class="tri"><div class="block"><span class="tag">单牌位</span><h3>20 ∶ 4 ∶ 4</h3>默认小丑、塔罗、星球。小丑占 20/28。按两次独立基准抽取，至少一个小丑约 91.84%。样本中 730/800 为 91.25%，包含幽灵牌组等修正。</div><div class="block"><span class="tag">已经抽到小丑</span><h3>70% · 25% · 5%</h3>普通、罕见、稀有。普通小丑约占默认单牌位 50%。传奇不参与这套普通抽取，主要通过幻灵「灵魂」获得。相同稀有度内还有条件、去重与排除。</div><div class="block"><span class="tag">本局实际可用</span><h3>收藏册 ≠ 抽取池</h3>150 张中 61 普通、64 罕见、20 稀有、5 传奇。按图鉴逐条统计 105 张标为初始解锁，分布 57 / 41 / 7 / 0。钢铁小丑还要求牌库已有钢铁牌，卡文迪什要等大麦克香蕉自行灭绝。</div></div>
+<p>排除带幻灵权重的幽灵牌组，剩余 512 家的 1,024 个明牌位中，733 个是小丑，占 71.58%。社区代码 TheSoul 也将首店首包与一般包分开处理。该程序用于交叉检查，无法确认每局采用的确切客户端版本。</p>
+<h2>扩充卡池到底稀释了什么？</h2>
+<div class="block"><p>假设只关心普通池，池内等权，抽取独立。把三张能解决同一个问题的牌都算作可接受结果。拖动池子大小，观察找指定一张与找任意一张的差别。</p>
+<div class="dual"><div><label for="pool">本次可见普通牌种数 <b id="pn"></b></label><input id="pool" type="range" min="20" max="120" value="61"><label for="valid">其中可接受的牌 <b id="vn"></b></label><input type="range" id="valid" min="1" max="18" value="3"><label for="tries">看过的默认单牌位 <b id="tn"></b></label><input type="range" id="tries" min="2" max="40" value="6" step="2"></div><div id="prob"></div></div><div class="formula">至少见一次 = 1 − (1 − 种类概率 × 0.70 × 可接受数 / 池大小) ^ 观察次数</div><small>默认 61 用于全收藏规模的示范。每个单牌位小丑概率为 20/28，小丑包候选则为 1。真实游戏的解锁、重复限制、重抽和购买力会改变结果。这里算看到，不算拥有。</small></div>
+<div class="callout"><b>扩池时值得一起看两件事。</b> 加 20 张新普通牌，不增加合适的牌，找到原来几张的概率确实下降。首包保底只保护了「能见到小丑」这件事。要保护某个玩法，还要增加其他能解决同一个问题的候选，或创造定向筛选的机会。</div>
+<div class="stamp"><a href="https://balatrowiki.org/w/Shop">商店权重 ↗</a><a href="https://balatrowiki.org/w/Booster_Packs">包权重 ↗</a><a href="https://balatrowiki.org/w/Blinds">盲注 ↗</a><a href="https://balatrowiki.org/w/Money">现金 ↗</a><a href="https://balatrowiki.org/w/Gameplay">回合规则 ↗</a><a href="#dice">看骰子怎么变　→</a></div></section>
+<section id="dice"><div class="eyebrow">05 / Dice A Million　　照片实录 · 录像抽帧 · 开发日志</div><h1>看见 8 件，为什么只投 5 件？</h1><p class="sub">白手基础配置里，袋中有 8 颗 D3 和 5 颗 D4，每轮抽 8 件，手里最多选 5 件，每关有 5 投，起始带 Reroll。绿手是 30 颗 D6、抽 10 选 7、每关 4 投。手的容量和桌上所有物体的数量可以不同。</p>
+<div class="stamp"><a href="https://diceamillion.miraheze.org/wiki/White_Hand?oldid=1685">白手条目 ↗</a><a href="https://diceamillion.miraheze.org/wiki/Green_Hand?oldid=2167">绿手条目 ↗</a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3679799517">两局图文实录 ↗</a><a href="https://www.bilibili.com/video/BV1e4ez6oEom/?p=1&t=8">白掌录像 ↗</a></div>
+<h2>四次观察，分清奖励在哪一刻生效</h2>
+<div class="block">
+<div class="trace"><b>白手 · 新档截图</b><div>图 23 看到 8 件，已选 0/5，剩余 3 投，目标 15。图 24 余额 29，Dada Die、惊喜蛋、Carlos’s Die 三选一，也能跳过拿 5。作者选蛋，图 26 下一关 50 分目标时蛋已经在手。蛋掷出 4 会自毁并给随机卡。<b>这是一次实际抽到，不能证明奖励必上手。</b></div></div>
+<div class="trace"><b>绿手 · 第一店</b><div>图 5 有 34 点，跳过三选一拿 5，带 39 进店，直售标价 3、4、4、5、6。玩家自述买 Oxidie 和两包，39 − 4 − 10 − 10 = 15，再删一颗花 10。下一张关内图是 0，额外 5 点支出去向未拍到。两个包内分别拿永恒 Even of Dice 与双面硬币，图 14 可见库存。</div></div>
+<div class="trace"><b>白掌 · 录像 P1</b><div><a data-d="1,82">01:22</a> 首店只有 5 点，两包各 10，暂时买不起。<a data-d="1,182">03:02</a> 第二店有 18，第四格玻璃骰随后消失，余额 10。<a data-d="1,337">05:37</a> 第三店后走到戒指节点，甜甜圈、创可贴、回收戒指三选一。下一关手上可见创可贴。常驻效果有独立入口。</div></div>
+<div class="trace"><b>红掌 · 录像 P5</b><div><a data-d="5,160">02:40</a> 余额 71，五格 7、10、10、4、9。<a data-d="5,169">02:49</a> 后四格清空，两包没动，71 − 10 − 10 − 4 − 9 = 38，卡槽从 1/3 到 3/3。<a data-d="5,191">03:11</a> 正在看加倍卡，候选区见彩星与花生。<a data-d="5,223">03:43</a> 已投。买到消耗牌、使用它和投掷分属不同步骤。</div></div></div>
+<div class="callout"><b>两款游戏最实质的差别发生在达标时。</b>《小丑牌》达标即结算，省下的手数换现金。《一掷百万》绿手图 16 已有 151 点，目标 100，还剩 1 投。图 17 奖励时 163，跳过再得 10，图 18 带 173 进店。继续投、花掉点数和为下次留钱都能影响下一关。</div>
+<details open><summary>选一张截图，核对显示值和玩家自述</summary><select aria-label="选择实录图" id="photo"></select><div id="pc"></div></details>
+<details><summary>展开白掌、红掌、绿掌的录像时间点</summary><div id="vd"></div></details>
+<h2>同样是乘数，放在哪里决定了玩法</h2>
+<div class="tri"><div class="block"><span class="tag">参与这次投掷</span><h3>Oxidie</h3>有余投时消耗一次机会，换全场 ×4，最后一投无效。它需要被抽到，还要占用上场机会。何时用比单看 ×4 更重要。</div><div class="block"><span class="tag">持续改变供给</span><h3>方形戒指</h3>每关开始提供一张随机卡。红掌 P5 在 04:45 的戒指奖励里看到它，11:24 背包可核。它不用每轮从骰袋里抽出来。</div><div class="block"><span class="tag">改变一次决策</span><h3>Draw / Choose face</h3>前者从袋里多抽 5 颗，后者指定一颗下次掷出的面。一个提高见到关键物件的概率，一个控制已经上手的结果。</div></div>
+<h3>单看一颗骰的贡献，条件有多少？</h3><p>假设本次其余主动投出的骰子都是偶面，Even of Dice 取值 40，双面硬币掷出 2 让偶面 ×2，Oxidie 有额外投数可付再 ×4。仅这颗的条件贡献可达 <b>320</b>。这是按效果构造的例题，截图没有给出这次结算，不能拿它当均值。</p>
+<details><summary>开发者怎样处理随机性、碰撞和池子扩张？展开 32 条公告摘记</summary><p>2025 年 4 月的开发日志明确写过，标准卡要帮助玩家抵抗随机，所以作者刻意控制数量，并考虑给很强或特殊的牌另设来源。1.1 更新还把实体碰撞与骰面加重分开处理。实体不会互相重叠，火和纸等物件可以被覆盖。</p><div id="patch"></div></details>
+<h2>回到 Everything Is a Die，先验证一个选择</h2>
+<p>以下为我们自己的实验假设。只测每投最多 5 件时，玩家能否主动找到想投的东西。暂不追加场地、戒指和物理特效。令袋中有 14 件，只有 1 件关键物，均匀无放回抽取。</p>
+<div class="block"><div class="dual"><div><label for="bag">袋中总件数 <b id="bagN"></b></label><input type="range" id="bag" min="10" max="32" value="14"><label for="wanted">合适的物件数 <b id="bagK"></b></label><input type="range" id="wanted" min="1" max="5" value="1"></div><div id="bagout"></div></div><small>至少看见一件的概率 = 1 − C(总数 − 合适数, 候选数) / C(总数, 候选数)。假设每件等概率，只测一次抽取。看到后玩家仍要决定选不选，以及落地能否成功。</small></div>
+<div class="note">若在 14 件里只要 1 件，抽 5 看见它的概率为 35.71%，抽 8 选 5 则为 57.14%。再塞一件无关物，会降到 53.33%。先比较这两种发法下玩家主动换掉几件、下一投有没有改变选法，再决定是否要靠额外倍率救场。此处没有改动试玩版。</div>
+<div class="stamp"><a href="#lib">查每件道具和卡牌　→</a></div></section>
+<section id="lib"><div class="eyebrow">06 / 效果索引　　中英文检索 · 每条可回查</div><h1>这张牌什么时候起作用？</h1><p id="scope" class="sub"></p>
+<div class="gridbar"><button id="gb">小丑牌</button><button id="gd">Dice A Million</button></div>
+<div class="row"><select id="kind" aria-label="类别"></select><select id="rarity" aria-label="稀有度"></select><select id="phase" aria-label="生效时机"></select><input type="search" id="query" placeholder="输入名称、效果或关键词" aria-label="搜索效果"></div><div id="catalog"></div>
+<p class="muted">基准价不含版本、折扣、租赁等修正。英文解锁条件指收藏档案，局内条件另列。小丑牌触发分类取自 Wiki，复合效果以说明为准。名称有简中译法差异，可用英文检索。两款游戏的资料各自保留许可，见来源页。</p><div class="stamp"><a href="#sources">阅读文章与研究口径　→</a></div></section>
+<section id="sources"><div class="eyebrow">07 / 可追溯资料　　作者原话的转述 · 玩家攻略 · 局内证据</div><h1>16 篇材料，各回答一个问题</h1><p class="sub">先看作者怎么发现单张升级的局限，再看玩家如何利用这些规则。下面每篇都写了它能支持的判断，以及放回具体一局后值得检查的地方。</p>
+<div class="row"><select id="artfilter" aria-label="文章类别"></select><span class="muted">标题打开原文。绿色段落为本研究的解读。</span></div><div id="arts"></div>
+<h2>哪些结果能核验，哪些仍有空白？</h2><div class="block">
+<p><b>实机观察。</b> B 站 5需多言的<a data-t="0">《小丑牌普通通关全流程》</a>、阿玛迪乌思的<a data-d="1,0">《一掷百万》合集</a>使用公开进度条预览图，分别约每 5 秒、8 秒一格。录像时间点可回看。两组<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3679799517">图文实录</a>将图上直接读到的值和作者自述分列。未连续观看所有录像。</p>
+<p><b>录像事件。</b> Marco Costa (2026)，<a href="https://huggingface.co/datasets/marco-costa-ml/balatro-imitation-learning/tree/8f858b01a35c2099d18f9f8ff4d00788e965de45/data/run_events">Balatro Imitation Learning Dataset v2</a>。本页对 run_events、expert_decisions 与物件 ID 做了选行、重排、翻译与统计，衍生记录按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 提供。原数据从公开视频自动识别，可能误读、漏步。未获这些局的原始种子。</p>
+<p><b>规则与版本。</b> 以 <a href="https://balatrowiki.org/w/Gameplay">Balatro Wiki</a> 的 1.0.1 系列规则为主，交叉参考 <a href="https://github.com/SpectralPack/TheSoul/blob/780c1c21d9c5c283f2229548ee715b5fc2578342/include/functions.hpp#L283-L353">TheSoul 社区分析器的商店和首包函数</a>。没有取得两款游戏的原始源码。实机版本未确认。《一掷百万》的奖励权重、回袋算法、物理与随机数执行次序仍缺完整证据。不同补丁、教程和局内剩余次数不能混用。</p>
+<p><b>效果表。</b> <a href="https://balatrowiki.org/w/Jokers">Balatro Wiki 贡献者</a>的条目、中文名和分类经翻译与缩写，按 <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a> 单独提供。<a href="https://diceamillion.miraheze.org/wiki/Dice">Dice A Million Wiki 贡献者</a>的条目经翻译整理，按 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 单独提供，部分条目由官方公告、实录补充。卡表逐条附引用，未嵌入游戏素材或录像。</p></div></section>

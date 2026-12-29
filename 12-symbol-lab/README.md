@@ -1,4 +1,24 @@
-# 12 · 幸运房东的符号系统拆解
+# 12 · 构筑游戏研究
+
+三个案例共用一条记录顺序。先看系统给了什么，再记玩家选了什么，最后核对哪一次结算受到了影响。
+
+| 游戏 | 先看决策过程 | 对照规则和数据 |
+| --- | --- | --- |
+| 幸运房东 | [第一转到首次交租](reference/first-rent/) · [43 种普通符号](reference/common43/guide.md) | [145 种候选与 55 组身份](reference/atlas/) · [12 期发牌与交租](reference/probability/) |
+| 小丑牌 | [首店的闪示卡如何留到决战](balatro-dice-a-million/evidence/Balatro.md) · [两局逐手记录与复算](balatro-dice-a-million/) | [800 个首店](balatro-dice-a-million/evidence/first800.csv) · [第 2 至 18 轮持有记录](balatro-dice-a-million/evidence/tempo18.csv) · [效果表](balatro-dice-a-million/evidence/Balatro-catalog.csv) |
+| Dice A Million | [两局图文拆解](balatro-dice-a-million/evidence/DiceAMillion.md) · [白掌、红掌与绿掌录像时间点](balatro-dice-a-million/evidence/Dice.md) | [每张图的读数](balatro-dice-a-million/evidence/DiceAMillion-runs.csv) · [开发日志与补丁](balatro-dice-a-million/evidence/DiceAMillion-changes.csv) · [效果表](balatro-dice-a-million/evidence/DiceAMillion-catalog.csv) |
+
+### 从哪个实验开始？
+
+- **候选池变大，两张搭档还能碰面吗？** 在[幸运房东卡池实验](pool.html)里改参数，再看[小丑牌的开包选择](balatro-dice-a-million/evidence/pack498.csv)。有机会开包、包里出现想要的牌、愿意拿牌是三个不同的概率。
+- **过渡道具何时值得换掉？** 对照[幸运房东的具体路线](reference/common43/trace/)与[小丑牌的逐轮阵容](balatro-dice-a-million/evidence/tempo.csv)。前者为 AI 实验，后者从玩家录像识别，不能合并计算胜率。
+- **骰袋、候选区和投盘各需要多大？** 在[联合交互手册](balatro-dice-a-million/index.html)的「骰子实局」里切换截图，比较直接发 5 件与看 8 选 5。15 颗缺可靠效果说明的骰子已留空。
+
+GitHub 上可直接阅读 Markdown 和 CSV。下载后打开各 HTML 即可离线操作。小丑牌与 Dice A Million 共用一份交互手册，数据出处、许可和重建命令见[手册说明](balatro-dice-a-million/)。下方保留幸运房东的早期教学，原作核对版从[这里](reference/)进入。
+
+---
+
+## 幸运房东的符号系统拆解
 
 **做新 Demo 从[设计与数据总览](reference/)开始。** 新版按原作 Linux 1.2.24 核过 145 种基础候选。这里保留社区攻略和 30 枚教学样本，奶牛产奶、种子成长、非普通池等已按[勘误](reference/corrections.md)更新。
 
