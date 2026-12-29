@@ -1,0 +1,341 @@
+{
+  "timestamp": 3.25,
+  "renderSize": [
+    768,
+    480
+  ],
+  "viewport": [
+    1280,
+    800
+  ],
+  "browser": "Chromium Mesa llvmpipe offline",
+  "scenes": {
+    "11": {
+      "oldSHA256": "09a2e088a3b1c85f35ba5e736e642a1548e51d0d1fd2beeff3525b8675d59f46",
+      "newSHA256": "3cbb6e0ea36a10c7aedabb8b043665dc356698183747c901addf47db3aae45eb",
+      "oldErrors": [],
+      "errors": [],
+      "config": {
+        "wind": 0.98,
+        "flow": 1,
+        "sun": 0.51,
+        "aperture": 0.72,
+        "density": 0.9721518987341772,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "treeScale": 1,
+        "lampGain": 1,
+        "bloomGain": 1,
+        "chromaGain": 1,
+        "grainGain": 1,
+        "foliageValue": 1,
+        "toneSteps": 27
+      },
+      "checks": {
+        "0": {
+          "camera": {
+            "x": 0,
+            "y": 3.12,
+            "z": 0,
+            "yaw": 40,
+            "alt": 27,
+            "span": 37.5,
+            "focus": 0
+          },
+          "changedPixels": 0,
+          "maxRGB": 0,
+          "meanAbsRGB": 0.0
+        },
+        "1": {
+          "camera": {
+            "x": -0.51,
+            "y": 4.73,
+            "z": 0.22,
+            "yaw": 39,
+            "alt": 25,
+            "span": 18.746000000000002,
+            "focus": 0
+          },
+          "changedPixels": 0,
+          "maxRGB": 0,
+          "meanAbsRGB": 0.0
+        }
+      },
+      "mainView": 0,
+      "parameters": {
+        "lampGain": {
+          "value": 0.6,
+          "changedPixels": 11525,
+          "maxRGB": 104,
+          "meanAbsRGB": 0.251552
+        },
+        "bloomGain": {
+          "value": 0,
+          "changedPixels": 13225,
+          "maxRGB": 29,
+          "meanAbsRGB": 0.158684
+        },
+        "grainGain": {
+          "value": 0,
+          "changedPixels": 336449,
+          "maxRGB": 6,
+          "meanAbsRGB": 1.670617
+        },
+        "chromaGain": {
+          "value": 0.6,
+          "changedPixels": 337202,
+          "maxRGB": 48,
+          "meanAbsRGB": 2.559728
+        },
+        "foliageValue": {
+          "value": 0.73,
+          "changedPixels": 35144,
+          "maxRGB": 65,
+          "meanAbsRGB": 1.254629
+        },
+        "toneSteps": {
+          "value": 16,
+          "changedPixels": 360176,
+          "maxRGB": 15,
+          "meanAbsRGB": 1.984242
+        },
+        "wind": {
+          "value": 0,
+          "changedPixels": 35063,
+          "maxRGB": 189,
+          "meanAbsRGB": 1.608843
+        },
+        "flow": {
+          "value": 0.28,
+          "changedPixels": 23547,
+          "maxRGB": 113,
+          "meanAbsRGB": 0.606133
+        },
+        "sun": {
+          "value": 0.87,
+          "changedPixels": 368306,
+          "maxRGB": 76,
+          "meanAbsRGB": 40.445507
+        },
+        "aperture": {
+          "value": 0,
+          "changedPixels": 30701,
+          "maxRGB": 121,
+          "meanAbsRGB": 0.755667
+        },
+        "treeScale": {
+          "value": 0.85,
+          "changedPixels": 35656,
+          "maxRGB": 198,
+          "meanAbsRGB": 2.250621
+        },
+        "leafDetail": {
+          "value": 0.72,
+          "changedPixels": 7115,
+          "maxRGB": 170,
+          "meanAbsRGB": 0.230312
+        },
+        "crownScale": {
+          "value": 0.84,
+          "changedPixels": 25924,
+          "maxRGB": 179,
+          "meanAbsRGB": 1.057381
+        }
+      },
+      "restore": {
+        "changedPixels": 0,
+        "maxRGB": 0,
+        "meanAbsRGB": 0
+      },
+      "restoredVsPrior": {
+        "changedPixels": 0,
+        "maxRGB": 0,
+        "meanAbsRGB": 0.0
+      },
+      "passed": true
+    },
+    "13": {
+      "oldSHA256": "0488ba29f172ae810551317a68f90d885387d74389949363edc4faec375000a9",
+      "newSHA256": "7c00c1fb660545fdfc5808758830de625e1a8864435ec2daaf22de301cc16e56",
+      "oldErrors": [],
+      "errors": [],
+      "config": {
+        "wind": 0.98,
+        "flow": 1,
+        "sun": 0.51,
+        "aperture": 0.72,
+        "density": 0.9721518987341772,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "treeScale": 1,
+        "riceHeight": 1,
+        "roadValue": 1,
+        "eaveDepth": 1,
+        "lampGain": 1,
+        "bloomGain": 1,
+        "chromaGain": 1,
+        "grainGain": 1,
+        "foliageValue": 1,
+        "toneSteps": 27
+      },
+      "checks": {
+        "0": {
+          "camera": {
+            "x": 0,
+            "y": 2.36,
+            "z": 0,
+            "yaw": 36,
+            "alt": 27,
+            "span": 31.4,
+            "focus": 0,
+            "lens": 0
+          },
+          "changedPixels": 0,
+          "maxRGB": 0,
+          "meanAbsRGB": 0.0
+        },
+        "1": {
+          "camera": {
+            "x": 0,
+            "y": 3.19,
+            "z": -5,
+            "yaw": 4.050000000000001,
+            "alt": -1.6,
+            "span": 16.98,
+            "focus": -0.6,
+            "lens": 1
+          },
+          "changedPixels": 0,
+          "maxRGB": 0,
+          "meanAbsRGB": 0.0
+        },
+        "2": {
+          "camera": {
+            "x": -0.12,
+            "y": 2.17,
+            "z": -2.59,
+            "yaw": 22,
+            "alt": 26,
+            "span": 16.2,
+            "focus": 1.04,
+            "lens": 0
+          },
+          "changedPixels": 0,
+          "maxRGB": 0,
+          "meanAbsRGB": 0.0
+        }
+      },
+      "mainView": 0,
+      "parameters": {
+        "lampGain": {
+          "value": 0.6,
+          "changedPixels": 29468,
+          "maxRGB": 104,
+          "meanAbsRGB": 0.692707
+        },
+        "bloomGain": {
+          "value": 0,
+          "changedPixels": 17996,
+          "maxRGB": 29,
+          "meanAbsRGB": 0.240771
+        },
+        "grainGain": {
+          "value": 0,
+          "changedPixels": 338448,
+          "maxRGB": 6,
+          "meanAbsRGB": 1.898307
+        },
+        "chromaGain": {
+          "value": 0.6,
+          "changedPixels": 309191,
+          "maxRGB": 47,
+          "meanAbsRGB": 2.633245
+        },
+        "foliageValue": {
+          "value": 0.73,
+          "changedPixels": 69392,
+          "maxRGB": 65,
+          "meanAbsRGB": 2.295611
+        },
+        "toneSteps": {
+          "value": 16,
+          "changedPixels": 361030,
+          "maxRGB": 15,
+          "meanAbsRGB": 2.539394
+        },
+        "wind": {
+          "value": 0,
+          "changedPixels": 65369,
+          "maxRGB": 195,
+          "meanAbsRGB": 2.656604
+        },
+        "flow": {
+          "value": 0.28,
+          "changedPixels": 10685,
+          "maxRGB": 113,
+          "meanAbsRGB": 0.269086
+        },
+        "sun": {
+          "value": 0.87,
+          "changedPixels": 368088,
+          "maxRGB": 94,
+          "meanAbsRGB": 34.76494
+        },
+        "aperture": {
+          "value": 0,
+          "changedPixels": 62039,
+          "maxRGB": 123,
+          "meanAbsRGB": 1.57256
+        },
+        "treeScale": {
+          "value": 0.85,
+          "changedPixels": 61175,
+          "maxRGB": 204,
+          "meanAbsRGB": 3.60472
+        },
+        "leafDetail": {
+          "value": 0.72,
+          "changedPixels": 14549,
+          "maxRGB": 196,
+          "meanAbsRGB": 0.387535
+        },
+        "crownScale": {
+          "value": 0.84,
+          "changedPixels": 46148,
+          "maxRGB": 178,
+          "meanAbsRGB": 1.668166
+        },
+        "eaveDepth": {
+          "value": 1.14,
+          "changedPixels": 3558,
+          "maxRGB": 150,
+          "meanAbsRGB": 0.117624
+        },
+        "riceHeight": {
+          "value": 1.2,
+          "changedPixels": 8066,
+          "maxRGB": 198,
+          "meanAbsRGB": 0.348457
+        },
+        "roadValue": {
+          "value": 0.75,
+          "changedPixels": 6435,
+          "maxRGB": 29,
+          "meanAbsRGB": 0.277379
+        }
+      },
+      "restore": {
+        "changedPixels": 0,
+        "maxRGB": 0,
+        "meanAbsRGB": 0
+      },
+      "restoredVsPrior": {
+        "changedPixels": 0,
+        "maxRGB": 0,
+        "meanAbsRGB": 0.0
+      },
+      "passed": true
+    }
+  },
+  "passed": true
+}

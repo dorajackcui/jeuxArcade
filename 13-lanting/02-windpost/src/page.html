@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#193f4e">
+<title>风驿 · Windpost</title>
+<link rel="icon" href="data:,">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<canvas aria-label="草原上的行走城堡。拖动环绕，滚轮缩放，双击对焦。"></canvas>
+<div id="loading">风 驿</div>
+<main hidden>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="26" cy="26" r="24" fill="#ae432a" stroke-width="1.4"/>
+        <circle cx="26" cy="26" r="20.8" stroke-dasharray="1 3" stroke-width="1"/>
+        <path d="M16 21h20v14H16z M16 21l10 8 10-8 M16 35l7-8m13 8-7-8 M15 23l-6-2 2 5 4 2m22-5 6-2-2 5-4 2M13 27l1 3 2 1m23-4-1 3-2 1"/>
+        <path fill="currentColor" stroke="none" d="m26 9 1.3 4.1L31 15l-3.7 1.3L26 20l-1.2-3.7L21 15l3.8-1.9z"/>
+      </svg>
+      <div><h1>风驿</h1><small>WINDPOST</small></div>
+    </div>
+    <div class="switch paper" role="group" aria-label="场景切换">
+      <button data-mode="2" title="草原（B）">草原</button>
+      <button data-mode="1" title="岚汀浮岛（B）">浮岛</button>
+      <button data-mode="0" title="原版（B）">原版</button>
+    </div>
+    <div class="tray paper">
+      <button id="photo" data-icon="camera" title="保存画面（P）"></button>
+      <button data-open="settings" data-icon="tune" title="行程设置"></button>
+      <button data-open="help" data-icon="help" title="操作指南（？）"></button>
+    </div>
+  </header>
+  <aside id="settings" class="paper" hidden>
+    <div class="heading"><h2>行程设置</h2><button data-close data-icon="x" title="收起"></button></div>
+    <div class="lightModes">
+      <button data-sun="0.96">晴日</button><button data-dusk data-sun="0.24">黄昏</button><button data-sun="0.01">月夜</button>
+    </div>
+    <div id="sliders"></div>
+    <div class="settingActions"><button id="reset" class="text">恢复默认</button><button id="roof" class="text">对照旧建筑 · V</button></div>
+  </aside>
+  <aside id="help" class="paper" hidden>
+    <div class="heading"><h2>漫游指南</h2><button data-close data-icon="x" title="收起"></button></div>
+    <dl>
+      <dt>旋转视角</dt><dd>拖动 · 方向键</dd>
+      <dt>缩放</dt><dd>滚轮 · 双指捏合 · ＋ / －</dd>
+      <dt>平移</dt><dd>右键拖动 · 双指拖动</dd>
+      <dt>移近并对焦</dt><dd>双击城堡</dd>
+      <dt>切换机位</dt><dd>1 – 6 · 原版 1 – 5</dd>
+      <dt>切换场景</dt><dd>B</dd>
+      <dt>只切换楼群</dt><dd>草原或浮岛按 V</dd>
+      <dt>跟拍 / 定机</dt><dd>草原按 F</dd>
+      <dt>自动环绕</dt><dd>R</dd>
+      <dt>暂停时间</dt><dd>空格</dd>
+      <dt>隐藏 / 恢复工具</dt><dd>H / Esc</dd>
+    </dl>
+    <button id="hide" class="text">隐藏工具栏</button>
+  </aside>
+  <footer>
+    <aside id="views" class="paper" hidden>
+      <div class="heading"><h2>取景</h2><button data-close data-icon="x" title="收起"></button></div>
+      <div class="choices">
+        <button data-view="0"><em>01</em> 迎风</button>
+        <button data-view="1"><em>02</em> 高原</button>
+        <button data-view="2"><em>03</em> 足迹</button>
+        <button data-view="3"><em>04</em> 钟楼</button>
+        <button data-view="4"><em>05</em> 背影</button>
+        <button data-view="5"><em>06</em> 定机</button>
+      </div>
+    </aside>
+    <nav class="paper" aria-label="场景控制">
+      <button id="play" data-icon="pause" title="暂停（空格）"></button>
+      <button id="home" data-icon="home" title="回到初始视角（1）"></button>
+      <button data-open="views" data-icon="view" title="取景"><span>取景</span></button>
+      <button id="follow" data-icon="follow" title="把相机固定在这里（F）"><span>跟拍</span></button>
+      <button id="orbit" data-icon="orbit" title="自动环绕（R）"></button>
+      <i></i>
+      <button id="out" data-icon="minus" title="缩小（－）"></button>
+      <button id="in" data-icon="plus" title="放大（＋）"></button>
+    </nav>
+  </footer>
+</main>
+<button id="restore" class="paper" data-icon="view" title="恢复工具栏" hidden></button>
+<script>/*SCENE*/</script>
+</body></html>

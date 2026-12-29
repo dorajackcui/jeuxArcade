@@ -1,0 +1,7 @@
+valley street 768 × 480　/　正交　/　可见三角面 411,966 → 411,966
+valley heifer 768 × 480　/　透视　/　可见三角面 407,583 → 407,583
+niwa home 768 × 480　/　正交　/　静态三角面 235,561 → 235,561
+suimachi street 768 × 480　/　正交　/　静态三角面 358,594 → 358,594
+valley heifer 768 × 480　/　透视　/　可见三角面 407,583 → 407,583
+valley heifer 768 × 480　/　透视　/　可见三角面 407,583 → 407,583
+Offline art studio, recipe round trip and three scene switches OK

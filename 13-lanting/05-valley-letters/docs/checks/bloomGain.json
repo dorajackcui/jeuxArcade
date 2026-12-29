@@ -1,0 +1,66 @@
+{
+  "format": "lanting.art/1",
+  "version": "1.0.0",
+  "scene": "valley",
+  "view": "shop",
+  "build": "304f7d7a37c0f3d8d95ec5b7f0ed020f9b93f02ab832a63f33a1bcbb0fadd350",
+  "size": [
+    768,
+    480
+  ],
+  "camera": {
+    "x": -1002.59,
+    "y": 1652.75,
+    "z": 2260.08,
+    "yaw": 33,
+    "alt": 21,
+    "span": 21.349999999999998,
+    "lens": 0,
+    "focus": -1.2249999999999999
+  },
+  "time": 3.25,
+  "roi": [
+    0.24,
+    0.38,
+    0.47,
+    0.34
+  ],
+  "baseline": {
+    "treeScale": 1,
+    "crownScale": 1,
+    "leafDetail": 1,
+    "meadowHeight": 1,
+    "eaveDepth": 1,
+    "roadValue": 1,
+    "foliageValue": 1,
+    "sun": 0.51,
+    "lampGain": 1,
+    "chromaGain": 1,
+    "bloomGain": 1,
+    "aperture": 0.72,
+    "toneSteps": 27,
+    "grainGain": 1,
+    "wind": 0.98,
+    "flow": 1
+  },
+  "candidate": {
+    "treeScale": 1,
+    "crownScale": 1,
+    "leafDetail": 1,
+    "meadowHeight": 1,
+    "eaveDepth": 1,
+    "roadValue": 1,
+    "foliageValue": 1,
+    "sun": 0.51,
+    "lampGain": 1,
+    "chromaGain": 1,
+    "bloomGain": 0.05,
+    "aperture": 0.72,
+    "toneSteps": 27,
+    "grainGain": 1,
+    "wind": 0.98,
+    "flow": 1
+  },
+  "feedback": "",
+  "decision": "pending"
+}

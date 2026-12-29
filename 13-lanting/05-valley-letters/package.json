@@ -1,0 +1,24 @@
+{
+  "name": "jeuxarcade-valley-letters",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "traverse": "node tools/build.mjs --traverse && node tools/traverse.mjs",
+    "test": "node tools/check.mjs && node tests/player.mjs && node tools/proof.mjs --check && node tools/traverse.mjs",
+    "proof": "node tools/proof.mjs",
+    "vehicles": "blender -b --factory-startup -t 2 --python-exit-code 1 -P tools/vehicles/make.py",
+    "survey": "python tools/survey/bake.py",
+    "check:browser": "python tools/verify.py",
+    "film": "python tools/film.py"
+  },
+  "dependencies": {
+    "@mapbox/martini": "0.2.0",
+    "fflate": "0.8.4",
+    "three": "0.184.0"
+  },
+  "devDependencies": {
+    "delatin": "0.2.0",
+    "esbuild": "0.27.3"
+  }
+}

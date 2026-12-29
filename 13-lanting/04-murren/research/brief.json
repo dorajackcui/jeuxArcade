@@ -1,0 +1,174 @@
+{
+  "project": "murren",
+  "reference": {
+    "file": "SWISSIMAGE 2024 ©swisstopo + swissBUILDINGS3D 2021 + swissALTI3D 2025",
+    "time_s": null,
+    "aspect": "800 × 760",
+    "movement": "北向固定正射；从街边向东转为透视",
+    "source_view": "LV95 E2634914…2635114 / N1156664…1156854"
+  },
+  "content": {
+    "anchors": [
+      {
+        "name": "米伦归正教堂",
+        "source_xy01": [
+          0.4957,
+          0.467474
+        ],
+        "rebuilt_xy01": [
+          0.4963,
+          0.467368
+        ],
+        "tolerance_xy01": [
+          0.006,
+          0.00632
+        ],
+        "reason": "200 × 190 m 正射对照内投影中心，坐标从左上起算。目标偏移每轴约 1.2 米以内。"
+      },
+      {
+        "name": "Hotel Jungfrau",
+        "source_xy01": [
+          0.22775,
+          0.559947
+        ],
+        "rebuilt_xy01": [
+          0.22865,
+          0.555684
+        ],
+        "tolerance_xy01": [
+          0.006,
+          0.00632
+        ],
+        "reason": "200 × 190 m 正射对照内投影中心，坐标从左上起算。目标偏移每轴约 1.2 米以内。"
+      },
+      {
+        "name": "教堂南侧木屋 2",
+        "source_xy01": [
+          0.4191,
+          0.584526
+        ],
+        "rebuilt_xy01": [
+          0.41915,
+          0.584684
+        ],
+        "tolerance_xy01": [
+          0.006,
+          0.00632
+        ],
+        "reason": "200 × 190 m 正射对照内投影中心，坐标从左上起算。目标偏移每轴约 1.2 米以内。"
+      }
+    ],
+    "depth_order": [
+      "草坡与步道",
+      "教堂、旅馆及山居",
+      "冷杉树线",
+      "山壁、山肩和雪峰"
+    ],
+    "silhouette": [
+      "双钟架与风标",
+      "旅馆尖塔与旗列",
+      "陡坡下的双坡屋面",
+      "少女峰方向的雪线"
+    ],
+    "must_keep": [
+      "屋顶中心、主体顶高和坡向",
+      "旅馆与教堂之间的道路",
+      "山峰间的方位关系"
+    ],
+    "inferred": [
+      "宅基整平",
+      "局部街灯与泉槽的位置",
+      "门窗与花箱",
+      "程序雪线与树线",
+      "屋面合并",
+      "动物"
+    ]
+  },
+  "style": {
+    "comparison_scene": "niwa",
+    "views": [
+      "home",
+      "shop"
+    ],
+    "scale_reference": "水边长屋、2 号山居的门和同一只猫",
+    "ratios": [
+      {
+        "object": "猫",
+        "numerator": "躯干主块长度",
+        "denominator": "门高",
+        "observed": 0.3826,
+        "candidate": 0.3885
+      },
+      {
+        "object": "窗",
+        "numerator": "正立面主窗高",
+        "denominator": "门高",
+        "observed": 0.7334,
+        "candidate": 0.5622
+      }
+    ],
+    "large_medium_small": [
+      "草坡与屋顶",
+      "阳台、窗带与栏杆",
+      "花箱、彩旗、瓦片"
+    ],
+    "material_roles": [
+      "青灰瓦顶",
+      "棕色木板",
+      "石墙",
+      "暖色玻璃"
+    ],
+    "light_roles": [
+      "冷色天光",
+      "西南侧低日照",
+      "窗灯和街灯分级"
+    ],
+    "motion_constraints": [
+      "猫脚贴地",
+      "旗面固定在挂杆",
+      "飞鸟与草穗按时钟取样"
+    ]
+  },
+  "review": {
+    "user_quote": "看看这是不是仍然是成立的，仍然是成立的这样一个小的场景。然后我们这套skill到底是不是可复现。",
+    "local_or_global": "局部渲染实验和跨场景复查",
+    "hypotheses": [
+      "降低路面固有色会改变路灯附近的明暗阶，不改变木屋窗格",
+      "草甸高度独立于建筑、草根和花色"
+    ],
+    "vary": [
+      "roadValue"
+    ],
+    "hold": [
+      "构建哈希、机位、尺寸、随机序列、3.25 秒与其它 15 个控件"
+    ],
+    "predicted_change": "路面选区亮度降低，窗格保护区不变",
+    "roi_xywh01": [
+      0.125,
+      0.716,
+      0.18,
+      0.063
+    ],
+    "guard_xywh01": [
+      0.312,
+      0.082,
+      0.31,
+      0.19
+    ],
+    "sample_times_s": [
+      0,
+      3.25,
+      6.5
+    ],
+    "recipe_path": "road/recipe.json",
+    "report_path": "road/report.json",
+    "player_judgment": "门前的猫、灯和窗户保持熟悉尺度。整体比岚汀疏朗，建议用 A。",
+    "side_effects": [
+      "路面压暗后暖光池缩小",
+      "切换低机位时雪峰占画幅较大"
+    ],
+    "decision": "pending",
+    "scope": "只适用于这个街区，未写入用户偏好",
+    "next_test": "第二项单变量实验见 grass/recipe.json 和 grass/report.json"
+  }
+}

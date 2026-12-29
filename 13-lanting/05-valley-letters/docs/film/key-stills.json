@@ -1,0 +1,155 @@
+{
+  "shots": 10,
+  "size": [
+    960,
+    540
+  ],
+  "frames": 14,
+  "marks": null,
+  "byteEqual": 14,
+  "pixelEqual": 14,
+  "unknownPixels": 0,
+  "records": [
+    {
+      "shot": "source",
+      "frame": 0,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 0,
+      "loadedGeometries": 340
+    },
+    {
+      "shot": "source",
+      "frame": 72,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 69,
+      "loadedGeometries": 373
+    },
+    {
+      "shot": "source",
+      "frame": 143,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 119,
+      "loadedGeometries": 386
+    },
+    {
+      "shot": "stamp",
+      "frame": 275,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 234,
+      "loadedGeometries": 400
+    },
+    {
+      "shot": "top",
+      "frame": 1445,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 1422,
+      "loadedGeometries": 513
+    },
+    {
+      "shot": "top",
+      "frame": 1446,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 1422,
+      "loadedGeometries": 513
+    },
+    {
+      "shot": "top",
+      "frame": 1447,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 1447,
+      "loadedGeometries": 513
+    },
+    {
+      "shot": "station",
+      "frame": 1551,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 1470,
+      "loadedGeometries": 604
+    },
+    {
+      "shot": "drizzle",
+      "frame": 2869,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 2861,
+      "loadedGeometries": 929
+    },
+    {
+      "shot": "grass",
+      "frame": 3460,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 3366,
+      "loadedGeometries": 997
+    },
+    {
+      "shot": "evening",
+      "frame": 4650,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 4614,
+      "loadedGeometries": 1061
+    },
+    {
+      "shot": "handover",
+      "frame": 4931,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 4922,
+      "loadedGeometries": 1049
+    },
+    {
+      "shot": "windows",
+      "frame": 5404,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 5394,
+      "loadedGeometries": 1078
+    },
+    {
+      "shot": "close",
+      "frame": 5711,
+      "exact": true,
+      "pixels": 0,
+      "meanAbs": 0,
+      "peak": 0,
+      "shadowFrame": 5690,
+      "loadedGeometries": 986
+    }
+  ],
+  "chromium": "156.0.8078.79"
+}

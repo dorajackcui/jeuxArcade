@@ -1,0 +1,55 @@
+{
+  "details": "Same Linux host, Chromium and llvmpipe. Second copy from the portable Skill and an independent npm ci and project build. Source and build are local. No web requests at render time.",
+  "build": {
+    "index.html": [
+      "01ce8c2d203a7e82aefc258b1a7636bf9ed19def0d2ed943831fbc84dfd75b15",
+      "01ce8c2d203a7e82aefc258b1a7636bf9ed19def0d2ed943831fbc84dfd75b15"
+    ],
+    "src/survey.js": [
+      "abb813db23f24c11014cf11c84dbd3a89c762292789192cb079080e1c241c43e",
+      "abb813db23f24c11014cf11c84dbd3a89c762292789192cb079080e1c241c43e"
+    ],
+    "art-scene.json": [
+      "43671d865b19e032ba0ce161760e38029a66d4077e5e95a9b4968b29e0f26631",
+      "43671d865b19e032ba0ce161760e38029a66d4077e5e95a9b4968b29e0f26631"
+    ]
+  },
+  "studies": {
+    "road": {
+      "A.png": [
+        "1a7e1a29746c859e53b9f21a2ed506db17a1eca220be1f0237abf38c3deea67b",
+        "1a7e1a29746c859e53b9f21a2ed506db17a1eca220be1f0237abf38c3deea67b"
+      ],
+      "B.png": [
+        "da5b8bd6fdb31ca45e8186176a0a22b9ee57734442ca8ad2567d85c70985ec63",
+        "da5b8bd6fdb31ca45e8186176a0a22b9ee57734442ca8ad2567d85c70985ec63"
+      ],
+      "recipe.json": [
+        "84da1ebfb9e5d1b244b77cbe66d31a12601a025cfd52f447c930a757360d4a99",
+        "84da1ebfb9e5d1b244b77cbe66d31a12601a025cfd52f447c930a757360d4a99"
+      ],
+      "report.json": [
+        "bef374addc28e13649513614e60b45fd5068a7b4ba3aee4b6bcdae2f43885f59",
+        "bef374addc28e13649513614e60b45fd5068a7b4ba3aee4b6bcdae2f43885f59"
+      ]
+    },
+    "grass": {
+      "A.png": [
+        "1a7e1a29746c859e53b9f21a2ed506db17a1eca220be1f0237abf38c3deea67b",
+        "1a7e1a29746c859e53b9f21a2ed506db17a1eca220be1f0237abf38c3deea67b"
+      ],
+      "B.png": [
+        "8fed62ef9a4b0d057c58b7d98744975434c47e143c627913b465b88aafb0fcc3",
+        "8fed62ef9a4b0d057c58b7d98744975434c47e143c627913b465b88aafb0fcc3"
+      ],
+      "recipe.json": [
+        "d79fc1c1381b64f16ed5da654e7b9f898826c3735390f56ae9939413e7025d04",
+        "d79fc1c1381b64f16ed5da654e7b9f898826c3735390f56ae9939413e7025d04"
+      ],
+      "report.json": [
+        "598f3e397c8ba6d558145f7d56cf1560f5181e7d849c44ccc87b491ee4f30a54",
+        "598f3e397c8ba6d558145f7d56cf1560f5181e7d849c44ccc87b491ee4f30a54"
+      ]
+    }
+  }
+}

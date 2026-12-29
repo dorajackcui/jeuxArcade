@@ -1,0 +1,66 @@
+{
+  "format": "lanting.art/1",
+  "version": "1.0.0",
+  "scene": "suimachi",
+  "view": "street",
+  "build": "7c00c1fb660545fdfc5808758830de625e1a8864435ec2daaf22de301cc16e56",
+  "size": [
+    768,
+    480
+  ],
+  "camera": {
+    "x": -0.12,
+    "y": 2.17,
+    "z": -2.59,
+    "yaw": 22,
+    "alt": 26,
+    "span": 16.2,
+    "focus": 1.04,
+    "lens": 0
+  },
+  "time": 3.25,
+  "roi": [
+    0.582,
+    0.77,
+    0.095,
+    0.108
+  ],
+  "baseline": {
+    "treeScale": 1,
+    "crownScale": 1,
+    "leafDetail": 1,
+    "riceHeight": 1,
+    "eaveDepth": 1,
+    "roadValue": 1,
+    "foliageValue": 1,
+    "sun": 0.51,
+    "lampGain": 1,
+    "chromaGain": 1,
+    "bloomGain": 1,
+    "aperture": 0.72,
+    "toneSteps": 27,
+    "grainGain": 1,
+    "wind": 0.98,
+    "flow": 1
+  },
+  "candidate": {
+    "treeScale": 1,
+    "crownScale": 1,
+    "leafDetail": 1,
+    "riceHeight": 1,
+    "eaveDepth": 1,
+    "roadValue": 0.75,
+    "foliageValue": 1,
+    "sun": 0.51,
+    "lampGain": 1,
+    "chromaGain": 1,
+    "bloomGain": 1,
+    "aperture": 0.72,
+    "toneSteps": 27,
+    "grainGain": 1,
+    "wind": 0.98,
+    "flow": 1
+  },
+  "feedback": "路面太亮。先压低路面的固有色，检查黄牌和纸窗是否仍醒目。",
+  "decision": "pending"
+}

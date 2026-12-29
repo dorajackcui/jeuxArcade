@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>从田埂到穗町 · 岚汀美术实验</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#142222;color:#eae5d6;font:15px/1.8 system-ui,"Noto Sans CJK SC",sans-serif}
+main{max-width:1664px;margin:auto;padding:3.2vw 4vw}
+header,.line,nav,.group{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+h1,h2,summary{font-family:"Noto Serif CJK SC","Songti SC",serif;letter-spacing:.07em;font-weight:550}
+h1{font-size:clamp(26px,3vw,43px);margin:0}h2{font-size:19px;margin:0}
+small{color:#e3be84;font:500 12px/2 system-ui;letter-spacing:.18em}
+.group{gap:5px;justify-content:start}
+button{background:transparent;color:#bfd0bf;font:inherit;font-size:14px;border:1px solid #7894864a;border-radius:4px;padding:5px 13px;cursor:pointer;white-space:nowrap}
+button:hover{background:#32463e}button[aria-pressed=true]{background:#f3d4a0;color:#1e2b25}
+nav{margin:20px 0 0;padding:16px 0;border-block:1px solid #80948552}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+figure{margin:0;min-width:0}
+figcaption{color:#eae6d6;font-size:14px;padding:12px 0 9px;display:flex;justify-content:space-between}
+em{color:#9ab8ad;font-size:12px;font-style:normal}
+img{display:block;width:100%;height:auto;cursor:zoom-in;background:#233432}
+#findings{margin:21px 0 10px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+p{color:#bbcbc1;margin:6px 0}
+#meter{font-size:13px;color:#ddbd8c;font-variant-numeric:tabular-nums}
+details{margin-top:24px;padding-top:15px;border-top:1px solid #7894864a}
+summary{cursor:pointer} details p{max-width:78em;font-size:14px}
+footer{margin-top:22px;color:#8da99e;font-size:12px}dialog{background:transparent;max-width:98vw;max-height:98vh;border:0;padding:0}
+dialog::backdrop{background:#090f11ee}dialog img{width:min(96vw,146vh);max-height:93vh;object-fit:contain;cursor:zoom-out}
+[hidden]{display:none!important}
+@media(max-width:820px){main{padding:22px 4vw}#findings,.pair{grid-template-columns:1fr;gap:8px}nav{gap:8px;margin:12px 0 0}button{padding:4px 9px;font-size:13px}figcaption{padding:6px 0}#findings{gap:12px}}
+</style>
+<main>
+<header><div><small>岚汀系列　／　03　穗町</small><h1>从田埂到穗町</h1></div>
+<div id="versions" class="group" aria-label="制作阶段">
+<button data-key="v1">初版</button><button data-key="v2">二版</button><button data-key="final">定稿</button>
+</div></header>
+<nav><div class="group" id="modes" aria-label="对照主题">
+<button data-key="field">构图拆解</button><button data-key="street">街口</button><button data-key="home">全町</button>
+<button data-key="shop">木屋</button><button data-key="crop">水田</button><button data-key="extra">画外空间</button>
+</div><div class="group" id="light"><button data-key="summer">夏日</button><button data-key="land">暮色</button></div>
+<em id="settings">同一时刻　3.25 秒　／　天光 51%</em></nav>
+<div class="pair" id="pair">
+<figure><figcaption><span id="left"></span><em id="la"></em></figcaption><img id="a" tabindex="0" role="button" alt=""></figure>
+<figure><figcaption><span id="right"></span><em id="lb"></em></figcaption><img id="b" tabindex="0" role="button" alt=""></figure>
+</div>
+<div id="findings" aria-live="polite">
+<section><h2 id="subject"></h2><p id="notes"></p></section>
+<section><h2 id="step"></h2><p id="change"></p><div id="meter"></div></section></div>
+<details><summary>对照方法与限制</summary>
+<p>左侧示意图记录了 hachimi / @vantaxbt 参考视频约 3.25 秒处的空间关系。色块区分前后层次，黄牌位置按画面宽高估读。三维场景中的树、稻叶、房屋、路牌、天光和云都由代码生成。路口后的地形、背街和水路由创作者推想。</p>
+<p>切到街口、全町、木屋或水田，左图就换成《岚汀》原场景的实时渲染。两边使用相同的天光、时刻和 768 × 480 网格。全町看剪影，木屋看开间和灯光，水田看田、水、桥的关系。选择初版、二版或定稿可以检查修改幅度。点图可放大。</p>
+<p>全町、木屋和水田附亮度读数。取各图正中心宽高各半的矩形，以 0.2126 R + 0.7152 G + 0.0722 B 计算显示亮度的中位数，范围 0 到 255。亮部占比取整图中 RGB 均值超过 155 的像素比例。中心的地物会改变，亮度接近也不能证明风格一致。</p>
+</details>
+<footer>穗町　·　屏幕截图均保留原始像素。点任一幅可单独放大。</footer>
+</main>
+<dialog><img alt="大图"></dialog>
+<script type="application/json" id="images">@@IMAGES@@</script>
+<script>
+const $=id=>document.getElementById(id);
+const images=JSON.parse($('images').textContent),stats=@@STATS@@;
+const versions={v1:'初版',v2:'二版',final:'定稿'};
+const names={field:'田埂',street:'街口',home:'全町',shop:'茶屋',crop:'田边木桥'};
+const ref={home:'全岛',shop:'溪边长屋',crop:'水上田圃',street:'长屋与田圃'};
+const copy={
+field:['一眼认出原来的路口','先看左侧树荫和右下角的斜路，再沿电线杆找到黄牌。原片黄牌中心约在画幅的 67% 横向、58% 纵向，定稿约在 67%、57%。中间那栋仍然最窄，屋脊最高。',
+'把平面景物拆成三进深度。眼平位置已经可用，但屋后树隙和左侧树冠与参考差别较大。',
+'补齐近树和远树，田里增加两条纵向木道。新加的灯连成一条亮线，正好把视线引离黄牌。',
+'去掉正中木道和两盏灯，增加阔叶和黄蝶。夏日保留青蓝天光，切到暮色可以看相同模型如何靠窗灯组织画面。'],
+street:['玩家从木桥走过来','对照两张图里屋檐、墙面和猫的尺度。抬高镜头以后，黄牌仍然指向三家店之间的岔口。左侧的水车和远处的瀑布把小镇接回溪谷。',
+'商店有了瓦片和木格，街面却比门窗更抢眼。田里的小路和水边活动也少。',
+'压暗街面，补灯和田埂。黄牌、灯柱和田里新增的灯几乎等亮，中心有点挤。',
+'让窗格和招牌构成横向的亮带，田里只留下边灯。相比《岚汀》，这里是更开阔的商店街，路面面积也更大。'],
+home:['缩成掌心大小看轮廓','观察岩壁切面、树冠与屋顶的相对体积，以及小面积暖光。两地的识别差别很直接，溪谷沿着高差展开，穗町沿着稻田展开。',
+'先固定整座岛的大小和正交投影。连片的灰路偏亮，左侧的水车被树遮住。',
+'移动树丛，打开溪流和水车的轮廓，在田边试放引路灯。',
+'道路再次压暗，削减稻田内的灯。中央亮度与色彩跨度接近溪谷，水面少让整体形状更平缓。'],
+shop:['让窗格承担尺度','选取最接近的木构细节。看深瓦面与屋脊的厚度、暖窗的分格、门廊与猫的比例。茶屋有两层，红牌和空调外机也把年代推近了。',
+'细木结构已经成立，但窗纸与暗木的明度差不足，站在路上看不出店面有多深。',
+'提高窗纸和檐灯的发光强度，恢复上层格窗的纵向节奏。',
+'保留更暖的木色和窄红牌。茶屋的色彩跨度仍高于长屋，属于商业街比山居更热闹的一面。'],
+crop:['最难统一的是田边','《岚汀》的田圃浮在深色水里，穗町的稻叶后面是一条路。这里对照的是画面轻重和空间节奏，两者的中心材质并不相同。',
+'田、路和桥连成大块偏亮的面，第一眼很难读出水渠两岸的高度差。',
+'把稻田分块并增加灯点。俯视下能看出田埂，低机位却像有一条路直指屋墙。',
+'留下横向水闸，降低稻叶暮色下的反光和路面亮度。田边仍明显比溪谷亮，保留了夏日原野的开阔感。'],
+extra:['拐进原片看不到的地方','西岸的水车接住石壁引来的水。水轮转动和水纹共用速度控制，调到零即可看清桨板。',
+'','', '道路另一边是一座小候车亭。把镜头转过电线杆，会看到车筐里的花、长椅上的草帽和站牌。这部分根据场景补建。']
+};
+let v='final',mode='field',light='summer';
+function pick(group,id){
+ for(const el of $(group).children)el.setAttribute('aria-pressed',String(el.dataset.key===id));
+}
+function load(id,key,alt){
+ $(id).src='data:image/png;base64,'+images[key];$(id).alt=alt+'，点开大图';
+}
+function render(){
+ const field=mode==='field', extra=mode==='extra';
+ $('light').hidden=!field;$('settings').hidden=field;$('versions').hidden=extra;
+ pick('versions',v);pick('modes',mode);pick('light',light);
+ $('left').textContent=field?'构图记录　·　示意图':extra?'穗町　·　引水车':'岚汀　·　'+ref[mode];
+ $('right').textContent=extra?'穗町　·　候车亭':'穗町　·　'+names[mode];
+ $('la').textContent=field?'16 ∶ 9':extra?'西岸':'风格参考';
+ $('lb').textContent=extra?'东岸':versions[v]+(field?(light==='summer'?'　天光 93%':'　天光 51%'):'');
+ if(field){
+   $('a').src='data:image/svg+xml;base64,@@LAYOUT@@';
+   $('a').alt='构图示意，点开大图';
+ }else load('a',extra?'final-mill':'ref-'+(mode==='street'?'crop':mode),$('left').textContent);
+ load('b',extra?'final-stop':v+'-'+(field?light:mode),$('right').textContent);
+ const c=copy[mode];$('subject').textContent=c[0];$('notes').textContent=c[1];
+ $('step').textContent=extra?'最后一班车':({v1:'初版　·　搭建',v2:'二版　·　调光与分田',final:'定稿　·　取舍'})[v];
+ $('change').textContent=c[extra?4:2+Object.keys(versions).indexOf(v)];
+ const measure=stats.ref[mode];
+ $('meter').textContent=measure?['ref',v].map(k=>{
+   const d=stats[k][mode];
+   return (k==='ref'?'岚汀':versions[v])+'　中央亮度 '+d.center.y50.toFixed(1)+'　亮部 '+d.full.bright_pct.toFixed(2)+'%';
+ }).join('　／　'):'';
+}
+for(const id of ['versions','modes','light'])$(id).onclick=e=>{
+ const key=e.target.dataset.key;if(!key)return;
+ if(id==='versions')v=key;else if(id==='modes')mode=key;else light=key;
+ render();
+};
+const dialog=document.querySelector('dialog');
+dialog.onclick=()=>dialog.close();
+for(const id of ['a','b']){
+ $(id).onclick=()=>{dialog.firstElementChild.src=$(id).src;dialog.showModal()};
+ $(id).onkeydown=e=>{if(e.key==='Enter')$(id).click()};
+}
+render();
+</script>
+</html>

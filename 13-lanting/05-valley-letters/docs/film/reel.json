@@ -1,0 +1,1101 @@
+{
+  "duration": 238,
+  "chapters": [
+    0,
+    24.75,
+    61.25,
+    82.5,
+    118,
+    150,
+    180.25,
+    209.25
+  ],
+  "track": [
+    {
+      "id": "source",
+      "camera": "cover",
+      "length": 6,
+      "mid": -121,
+      "pace": 0.92,
+      "hours": [
+        6.433,
+        6.759
+      ],
+      "move": [
+        0,
+        0,
+        0.897,
+        0,
+        0,
+        2.341,
+        -1.756
+      ],
+      "sky": "clear",
+      "fx": 3.25,
+      "n": 0,
+      "chapter": 0,
+      "start": 0,
+      "end": 6
+    },
+    {
+      "id": "post",
+      "camera": "postLT",
+      "length": 3.75,
+      "mid": -113.345,
+      "pace": 0.945,
+      "hours": 6.77,
+      "move": [
+        -5.3,
+        1.67,
+        0.941,
+        -0.067,
+        0.084
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 1,
+      "chapter": 0,
+      "start": 6,
+      "end": 9.75
+    },
+    {
+      "id": "stamp",
+      "camera": "stampLT",
+      "length": 3.25,
+      "mid": -109.963,
+      "pace": 0.902,
+      "hours": 6.78,
+      "move": [
+        0,
+        0,
+        0.91,
+        0.034
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 2,
+      "chapter": 0,
+      "start": 9.75,
+      "end": 13
+    },
+    {
+      "id": "falls",
+      "camera": "veil",
+      "length": 4.5,
+      "mid": -105,
+      "pace": 0.88,
+      "hours": 6.886,
+      "move": [
+        -2.31,
+        0.4,
+        0.946,
+        0.065,
+        0.079
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 3,
+      "chapter": 0,
+      "start": 13,
+      "end": 17.5
+    },
+    {
+      "id": "departure",
+      "camera": "streetLT",
+      "length": 3.75,
+      "mid": -99,
+      "pace": 1,
+      "hours": 7.024,
+      "move": [
+        -1.917,
+        0,
+        0.912,
+        -0.076,
+        0.022
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 4,
+      "chapter": 0,
+      "start": 17.5,
+      "end": 21.25
+    },
+    {
+      "id": "sack",
+      "camera": "shed",
+      "length": 3.5,
+      "mid": -86.7,
+      "pace": 1.471,
+      "hours": 7.136,
+      "move": [
+        3.684,
+        0,
+        0.994,
+        0.176
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 5,
+      "chapter": 0,
+      "start": 21.25,
+      "end": 24.75
+    },
+    {
+      "id": "boarding",
+      "camera": "boardingL",
+      "length": 4.25,
+      "mid": 9.662,
+      "pace": 0.883,
+      "hours": 7.312,
+      "move": [
+        1.3,
+        0,
+        1.052,
+        -0.083
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 6,
+      "chapter": 1,
+      "start": 24.75,
+      "end": 29
+    },
+    {
+      "id": "guard",
+      "camera": "daybreak",
+      "length": 3.25,
+      "mid": 33.012,
+      "pace": 1,
+      "hours": 7.32,
+      "move": [
+        0,
+        0,
+        1,
+        0.056
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 7,
+      "chapter": 1,
+      "start": 29,
+      "end": 32.25
+    },
+    {
+      "id": "cabin",
+      "camera": "lowerLift",
+      "length": 4.75,
+      "mid": 49.157,
+      "pace": 0.921,
+      "hours": 7.456,
+      "move": [
+        -1.58,
+        1.394,
+        0.933,
+        0.015
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 8,
+      "chapter": 1,
+      "start": 32.25,
+      "end": 37
+    },
+    {
+      "id": "horizon",
+      "camera": "lift/platformHorizon",
+      "length": 5.5,
+      "mid": 77.737,
+      "pace": 1.33,
+      "hours": 7.582,
+      "move": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        5.18,
+        -2.72
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 9,
+      "chapter": 1,
+      "start": 37,
+      "end": 42.5
+    },
+    {
+      "id": "pylon",
+      "camera": "lift/spindle",
+      "length": 4.5,
+      "mid": 94.4,
+      "pace": 1,
+      "hours": 7.725,
+      "move": [
+        1.43,
+        1.11,
+        0.924,
+        -0.026
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 10,
+      "chapter": 1,
+      "start": 42.5,
+      "end": 47
+    },
+    {
+      "id": "passengers",
+      "camera": "lift/hats",
+      "length": 3.5,
+      "mid": 147.571,
+      "pace": 0.95,
+      "hours": 7.94,
+      "move": [
+        1.93,
+        0.71,
+        0.938
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 11,
+      "chapter": 1,
+      "start": 47,
+      "end": 50.5
+    },
+    {
+      "id": "valley",
+      "camera": "lift/ridgeMail",
+      "length": 6,
+      "mid": 184,
+      "pace": 1.268,
+      "hours": 8.106,
+      "move": [
+        -6.43,
+        2.58,
+        1.132,
+        0.097,
+        -0.038
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 12,
+      "chapter": 1,
+      "start": 50.5,
+      "end": 56.5
+    },
+    {
+      "id": "top",
+      "camera": "lift/viewGr",
+      "length": 4.75,
+      "mid": 264.82,
+      "pace": 1,
+      "hours": 8.249,
+      "move": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        -3.114,
+        -3.296
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 13,
+      "chapter": 1,
+      "start": 56.5,
+      "end": 61.25
+    },
+    {
+      "id": "station",
+      "camera": "loggia",
+      "length": 4.75,
+      "mid": 282.58,
+      "pace": 1,
+      "hours": 8.331,
+      "move": [
+        9.53,
+        -2.84,
+        0.92,
+        0.099
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 14,
+      "chapter": 2,
+      "start": 61.25,
+      "end": 66
+    },
+    {
+      "id": "passage",
+      "camera": "walkGr",
+      "length": 3.75,
+      "mid": 312.348,
+      "pace": 1,
+      "hours": 8.344,
+      "move": [
+        0,
+        0,
+        1,
+        -0.112,
+        0,
+        -6.31
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 15,
+      "chapter": 2,
+      "start": 66,
+      "end": 69.75
+    },
+    {
+      "id": "freight",
+      "camera": "mailGr",
+      "length": 3.75,
+      "mid": 318.474,
+      "pace": 1,
+      "hours": 8.354,
+      "move": [
+        0,
+        0,
+        0.905,
+        -0.118
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 16,
+      "chapter": 2,
+      "start": 69.75,
+      "end": 73.5
+    },
+    {
+      "id": "chairs",
+      "camera": "terraceGr",
+      "length": 4.25,
+      "mid": 330.5,
+      "pace": 1,
+      "hours": 8.519,
+      "move": [
+        -2.87,
+        1.38,
+        1.043,
+        0.081
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 17,
+      "chapter": 2,
+      "start": 73.5,
+      "end": 77.75
+    },
+    {
+      "id": "out",
+      "camera": "car/frontSeat",
+      "length": 4.75,
+      "mid": 348.417,
+      "pace": 1.12,
+      "hours": 8.619,
+      "move": null,
+      "sky": "clear",
+      "fx": null,
+      "n": 18,
+      "chapter": 2,
+      "start": 77.75,
+      "end": 82.5
+    },
+    {
+      "id": "curve",
+      "camera": "firstBridge",
+      "length": 4.75,
+      "mid": 418.714,
+      "pace": 0.99,
+      "hours": 9.423,
+      "move": [
+        3.71,
+        0,
+        1.132,
+        0.131
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 19,
+      "chapter": 3,
+      "start": 82.5,
+      "end": 87.25
+    },
+    {
+      "id": "bells",
+      "camera": "crest",
+      "length": 5.5,
+      "mid": 424.317,
+      "pace": 1.108,
+      "hours": 9.461,
+      "move": [
+        1.12,
+        0.21,
+        0.997,
+        0.024,
+        0,
+        2.42
+      ],
+      "sky": "clear",
+      "fx": 6.61,
+      "n": 20,
+      "chapter": 3,
+      "start": 87.25,
+      "end": 92.75
+    },
+    {
+      "id": "carriage",
+      "camera": "car/family",
+      "length": 3.25,
+      "mid": 463.315,
+      "pace": 0.97,
+      "hours": 9.71,
+      "move": [
+        0.9,
+        0,
+        0.968
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 21,
+      "chapter": 3,
+      "start": 92.75,
+      "end": 96
+    },
+    {
+      "id": "river",
+      "camera": "counterstream",
+      "length": 3.75,
+      "mid": 529.249,
+      "pace": 0.99,
+      "hours": 10.09,
+      "move": [
+        -2.941,
+        -1.99,
+        0.966,
+        0.045
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 22,
+      "chapter": 3,
+      "start": 96,
+      "end": 99.75
+    },
+    {
+      "id": "trestle",
+      "camera": "base",
+      "length": 6,
+      "mid": 537.112,
+      "pace": 1.037,
+      "hours": 10.152,
+      "move": [
+        -4.246,
+        1.425,
+        1.071,
+        0.081,
+        0.033
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 23,
+      "chapter": 3,
+      "start": 99.75,
+      "end": 105.75
+    },
+    {
+      "id": "pasture",
+      "camera": "car/sill",
+      "length": 4.25,
+      "mid": 559.813,
+      "pace": 0.827,
+      "hours": 10.66,
+      "move": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        -3.744,
+        -3.854
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 24,
+      "chapter": 3,
+      "start": 105.75,
+      "end": 110
+    },
+    {
+      "id": "lamb",
+      "camera": "blacknose",
+      "length": 3.75,
+      "mid": 588.286,
+      "pace": 1,
+      "hours": 11.09,
+      "move": [
+        -1.721,
+        0,
+        1.035,
+        -0.196,
+        -0.151
+      ],
+      "sky": "clear",
+      "fx": 2.268,
+      "n": 25,
+      "chapter": 3,
+      "start": 110,
+      "end": 113.75
+    },
+    {
+      "id": "upland",
+      "camera": "pen",
+      "length": 4.25,
+      "mid": 599.623,
+      "pace": 0.915,
+      "hours": 11.326,
+      "move": [
+        1.387,
+        1.713,
+        1.087,
+        0.033
+      ],
+      "sky": [
+        "clear",
+        "bright"
+      ],
+      "fx": 6.177,
+      "n": 26,
+      "chapter": 3,
+      "start": 113.75,
+      "end": 118
+    },
+    {
+      "id": "drizzle",
+      "camera": "car/drive",
+      "length": 5.25,
+      "mid": 606,
+      "pace": 0.93,
+      "hours": 11.487,
+      "move": null,
+      "sky": [
+        "bright",
+        "rain"
+      ],
+      "fx": null,
+      "n": 27,
+      "chapter": 4,
+      "start": 118,
+      "end": 123.25
+    },
+    {
+      "id": "meeting",
+      "camera": "double",
+      "length": 5.25,
+      "mid": 637.68,
+      "pace": 1.152,
+      "hours": 11.543,
+      "move": [
+        -2.884,
+        1.373,
+        1.025,
+        -0.015
+      ],
+      "sky": "rain",
+      "fx": null,
+      "n": 28,
+      "chapter": 4,
+      "start": 123.25,
+      "end": 128.5
+    },
+    {
+      "id": "fold",
+      "camera": "folding",
+      "length": 4.75,
+      "mid": 643.981,
+      "pace": 1.364,
+      "hours": 11.557,
+      "move": [
+        0,
+        0,
+        1.068,
+        0.036,
+        0.079
+      ],
+      "sky": "rain",
+      "fx": null,
+      "n": 29,
+      "chapter": 4,
+      "start": 128.5,
+      "end": 133.25
+    },
+    {
+      "id": "rain",
+      "camera": "car/sill",
+      "length": 3.25,
+      "mid": 654.21,
+      "pace": 1,
+      "hours": 11.617,
+      "move": [
+        0,
+        0,
+        0.944,
+        0,
+        0,
+        -3.624
+      ],
+      "sky": "rain",
+      "fx": null,
+      "n": 30,
+      "chapter": 4,
+      "start": 133.25,
+      "end": 136.5
+    },
+    {
+      "id": "together",
+      "camera": "pairs",
+      "length": 3.75,
+      "mid": 661.813,
+      "pace": 1,
+      "hours": 12.538,
+      "move": [
+        -9.164,
+        2.748,
+        1.051,
+        0.106
+      ],
+      "sky": [
+        "rain",
+        "bright"
+      ],
+      "fx": null,
+      "n": 31,
+      "chapter": 4,
+      "start": 136.5,
+      "end": 140.25
+    },
+    {
+      "id": "grass",
+      "camera": "swing",
+      "length": 5.25,
+      "mid": 671.396,
+      "pace": 1,
+      "hours": 13.79,
+      "move": [
+        2.381,
+        -1.316,
+        0.963,
+        0.049,
+        -0.021
+      ],
+      "sky": [
+        "bright",
+        "clear"
+      ],
+      "fx": null,
+      "n": 32,
+      "chapter": 4,
+      "start": 140.25,
+      "end": 145.5
+    },
+    {
+      "id": "swing",
+      "camera": "ride",
+      "length": 4.5,
+      "mid": 676.813,
+      "pace": 1,
+      "hours": 13.876,
+      "move": null,
+      "sky": "clear",
+      "fx": 12.423,
+      "n": 33,
+      "chapter": 4,
+      "start": 145.5,
+      "end": 150
+    },
+    {
+      "id": "pass",
+      "camera": "ravine",
+      "length": 4.75,
+      "mid": 737.447,
+      "pace": 1,
+      "hours": 14.815,
+      "move": [
+        3.443,
+        2.387,
+        0.969,
+        0.082
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 34,
+      "chapter": 5,
+      "start": 150,
+      "end": 154.75
+    },
+    {
+      "id": "glimpse",
+      "camera": "car/wideSill",
+      "length": 3.5,
+      "mid": 744.502,
+      "pace": 0.919,
+      "hours": 14.866,
+      "move": null,
+      "sky": "clear",
+      "fx": null,
+      "n": 35,
+      "chapter": 5,
+      "start": 154.75,
+      "end": 158.25
+    },
+    {
+      "id": "green",
+      "camera": "car/frontSeat",
+      "length": 4.75,
+      "mid": 842.27,
+      "pace": 1,
+      "hours": 15.913,
+      "move": null,
+      "sky": "clear",
+      "fx": null,
+      "n": 36,
+      "chapter": 5,
+      "start": 158.25,
+      "end": 163
+    },
+    {
+      "id": "arch",
+      "camera": "lastBridge",
+      "length": 4.75,
+      "mid": 961.514,
+      "pace": 0.943,
+      "hours": 16.857,
+      "move": [
+        -3.329,
+        0,
+        0.972,
+        0.077
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 37,
+      "chapter": 5,
+      "start": 163,
+      "end": 167.75
+    },
+    {
+      "id": "stop",
+      "camera": "car/drive",
+      "length": 4.25,
+      "mid": 991.03,
+      "pace": 1,
+      "hours": 17.237,
+      "move": null,
+      "sky": "clear",
+      "fx": null,
+      "n": 38,
+      "chapter": 5,
+      "start": 167.75,
+      "end": 172
+    },
+    {
+      "id": "arrival",
+      "camera": "stepM",
+      "length": 4.5,
+      "mid": 1008.921,
+      "pace": 0.924,
+      "hours": 17.468,
+      "move": [
+        0.57,
+        0,
+        1.047,
+        0.081,
+        0,
+        4.819
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 39,
+      "chapter": 5,
+      "start": 172,
+      "end": 176.5
+    },
+    {
+      "id": "dock",
+      "camera": "delivery",
+      "length": 3.75,
+      "mid": 1022.6,
+      "pace": 1.36,
+      "hours": 17.642,
+      "move": [
+        1.941,
+        1.23,
+        0.926,
+        0.067
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 40,
+      "chapter": 5,
+      "start": 176.5,
+      "end": 180.25
+    },
+    {
+      "id": "pickup",
+      "camera": "pickup",
+      "length": 3.75,
+      "mid": 1036.887,
+      "pace": 0.893,
+      "hours": 17.84,
+      "move": [
+        0,
+        0,
+        0.958,
+        -0.061,
+        0.036
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 41,
+      "chapter": 6,
+      "start": 180.25,
+      "end": 184
+    },
+    {
+      "id": "walk",
+      "camera": "walkM",
+      "length": 3.75,
+      "mid": 1067.186,
+      "pace": 0.92,
+      "hours": 18.021,
+      "move": [
+        0.634,
+        0,
+        1.074,
+        0.023,
+        0,
+        1.818
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 42,
+      "chapter": 6,
+      "start": 184,
+      "end": 187.75
+    },
+    {
+      "id": "stairs",
+      "camera": "stepsM",
+      "length": 4.5,
+      "mid": 1090.29,
+      "pace": 0.955,
+      "hours": 18.183,
+      "move": [
+        0,
+        0,
+        0.989,
+        0.012,
+        0.137
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 43,
+      "chapter": 6,
+      "start": 187.75,
+      "end": 192.25
+    },
+    {
+      "id": "evening",
+      "camera": "squareM",
+      "length": 4.25,
+      "mid": 1113.284,
+      "pace": 1,
+      "hours": 18.527,
+      "move": [
+        -9.734,
+        1.816,
+        0.908,
+        0.08
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 44,
+      "chapter": 6,
+      "start": 192.25,
+      "end": 196.5
+    },
+    {
+      "id": "porch",
+      "camera": "destination",
+      "length": 3.75,
+      "mid": 1126.39,
+      "pace": 0.845,
+      "hours": 18.552,
+      "move": [
+        1.48,
+        0.737,
+        0.952,
+        0.038
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 45,
+      "chapter": 6,
+      "start": 196.5,
+      "end": 200.25
+    },
+    {
+      "id": "handover",
+      "camera": "handover",
+      "length": 5.25,
+      "mid": 1132.337,
+      "pace": 0.932,
+      "hours": 18.59,
+      "move": [
+        0.667,
+        0.439,
+        0.977,
+        -0.045
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 46,
+      "chapter": 6,
+      "start": 200.25,
+      "end": 205.5
+    },
+    {
+      "id": "read",
+      "camera": "letter",
+      "length": 3.75,
+      "mid": 1140.466,
+      "pace": 0.96,
+      "hours": 18.701,
+      "move": [
+        2.715,
+        1.281,
+        0.923,
+        0.033
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 47,
+      "chapter": 6,
+      "start": 205.5,
+      "end": 209.25
+    },
+    {
+      "id": "roof",
+      "camera": "bird/10/1.476",
+      "length": 5,
+      "mid": 1296,
+      "pace": 0.86,
+      "hours": 18.783,
+      "move": null,
+      "sky": "clear",
+      "fx": 25.141,
+      "n": 48,
+      "chapter": 7,
+      "start": 209.25,
+      "end": 214.25
+    },
+    {
+      "id": "village",
+      "camera": "eye",
+      "length": 5.75,
+      "mid": 1392,
+      "pace": 0.89,
+      "hours": [
+        18.867,
+        19.453
+      ],
+      "move": [
+        -2.263,
+        -1.818,
+        0.938,
+        0.018
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 49,
+      "chapter": 7,
+      "start": 214.25,
+      "end": 220
+    },
+    {
+      "id": "cat",
+      "camera": "alongside",
+      "length": 4.75,
+      "mid": 1455.168,
+      "pace": 0.864,
+      "hours": 19.532,
+      "move": [
+        -2.133,
+        1.318,
+        1.035,
+        0.023
+      ],
+      "sky": "clear",
+      "fx": 4.177,
+      "n": 50,
+      "chapter": 7,
+      "start": 220,
+      "end": 224.75
+    },
+    {
+      "id": "windows",
+      "camera": "street",
+      "length": 7,
+      "mid": 1487,
+      "pace": 0.816,
+      "hours": [
+        19.664,
+        21.649
+      ],
+      "move": [
+        -9.861,
+        3.188,
+        1.183,
+        -0.034,
+        0.108
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 51,
+      "chapter": 7,
+      "start": 224.75,
+      "end": 231.75
+    },
+    {
+      "id": "close",
+      "camera": "bank",
+      "length": 6.25,
+      "mid": 1659,
+      "pace": 0.816,
+      "hours": 21.742,
+      "move": [
+        0,
+        0,
+        1.088,
+        -0.019,
+        0.069
+      ],
+      "sky": "clear",
+      "fx": null,
+      "n": 52,
+      "chapter": 7,
+      "start": 231.75,
+      "end": 238
+    }
+  ],
+  "size": [
+    960,
+    540
+  ],
+  "detail": 1.0,
+  "board": false,
+  "fps": 24,
+  "at": null
+}

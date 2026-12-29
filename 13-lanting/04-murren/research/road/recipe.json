@@ -1,0 +1,66 @@
+{
+  "format": "lanting.art/1",
+  "version": "1.0.0",
+  "scene": "murren",
+  "view": "lane",
+  "build": "01ce8c2d203a7e82aefc258b1a7636bf9ed19def0d2ed943831fbc84dfd75b15",
+  "size": [
+    768,
+    480
+  ],
+  "camera": {
+    "x": -6.28,
+    "y": 2.65,
+    "z": 1.52,
+    "yaw": -144,
+    "alt": 32,
+    "span": 4.54,
+    "lens": 0,
+    "focus": 0
+  },
+  "time": 3.25,
+  "roi": [
+    0.125,
+    0.716,
+    0.18,
+    0.063
+  ],
+  "baseline": {
+    "treeScale": 1,
+    "crownScale": 1,
+    "leafDetail": 1,
+    "meadowHeight": 1,
+    "eaveDepth": 1,
+    "roadValue": 1,
+    "foliageValue": 1,
+    "sun": 0.51,
+    "lampGain": 1,
+    "chromaGain": 1,
+    "bloomGain": 1,
+    "aperture": 0.72,
+    "toneSteps": 27,
+    "grainGain": 1,
+    "wind": 0.98,
+    "flow": 1
+  },
+  "candidate": {
+    "treeScale": 1,
+    "crownScale": 1,
+    "leafDetail": 1,
+    "meadowHeight": 1,
+    "eaveDepth": 1,
+    "roadValue": 0.75,
+    "foliageValue": 1,
+    "sun": 0.51,
+    "lampGain": 1,
+    "chromaGain": 1,
+    "bloomGain": 1,
+    "aperture": 0.72,
+    "toneSteps": 27,
+    "grainGain": 1,
+    "wind": 0.98,
+    "flow": 1
+  },
+  "feedback": "实验假设是路标前的亮路面抢眼。固定暖窗和灯，压低路面固有色，复查猫脚下的阴影。",
+  "decision": "pending"
+}

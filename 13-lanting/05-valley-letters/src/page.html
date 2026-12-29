@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#213733">
+<title>岚汀 · 山谷来信</title>
+<meta name="description" content="跟随一封信，乘吊厢和小火车从劳特布龙嫩去米伦。可以自由漫游、换座、造景和收下这一天的明信片。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23213c35'/%3E%3Cpath d='M4 25 14 7l10 18zM18 14l4-5 7 16h-6' stroke='%23ffedbf' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<style>/*STYLE*/
+</style>
+</head>
+<body>
+<main id="world">
+  <canvas id="land" tabindex="0" aria-label="岚汀 · 山谷来信。拖动环看，滚轮缩放，双击移近，按问号查看操作。"></canvas>
+  <div id="curtain" hidden></div>
+  <div id="hud" data-mode="free" hidden>
+    <div class="shade top"></div>
+    <div class="shade foot"></div>
+    <header>
+      <button id="brand" class="wordmark" data-act="home" title="回到桥上" aria-label="山谷来信 · 回到桥上">
+        <span id="stamp"></span><span class="titles"><strong>山谷来信</strong><small>岚汀 <i></i> LANTING</small></span>
+      </button>
+      <button id="exit" data-act="exit" class="glass" hidden><span data-i="close"></span><span id="exitText">留在这里</span></button>
+      <nav id="tools" aria-label="光影和工具">
+        <button data-act="sky" title="天色、天气与季节" id="weather"><span id="skyIcon"></span><time id="clock"></time></button>
+        <button data-act="sound" id="sound" title="开启环境声" aria-label="开启环境声" aria-pressed="false" data-i="mute"></button>
+        <button data-act="photo" id="shutter" title="留影（P）" aria-label="留影" data-i="camera"></button>
+        <button data-act="more" id="more" title="造景、画质和帮助" aria-label="更多工具" data-i="menu"></button>
+      </nav>
+    </header>
+    <div id="spot" class="corner bottom">
+      <button data-act="places" class="location" title="沿途停留点（M）">
+        <span data-i="route"></span>
+        <span class="titles"><strong id="placeName">劳特布龙嫩</strong><small id="local">Lauterbrunnen</small></span>
+        <span data-i="up"></span>
+      </button>
+      <div id="angles">
+        <button data-act="view-" data-i="left" aria-label="上一个视角" title="上一个视角（[）"></button>
+        <button data-act="view+" data-i="right" aria-label="下一个视角" title="下一个视角（]）"></button>
+      </div>
+    </div>
+    <nav class="corner bottom" id="journey" aria-label="旅程">
+      <button data-act="letters" title="打开信笺"><span data-i="envelope"></span><span>信笺</span></button>
+      <button data-act="tickets" title="搭乘吊厢与列车"><span data-i="train"></span><span>搭乘</span></button>
+      <button data-act="start" class="primary" id="start"><span data-i="play"></span><span id="startText">随信上山</span></button>
+    </nav>
+    <section id="transport" aria-label="播放控制" class="bottom" hidden>
+      <div class="trackTitle">
+        <button id="announce" data-act="index"><span id="trackMark"></span><span id="trackName"></span><span data-i="up"></span></button>
+        <span id="nextStation"></span>
+        <button data-act="seat" id="changeSeat"><span data-i="seat"></span><span id="seatName"></span><span data-i="up"></span></button>
+      </div>
+      <div id="times">
+        <div class="controls">
+          <button data-act="prev" data-i="prev" aria-label="上一章或重新出发" title="上一章或重新出发"></button>
+          <button data-act="pause" data-i="pause" id="pause" aria-label="暂停" title="暂停（空格）"></button>
+          <button data-act="next" data-i="next" aria-label="下一章或下一站" title="下一章或下一站"></button>
+        </div>
+        <div id="progress"><input id="scrub" type="range" aria-label="旅程进度" min="0" max="10000" value="0"><div id="lines"></div></div>
+        <span id="timecode"></span>
+        <button data-act="speed" id="speed" title="调整速度" aria-label="调整速度">1×</button>
+      </div>
+    </section>
+    <section id="work" class="bottom glass" hidden aria-label="造景与留影"></section>
+    <section id="pop" class="glass" hidden aria-labelledby="popTitle">
+      <div class="heading"><h2 id="popTitle"></h2><button id="x" data-act="close" data-i="close" aria-label="收起"></button></div>
+      <div id="pane"></div>
+    </section>
+    <button hidden id="still" data-act="pause" class="glass" aria-label="继续" title="时间已暂停，点击继续" data-i="play"></button>
+  </div>
+  <div id="slug" hidden></div>
+  <span id="sight" hidden></span>
+  <div id="toast" role="status" hidden></div>
+  <input type="file" accept=".json,application/json" id="loadPlan" hidden>
+  <section id="mail" hidden></section>
+</main>
+<div id="loading">
+  <svg viewBox="0 0 332 134" fill="none" stroke="currentColor" stroke-width="1.34" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path opacity=".6" d="m24 105 17-13 9-2 23-23 12 8 6-1 12 11 32-32 8-2 29-31 6 7 4 10 9 4 15 18 4-1 7 12 12-12 21 17 8-6 18 19 8 1 20 15"/>
+    <path opacity=".7" d="m143 51 7-3 6 3 6-10 5 3 6-15 5 12 5-2 5 11 6-1 10 10m-104 30 5-3 7 1 18-9 13 5 15 12 8-1 17 12 17 3 23-6"/>
+    <circle cx="107" cy="37" r="11" fill="#f6c58c" stroke="none"/>
+    <path d="M57 117 276 49m-7-1 12-4m-3 3 10 57m-10-57-4 57m2-22 10 13-11 3 10-17-8-10 5-6m-8 39h17"/>
+    <g id="liftInk" transform="translate(165 83.5)">
+      <path d="m-7 0 13-4M0-2v13m-10 0h20l2 6-2 8h-20l-2-8zM-11 20h22m-15-9v9m8-9v9"/>
+    </g>
+  </svg>
+  <strong>山谷来信</strong>
+  <p id="loadingText" role="status">正在展开山谷</p>
+  <noscript>请打开 JavaScript 后重试。</noscript>
+</div>
+<script>/*SCENE*/</script>
+</body>
+</html>

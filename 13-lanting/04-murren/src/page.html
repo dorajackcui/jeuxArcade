@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#424e53">
+  <title>米伦 · Mürren</title>
+  <link rel="icon" href="data:,">
+  <style>/*STYLE*/</style>
+</head>
+<body>
+  <canvas aria-label="米伦三维街区。拖动环绕，滚轮缩放，右键拖动平移，双击对焦。按问号查看键盘操作。"></canvas>
+  <div id="loading">米 伦</div>
+  <div id="hud" hidden>
+    <header>
+      <div class="name">
+        <svg class="seal" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 26L15 7 26 26 4 26M20 15L24 10 33 26H26M11 14L14 16 16 13 20 16M13 29H24"/>
+        </svg>
+        <h1>米伦</h1><span class="latin">MÜRREN</span>
+      </div>
+      <div class="pair glass" role="group" aria-label="取景"><button data-view="1">雪峰</button><button data-view="2">村心</button><button data-view="0">全景</button></div>
+      <div class="tools glass">
+        <button id="photo" data-icon="camera" title="保存无界面图片（P）"></button>
+        <button data-open="settings" data-icon="adjust" title="光影与环境"></button>
+        <button data-open="help" data-icon="help" title="操作说明（?）"></button>
+      </div>
+    </header>
+    <div id="tip" role="status"></div>
+    <section class="popup glass" id="settings" hidden>
+      <div class="title"><h2>光影与环境</h2><button data-close data-icon="x" title="关闭"></button></div>
+      <div id="sliders"></div>
+      <div class="sky">
+        <button id="daylight" class="text">夏日</button>
+        <button id="twilight" class="text">暮色</button>
+        <button id="defaults" class="text">恢复默认</button>
+      </div>
+    </section>
+    <section class="popup glass" id="help" hidden>
+      <div class="title"><h2>漫游指南</h2><button data-close data-icon="x" title="关闭"></button></div>
+      <dl>
+        <dt>环绕与俯仰</dt><dd>拖动 · 方向键</dd>
+        <dt>缩放</dt><dd>滚轮 · 双指捏合 · ＋ / －</dd>
+        <dt>平移</dt><dd>右键拖动 · 双指拖动</dd>
+        <dt>移近并对焦</dt><dd>双击或轻点两次</dd>
+        <dt>全景 / 取景</dt><dd>0 / 1 – 6</dd>
+        <dt>夏日与暮色</dt><dd>D</dd>
+        <dt>时间暂停</dt><dd>空格</dd>
+        <dt>隐藏工具</dt><dd>H · 按 Esc 恢复</dd>
+      </dl>
+      <p>按 1 看少女峰群，按 2 俯瞰教堂。打开「造景」，选好物件后轻点草地栽种。可移除已有的植被和街灯，改动保存在当前浏览器。</p><p>地形与测绘建筑 ©swisstopo · 道路 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · 雪峰 Copernicus DEM GLO-30。街区按比例取景，边界为艺术裁切。</p>
+      <button id="hide" class="text">隐藏工具栏</button>
+    </section>
+    <div class="sources">©swisstopo　·　© OpenStreetMap contributors　·　Copernicus DEM</div>
+    <footer>
+      <section id="views" class="popup glass" hidden>
+        <div class="title"><h2>取景</h2><button data-close data-icon="x" title="关闭"></button></div>
+        <div class="options">
+          <button data-view="1"><small>01</small>雪峰</button>
+          <button data-view="2"><small>02</small>村心</button>
+          <button data-view="3"><small>03</small>教堂</button>
+          <button data-view="4"><small>04</small>旅馆</button>
+          <button data-view="5"><small>05</small>木屋</button>
+          <button data-view="6"><small>06</small>路标</button>
+        </div>
+      </section>
+      <section id="edit" class="popup glass" hidden>
+        <div class="title"><h2>造景</h2><span id="counter"></span><button data-close data-icon="x" title="完成"></button></div>
+        <div class="options">
+          <button data-item="pine">冷杉</button>
+          <button data-item="maple">青枫</button>
+          <button data-item="sakura">樱树</button>
+          <button data-item="bush">灌木</button>
+          <button data-item="lantern">街灯</button>
+          <button data-item="erase">移除</button>
+        </div>
+        <div class="editFoot"><span id="advice">点击草地放置</span><button class="text" id="undo">撤销</button><button class="text" id="clear">复原</button></div>
+      </section>
+      <nav class="glass" aria-label="场景工具">
+        <button id="home" data-icon="home" title="回到全景（0）"></button>
+        <button id="out" data-icon="minus" title="缩小（－）"></button>
+        <button id="in" data-icon="plus" title="放大（＋）"></button>
+        <i></i>
+        <button data-open="views" data-icon="view" title="取景（1 – 6）"><span>取景</span></button>
+        <button id="orbit" data-icon="orbit" title="自动环绕（R）" aria-pressed="false"></button>
+        <button id="time" data-icon="pause" title="暂停时间（空格）" aria-pressed="false"></button>
+        <i></i>
+        <button data-open="edit" class="accent" data-icon="tree" title="造景"><span>造景</span></button>
+      </nav>
+    </footer>
+  </div>
+  <button id="restore" class="glass" hidden data-icon="view" title="恢复工具（H）"></button>
+  <script>/*SCENE*/</script>
+</body>
+</html>

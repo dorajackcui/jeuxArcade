@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>岚汀 · 从暮色庭院到瑞士山谷</title>
+<meta name="description" content="五个可绕看的三维场景，一套关于造型、比例、光色和运动的风格迁移实验。">
+<style>
+:root{--night:#102621;--cream:#faf5de;--gold:#f1cb8b;--soft:#b6c6b9;--ink:#19332c;--paper:#f3eddd;--rule:#ced0ba;--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
+*{box-sizing:border-box}
+body,figure,h1,h2,h3,p{margin:0}
+body{background:var(--night);color:var(--cream);font:16px/1.8 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.02em}
+a{color:inherit;text-decoration:none}
+button{color:inherit;font:inherit;background:none;border:0;padding:0;cursor:pointer;letter-spacing:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d8924c;outline-offset:4px}
+.wrap{width:min(1160px,90%);margin:auto}
+header,.brand,nav,.links,footer,.compare-tools,.studytop,.marker{display:flex;align-items:center}
+header,footer,.compare-tools,.studytop{justify-content:space-between;gap:18px}
+header{height:98px}
+.brand{gap:14px;font-family:var(--serif)}
+.brand svg{height:35px;color:var(--gold)}
+h1{font-size:31px;letter-spacing:.2em;font-weight:600;line-height:1.1}
+.brand small{padding-left:20px;border-left:1px solid #50665a;color:var(--soft);font-size:14px;letter-spacing:.2em}
+nav,.links{gap:26px;font-size:14px}
+nav a,.links a:not(.primary),footer a,.extra{border-bottom:1px solid transparent}
+nav a:hover,.links a:not(.primary):hover,footer a:hover,.extra:hover{border-color:currentColor}
+.hero,.experiment,.journey{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(290px,1fr);align-items:center;gap:clamp(28px,4vw,64px)}
+.landscape,.split{position:relative;display:block;overflow:hidden;isolation:isolate}
+.landscape{aspect-ratio:1.56;background:#1f3831}
+img,video{display:block;width:100%}
+.landscape img,.thumb img{height:100%;object-fit:cover}
+.landscape img{object-position:center 44%}
+.marker{color:var(--gold);font-size:13px;letter-spacing:.14em;gap:14px;font-variant-numeric:tabular-nums}
+.marker::before{content:"";height:1px;width:35px;background:currentColor}
+h2,h3{font-family:var(--serif);font-weight:600;line-height:1.38}
+h2{font-size:clamp(37px,4vw,53px);letter-spacing:.1em;margin:16px 0}
+.copy{color:var(--soft);line-height:2;max-width:29em;text-wrap:pretty}
+.links{gap:22px;margin-top:24px;flex-wrap:wrap;row-gap:12px}
+.primary{display:inline-flex;align-items:center;gap:18px;padding:10px 20px;color:#18291f;background:var(--gold);font-weight:550}
+.primary::after{content:"↗";font:18px/1 system-ui}
+.primary:hover{background:#ffdfae}
+.extra{display:inline-block;margin-top:20px;font-size:13px;color:var(--gold)}
+#chapters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin:28px 0 58px}
+.thumb{text-align:left;border-top:2px solid transparent;padding-top:9px;color:var(--soft)}
+.thumb img{aspect-ratio:2.36;height:auto;opacity:.65}
+.thumb span{display:flex;gap:12px;align-items:baseline;margin-top:9px;font-size:15px}
+.thumb b{font:italic 16px Georgia,serif;color:var(--gold)}
+.thumb[aria-pressed=true],.thumb:hover{border-color:var(--gold);color:var(--cream)}
+.thumb[aria-pressed=true] img,.thumb:hover img{opacity:1}
+#study{background:var(--paper);color:var(--ink);padding:65px 0 68px}
+#study .marker{color:#86542c}
+.studytop{align-items:end}
+.studytop h2,.journey h2{font-size:clamp(28px,3vw,39px);margin:9px 0 0;letter-spacing:.04em}
+.studytop a{font-size:15px;border-bottom:1px solid #779384;margin-bottom:6px}
+#tabs{display:flex;gap:34px;border-bottom:1px solid var(--rule);margin:23px 0 30px}
+#tabs button{color:#607164;font-size:15px;padding:8px 0 10px;border-bottom:2px solid transparent}
+#tabs button[aria-pressed=true],#tabs button:hover{color:var(--ink);border-color:var(--ink)}
+.split{--pos:50%;aspect-ratio:1.6;background:#3b4f42;--line:#ffedbf}
+.split img{position:absolute;inset:0;height:100%}
+#before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+#splitter{position:absolute;margin:0;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.split:focus-within{outline:3px solid #9c5c23;outline-offset:4px}
+.cut{position:absolute;left:var(--pos);top:0;height:100%;width:2px;background:var(--line);pointer-events:none;transform:translateX(-1px)}
+.cut::after{content:"‹ ›";font:22px/30px system-ui;color:var(--ink);width:34px;height:34px;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;background:var(--line);border-radius:50%;box-shadow:0 1px 10px #0004}
+#box{position:absolute;border:1.5px solid #ffd478;box-shadow:0 0 0 1px #202217af;pointer-events:none}
+.compare-tools{font-size:13px;line-height:1.4;margin-top:15px;gap:7px;flex-wrap:wrap}
+.compare-tools button,.compare-tools label{padding:5px 0;cursor:pointer}
+.compare-tools button{font-variant-numeric:tabular-nums;border-bottom:1px solid #93a797}
+.compare-tools label{display:flex;align-items:center;gap:7px}
+#boxes{margin:0;accent-color:var(--ink);height:15px;width:15px}
+h3{font-size:clamp(23px,2.1vw,30px);margin-bottom:14px;letter-spacing:.03em}
+#interpret{line-height:1.95;color:#44584e;font-size:15px}
+.facts{border-block:1px solid var(--rule);margin-top:22px;padding:15px 0;display:grid;gap:7px}
+.facts p{display:flex;align-items:baseline;gap:6px;justify-content:space-between;font-size:14px;color:#546357}
+.facts strong{font:21px/1.3 Georgia,serif;color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
+.detail small{display:block;color:#59685c;font-size:13px;margin-top:14px}
+.detail .links{margin-top:12px;color:#824923}
+.journey{padding:66px 0}
+.journey h2{margin-bottom:20px}
+.journey video{aspect-ratio:16/9;background:#091715}
+footer{padding:23px 0 35px;border-top:1px solid #384e43;font-size:14px;color:var(--soft);flex-wrap:wrap}
+@media(max-width:940px){
+  .wrap{width:92%} .hero,.experiment,.journey{gap:25px;grid-template-columns:1.5fr 1fr}
+  .links{gap:13px;margin-top:16px}.copy{font-size:15px;line-height:1.8}
+  #chapters{gap:12px}.thumb span{gap:6px}.facts strong{font-size:18px}
+  .facts p{font-size:13px}#tabs{gap:23px}
+}
+@media(max-width:760px){
+  .wrap{width:90%}header{height:75px}nav{gap:15px;font-size:13px}
+  .brand{gap:9px}.brand svg{height:26px}h1{font-size:25px;letter-spacing:.1em}
+  .brand small,nav .note{display:none}
+  .hero,.experiment,.journey{grid-template-columns:1fr;gap:20px}
+  .landscape{aspect-ratio:1.6}
+  .marker{font-size:12px}h2{margin:7px 0 10px;font-size:34px}
+  .copy{max-width:none}.links{gap:19px}.primary{padding:9px 17px}
+  .extra{margin-top:13px}
+  #chapters{gap:7px;margin:22px 0 33px}.thumb{padding-top:6px;text-align:center}
+  .thumb span{display:block;font-size:13px;letter-spacing:0;margin-top:5px}.thumb b{display:none}
+  .thumb img{aspect-ratio:1.2}
+  #study{padding:36px 0 40px}.studytop{display:block}.studytop a{display:inline-block;font-size:13px;margin:14px 0 0}
+  #tabs{gap:0;justify-content:space-between;margin:16px 0 20px}#tabs button{font-size:13px;letter-spacing:0}
+  .facts{margin-top:14px;padding:11px 0}.facts strong{font-size:20px}.experiment{gap:25px}
+  .journey{padding:35px 0}footer{font-size:13px;gap:10px}
+}
+@media(max-width:365px){
+  nav{gap:10px;font-size:12px}header{gap:5px}.thumb span,#tabs button,.compare-tools{font-size:12px}
+  #chapters{gap:4px}.links{gap:12px}.primary{padding:9px 13px;gap:10px}.marker{letter-spacing:.08em}
+}
+</style>
+</head>
+<body id="top">
+<header class="wrap">
+  <div class="brand">
+    <svg aria-hidden="true" viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M1 23 15 9 25 19 34 7 47 23M12 23 25 11 37 23M19 23v-5h12v5M2 27h31m5 0h8M9 32h9m4 0h19M16 37h13"/><circle cx="23" cy="4" r="3.4" stroke="none" fill="currentColor"/>
+    </svg>
+    <h1>岚汀</h1><small>五景图录</small>
+  </div>
+  <nav aria-label="系列导览"><a href="#study">风格对照</a><a href="#walk">一镜上山</a><a class="note" href="README.md">实验手记</a><a href="lab.html">校样台 ↗</a></nav>
+</header>
+<main>
+<section class="wrap" aria-label="五个三维场景">
+  <div class="hero">
+    <a class="landscape" href="01-niwa/index.html" id="cover"><img id="heroImg" src="01-niwa/preview.webp" alt="层层山门和长屋，瀑布流下岩壁"></a>
+    <div aria-live="polite">
+      <p class="marker" id="chapterLine"></p>
+      <h2 id="name">暮色庭院</h2>
+      <p class="copy" id="caption"></p>
+      <div class="links"><a class="primary" id="play" href="01-niwa/index.html">进入场景</a><a id="compare" href="01-niwa/iterations.webp"></a><a id="movie" href="01-niwa/orbit.mp4">看短片</a></div>
+      <a class="extra" href="#study">往下看风格迁移实验　↓</a>
+    </div>
+  </div>
+  <div id="chapters" role="group" aria-label="选择章节"></div>
+  <noscript><a href="README.md">阅读五景手记，打开各章独立场景</a></noscript>
+</section>
+<section id="study" aria-labelledby="studyTitle">
+  <div class="wrap">
+    <div class="studytop">
+      <div><p class="marker">风格迁移手记　/　单项实验</p><h2 id="studyTitle">一次只改一件事</h2></div>
+      <a href="lab.html">去校样台试自己的数值 ↗</a>
+    </div>
+    <div id="tabs" role="group" aria-label="选择实验"></div>
+    <div class="experiment">
+      <figure>
+        <div class="split" id="split">
+          <img id="after" alt="B 修改后"><img id="before" alt="A 基准">
+          <span id="box"></span><span class="cut"></span>
+          <input id="splitter" type="range" min="0" max="100" value="50" aria-label="左右拖动分界线查看 A 和 B">
+        </div>
+        <figcaption class="compare-tools">
+          <button id="showA" type="button"></button>
+          <button id="both" type="button">居中对比</button>
+          <button id="showB" type="button"></button>
+          <label><input type="checkbox" id="boxes" checked>标出选区</label>
+        </figcaption>
+      </figure>
+      <div class="detail" aria-live="polite">
+        <h3 id="question"></h3><p id="interpret"></p>
+        <div class="facts">
+          <p>亮度中位数<strong id="brightness"></strong></p>
+          <p><span id="metric"></span><strong id="percentage"></strong></p>
+        </div>
+        <small id="setup"></small>
+        <div class="links"><a id="recipe">实验配方 ↗</a><a id="report">测量报告 ↗</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="journey wrap" id="walk" aria-labelledby="walkTitle">
+  <video controls preload="none" playsinline poster="studies/arrival-after.png" src="05-valley-letters/traverse.mp4" aria-label="从谷底钟楼到米伦村心的等比例俯瞰录像"></video>
+  <div>
+    <p class="marker">长镜头　/　03′36″</p>
+    <h2 id="walkTitle">一镜上山</h2>
+    <p class="copy">把米伦村心装进画框，固定这一把尺子，沿邮路走过八个地方。到 3 分 20 秒，看看第一间木屋是怎么从左下角走进画面的。</p>
+    <div class="links"><a class="primary" href="05-valley-letters/traverse.html">接手镜头</a><a href="05-valley-letters/docs/traverse.md">路线与复拍 ↗</a></div>
+  </div>
+</section>
+</main>
+<footer class="wrap"><a href="../index.html">← Jeux Arcade</a><a href="README.md">五景手记</a><a href="../.agents/skills/lanting-art/SKILL.md">美术 Skill</a><a href="#top">回到图录 ↑</a></footer>
+<script type="application/json" id="scenes">
+[
+  {"name":"暮色庭院","path":"01-niwa","cover":"preview.webp","alt":"灯楼、山门和长屋，瀑布从岩壁落下","study":"建立基准","caption":"从山门的灯光开始。拖动小岛绕到背面，看看水从哪一级台地流下来，再顺着桥找一只回家的白猫。","compare":"iterations.webp","label":"两版对照","movie":"orbit.mp4"},
+  {"name":"风驿","path":"02-windpost","cover":"grassland.png","alt":"机械腿驮着木瓦邮局，走过开花的草坡","study":"造型与运动","caption":"邮局走过草原，路边的红绸木标留在原地。按 F 把镜头停在路边，按 V 只换楼群，比较陡坡屋顶和浅檐纸窗。","compare":"validation.html","label":"建筑对照","movie":"grassland.mp4"},
+  {"name":"穗町","path":"03-summer-crossing","cover":"preview.png","alt":"穗町三间店前的稻田与岔路","study":"从平面到立体","caption":"一块黄牌、一道斜路、三间高低不同的店。按 1 从田埂上看，再按 2 升到街口上空。转到屋后，去找原画之外的水车。","compare":"compare.html","label":"三轮修改","movie":"summer.mp4"},
+  {"name":"米伦","path":"04-murren","cover":"preview.png","alt":"米伦的木屋、教堂与阿尔卑斯雪峰","study":"保留地方特征","caption":"瑞士的木屋有小窗、百叶和花箱。按 6 找到路标下的猫，用它和门洞比一比，再按 2 看屋顶之间留了多少草坡。","compare":"compare.html","label":"航拍配准","movie":"murren.mp4"},
+  {"name":"山谷来信","path":"05-valley-letters","cover":"preview.png","alt":"桥头的教堂尖顶、崖壁和白瀑","study":"连续的世界","caption":"从桥头看见第一座钟楼，跟着邮袋上山。山林换乘站、铁路和米伦村心都在同一片地形上。也可以搭车，或在喜欢的转弯处留下。","compare":"compare.html","label":"美术对照","movie":"preview.mp4"}
+]
+</script>
+<script type="application/json" id="cases">
+[
+  {"name":"穗町 · 路面","scene":"suimachi","view":"street","parameter":"roadValue","variable":"路面明度","values":[1,0.75],"roi":[0.582,0.77,0.095,0.108],"y":[79.91,62.91],"metric":"bright_pct","pct":[0.36,0.36],"recipe":"../.agents/skills/lanting-art/examples/road.json","report":"../.agents/skills/lanting-art/examples/road.report.json","images":["studies/road-suimachi-A.png","studies/road-suimachi-B.png"],"title":"路暗了，黄牌还醒目吗？","text":"把分界线拖过右下角的路。路面整体暗了一截，高亮像素的比例却几乎没变。再看一眼黄牌和纸窗，判断它们跟周围的关系。"},
+  {"name":"米伦 · 路面","scene":"murren","view":"lane","parameter":"roadValue","variable":"路面明度","values":[1,0.75],"roi":[0.125,0.716,0.18,0.063],"y":[190.40,132.88],"metric":"bright_pct","pct":[95.82,9.14],"recipe":"04-murren/research/road/recipe.json","report":"04-murren/research/road/report.json","images":["04-murren/research/road/A.png","04-murren/research/road/B.png"],"title":"灯下的那块亮斑呢？","text":"同样降低四分之一，路标左下方的灯光也跟着退去，猫脚边少了一块亮色。米伦发布版保留 A，给回家的路留一盏灯。"},
+  {"name":"山谷 · 路面","scene":"valley","view":"street","parameter":"roadValue","variable":"路面明度","values":[1,0.75],"roi":[0.465,0.248,0.041,0.121],"y":[137.62,113.05],"metric":"bright_pct","pct":[13.72,2.97],"recipe":"05-valley-letters/docs/checks/road.json","report":"05-valley-letters/docs/checks/road-study.json","images":["studies/road-valley-A.png","studies/road-valley-B.png"],"title":"拉远后，还能认出这条路吗？","text":"同一个村心，从山谷的俯瞰机位看。移动分界线，沿着屋顶之间的小径走一遍。先看能否认出路的去向，再看它有没有盖过窗光。"},
+  {"name":"庭院 · 散叶","scene":"niwa","view":"hill","parameter":"leafDetail","variable":"散叶密度","values":[1,0.38],"roi":[0.12,0.16,0.33,0.32],"y":[80.35,80.06],"metric":"edge_pct","pct":[15.56,14.27],"recipe":"../.agents/skills/lanting-art/examples/leaf.json","report":"../.agents/skills/lanting-art/examples/leaf.report.json","images":["studies/leaf-niwa-A.png","studies/leaf-niwa-B.png"],"title":"树冠的边缘太碎了吗？","text":"保留树干与大团树冠，只减少外围散叶。左上选区的亮度几乎没动。关掉选框，看看树梢的轮廓是否仍有足够的起伏。"}
+]
+</script>
+<script>
+const $=id=>document.getElementById(id);
+const scenes=JSON.parse($('scenes').textContent), cases=JSON.parse($('cases').textContent);
+function choices(id,items,render,select,initial=0){
+  const group=$(id);
+  const choose=i=>{
+    Array.from(group.children).forEach((el,n)=>el.setAttribute('aria-pressed',String(i===n)));
+    select(items[i],i);
+  };
+  items.forEach((item,i)=>{
+    const b=document.createElement('button');
+    b.type='button'; b.onclick=()=>choose(i);
+    render(b,item,i);group.append(b);
+  });
+  choose(initial);
+}
+const number=i=>'0'+(i+1);
+choices('chapters',scenes,(b,s,i)=>{
+  b.className='thumb';
+  const thumb=new Image(), title=document.createElement('span'), n=document.createElement('b');
+  thumb.src=s.path+'/'+s.cover; thumb.alt='';
+  n.textContent=number(i);title.append(n,s.name);b.append(thumb,title);
+},(s,i)=>{
+  $('heroImg').src=s.path+'/'+s.cover; $('heroImg').alt=s.alt;
+  $('chapterLine').textContent=number(i)+'  /  05　'+s.study;
+  $('name').textContent=s.name; $('caption').textContent=s.caption;
+  $('cover').href=$('play').href=s.path+'/index.html';
+  $('compare').href=s.path+'/'+s.compare; $('compare').textContent=s.label;
+  $('movie').href=s.path+'/'+s.movie;
+});
+function split(value){
+  $('splitter').value=value;
+  $('splitter').setAttribute('aria-valuetext','A 占 '+value+'%，B 占 '+(100-value)+'%');
+  $('split').style.setProperty('--pos',value+'%');
+}
+$('splitter').oninput=e=>split(Number(e.target.value));
+$('boxes').onchange=e=>$('box').hidden=!e.target.checked;
+$('showA').onclick=()=>split(100); $('showB').onclick=()=>split(0); $('both').onclick=()=>split(50);
+const fmt=(v,suffix='')=>v.map(n=>n.toFixed(2)+suffix).join(' → ');
+choices('tabs',cases,(b,c)=>b.textContent=c.name,c=>{
+  $('before').src=c.images[0]; $('after').src=c.images[1];
+  $('before').alt=c.name+' A 基准'; $('after').alt=c.name+' B 试调';
+  ['left','top','width','height'].forEach((key,i)=>$('box').style[key]=(c.roi[i]*100)+'%');
+  $('showA').textContent='A　'+c.values[0].toFixed(2); $('showB').textContent='B　'+c.values[1].toFixed(2);
+  $('question').textContent=c.title; $('interpret').textContent=c.text;
+  $('brightness').textContent=fmt(c.y); $('percentage').textContent=fmt(c.pct,'%');
+  $('metric').textContent=c.metric==='bright_pct'?'高亮占比':'边缘占比';
+  $('setup').textContent='只调'+c.variable+'　·　选区读数　·　3.25 秒';
+  $('recipe').href=c.recipe; $('report').href=c.report;
+  split(50);
+},1);
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name":"jeuxarcade-kiriniwa",
+  "private": true,
+  "type": "module",
+  "scripts": { "build":"node tools/build.mjs", "test":"node tools/check.mjs" },
+  "dependencies":{"three":"0.184.0"},
+  "devDependencies":{"esbuild":"0.27.3"}
+}

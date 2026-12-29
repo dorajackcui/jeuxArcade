@@ -1,0 +1,11 @@
+
+> test
+> node tools/check.mjs && node tests/player.mjs && node tools/proof.mjs --check
+
+{"stations":{"chainage":4268.5223709,"passing":149.9149654,"bridges":5,"couplingError":0.00001,"driveBogieError":0,"overheadHeightError":0,"panDrift":0.040079,"grade":0.0511294,"sweptRadius":1.8923516,"groundExcess":-0.4498407,"platformStep":0.0444225}}
+{"timetableChecks":{"bothTrainsAtWinteregg":58,"maxSpeed":7.9406199,"passingSamples":1008,"passingCentres":3.3915357,"seekError":0,"cargoHandover":0}}
+{"fit":{"walkChecks":37443,"carrierPickup":0,"arrivalAtInn":0,"stationChecks":17388,"minimumLiftClearance":0.7604184,"rollerMaxError":0.0025731,"pylonHits":0,"houseClusters":898,"treeCount":63903,"thermalSamples":62900,"birdClearance":10.2010806,"wireClearance":86.8642961,"flockSeparation":3.6233791,"pastureSetback":4.0908714,"cinemaViews":23060,"views":61}}
+{"examined":129,"runs":7740,"warnings":[]}
+Vehicle boarding, half-hour changes, rain and cutaways OK
+40 moving seats restored, camera links, film, calendar and invalid inputs OK
+16 registered art views

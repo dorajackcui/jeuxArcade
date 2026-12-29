@@ -1,6 +1,8 @@
 .DS_Store
 .playwright-mcp/
 node_modules/
+__pycache__/
+*.py[cod]
 playwright-report/
 test-results/
 .env

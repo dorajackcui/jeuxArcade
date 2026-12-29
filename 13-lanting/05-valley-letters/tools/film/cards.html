@@ -1,0 +1,40 @@
+<!doctype html><html lang="zh">
+<meta charset="utf-8">
+<title>山谷来信 · 片头片尾</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;color:#fff4da;background:transparent;width:1920px;height:1080px;overflow:hidden}
+:root{--paper:#fff4e0;--gold:#ffda93;--tea:#142e2f;--letters:"Noto Serif CJK SC","Songti SC",serif;--latin:"Latin Modern Roman","Georgia",serif}
+section{position:absolute;inset:0}
+#opening{background:radial-gradient(ellipse 480px 347px at 282px 457px,#0e211f59,transparent)}
+.word{position:absolute;left:92px;top:365px;text-shadow:0 2px 11px #081d20c7,0 1px 2px #081d20ac;color:var(--paper)}
+.en{display:block;font:italic 32px var(--latin);letter-spacing:.5px}
+h1{font:700 82px/1.3 var(--letters);letter-spacing:20px;margin:15px 0 11px -4px}
+h2{margin:0;display:flex;align-items:center;gap:18px;font:700 23px var(--letters);letter-spacing:10px;color:#ffe1ad}
+h2::after{content:"";flex:none;display:block;width:74px;border-bottom:2px solid #ffe6acbb}
+h2 span{font:600 17px "Noto Sans",sans-serif;letter-spacing:5px;margin-left:-6px}
+#ending{display:none;background:radial-gradient(ellipse at 50% 33%,#294740,#1a3432 59%,#122928);text-align:center}
+#ending svg{width:563px;margin:92px auto 0;display:block;color:#fbe6c5}
+h3{font:700 44px var(--letters);letter-spacing:12px;margin:36px 0 0 38px;color:#fff7dc}
+em{display:block;font:italic 30px var(--latin);margin-top:17px;color:#f5dab1}
+footer{position:absolute;inset:auto 0 83px}
+small{display:block;font:400 20px/1.6 "Noto Sans",sans-serif;color:#b4c3b6;letter-spacing:.2px}
+.mark{display:flex;gap:27px;justify-content:center;align-items:center;color:#eddcb6;font:700 25px var(--letters);letter-spacing:5px;margin:0 auto 30px}
+.mark:before,.mark:after{display:block;content:"";width:60px;border-bottom:1px solid #efd8ae66}
+.post{font:400 21px/1.7 "Noto Sans",sans-serif;color:#deeadf;margin:0 auto 16px;letter-spacing:1px}
+</style>
+<section id="opening"><div class="word"><h2>岚汀<span>LANTING</span></h2><h1>山谷来信</h1><span class="en">Letters from the Valley</span></div></section>
+<section id="ending">
+  <!--ALPS-->
+  <h3>回信，明早再寄。</h3><em>I’ll post my reply in the morning.</em>
+  <footer>
+    <div class="mark">岚汀 · 山谷来信</div>
+    <div class="post">Lauterbrunnen　·　Grütschalp　·　Winteregg　·　Mürren</div>
+    <small>Three.js　·　Blender　·　MARTINI　·　Web Audio　·　FFmpeg</small>
+    <small>© swisstopo　　© OpenStreetMap contributors · ODbL 1.0 · openstreetmap.org/copyright</small>
+    <small>produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018</small>
+    <small>provided under COPERNICUS by the European Union and ESA; all rights reserved.</small>
+    <small>The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.</small>
+  </footer>
+</section>
+</html>

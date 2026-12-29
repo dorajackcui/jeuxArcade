@@ -1,0 +1,271 @@
+{
+  "method": {
+    "full": "Whole frame. Sky and other background included.",
+    "center": "Central 50% of width and height. A fixed window, not a segmentation mask.",
+    "y50": "Median display luma 0.2126R + 0.7152G + 0.0722B, 0–255.",
+    "chroma": "Mean of max(R,G,B) minus min(R,G,B), 0–255.",
+    "bright_pct": "Percentage of pixels with arithmetic RGB mean strictly above 155.",
+    "checker": "Absolute difference of the two checkerboard phase means in luma units. Only 8×8 tiles with mean luma in (32,188) and standard deviation under 4 among their sixteen 2×2 means are used. Null if no flat tiles.",
+    "high_mid": "Median per-tile ratio of within-2×2 RMS luma deviation to standard deviation of the sixteen block means plus 1e-6, over all 8×8 tiles."
+  },
+  "size": [
+    768,
+    480
+  ],
+  "reference": {
+    "poses": {
+      "home": [
+        0,
+        4.14,
+        0,
+        38,
+        27,
+        32.6
+      ],
+      "shop": [
+        3.7,
+        1.6,
+        6.43,
+        56,
+        26,
+        6.35
+      ],
+      "crop": [
+        6,
+        1.3,
+        4.2,
+        38,
+        27,
+        14
+      ]
+    },
+    "sun": 0.51,
+    "time": 3.25
+  },
+  "groups": {
+    "ref": {
+      "home": {
+        "full": {
+          "y50": 90.59719999999999,
+          "chroma": 18.25124782986111,
+          "bright_pct": 0.3534613715277778,
+          "high_mid": 1.4799807498002147,
+          "checker": 1.0094391356672574,
+          "flat_tiles": 3481
+        },
+        "center": {
+          "y50": 67.303,
+          "chroma": 24.99001736111111,
+          "bright_pct": 1.3140190972222223,
+          "high_mid": 1.062491613911305,
+          "checker": 2.684741517857276,
+          "flat_tiles": 84
+        }
+      },
+      "shop": {
+        "full": {
+          "y50": 60.2308,
+          "chroma": 27.06491427951389,
+          "bright_pct": 2.8255208333333335,
+          "high_mid": 1.0409868779982152,
+          "checker": 4.675342343250744,
+          "flat_tiles": 1866
+        },
+        "center": {
+          "y50": 51.191399999999994,
+          "chroma": 19.62248263888889,
+          "bright_pct": 5.629340277777778,
+          "high_mid": 1.1302508599974155,
+          "checker": 4.715617069723514,
+          "flat_tiles": 398
+        }
+      },
+      "crop": {
+        "full": {
+          "y50": 66.78699999999999,
+          "chroma": 27.130864800347222,
+          "bright_pct": 1.5361870659722223,
+          "high_mid": 0.9311284250292056,
+          "checker": 5.197165823287758,
+          "flat_tiles": 788
+        },
+        "center": {
+          "y50": 63.523399999999995,
+          "chroma": 27.915950520833334,
+          "bright_pct": 2.380642361111111,
+          "high_mid": 1.0063825169488996,
+          "checker": 5.836820508981848,
+          "flat_tiles": 167
+        }
+      }
+    },
+    "v1": {
+      "home": {
+        "full": {
+          "y50": 90.0946,
+          "chroma": 17.208455403645832,
+          "bright_pct": 0.14295789930555555,
+          "high_mid": 1.5070230004080265,
+          "checker": 1.087579990928809,
+          "flat_tiles": 3445
+        },
+        "center": {
+          "y50": 71.0256,
+          "chroma": 26.043012152777777,
+          "bright_pct": 0.5707465277777778,
+          "high_mid": 1.0592726020068133,
+          "checker": 4.897176382743254,
+          "flat_tiles": 113
+        }
+      },
+      "shop": {
+        "full": {
+          "y50": 55.874,
+          "chroma": 20.99525824652778,
+          "bright_pct": 1.4377170138888888,
+          "high_mid": 0.9659899011594282,
+          "checker": 4.578979377462542,
+          "flat_tiles": 1522
+        },
+        "center": {
+          "y50": 50.0,
+          "chroma": 23.539832899305555,
+          "bright_pct": 3.4613715277777777,
+          "high_mid": 0.979326105809275,
+          "checker": 4.932980980960156,
+          "flat_tiles": 302
+        }
+      },
+      "crop": {
+        "full": {
+          "y50": 71.78699999999999,
+          "chroma": 26.279443359375,
+          "bright_pct": 0.5531141493055556,
+          "high_mid": 0.9074297119728447,
+          "checker": 4.862375901507967,
+          "flat_tiles": 929
+        },
+        "center": {
+          "y50": 91.65379999999999,
+          "chroma": 36.4623046875,
+          "bright_pct": 1.23046875,
+          "high_mid": 1.1338625998828735,
+          "checker": 4.926263678010436,
+          "flat_tiles": 191
+        }
+      }
+    },
+    "v2": {
+      "home": {
+        "full": {
+          "y50": 88.4152,
+          "chroma": 17.411485460069443,
+          "bright_pct": 0.2921549479166667,
+          "high_mid": 1.4643201813354056,
+          "checker": 1.1676052699468684,
+          "flat_tiles": 3246
+        },
+        "center": {
+          "y50": 70.8668,
+          "chroma": 25.766764322916668,
+          "bright_pct": 1.0167100694444444,
+          "high_mid": 1.064379906029508,
+          "checker": 5.049531781914805,
+          "flat_tiles": 141
+        }
+      },
+      "shop": {
+        "full": {
+          "y50": 55.2992,
+          "chroma": 22.33806694878472,
+          "bright_pct": 2.4283854166666665,
+          "high_mid": 0.9469287318210614,
+          "checker": 4.671868304977146,
+          "flat_tiles": 1587
+        },
+        "center": {
+          "y50": 50.1914,
+          "chroma": 25.155642361111113,
+          "bright_pct": 6.636284722222221,
+          "high_mid": 0.9998246079015487,
+          "checker": 4.876498572835054,
+          "flat_tiles": 381
+        }
+      },
+      "crop": {
+        "full": {
+          "y50": 72.17699999999999,
+          "chroma": 25.344677734375,
+          "bright_pct": 0.7744683159722222,
+          "high_mid": 0.9201132992938195,
+          "checker": 4.976516451219759,
+          "flat_tiles": 1025
+        },
+        "center": {
+          "y50": 86.5416,
+          "chroma": 33.70600043402778,
+          "bright_pct": 1.7469618055555556,
+          "high_mid": 1.123199922574205,
+          "checker": 5.430216649589049,
+          "flat_tiles": 244
+        }
+      }
+    },
+    "final": {
+      "home": {
+        "full": {
+          "y50": 87.9542,
+          "chroma": 17.226066080729165,
+          "bright_pct": 0.2880859375,
+          "high_mid": 1.4640414469653535,
+          "checker": 1.1662607613208564,
+          "flat_tiles": 3246
+        },
+        "center": {
+          "y50": 68.97840000000001,
+          "chroma": 25.027452256944443,
+          "bright_pct": 1.0004340277777777,
+          "high_mid": 1.08165446070878,
+          "checker": 4.982156205673597,
+          "flat_tiles": 141
+        }
+      },
+      "shop": {
+        "full": {
+          "y50": 54.99999999999999,
+          "chroma": 22.132272677951388,
+          "bright_pct": 2.4443901909722223,
+          "high_mid": 0.9481723783845828,
+          "checker": 4.650224514410386,
+          "flat_tiles": 1596
+        },
+        "center": {
+          "y50": 50.1914,
+          "chroma": 25.15966796875,
+          "bright_pct": 6.636284722222221,
+          "high_mid": 0.9998246079015487,
+          "checker": 4.8767630905515915,
+          "flat_tiles": 381
+        }
+      },
+      "crop": {
+        "full": {
+          "y50": 69.82639999999999,
+          "chroma": 24.337399631076387,
+          "bright_pct": 0.7359483506944444,
+          "high_mid": 0.9230447056168101,
+          "checker": 4.890942725814753,
+          "flat_tiles": 1013
+        },
+        "center": {
+          "y50": 78.939,
+          "chroma": 30.328851996527778,
+          "bright_pct": 1.552734375,
+          "high_mid": 1.149113409321648,
+          "checker": 5.285939338234954,
+          "flat_tiles": 221
+        }
+      }
+    }
+  }
+}

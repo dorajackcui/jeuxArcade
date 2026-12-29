@@ -1,0 +1,861 @@
+{
+  "dawn": {
+    "url": "index.html?view=cover&pause=1",
+    "state": {
+      "p": {
+        "x": -4,
+        "y": 811,
+        "z": -1266,
+        "yaw": 165.96375653207352,
+        "alt": -10.682675778052495,
+        "span": 114.94779991875123,
+        "lens": 1.0969274715930475,
+        "focus": 0
+      },
+      "place": 0,
+      "view": 0,
+      "hour": 6.69,
+      "weather": "clear",
+      "season": "grass",
+      "phase": -121,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 658303,
+    "calls": 362
+  },
+  "night": {
+    "url": "index.html?view=cover&hour=21.74&pause=1",
+    "state": {
+      "p": {
+        "x": -4,
+        "y": 811,
+        "z": -1266,
+        "yaw": 165.96375653207352,
+        "alt": -10.682675778052495,
+        "span": 114.94779991875123,
+        "lens": 1.0969274715930475,
+        "focus": 0
+      },
+      "place": 0,
+      "view": 0,
+      "hour": 21.74,
+      "weather": "clear",
+      "season": "grass",
+      "phase": -121,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 658225,
+    "calls": 361
+  },
+  "morning": {
+    "url": "index.html?view=lowerLift&hour=8.2&pause=1",
+    "state": {
+      "p": {
+        "x": -146.8578383930746,
+        "y": 832.7629061767543,
+        "z": -1929.04659055096,
+        "yaw": -17.71772341004039,
+        "alt": 9.992729918482258,
+        "span": 22.416169547552602,
+        "lens": 0.8582439364460366,
+        "focus": 0
+      },
+      "place": 1,
+      "view": 3,
+      "hour": 8.2,
+      "weather": "clear",
+      "season": "grass",
+      "phase": 49.79,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 443768,
+    "calls": 174
+  },
+  "morning-fog": {
+    "url": "index.html?view=lowerLift&hour=8.2&weather=fog&pause=1",
+    "state": {
+      "p": {
+        "x": -146.8578383930746,
+        "y": 832.7629061767543,
+        "z": -1929.04659055096,
+        "yaw": -17.71772341004039,
+        "alt": 9.992729918482258,
+        "span": 22.416169547552602,
+        "lens": 0.8582439364460366,
+        "focus": 0
+      },
+      "place": 1,
+      "view": 3,
+      "hour": 8.2,
+      "weather": "fog",
+      "season": "grass",
+      "phase": 49.79,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 443768,
+    "calls": 174
+  },
+  "aloft": {
+    "url": "index.html?ride=aerial&seat=platformHorizon&at=.798&hour=8.15&pause=1",
+    "state": {
+      "p": {
+        "x": -1134.7292180509337,
+        "y": 1391.6098621188091,
+        "z": -1728.7818661860024,
+        "yaw": -112.19545097506874,
+        "alt": 18.104171471687973,
+        "span": 3.811860698150441,
+        "lens": 1.3169422379483628,
+        "focus": 0
+      },
+      "place": 1,
+      "view": 0,
+      "hour": 8.15,
+      "weather": "clear",
+      "season": "grass",
+      "phase": 231.894,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0,
+      "ride": {
+        "index": 0,
+        "base": 0,
+        "id": "lift",
+        "seat": "platformHorizon",
+        "look": {
+          "yaw": 0,
+          "pitch": 0,
+          "zoom": 1
+        },
+        "rate": 1
+      }
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 359689,
+    "calls": 416
+  },
+  "aloft-fog": {
+    "url": "index.html?ride=aerial&seat=platformHorizon&at=.798&hour=8.15&weather=fog&pause=1",
+    "state": {
+      "p": {
+        "x": -1134.7260720669701,
+        "y": 1391.6135793755882,
+        "z": -1728.7665257773713,
+        "yaw": -112.21984453430059,
+        "alt": 18.053072622964716,
+        "span": 3.8118606981502254,
+        "lens": 1.3169422379483628,
+        "focus": 0
+      },
+      "place": 1,
+      "view": 0,
+      "hour": 8.15,
+      "weather": "fog",
+      "season": "grass",
+      "phase": 231.894,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0,
+      "ride": {
+        "index": 0,
+        "base": 0,
+        "id": "lift",
+        "seat": "platformHorizon",
+        "look": {
+          "yaw": 0,
+          "pitch": 0,
+          "zoom": 1
+        },
+        "rate": 1
+      }
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 359643,
+    "calls": 416
+  },
+  "at-tower": {
+    "url": "index.html?ride=aerial&seat=platformHorizon&at=.967&hour=8.15&pause=1",
+    "state": {
+      "p": {
+        "x": -1328.9559035527143,
+        "y": 1487.058914362541,
+        "z": -1689.8239623711922,
+        "yaw": -113.0945676348737,
+        "alt": 17.65445747881351,
+        "span": 3.811860698150104,
+        "lens": 1.3169422379483628,
+        "focus": 0
+      },
+      "place": 1,
+      "view": 0,
+      "hour": 8.15,
+      "weather": "clear",
+      "season": "grass",
+      "phase": 274.65099999999995,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0,
+      "ride": {
+        "index": 0,
+        "base": 0,
+        "id": "lift",
+        "seat": "platformHorizon",
+        "look": {
+          "yaw": 0,
+          "pitch": 0,
+          "zoom": 1
+        },
+        "rate": 1
+      }
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 423500,
+    "calls": 453
+  },
+  "at-tower-fog": {
+    "url": "index.html?ride=aerial&seat=platformHorizon&at=.967&hour=8.15&weather=fog&pause=1",
+    "state": {
+      "p": {
+        "x": -1328.9559035527143,
+        "y": 1487.058914362541,
+        "z": -1689.8239623711922,
+        "yaw": -113.0945676348737,
+        "alt": 17.65445747881351,
+        "span": 3.811860698150104,
+        "lens": 1.3169422379483628,
+        "focus": 0
+      },
+      "place": 1,
+      "view": 0,
+      "hour": 8.15,
+      "weather": "fog",
+      "season": "grass",
+      "phase": 274.65099999999995,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0,
+      "ride": {
+        "index": 0,
+        "base": 0,
+        "id": "lift",
+        "seat": "platformHorizon",
+        "look": {
+          "yaw": 0,
+          "pitch": 0,
+          "zoom": 1
+        },
+        "rate": 1
+      }
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 423500,
+    "calls": 453
+  },
+  "pasture": {
+    "url": "index.html?view=heifer&hour=15.25&pause=1",
+    "state": {
+      "p": {
+        "x": -816.0671311079819,
+        "y": 1598.650413354321,
+        "z": 339.37664099957925,
+        "yaw": -32.61725541560665,
+        "alt": 5.461482734489748,
+        "span": 2.2212604331530783,
+        "lens": 0.7142295782785092,
+        "focus": 0
+      },
+      "place": 5,
+      "view": 1,
+      "hour": 15.25,
+      "weather": "clear",
+      "season": "grass",
+      "phase": 745,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 457986,
+    "calls": 242
+  },
+  "early-snow": {
+    "url": "index.html?view=eye&hour=17.4&season=winter&weather=flurry&pause=1",
+    "state": {
+      "p": {
+        "x": -992.3098,
+        "y": 1656.53105,
+        "z": 2238.744,
+        "yaw": -99,
+        "alt": -4,
+        "span": 30.974999999999998,
+        "lens": 1.15,
+        "focus": 0
+      },
+      "place": 7,
+      "view": 0,
+      "hour": 17.4,
+      "weather": "flurry",
+      "season": "winter",
+      "phase": 1391,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 532462,
+    "calls": 42
+  },
+  "mail": {
+    "url": "index.html?view=loggia&pause=1",
+    "state": {
+      "p": {
+        "x": -1348.4676573217744,
+        "y": 1487.797,
+        "z": -1673.8666573386427,
+        "yaw": 47.00519858075493,
+        "alt": 25.3,
+        "span": 60.6,
+        "lens": 0,
+        "focus": 0
+      },
+      "place": 2,
+      "view": 0,
+      "hour": 8.59,
+      "weather": "clear",
+      "season": "grass",
+      "phase": 274,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 336351,
+    "calls": 159
+  },
+  "summer": {
+    "url": "index.html?view=eye&hour=17.4&pause=1",
+    "state": {
+      "p": {
+        "x": -992.3098,
+        "y": 1656.53105,
+        "z": 2238.744,
+        "yaw": -99,
+        "alt": -4,
+        "span": 30.974999999999998,
+        "lens": 1.15,
+        "focus": 0
+      },
+      "place": 7,
+      "view": 0,
+      "hour": 17.4,
+      "weather": "clear",
+      "season": "grass",
+      "phase": 1391,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 531622,
+    "calls": 42
+  },
+  "autumn": {
+    "url": "index.html?view=eye&hour=17.4&season=leaves&pause=1",
+    "state": {
+      "p": {
+        "x": -992.3098,
+        "y": 1656.53105,
+        "z": 2238.744,
+        "yaw": -99,
+        "alt": -4,
+        "span": 30.974999999999998,
+        "lens": 1.15,
+        "focus": 0
+      },
+      "place": 7,
+      "view": 0,
+      "hour": 17.4,
+      "weather": "clear",
+      "season": "leaves",
+      "phase": 1391,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 531622,
+    "calls": 42
+  },
+  "winter": {
+    "url": "index.html?view=eye&hour=17.4&season=winter&pause=1",
+    "state": {
+      "p": {
+        "x": -992.3098,
+        "y": 1656.53105,
+        "z": 2238.744,
+        "yaw": -99,
+        "alt": -4,
+        "span": 30.974999999999998,
+        "lens": 1.15,
+        "focus": 0
+      },
+      "place": 7,
+      "view": 0,
+      "hour": 17.4,
+      "weather": "clear",
+      "season": "winter",
+      "phase": 1391,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 532462,
+    "calls": 42
+  },
+  "meeting": {
+    "url": "index.html?view=double&hour=17.45&weather=bright&pause=1",
+    "state": {
+      "p": {
+        "x": -934.5485314444614,
+        "y": 1581.8733690351226,
+        "z": -49.755308166686106,
+        "yaw": -130.53380960065493,
+        "alt": 8.63149900549585,
+        "span": 31.35456864727826,
+        "lens": 1.2590905399461296,
+        "focus": 0
+      },
+      "place": 4,
+      "view": 0,
+      "hour": 17.45,
+      "weather": "bright",
+      "season": "grass",
+      "phase": 639.744,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 621007,
+    "calls": 353
+  },
+  "meeting-high": {
+    "url": "index.html?view=parallel&hour=18.56&weather=bright&pause=1",
+    "state": {
+      "p": {
+        "x": -941.297352600836,
+        "y": 1578.9871806858002,
+        "z": -44.88673036495512,
+        "yaw": -51.721975976166604,
+        "alt": 60,
+        "span": 41.313,
+        "lens": 0,
+        "focus": 0
+      },
+      "place": 4,
+      "view": 1,
+      "hour": 18.56,
+      "weather": "bright",
+      "season": "grass",
+      "phase": 662.032,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 420481,
+    "calls": 126
+  },
+  "blossom": {
+    "url": "index.html?view=church&hour=17.85&pause=1",
+    "state": {
+      "p": {
+        "x": 4,
+        "y": 805,
+        "z": -1268,
+        "yaw": 42,
+        "alt": 27,
+        "span": 61,
+        "lens": 0,
+        "focus": 0
+      },
+      "place": 0,
+      "view": 1,
+      "hour": 17.85,
+      "weather": "clear",
+      "season": "grass",
+      "phase": -114,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 355016,
+    "calls": 119
+  },
+  "chapel": {
+    "url": "index.html?view=street&hour=19.2&pause=1",
+    "state": {
+      "p": {
+        "x": -1004.515,
+        "y": 1654.99,
+        "z": 2239.045,
+        "yaw": 60,
+        "alt": 26,
+        "span": 59.5,
+        "lens": 0,
+        "focus": 0.7000000000000001
+      },
+      "place": 7,
+      "view": 1,
+      "hour": 19.2,
+      "weather": "clear",
+      "season": "grass",
+      "phase": 1397,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 413341,
+    "calls": 41
+  },
+  "snow-house": {
+    "url": "index.html?view=street&hour=19.2&season=winter&weather=flurry&pause=1",
+    "state": {
+      "p": {
+        "x": -1004.515,
+        "y": 1654.99,
+        "z": 2239.045,
+        "yaw": 60,
+        "alt": 26,
+        "span": 59.5,
+        "lens": 0,
+        "focus": 0.7000000000000001
+      },
+      "place": 7,
+      "view": 1,
+      "hour": 19.2,
+      "weather": "flurry",
+      "season": "winter",
+      "phase": 1397,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 414391,
+    "calls": 41
+  },
+  "grass-house": {
+    "url": "index.html?view=street&hour=19.2&season=grass&pause=1",
+    "state": {
+      "p": {
+        "x": -1004.515,
+        "y": 1654.99,
+        "z": 2239.045,
+        "yaw": 60,
+        "alt": 26,
+        "span": 59.5,
+        "lens": 0,
+        "focus": 0.7000000000000001
+      },
+      "place": 7,
+      "view": 1,
+      "hour": 19.2,
+      "weather": "clear",
+      "season": "grass",
+      "phase": 1397,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 413341,
+    "calls": 41
+  },
+  "dry": {
+    "url": "index.html?ride=mail&seat=drive&at=.407&hour=11.5&pause=1",
+    "state": {
+      "p": {
+        "x": -938.657812464079,
+        "y": 1577.4923260655482,
+        "z": -111.62820423406387,
+        "yaw": -171.08933120615032,
+        "alt": -3.312231956410522,
+        "span": 6.269130104862948,
+        "lens": 1.1496420144031974,
+        "focus": 0
+      },
+      "place": 4,
+      "view": 0,
+      "hour": 11.5,
+      "weather": "clear",
+      "season": "grass",
+      "phase": 605.9110000000001,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0,
+      "ride": {
+        "index": 1,
+        "base": 0,
+        "id": 0,
+        "seat": "drive",
+        "look": {
+          "yaw": 0,
+          "pitch": 0,
+          "zoom": 1
+        },
+        "rate": 1
+      }
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 596253,
+    "calls": 404
+  },
+  "wipers": {
+    "url": "index.html?ride=mail&seat=drive&at=.407&hour=11.5&weather=rain&pause=1",
+    "state": {
+      "p": {
+        "x": -938.657812464079,
+        "y": 1577.4923260655482,
+        "z": -111.62820423406387,
+        "yaw": -171.08933120615032,
+        "alt": -3.312231956410522,
+        "span": 6.269130104862948,
+        "lens": 1.1496420144031974,
+        "focus": 0
+      },
+      "place": 4,
+      "view": 0,
+      "hour": 11.5,
+      "weather": "rain",
+      "season": "grass",
+      "phase": 605.9110000000001,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0,
+      "ride": {
+        "index": 1,
+        "base": 0,
+        "id": 0,
+        "seat": "drive",
+        "look": {
+          "yaw": 0,
+          "pitch": 0,
+          "zoom": 1
+        },
+        "rate": 1
+      }
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 596253,
+    "calls": 404
+  },
+  "forest": {
+    "url": "index.html?ride=down&seat=platformHorizon&at=.49&hour=18.15&season=leaves&pause=1",
+    "state": {
+      "p": {
+        "x": -709.6521246056527,
+        "y": 1144.6227372241235,
+        "z": -1814.4862744301854,
+        "yaw": -112.47013342042986,
+        "alt": 17.315106746315777,
+        "span": 3.8118606981502556,
+        "lens": 1.3169422379483628,
+        "focus": 0
+      },
+      "place": 1,
+      "view": 0,
+      "hour": 18.15,
+      "weather": "clear",
+      "season": "leaves",
+      "phase": 500.97,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0,
+      "ride": {
+        "index": 3,
+        "base": 0,
+        "id": "lift",
+        "seat": "platformHorizon",
+        "look": {
+          "yaw": 0,
+          "pitch": 0,
+          "zoom": 1
+        },
+        "rate": 1
+      }
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 330158,
+    "calls": 366
+  },
+  "lamp": {
+    "url": "index.html?view=squareM&hour=18.82&pause=1",
+    "state": {
+      "p": {
+        "x": -855.5833510747426,
+        "y": 1640.6096719482898,
+        "z": 1954.6707722850317,
+        "yaw": 19.026289443496758,
+        "alt": 35.77,
+        "span": 44.411,
+        "lens": 0,
+        "focus": 0
+      },
+      "place": 6,
+      "view": 0,
+      "hour": 18.82,
+      "weather": "clear",
+      "season": "grass",
+      "phase": 1108.473,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 337014,
+    "calls": 103
+  },
+  "cats": {
+    "url": "index.html?view=alongside&hour=19.29&pause=1",
+    "state": {
+      "p": {
+        "x": -1009.421,
+        "y": 1650.711,
+        "z": 2242.911,
+        "yaw": 60.95408366120812,
+        "alt": 9.744017282975376,
+        "span": 1.4005347688517658,
+        "lens": 0.7765298543517427,
+        "focus": 0
+      },
+      "place": 7,
+      "view": 2,
+      "hour": 19.29,
+      "weather": "clear",
+      "season": "grass",
+      "phase": 1453.18,
+      "seconds": 3.25,
+      "wind": 1,
+      "aperture": 0.72,
+      "shift": 0
+    },
+    "size": [
+      960,
+      540
+    ],
+    "triangles": 492705,
+    "calls": 102
+  }
+}

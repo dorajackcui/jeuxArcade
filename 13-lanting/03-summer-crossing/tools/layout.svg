@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" lang="zh">
+ <title>穗町田埂机位的构图记录</title>
+ <desc>左侧树荫压住画面，三间店的中店最窄也最高。黄牌中心在横向约百分之六十七，纵向百分之五十八。右侧斜路通向画外。</desc>
+ <rect width="960" height="540" fill="#cededb"/>
+ <g fill="#a0b5a3">
+  <path d="M175 153L339 92L445 136L539 155L618 244L701 283L803 254L929 193L960 214V419H176Z"/>
+ </g>
+ <path d="M0 367L796 368L960 460V540H0Z" fill="#93ad79"/>
+ <path d="M613 371L803 365L960 409V540H918Z" fill="#d9cba7"/>
+ <g stroke="#314943" stroke-linejoin="round" stroke-width="3">
+  <g fill="#ece3cd">
+   <path d="M284 239H483V368H284Z"/>
+   <path d="M491 217H589V370H491Z"/>
+   <path d="M599 228H758V377H599Z"/>
+  </g>
+  <g fill="#526261">
+   <path d="M302 247L347 210L471 207L487 246Z"/>
+   <path d="M483 231L491 196L591 194L598 230Z"/>
+   <path d="M586 253L604 214L731 216L790 254Z"/>
+  </g>
+  <path d="M637 371V193M647 194L763 0M647 194L834 0M647 221L960 40M647 241L960 81" stroke-width="2" fill="none"/>
+  <path d="M643 343V385" fill="none"/>
+  <path d="M643 286L670 313L643 340L616 313Z" fill="#f3ba42"/>
+  <rect x="462" y="260" width="14" height="65" fill="#b76147"/>
+ </g>
+ <path d="M0 0H354L318 109L249 159L302 219L221 311L162 354L196 438L126 485L158 540H0Z" fill="#325c50"/>
+ <g stroke="#3c554d" stroke-width="1.5" stroke-dasharray="6 6">
+  <path d="M643 0V540M0 313H960"/>
+ </g>
+ <g font-family="system-ui, sans-serif" font-size="22" text-anchor="middle" fill="#233b36">
+  <g fill="#faf4e3"><text x="105" y="241">左侧树荫</text><text x="107" y="278" font-size="15">近景遮挡</text></g>
+  <text x="386" y="294">宽</text><text x="540" y="269">窄</text><text x="695" y="294">宽</text>
+  <text x="540" y="153">高屋脊</text><path d="M540 163V193" stroke="#314943" stroke-width="2"/>
+  <text x="439" y="463" letter-spacing="6">稻田</text><text x="827" y="426" transform="rotate(19 827 426)">斜路</text>
+  <path d="M665 300L765 224H937" stroke="#263d3c" fill="none" stroke-width="2"/>
+  <text x="855" y="213" font-size="19">黄牌 (67%, 58%)</text>
+ </g>
+</svg>

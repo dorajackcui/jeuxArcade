@@ -1,0 +1,65 @@
+{
+  "project": "",
+  "reference": {
+    "file": "",
+    "time_s": null,
+    "aspect": "",
+    "movement": "",
+    "source_view": ""
+  },
+  "content": {
+    "anchors": [
+      {
+        "name": "",
+        "source_xy01": null,
+        "rebuilt_xy01": null,
+        "tolerance_xy01": null,
+        "reason": ""
+      }
+    ],
+    "depth_order": [],
+    "silhouette": [],
+    "must_keep": [],
+    "inferred": []
+  },
+  "style": {
+    "comparison_scene": "niwa",
+    "views": [
+      "home",
+      "shop",
+      "crop"
+    ],
+    "scale_reference": "",
+    "ratios": [
+      {
+        "object": "",
+        "numerator": "",
+        "denominator": "",
+        "observed": null,
+        "candidate": null
+      }
+    ],
+    "large_medium_small": [],
+    "material_roles": [],
+    "light_roles": [],
+    "motion_constraints": []
+  },
+  "review": {
+    "user_quote": "",
+    "local_or_global": "",
+    "hypotheses": [],
+    "vary": [],
+    "hold": [],
+    "predicted_change": "",
+    "roi_xywh01": null,
+    "guard_xywh01": null,
+    "sample_times_s": [],
+    "recipe_path": "",
+    "report_path": "",
+    "player_judgment": "",
+    "side_effects": [],
+    "decision": "pending",
+    "scope": "",
+    "next_test": ""
+  }
+}

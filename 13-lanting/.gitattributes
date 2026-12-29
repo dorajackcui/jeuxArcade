@@ -1,0 +1,11 @@
+# Preserve exact bytes across checkouts for the recorded scene fingerprints.
+* text=auto eol=lf
+# Edit the JS, GLSL and templates in each scene, then rebuild these offline bundles.
+0*/index.html linguist-generated=true -diff
+0*/lab.html linguist-generated=true -diff
+/lab.html linguist-generated=true -diff
+02-windpost/validation.html linguist-generated=true -diff
+03-summer-crossing/compare.html linguist-generated=true -diff
+04-murren/compare.html linguist-generated=true -diff
+05-valley-letters/traverse.html linguist-generated=true -diff
+05-valley-letters/shots.html linguist-generated=true -diff

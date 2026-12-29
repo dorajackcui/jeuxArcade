@@ -2,6 +2,14 @@
 
 jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试一个玩法，看看它能不能让人想再来一局。
 
+## 13 · 岚汀系列
+
+<a href="13-lanting/"><img width="49%" src="13-lanting/05-valley-letters/docs/studies/ref-niwa-shop.png" alt="岚汀长屋的窗格和屋檐"></a> <a href="13-lanting/"><img width="49%" src="13-lanting/05-valley-letters/docs/studies/ref-murren-shop.png" alt="米伦木屋的花箱和阳台"></a>
+
+从一座暮色庭院到瑞士山谷，换掉屋顶、树种和地貌，玩家还会觉得自己在同一款游戏里吗？五个可以绕看的 3D 场景，记录了我们怎样用猫和门洞对比例，用两种镜头查构图，靠路边一根木标看出脚下的草地有没有在滑动。
+
+[**风格迁移手记**](13-lanting/README.md) · [进入系列](13-lanting/index.html) · [四景校样台](13-lanting/lab.html) · [场景美术 Skill](.agents/skills/lanting-art/SKILL.md)
+
 ## 11 · 点钞机 K-100
 
 [![点钞机每数完一万元，就有一捆钱穿着球鞋在追光下做卷腹](11-cash-counter/preview/demo.gif)](https://coin-valley-payday.dorajackcui.chatgpt.site/)
@@ -96,6 +104,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 | 目录 | 内容 |
 | --- | --- |
+| [13-lanting](13-lanting/) | **岚汀系列** · [五个场景与风格迁移手记](13-lanting/README.md) · [校样台](13-lanting/lab.html) · [参数与反馈](.agents/skills/lanting-art/references/calibration.md) |
 | [10-tunnel-theatre](10-tunnel-theatre/) | **Tunnel Theatre** · [Overtime](10-tunnel-theatre/01-overtime/) · [Open Plan](10-tunnel-theatre/02-open-plan/) · [Dante’s Inferno](10-tunnel-theatre/03-inferno/) · 三本 3D 隧道书、配乐短片和建模源码 |
 | [09-paper-shift-echo](09-paper-shift-echo/) | **请勿揭下 · 回声** · [新版图像试玩](09-paper-shift-echo/index.html?view=scene) · [文字试玩](09-paper-shift-echo/index.html) · [终端](09-paper-shift-echo/README.md) |
 | [08-paper-shift](08-paper-shift/) | **请勿揭下** · [图像版](08-paper-shift/index.html?view=scene) · [文字版](08-paper-shift/index.html) · [终端试玩](08-paper-shift/README.md) |

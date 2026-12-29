@@ -1,0 +1,137 @@
+{
+  "build": "01ce8c2d203a7e82aefc258b1a7636bf9ed19def0d2ed943831fbc84dfd75b15",
+  "size": [
+    640,
+    400
+  ],
+  "time": 3.25,
+  "controls": {
+    "treeScale": {
+      "view": "street",
+      "baseline": 1,
+      "candidate": 0.84,
+      "changedPixels": 67607,
+      "resetVerified": true
+    },
+    "crownScale": {
+      "view": "street",
+      "baseline": 1,
+      "candidate": 0.77,
+      "changedPixels": 60179,
+      "resetVerified": true
+    },
+    "leafDetail": {
+      "view": "street",
+      "baseline": 1,
+      "candidate": 0.65,
+      "changedPixels": 16709,
+      "resetVerified": true
+    },
+    "eaveDepth": {
+      "view": "street",
+      "baseline": 1,
+      "candidate": 0.83,
+      "changedPixels": 24235,
+      "resetVerified": true
+    },
+    "roadValue": {
+      "view": "street",
+      "baseline": 1,
+      "candidate": 0.75,
+      "changedPixels": 16809,
+      "resetVerified": true
+    },
+    "foliageValue": {
+      "view": "street",
+      "baseline": 1,
+      "candidate": 0.85,
+      "changedPixels": 139206,
+      "resetVerified": true
+    },
+    "sun": {
+      "view": "street",
+      "baseline": 0.51,
+      "candidate": 0.93,
+      "changedPixels": 251170,
+      "resetVerified": true
+    },
+    "lampGain": {
+      "view": "street",
+      "baseline": 1,
+      "candidate": 0.78,
+      "changedPixels": 70807,
+      "resetVerified": true
+    },
+    "chromaGain": {
+      "view": "street",
+      "baseline": 1,
+      "candidate": 0.8,
+      "changedPixels": 140982,
+      "resetVerified": true
+    },
+    "bloomGain": {
+      "view": "street",
+      "baseline": 1,
+      "candidate": 0.6,
+      "changedPixels": 27866,
+      "resetVerified": true
+    },
+    "aperture": {
+      "view": "street",
+      "baseline": 0.72,
+      "candidate": 0.24,
+      "changedPixels": 109475,
+      "resetVerified": true
+    },
+    "toneSteps": {
+      "view": "street",
+      "baseline": 27,
+      "candidate": 19,
+      "changedPixels": 255629,
+      "resetVerified": true
+    },
+    "grainGain": {
+      "view": "street",
+      "baseline": 1,
+      "candidate": 0.32,
+      "changedPixels": 234282,
+      "resetVerified": true
+    },
+    "wind": {
+      "view": "street",
+      "baseline": 0.98,
+      "candidate": 0.36,
+      "changedPixels": 59017,
+      "resetVerified": true
+    },
+    "meadowHeight": {
+      "view": "lane",
+      "baseline": 1,
+      "candidate": 0.66,
+      "changedPixels": 22166,
+      "resetVerified": true
+    },
+    "flow": {
+      "view": "spring",
+      "baseline": 1,
+      "candidate": 0.2,
+      "changedPixels": 2069,
+      "resetVerified": true
+    }
+  },
+  "chromium": "156.0.8078.79",
+  "motion": {
+    "times": [
+      0,
+      3.25,
+      6.5,
+      3.25
+    ],
+    "hashes": [
+      "bbb1685b769918a2ef01d811084976684549e326482d99fa5bcf0b77ef0ea7ea",
+      "ad5e232182924781f1931dcc981a18194273c23532b74912141cbfc99638dce0",
+      "91628ffa465cc339c02524080814d36f2415ab94829545bb72074b364f5e6ce8",
+      "ad5e232182924781f1931dcc981a18194273c23532b74912141cbfc99638dce0"
+    ]
+  }
+}

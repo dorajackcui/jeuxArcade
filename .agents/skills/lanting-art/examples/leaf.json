@@ -1,0 +1,59 @@
+{
+  "format": "lanting.art/1",
+  "version": "1.0.0",
+  "scene": "niwa",
+  "view": "hill",
+  "build": "3cbb6e0ea36a10c7aedabb8b043665dc356698183747c901addf47db3aae45eb",
+  "size": [
+    768,
+    480
+  ],
+  "camera": {
+    "x": -0.51,
+    "y": 4.73,
+    "z": 0.22,
+    "yaw": 39,
+    "alt": 25,
+    "span": 20.6,
+    "focus": 0
+  },
+  "time": 3.25,
+  "roi": [
+    0.12,
+    0.16,
+    0.33,
+    0.32
+  ],
+  "baseline": {
+    "treeScale": 1,
+    "crownScale": 1,
+    "leafDetail": 1,
+    "foliageValue": 1,
+    "sun": 0.51,
+    "lampGain": 1,
+    "chromaGain": 1,
+    "bloomGain": 1,
+    "aperture": 0.72,
+    "toneSteps": 27,
+    "grainGain": 1,
+    "wind": 0.98,
+    "flow": 1
+  },
+  "candidate": {
+    "treeScale": 1,
+    "crownScale": 1,
+    "leafDetail": 0.38,
+    "foliageValue": 1,
+    "sun": 0.51,
+    "lampGain": 1,
+    "chromaGain": 1,
+    "bloomGain": 1,
+    "aperture": 0.72,
+    "toneSteps": 27,
+    "grainGain": 1,
+    "wind": 0.98,
+    "flow": 1
+  },
+  "feedback": "树叶太碎。只减少散叶。看轮廓是否更清楚，树干位置和纸面颗粒保持不变。",
+  "decision": "pending"
+}

@@ -1,0 +1,66 @@
+{
+  "format": "lanting.art/1",
+  "version": "1.0.0",
+  "scene": "valley",
+  "view": "street",
+  "build": "304f7d7a37c0f3d8d95ec5b7f0ed020f9b93f02ab832a63f33a1bcbb0fadd350",
+  "size": [
+    768,
+    480
+  ],
+  "camera": {
+    "x": -1004.515,
+    "y": 1654.99,
+    "z": 2239.045,
+    "yaw": 60,
+    "alt": 26,
+    "span": 59.5,
+    "lens": 0,
+    "focus": 0.7000000000000001
+  },
+  "time": 3.25,
+  "roi": [
+    0.465,
+    0.248,
+    0.041,
+    0.121
+  ],
+  "baseline": {
+    "treeScale": 1,
+    "crownScale": 1,
+    "leafDetail": 1,
+    "meadowHeight": 1,
+    "eaveDepth": 1,
+    "roadValue": 1,
+    "foliageValue": 1,
+    "sun": 0.51,
+    "lampGain": 1,
+    "chromaGain": 1,
+    "bloomGain": 1,
+    "aperture": 0.72,
+    "toneSteps": 27,
+    "grainGain": 1,
+    "wind": 0.98,
+    "flow": 1
+  },
+  "candidate": {
+    "treeScale": 1,
+    "crownScale": 1,
+    "leafDetail": 1,
+    "meadowHeight": 1,
+    "eaveDepth": 1,
+    "roadValue": 0.75,
+    "foliageValue": 1,
+    "sun": 0.51,
+    "lampGain": 1,
+    "chromaGain": 1,
+    "bloomGain": 1,
+    "aperture": 0.72,
+    "toneSteps": 27,
+    "grainGain": 1,
+    "wind": 0.98,
+    "flow": 1
+  },
+  "feedback": "路面太亮。先压低路面的固有色，检查路面、建筑立面和窗光的明暗关系。",
+  "decision": "pending"
+}

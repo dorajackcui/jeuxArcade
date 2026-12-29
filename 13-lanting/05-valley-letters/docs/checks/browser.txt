@@ -1,0 +1,15 @@
+01-bridge ['free', 0, 'clear', '', ''] 22.05 s
+02-tree ['free', 0, 'clear', '', 'edit'] 33.93 s
+Lanting-garden.json 242
+03-rail ['free', 4, 'rain', '', ''] 55.65 s
+04-projection ['film', 4, 'rain', '', ''] 79.44 s
+05-transfer ['ride', 3, 'rain', '', ''] 95.56 s
+06-mobile ['ride', 4, 'rain', '', ''] 109.87 s
+07-last ['free', 4, 'rain', '', ''] 120.18 s
+08-lens ['free', 5, 'rain', '', 'photo'] 125.67 s
+Lanting-pasture-1521-card.png 2090203
+08-prints ['free', 0, 'rain', 'saved', ''] 132.82 s
+09-recall ['free', 5, 'rain', '', ''] 139.9 s
+10-still-aboard ['ride', 3, 'rain', '', ''] 142.5 s
+11-rain ['film', 4, 'rain', '', ''] 151.52 s
+Verified offline controls, touch, travel, letters, audio, weather, staging and exports.

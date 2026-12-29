@@ -1,0 +1,7 @@
+# Python 3.12. The standalone HTML and the Node build do not need Python.
+# Offline frames, tests, audio, film and art measurements
+numpy==2.5.5
+Pillow==13.0.0
+playwright==1.62.0
+# Optional landscape rebuild
+-r tools/survey/requirements.txt

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#162e2a">
+<title>岚汀 · 山谷来信　／　分镜册</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f6f1e4;--ink:#193a35;--red:#964528;--tint:#847863;--fine:#a99c856b;--serif:"Noto Serif CJK SC","Songti SC",serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.7 "Noto Sans CJK SC","PingFang SC",sans-serif}
+h1,h2,p,figure{margin:0}button,a,input{font:inherit;cursor:pointer;touch-action:manipulation}
+button{border:0;padding:0;background:none;color:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #bb672e;outline-offset:3px}
+#sheet{width:min(1244px,91%);margin:0 auto;padding:43px 0}
+header{display:flex;align-items:center;gap:28px}
+header svg{width:186px;color:var(--red);flex-shrink:0}
+h1{font:600 34px/1.4 var(--serif);letter-spacing:.1em}
+header small{display:block;color:var(--red);font-size:12px;letter-spacing:.23em}
+header p{margin-left:auto;color:#5e695d;font-size:13px}
+nav{display:flex;flex-wrap:wrap;gap:.6em 2.2em;padding:16px 0;margin:29px 0 8px;border-block:1px solid var(--fine)}
+nav a{text-decoration:none;color:inherit;font-size:13px}
+nav a:hover{color:var(--red)}
+nav i,em{color:var(--red);font:italic 1.06em Georgia,serif;margin-right:8px}
+section{padding:39px 0 17px;scroll-margin-top:-13px}
+section+section{border-top:1px solid var(--fine);margin-top:27px}
+h2{font:600 23px/1.55 var(--serif);letter-spacing:.04em}
+h2 span{font:italic 16px Georgia,serif;color:var(--tint);letter-spacing:.015em;margin-left:17px}
+h2 em{font-size:24px;margin-right:14px}
+section p{margin:9px 0 22px;letter-spacing:.02em;font:15px/1.7 var(--serif);color:#5d655b}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 17px}
+.shot{text-align:left;display:block;font-size:14px}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#e8e0d0}
+.shot span{display:flex;align-items:baseline;gap:8px;margin-top:7px;line-height:1.4}
+.shot b{font-weight:500}.shot em{margin:0}.shot time{margin-left:auto;font:12px/1.35 monospace;color:#766c5c}
+.shot:hover b{color:var(--red);text-decoration:underline;text-underline-offset:.3em}
+.shot:hover img,.shot.picked img{outline:2px solid var(--red);outline-offset:2px}
+footer{border-top:1px solid var(--fine);margin-top:36px;padding-top:17px;font:12px/1.8 sans-serif;color:#65695e}
+footer a{float:right;color:var(--ink);margin-left:14px}
+footer details{margin-top:8px;max-width:800px}
+summary{cursor:pointer}
+#stage{position:fixed;inset:0;z-index:5;background:#152e29;color:#fff4dc}
+#bar{height:48px;padding-inline:16px;display:flex;align-items:center;gap:12px}
+#bar button{display:inline-grid;place-content:center;height:37px;min-width:34px;white-space:nowrap;padding:0 7px}
+#bar button:hover{color:#ffd393}
+#bar button:disabled{opacity:.4;cursor:default}
+#back{color:#f6dbab}
+#slate{font:600 15px var(--serif);margin-right:auto}
+#bar label{font-size:12px;color:#d6cbb9}
+#number{width:64px;font:15px monospace;color:#ffe1ad;border:0;border-bottom:1px solid #cdb7925c;background:none;text-align:center;padding:3px 0;appearance:textfield;cursor:text}
+#number::-webkit-inner-spin-button{appearance:none}
+#counter{display:flex;align-items:center;gap:4px}
+#tip{font-size:12px;color:#bed1c6}
+#stage iframe{display:block;border:0;height:calc(100% - 48px);width:100%;background:#152e29}
+#wait{position:absolute;inset:48px 0 0;text-align:center;align-content:center;font:20px var(--serif);background:#152e29}
+#wait[hidden]{display:none}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}header svg{width:132px}#tip{display:none}header{gap:17px}}
+@media(max-width:790px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 13px}header{flex-wrap:wrap}header p{width:100%;margin:0}header p br{display:none}h2 span{font-size:14px}#slate{font-size:14px}#bar{gap:5px;padding-inline:6px}}
+@media(max-width:590px){#sheet{padding:27px 0}header svg{width:93px}h1{font-size:25px}header small{font-size:10px}section{padding-top:22px}section+section{margin-top:14px}
+h2{font-size:20px}h2 span{display:block;margin:4px 0 0 39px}section p{margin:12px 0 15px;font-size:14px}
+nav{display:grid;grid-template-columns:repeat(2,1fr);gap:9px 10px;margin-top:19px}
+.shot span{gap:5px;font-size:12px;flex-wrap:wrap}
+.shot time{display:none}#slate{display:none}#counter{margin-left:auto}#bar{gap:0}#bar button{padding:0 5px;font-size:13px}#number{width:49px;font-size:16px}}
+</style></head>
+<body>
+<div id="sheet">
+<header id="top"><!--VALLEY--><div><small>岚汀　 /　分镜册</small><h1>山谷来信</h1></div>
+<p>八幕，五十三个镜头。轻点一幅画，在山谷里接手镜头。<br>拖动环看，滚轮缩放。输入帧号，回到旅程中的任意一刻。</p></header>
+<nav id="contents" aria-label="八幕旅程"></nav>
+<main id="chapters"></main>
+<footer><a href="#top">回到开头 ↑</a>画面由本地 3D 场景绘制。编号从 0 开始，每秒 24 帧。小图为分镜取景，进入后按屏幕比例重新构图。<br>
+© swisstopo　·　© OpenStreetMap contributors　·　ODbL 1.0　·　openstreetmap.org/copyright
+<details><summary>Copernicus DEM</summary>Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.<br>The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.</details>
+</footer></div>
+<div id="stage" hidden>
+  <div id="bar">
+    <button id="back">← 分镜册</button>
+    <span id="slate"></span><small id="tip">拖动环看　·　轻点画面显示操作</small>
+    <form id="counter"><label for="number">帧</label><input id="number" type="number" min="0" step="1" value="0" inputmode="numeric" required><button>定格</button></form>
+    <button id="prev" aria-label="上一镜">◀</button><button id="next" aria-label="下一镜">▶</button>
+    <button id="roll">播放</button>
+  </div>
+  <div id="wait">正在展开山谷…</div>
+</div>
+<script>
+const chapters=/*CHAPTERS*/,pictures=/*SHOTS*/,end=/*LENGTH*/,build='/*BUILD*/';
+const $=key=>document.getElementById(key),pad=n=>String(n).padStart(2,'0');
+const fmt=f=>pad(Math.floor(f/1440))+':'+pad(Math.floor(f/24)%60);
+const cards=[];
+for(const [k,[name,place,,line]] of chapters.entries()){
+  const id='chapter-'+(k+1);
+  $('contents').insertAdjacentHTML('beforeend','<a href="#'+id+'"><i>'+pad(k+1)+'</i>'+name+'</a>');
+  const section=document.createElement('section');
+  section.id=id;
+  section.innerHTML='<h2><em>'+pad(k+1)+'</em>'+name+'<span>'+place+'</span></h2><p>'+line+'</p><div class="grid"></div>';
+  for(const [i,shot] of pictures.entries()){
+    if(shot.k!==k)continue;
+    const btn=document.createElement('button');
+    btn.className='shot';btn.title=shot.title+'　·　第 '+shot.frame+' 帧';
+    btn.innerHTML='<img width="480" height="270" alt="" src="'+shot.image+'"><span><em>'+pad(i+1)+'</em><b>'+shot.title+'</b><time>'+fmt(shot.frame)+'</time></span>';
+    btn.onclick=()=>enter(i);section.lastChild.append(btn);cards.push(btn);
+  }
+  $('chapters').append(section);
+}
+let frame=null,game=null,chosen=0,requested=0,watch=0,active=false;
+$('number').max=end-1;
+function title(i){
+  cards[chosen].classList.remove('picked');chosen=i;cards[i].classList.add('picked');
+  $('slate').textContent=pad(i+1)+'　'+pictures[i].title;
+  $('prev').disabled=i===0;$('next').disabled=i===cards.length-1;
+}
+function watchPlay(){
+  if(!active||!game)return;
+  const s=game.player.state;
+  if(s.mode==='film'){
+    const i=s.shot.n;
+    if(i!=null&&i!==chosen)title(i);
+    if(document.activeElement!==$('number'))$('number').value=Math.min(end-1,Math.floor(s.elapsed*24+.00001));
+  }
+  $('roll').textContent=s.paused?'播放':'暂停';
+  watch=requestAnimationFrame(watchPlay);
+}
+function still(){
+  if(!active||!game)return;
+  const {ui,player:p}=game;
+  if(ui.modal)ui.dismiss();if(ui.action)ui.finish();
+  ui.close();p.play(requested/24);p.pause(true);ui.toggleHud(true);
+  $('wait').hidden=true;frame.focus();
+  cancelAnimationFrame(watch);watchPlay();
+}
+function awaitScene(){
+  game=frame?.contentWindow.garden;
+  if(game?.ui){still();return}
+  if(frame?.contentDocument?.querySelector('#loading.fault')){
+    $('wait').textContent='请使用开启 WebGL 2 的浏览器查看立体场景。';return;
+  }
+  requestAnimationFrame(awaitScene);
+}
+function enter(i,n=pictures[i].frame){
+  requested=n;title(i);$('number').value=n;
+  active=true;$('sheet').inert=true;document.body.style.overflow='hidden';
+  $('stage').hidden=false;
+  if(game?.ui){still();return}
+  if(frame)return;
+  frame=document.createElement('iframe');frame.title='山谷来信 · 可自由取景';
+  frame.srcdoc=new TextDecoder().decode(Uint8Array.from(atob(build),c=>c.charCodeAt(0)));
+  $('stage').append(frame);requestAnimationFrame(awaitScene);
+}
+$('back').onclick=()=>{
+  active=false;cancelAnimationFrame(watch);game?.player?.pause(true);
+  $('stage').hidden=true;$('sheet').inert=false;document.body.style.overflow='';
+  cards[chosen].focus({preventScroll:true});cards[chosen].scrollIntoView({block:'nearest'});
+};
+$('prev').onclick=()=>{if(chosen>0)enter(chosen-1)};
+$('next').onclick=()=>{if(chosen<cards.length-1)enter(chosen+1)};
+$('roll').onclick=()=>{if(game?.ui){game.ui.act('pause');frame.focus()}};
+$('counter').onsubmit=e=>{
+  e.preventDefault();const n=$('number').valueAsNumber;
+  if(!Number.isInteger(n)||n<0||n>=end)return;
+  const i=game?.film?.track.findIndex(s=>n>=s.start*24&&n<s.end*24);
+  enter(i>=0?i:chosen,n);
+};
+$('number').onfocus=()=>$('number').select();
+</script></body></html>

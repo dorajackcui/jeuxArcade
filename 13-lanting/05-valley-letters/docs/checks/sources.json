@@ -1,0 +1,827 @@
+{
+  "niwa-home": {
+    "art": {
+      "format": "lanting.art/1",
+      "version": "1.0.0",
+      "scene": "niwa",
+      "view": "home",
+      "build": "3cbb6e0ea36a10c7aedabb8b043665dc356698183747c901addf47db3aae45eb",
+      "size": [
+        768,
+        480
+      ],
+      "camera": {
+        "x": 0,
+        "y": 4.14,
+        "z": 0,
+        "yaw": 38,
+        "alt": 27,
+        "span": 32.6,
+        "focus": 0
+      },
+      "time": 3.25,
+      "roi": [
+        0.25,
+        0.25,
+        0.5,
+        0.5
+      ],
+      "baseline": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "candidate": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "feedback": "",
+      "decision": "pending"
+    },
+    "metrics": {
+      "full": {
+        "y50": 90.59719999999999,
+        "y10": 53.4762,
+        "y90": 124.69800000000001,
+        "chroma": 18.25124782986111,
+        "bright_pct": 0.3534613715277778,
+        "edge_pct": 6.366027564018956
+      },
+      "center": {
+        "y50": 67.303,
+        "y10": 42.0,
+        "y90": 106.47664000000002,
+        "chroma": 24.99001736111111,
+        "bright_pct": 1.3140190972222223,
+        "edge_pct": 19.078259733472695
+      },
+      "roi": {
+        "y50": 67.303,
+        "y10": 42.0,
+        "y90": 106.47664000000002,
+        "chroma": 24.99001736111111,
+        "bright_pct": 1.3140190972222223,
+        "edge_pct": 19.078259733472695
+      }
+    }
+  },
+  "niwa-shop": {
+    "art": {
+      "format": "lanting.art/1",
+      "version": "1.0.0",
+      "scene": "niwa",
+      "view": "shop",
+      "build": "3cbb6e0ea36a10c7aedabb8b043665dc356698183747c901addf47db3aae45eb",
+      "size": [
+        768,
+        480
+      ],
+      "camera": {
+        "x": 3.7,
+        "y": 1.6,
+        "z": 6.43,
+        "yaw": 56,
+        "alt": 26,
+        "span": 6.35,
+        "focus": 0
+      },
+      "time": 3.25,
+      "roi": [
+        0.28,
+        0.44,
+        0.37,
+        0.26
+      ],
+      "baseline": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "candidate": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "feedback": "",
+      "decision": "pending"
+    },
+    "metrics": {
+      "full": {
+        "y50": 60.2308,
+        "y10": 37.9134,
+        "y90": 95.0572,
+        "chroma": 27.06491427951389,
+        "bright_pct": 2.8255208333333335,
+        "edge_pct": 4.956170383896352
+      },
+      "center": {
+        "y50": 51.191399999999994,
+        "y10": 34.6498,
+        "y90": 89.4944,
+        "chroma": 19.62248263888889,
+        "bright_pct": 5.629340277777778,
+        "edge_pct": 5.3915164184304505
+      },
+      "roi": {
+        "y50": 50.0,
+        "y10": 34.1914,
+        "y90": 101.35019999999999,
+        "chroma": 21.425936842105262,
+        "bright_pct": 8.40140350877193,
+        "edge_pct": 5.614059853190288
+      }
+    }
+  },
+  "niwa-hill": {
+    "art": {
+      "format": "lanting.art/1",
+      "version": "1.0.0",
+      "scene": "niwa",
+      "view": "hill",
+      "build": "3cbb6e0ea36a10c7aedabb8b043665dc356698183747c901addf47db3aae45eb",
+      "size": [
+        768,
+        480
+      ],
+      "camera": {
+        "x": -0.51,
+        "y": 4.73,
+        "z": 0.22,
+        "yaw": 39,
+        "alt": 25,
+        "span": 20.6,
+        "focus": 0
+      },
+      "time": 3.25,
+      "roi": [
+        0.12,
+        0.16,
+        0.33,
+        0.32
+      ],
+      "baseline": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "candidate": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "feedback": "",
+      "decision": "pending"
+    },
+    "metrics": {
+      "full": {
+        "y50": 72.7398,
+        "y10": 42.913399999999996,
+        "y90": 106.20219999999999,
+        "chroma": 22.40180121527778,
+        "bright_pct": 0.812717013888889,
+        "edge_pct": 10.087061432111648
+      },
+      "center": {
+        "y50": 65.58879999999999,
+        "y10": 40.47619999999999,
+        "y90": 108.22039999999998,
+        "chroma": 25.57443576388889,
+        "bright_pct": 1.4409722222222223,
+        "edge_pct": 18.36131434544029
+      },
+      "roi": {
+        "y50": 80.3502,
+        "y10": 43.152,
+        "y90": 111.54159999999999,
+        "chroma": 25.93929387858776,
+        "bright_pct": 1.191262382524765,
+        "edge_pct": 15.55578251267059
+      }
+    }
+  },
+  "suimachi-street": {
+    "art": {
+      "format": "lanting.art/1",
+      "version": "1.0.0",
+      "scene": "suimachi",
+      "view": "street",
+      "build": "7c00c1fb660545fdfc5808758830de625e1a8864435ec2daaf22de301cc16e56",
+      "size": [
+        768,
+        480
+      ],
+      "camera": {
+        "x": -0.12,
+        "y": 2.17,
+        "z": -2.59,
+        "yaw": 22,
+        "alt": 26,
+        "span": 16.2,
+        "focus": 1.04,
+        "lens": 0
+      },
+      "time": 3.25,
+      "roi": [
+        0.582,
+        0.77,
+        0.095,
+        0.108
+      ],
+      "baseline": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "riceHeight": 1,
+        "eaveDepth": 1,
+        "roadValue": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "candidate": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "riceHeight": 1,
+        "eaveDepth": 1,
+        "roadValue": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "feedback": "",
+      "decision": "pending"
+    },
+    "metrics": {
+      "full": {
+        "y50": 67.3502,
+        "y10": 39.4368,
+        "y90": 102.0304400000005,
+        "chroma": 24.392491319444446,
+        "bright_pct": 1.3240559895833333,
+        "edge_pct": 8.556421459936525
+      },
+      "center": {
+        "y50": 67.303,
+        "y10": 36.3502,
+        "y90": 111.62819999999999,
+        "chroma": 26.406239149305556,
+        "bright_pct": 3.259548611111111,
+        "edge_pct": 14.17886072641756
+      },
+      "roi": {
+        "y50": 79.9134,
+        "y10": 71.9134,
+        "y90": 86.47619999999999,
+        "chroma": 11.324834268230495,
+        "bright_pct": 0.35696073431922487,
+        "edge_pct": 1.1144227031229752
+      }
+    }
+  },
+  "suimachi-shop": {
+    "art": {
+      "format": "lanting.art/1",
+      "version": "1.0.0",
+      "scene": "suimachi",
+      "view": "shop",
+      "build": "7c00c1fb660545fdfc5808758830de625e1a8864435ec2daaf22de301cc16e56",
+      "size": [
+        768,
+        480
+      ],
+      "camera": {
+        "x": -3.35,
+        "y": 2.42,
+        "z": -6.25,
+        "yaw": 34,
+        "alt": 24,
+        "span": 7.72,
+        "focus": -0.26,
+        "lens": 0
+      },
+      "time": 3.25,
+      "roi": [
+        0.26,
+        0.4,
+        0.31,
+        0.35
+      ],
+      "baseline": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "riceHeight": 1,
+        "eaveDepth": 1,
+        "roadValue": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "candidate": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "riceHeight": 1,
+        "eaveDepth": 1,
+        "roadValue": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "feedback": "",
+      "decision": "pending"
+    },
+    "metrics": {
+      "full": {
+        "y50": 54.99999999999999,
+        "y10": 32.99999999999999,
+        "y90": 103.2636,
+        "chroma": 22.132272677951388,
+        "bright_pct": 2.4443901909722223,
+        "edge_pct": 5.624891309073519
+      },
+      "center": {
+        "y50": 50.1914,
+        "y10": 32.0866,
+        "y90": 114.75458000000002,
+        "chroma": 25.15966796875,
+        "bright_pct": 6.636284722222221,
+        "edge_pct": 7.791133176552565
+      },
+      "roi": {
+        "y50": 60.1048,
+        "y10": 37.278,
+        "y90": 178.7508,
+        "chroma": 35.46675134488942,
+        "bright_pct": 12.221059972105998,
+        "edge_pct": 9.305731128828366
+      }
+    }
+  },
+  "murren-street": {
+    "art": {
+      "format": "lanting.art/1",
+      "version": "1.0.0",
+      "scene": "murren",
+      "view": "street",
+      "build": "01ce8c2d203a7e82aefc258b1a7636bf9ed19def0d2ed943831fbc84dfd75b15",
+      "size": [
+        768,
+        480
+      ],
+      "camera": {
+        "x": -5.29,
+        "y": 3.14,
+        "z": 0.87,
+        "yaw": 60,
+        "alt": 26,
+        "span": 17,
+        "lens": 0,
+        "focus": 0.2
+      },
+      "time": 3.25,
+      "roi": [
+        0.465,
+        0.248,
+        0.041,
+        0.121
+      ],
+      "baseline": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "meadowHeight": 1,
+        "eaveDepth": 1,
+        "roadValue": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "candidate": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "meadowHeight": 1,
+        "eaveDepth": 1,
+        "roadValue": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "feedback": "",
+      "decision": "pending"
+    },
+    "metrics": {
+      "full": {
+        "y50": 69.3502,
+        "y10": 41.0,
+        "y90": 125.12999999999998,
+        "chroma": 30.08266330295139,
+        "bright_pct": 1.5955946180555556,
+        "edge_pct": 5.285232163818964
+      },
+      "center": {
+        "y50": 77.3502,
+        "y10": 42.2636,
+        "y90": 137.8918,
+        "chroma": 33.10295138888889,
+        "bright_pct": 3.2910156250000004,
+        "edge_pct": 10.91531661005139
+      },
+      "roi": {
+        "y50": 129.7131,
+        "y10": 102.4806,
+        "y90": 164.95718,
+        "chroma": 48.80084745762712,
+        "bright_pct": 12.60593220338983,
+        "edge_pct": 2.6865671641791047
+      }
+    }
+  },
+  "murren-shop": {
+    "art": {
+      "format": "lanting.art/1",
+      "version": "1.0.0",
+      "scene": "murren",
+      "view": "shop",
+      "build": "01ce8c2d203a7e82aefc258b1a7636bf9ed19def0d2ed943831fbc84dfd75b15",
+      "size": [
+        768,
+        480
+      ],
+      "camera": {
+        "x": -4.74,
+        "y": 2.5,
+        "z": 6.88,
+        "yaw": 33,
+        "alt": 21,
+        "span": 6.1,
+        "lens": 0,
+        "focus": -0.35
+      },
+      "time": 3.25,
+      "roi": [
+        0.24,
+        0.38,
+        0.47,
+        0.34
+      ],
+      "baseline": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "meadowHeight": 1,
+        "eaveDepth": 1,
+        "roadValue": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "candidate": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "meadowHeight": 1,
+        "eaveDepth": 1,
+        "roadValue": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "feedback": "",
+      "decision": "pending"
+    },
+    "metrics": {
+      "full": {
+        "y50": 74.64620000000001,
+        "y10": 44.0,
+        "y90": 137.9751600000001,
+        "chroma": 34.42921549479167,
+        "bright_pct": 3.6962890625,
+        "edge_pct": 5.1015444980653015
+      },
+      "center": {
+        "y50": 56.3896,
+        "y10": 41.0,
+        "y90": 124.17908000000014,
+        "chroma": 29.93728298611111,
+        "bright_pct": 6.158854166666667,
+        "edge_pct": 5.681669715181604
+      },
+      "roi": {
+        "y50": 58.104800000000004,
+        "y10": 37.1914,
+        "y90": 135.12464000000008,
+        "chroma": 37.958715132731434,
+        "bright_pct": 7.312019943403854,
+        "edge_pct": 7.151679214956434
+      }
+    }
+  },
+  "murren-eye": {
+    "art": {
+      "format": "lanting.art/1",
+      "version": "1.0.0",
+      "scene": "murren",
+      "view": "eye",
+      "build": "01ce8c2d203a7e82aefc258b1a7636bf9ed19def0d2ed943831fbc84dfd75b15",
+      "size": [
+        960,
+        540
+      ],
+      "camera": {
+        "x": -1.8028,
+        "y": 3.5803,
+        "z": 0.784,
+        "yaw": -99,
+        "alt": -4,
+        "span": 8.85,
+        "lens": 1.15,
+        "focus": 0
+      },
+      "time": 3.25,
+      "roi": [
+        0.678,
+        0.747,
+        0.147,
+        0.17
+      ],
+      "baseline": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "meadowHeight": 1,
+        "eaveDepth": 1,
+        "roadValue": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "candidate": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "meadowHeight": 1,
+        "eaveDepth": 1,
+        "roadValue": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "feedback": "",
+      "decision": "pending"
+    },
+    "metrics": {
+      "full": {
+        "y50": 108.31739999999999,
+        "y10": 49.873599999999996,
+        "y90": 158.73639999999997,
+        "chroma": 32.88583719135802,
+        "bright_pct": 9.847608024691358,
+        "edge_pct": 5.342123056118999
+      },
+      "center": {
+        "y50": 105.15199999999999,
+        "y10": 54.1914,
+        "y90": 194.18859999999998,
+        "chroma": 32.96851080246913,
+        "bright_pct": 17.320216049382715,
+        "edge_pct": 9.18398142774231
+      },
+      "roi": {
+        "y50": 79.3519,
+        "y10": 46.263600000000004,
+        "y90": 133.1228,
+        "chroma": 26.449038315917008,
+        "bright_pct": 0.74208693018325,
+        "edge_pct": 9.424303778125836
+      }
+    }
+  },
+  "murren-church": {
+    "art": {
+      "format": "lanting.art/1",
+      "version": "1.0.0",
+      "scene": "murren",
+      "view": "church",
+      "build": "01ce8c2d203a7e82aefc258b1a7636bf9ed19def0d2ed943831fbc84dfd75b15",
+      "size": [
+        768,
+        480
+      ],
+      "camera": {
+        "x": -0.65,
+        "y": 3.65,
+        "z": -0.51,
+        "yaw": 54,
+        "alt": 22.7,
+        "span": 8.92,
+        "lens": 0,
+        "focus": 0.3
+      },
+      "time": 3.25,
+      "roi": [
+        0.246,
+        0.278,
+        0.47,
+        0.45
+      ],
+      "baseline": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "meadowHeight": 1,
+        "eaveDepth": 1,
+        "roadValue": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "candidate": {
+        "treeScale": 1,
+        "crownScale": 1,
+        "leafDetail": 1,
+        "meadowHeight": 1,
+        "eaveDepth": 1,
+        "roadValue": 1,
+        "foliageValue": 1,
+        "sun": 0.51,
+        "lampGain": 1,
+        "chromaGain": 1,
+        "bloomGain": 1,
+        "aperture": 0.72,
+        "toneSteps": 27,
+        "grainGain": 1,
+        "wind": 0.98,
+        "flow": 1
+      },
+      "feedback": "",
+      "decision": "pending"
+    },
+    "metrics": {
+      "full": {
+        "y50": 79.91,
+        "y10": 44.0,
+        "y90": 133.6282,
+        "chroma": 35.30208604600694,
+        "bright_pct": 2.8043619791666665,
+        "edge_pct": 5.724479370462154
+      },
+      "center": {
+        "y50": 76.5018,
+        "y10": 45.0866,
+        "y90": 136.6322,
+        "chroma": 34.015690104166666,
+        "bright_pct": 4.112413194444445,
+        "edge_pct": 9.778656040414598
+      },
+      "roi": {
+        "y50": 73.85909999999998,
+        "y10": 44.3896,
+        "y90": 135.66997999999998,
+        "chroma": 32.99773404282404,
+        "bright_pct": 3.999796318456094,
+        "edge_pct": 9.699161177800919
+      }
+    }
+  }
+}

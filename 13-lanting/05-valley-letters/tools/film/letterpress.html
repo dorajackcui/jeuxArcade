@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>山谷来信　·　七封来信，一页回音</title>
+<style>
+@page{size:148mm 210mm;margin:0}
+*{box-sizing:border-box}
+html,body,h1,p,figure{margin:0;padding:0}
+html{--paper:#faf5e9;--ink:#2a3933;--rule:#91867580;--fine:#736b60;--serif:"Noto Serif CJK SC","Songti SC",serif}
+body{color:var(--ink);font-family:var(--serif);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{width:148mm;height:209.85mm;position:relative;background:var(--paper);break-inside:avoid;break-after:page}
+.sheet:last-of-type{break-after:auto}
+section{position:relative;width:148mm;height:104.9mm}
+.photo{padding:5.8mm 5.8mm 0}
+img{display:block;width:136.4mm;height:88mm;image-rendering:pixelated}
+.slug{display:flex;align-items:center;justify-content:space-between;position:relative;height:10.6mm;font-family:Georgia,"Liberation Serif",var(--serif);font-size:9.6pt;letter-spacing:.4pt}
+.slug b{position:absolute;left:50%;transform:translateX(-50%);font:600 7pt var(--serif);letter-spacing:1.4pt;color:var(--dye);white-space:nowrap}
+.slug small{font-style:italic;font-size:9.3pt;font-variant-numeric:tabular-nums}
+.letter{border-top:.23mm dashed var(--rule);padding:8mm 10mm 5mm}
+.date,.by,.place{font:8.6pt "Noto Sans CJK SC","PingFang SC",sans-serif;color:var(--dye);letter-spacing:.7pt}
+h1{font-size:18pt;line-height:10mm;letter-spacing:1pt;margin-top:2.3mm}
+.letter article{margin-top:11mm;font-size:11.45pt;line-height:1.84;letter-spacing:.22pt;line-break:strict;text-wrap:balance;text-align:left}
+p + p{margin-top:1.9mm}
+p span{display:inline-block;white-space:nowrap}
+.by{position:absolute;left:10mm;right:10mm;bottom:11.5mm;border-top:.21mm solid var(--rule);display:flex;align-items:baseline;justify-content:space-between;padding-top:2.5mm}
+.by b{font:600 11.3pt var(--serif);letter-spacing:1.2pt}
+.by .to{color:var(--fine)}
+.post{position:absolute;width:52.5mm;height:29.6mm;right:8.5mm;top:3.7mm;overflow:visible}
+footer{position:absolute;left:10mm;right:10mm;bottom:4.4mm;color:var(--fine);font:6.7pt/1.23 "Liberation Sans",sans-serif;display:flex;justify-content:space-between;align-items:baseline}
+footer i{font:italic 7.2pt "Liberation Serif",serif;letter-spacing:.51pt}
+footer.credits{display:block;font-size:6.5pt;line-height:1.28;bottom:4.7mm}
+.line{height:10.4mm;border-bottom:.22mm solid var(--rule)}
+.blank article{margin-top:10.8mm}
+@media screen{body{width:148mm;margin:auto;background:#e9e3d7}.sheet{margin-top:10px}}
+</style></head><body>
+<script>
+const rules='© swisstopo　·　© OpenStreetMap contributors　·　ODbL 1.0　·　openstreetmap.org/copyright';
+const terms='Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.';
+function stamp(s,k){
+  const holes=Array.from({length:13},(_,i)=>[0,90].map(x=>'<circle cx="'+x+'" cy="'+(4+i*8)+'" r="2.2"/>').join('')).join('')+
+    Array.from({length:11},(_,i)=>[0,104].map(y=>'<circle cx="'+(5+i*8)+'" cy="'+y+'" r="2.2"/>').join('')).join('');
+  return `<svg class="post" viewBox="0 0 227 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(124 13) rotate(4 45 52)" fill="var(--dye)">
+    <rect width="90" height="104"/>
+    <g fill="var(--paper)">${holes}</g>
+    <g stroke="var(--paper)" stroke-width="1" fill="none">
+      <rect x="6" y="6" width="78" height="92"/><circle cx="45" cy="44" r="29"/>
+      <circle cx="45" cy="44" r="32" stroke-dasharray=".8 1.8"/>
+      <g transform="translate(22 21) scale(1.92)" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"><path d="${s.path}"/></g>
+      <path d="M11 80H79" />
+    </g>
+    <text x="45" y="93" text-anchor="middle" fill="var(--paper)" font-family="Liberation Serif" font-size="12" letter-spacing="2">LANTING</text>
+  </g>
+  <g transform="translate(61 70) rotate(-11)" stroke="#625952" stroke-width="1.35" opacity=".84">
+    <circle r="42"/><circle r="38.5"/><path d="M-36 -13H36M-36 13H36"/>
+    <path d="M-25 -17l8-9 7 5 13-13 5 9 4-1 6 6 4-3 5 6" stroke-linejoin="round"/>
+    <g text-anchor="middle" stroke="none" fill="#625952" font-family="Liberation Serif">
+      <text y="6" font-size="17" letter-spacing="1">${k===8?'17':'16'} · VII</text>
+      <text y="29" font-size="12" letter-spacing="1.6">B L M</text>
+    </g>
+    <g transform="translate(44 -6) rotate(15)"><path d="M0 0q12 -8 28 0t28 0 28 0 27 0M0 10q12 -8 28 0t28 0 28 0 27 0M0 20q12 -8 28 0t28 0 28 0 27 0"/></g>
+  </g></svg>`;
+}
+// Set the type by clauses, so short phrases stay together across lines.
+function paragraph(line){
+  return '<p>'+line.split(/(?<=[，。！？])/u).filter(Boolean).map(s=>'<span>'+s+'</span>').join('')+'</p>';
+}
+function place([n,k,image]){
+  const root=document.createElement('main');
+  root.className='sheet'+(k===8?' blank':'');root.style.setProperty('--dye',n.color);
+  const folio='0'+k+'　/　08';
+  const by=k===8?'':`<div class="by"><span class="to">致　${n.to}</span><b>${n.from}</b></div>`;
+  const foot=k===8?`<footer class="credits">${rules}<br>${terms}</footer>`:
+    `<footer><span>© swisstopo　·　© OpenStreetMap contributors　·　Copernicus DEM</span><i>Letters from the Valley</i></footer>`;
+  root.innerHTML=`<section class="photo"><img src="${image}" alt="${n.location}">
+  <div class="slug"><span>${n.location}</span><b>岚汀　·　山谷来信</b><small>${folio}</small></div></section>
+  <section class="letter">
+    <div class="date">${n.date}</div><h1>${n.title}</h1>
+    ${stamp(n,k)}
+    <article>${k===8?'<div class="line"></div>'.repeat(4):n.lines.map(paragraph).join('')}</article>
+    ${by}${foot}
+  </section>`;
+  document.body.appendChild(root);
+  return root.querySelector('img').decode();
+}
+async function check(){
+  await document.fonts.ready;
+  return Array.from(document.querySelectorAll('.letter')).map(n=>{
+    const box=key=>n.querySelector(key).getBoundingClientRect();
+    return [box('article').top-box('.post').bottom,
+      box('.by,footer').top-box('article').bottom,
+      n.clientWidth-n.scrollWidth];
+  });
+}
+</script></body></html>

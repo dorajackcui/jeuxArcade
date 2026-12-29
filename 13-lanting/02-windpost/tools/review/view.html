@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>从岚汀到风驿 · 换关对照</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{background:#141e1d;color:#f1ead7;font:15px/1.7 system-ui,"Noto Sans CJK SC",sans-serif;margin:0}main{max-width:1512px;margin:auto;padding:30px 36px 60px}
+header,nav,section,.buttons,.tools,figure div{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,nav,section,figure div{justify-content:space-between}
+header{padding:0 0 20px;border-bottom:1px solid #ffffff27}
+h1,h2{font:500 30px/1.4 "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.08em;margin:0}
+h2{font-size:21px;margin:20px 0 10px}small{font-size:13px;letter-spacing:.08em;color:#bec8ba}
+b,em{color:#ffcb8e;font-style:normal;font-weight:500}
+nav{margin:18px 0}.buttons,.tools{gap:6px}button{border:1px solid #c8d5ca38;padding:7px 14px;color:#d9ded3;cursor:pointer;border-radius:9px;background:#202e2b;font:inherit;font-size:14px}
+button:hover{background:#384441}button[aria-pressed=true]{background:#ecdfbd;color:#182421}
+#go{border-color:#ffcb8e80;color:#ffcb8e}#go[aria-pressed=true]{background:#ffcb8e;color:#182421}
+#panes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+figure{margin:0}figure div{margin:0 0 7px;font-size:16px}
+img{width:100%;height:auto;display:block;image-rendering:pixelated;background:#354846}
+.mono img{filter:grayscale(1)}
+#panes.cut{display:block}#panes.cut figure{max-width:min(1050px,101vh);margin:auto}#panes.cut figure div{display:none}
+[hidden]{display:none!important}
+section{margin:16px 0}
+p{margin:10px 0;color:#c4cdc1}#note{color:#ffe0b0}
+article{border-top:1px solid #ffffff24;margin-top:24px}
+.flow{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+th,td{padding:9px 14px;border-bottom:1px solid #ffffff18}th:first-child,td:first-child{text-align:left}
+th{color:#b8c9bc;font-weight:400}
+tr:last-child td{color:#ffcb8e;background:#e2ad6021}details{margin-top:17px}summary{cursor:pointer;color:#e8d9b7}
+.mask{display:grid;grid-template-columns:1fr 1fr;max-width:850px;gap:10px}
+#bench{display:none}
+@media(max-width:850px){
+ main{padding:18px 14px 36px}h1{font-size:24px}body{font-size:14px}
+ button{font-size:13px;padding:6px 10px}#panes{grid-template-columns:1fr}
+ nav{margin:12px 0;gap:8px}small{font-size:12px}header{gap:5px}figure div{font-size:14px}
+}
+</style>
+<main>
+<header><h1>从岚汀到风驿</h1><small>换关对照　/　5 个机位　×　3 个时刻　×　5 组</small></header>
+<nav><div class="buttons" id="shots">
+<button>全岛</button><button>中景</button><button>屋檐</button><button>近地</button><button>背面</button>
+</div><div class="tools"><button id="gray">灰度</button><button id="go">模拟换关</button></div></nav>
+<div id="panes">
+<figure id="before"><div><span>岚汀</span><small>参考关卡</small></div><img id="left" alt="岚汀" width="720" height="450"></figure>
+<figure id="after"><div><span id="name"></span><small id="lamp"></small></div><img id="right" alt="风驿" width="720" height="450"></figure>
+</div>
+<section><div id="versions" class="buttons"><button>原版黄昏</button><button>原版同天光</button><button>保留旧楼群</button><button>新版</button></div><small id="angle"></small></section>
+<p id="note"></p>
+<p>选“模拟换关”后，每两秒切换一张无标题画面。按空格键可提前切换，按 Esc 回到并排对照。灰度模式便于检查明暗和剪影。</p>
+<article>
+<h2>玩家会在哪里察觉区别</h2>
+<p><b>看远景。</b> 旧版草原铺到天边。新版把草道放在有切面的岛上，用瀑口、溪屋和后山围出边界。背面仍有区别，岚汀的山体会挡住主楼，风驿的塔楼和烟囱一直露在树冠上方。</p>
+<p><b>看屋檐。</b> 在“保留旧楼群”和“新版”间切换。镜头、地面、灯位、时间和着色器都一样。旧楼群的小尖顶和亮窗各自抢眼。新楼群用连贯的深檐压低亮窗，钟面、信旗和风车留下了风驿的身份。</p>
+<p><b>看近地。</b> 溪屋、白猫、瓦片和灯柱提供尺度参照。风驿的注意力仍集中在四足和齿轮上，岚汀的视线则沿木桥、灯火和水面移动。动态版的两岸固定，草道在脚下循环。</p>
+</article>
+<article><h2>五组实测</h2>
+<div class="flow"><table>
+<thead><tr><th>画面</th><th>中景亮度</th><th>中景通道差</th><th>近景亮度</th><th>近景纹理比</th><th>局部反差 P90</th></tr></thead>
+<tbody><!--ROWS--></tbody></table></div>
+<p>中景使用中央 176 × 120 区域，通道差取每像素最大与最小 RGB 值之差再求平均。近景合并屋檐、近地两个机位中央 320 × 320 的小块。亮度按 0～255 标度，数值接近只能说明这项画面特征接近。</p>
+<details><summary>查看轮廓、控件与采样方法</summary>
+<p>下方是独立测试。两关使用完全一致的正交相机，中心 (0, 4.1, 0)，视野高 38，方位角 38°，俯角 27°。以深度缓冲剔除天空，白色包含所有可见物体和蒸汽。<!--AREA--></p>
+<div class="mask"><figure><img id="maskRef" alt="岚汀投影"><figcaption>岚汀</figcaption></figure><figure><img id="maskNew" alt="风驿投影"><figcaption>风驿</figcaption></figure></div>
+<p>对照图展示 1.34 秒的原生 720 × 450 帧。表格合并 1.34、3.41 和 6.19 秒的读数。每对镜头方位和俯角相同，焦点与视野按主体分别取景。原版为透视，其他两款岛景为正交。天光参数相同不保证物理照度相等。</p>
+<p>用显示色值算 Y′ = 0.2126R + 0.7152G + 0.0722B。中景取全部像素的中位数，近景取 8 × 8 块平均亮度的中位数。每个 8 × 8 块再分成 16 个 2 × 2 块，用块内残差的均方根除以 16 个块均值的标准差得到纹理比，表中取中位数。局部反差是后者除以 8 × 8 块的平均亮度，取第 90 百分位。</p>
+<p>模拟换关只交替展示静帧。实际行走、风车、烟火和水流请在三维场景或切镜短片中查看。这里的判断来自画面检测和模型评审，尚未收集真实玩家的意见。</p>
+</details></article>
+</main>
+<script>
+const $=s=>document.getElementById(s), data=/*FRAMES*/{};
+const groups=['dusk','old','fit','new'];
+const names=['原版黄昏','原版同天光','保留旧楼群','新版'];
+const notes=['原版黄昏。虽然整体变暗，高饱和草地和透视地平线仍与岚汀差异明显。','天光参数都设为 0.51，检查相机、材质和轮廓造成的差异。','采用新版的岛岸、灯位、光照和镜头，换回旧楼群的几何及顶点颜色。','采用层叠瓦檐、纸窗和木廊。切到背面再看，钟塔仍明显高于周围的松树。'];
+const shots=['38° / 27°','38° / 26°','32° / 25°','50° / 23°','−137° / 31°'];
+let view=1,version=3,cut=false,right=false,timer;
+function select(id,n){
+ Array.from($(id).children).forEach((b,i)=>b.setAttribute('aria-pressed',n===i));
+}
+function flip(){right=!right;$('before').hidden=right;$('after').hidden=!right}
+function compare(){
+ $('before').hidden=false;$('after').hidden=cut;right=false;
+ $('panes').classList.toggle('cut',cut);
+ $('go').textContent=cut?'结束切换':'模拟换关';
+ $('go').setAttribute('aria-pressed',cut);
+ clearInterval(timer);if(cut)timer=setInterval(flip,2000);
+}
+function render(){
+ $('left').src=data['ref'+view];$('right').src=data[groups[version]+view];
+ $('name').textContent='风驿 · '+names[version];
+ $('lamp').textContent='天光 '+(version===0?'0.24':'0.51');
+ $('angle').textContent='方位角 / 俯角　'+shots[view];
+ $('note').textContent=notes[version];
+ select('shots',view);select('versions',version);compare();
+}
+Array.from($('shots').children).forEach((b,i)=>b.onclick=()=>{view=i;render()});
+Array.from($('versions').children).forEach((b,i)=>b.onclick=()=>{version=i;render()});
+$('gray').onclick=()=>{$('gray').setAttribute('aria-pressed',$('panes').classList.toggle('mono'))};
+$('go').onclick=()=>{cut=!cut;compare()};
+document.onkeydown=e=>{
+ if(cut&&e.key==='Escape'){cut=false;compare()}
+ if(cut&&e.key===' '){e.preventDefault();flip();clearInterval(timer);timer=setInterval(flip,2000)}
+};
+$('maskRef').src=data.refMask;$('maskNew').src=data.newMask;
+render();
+</script>
+</html>

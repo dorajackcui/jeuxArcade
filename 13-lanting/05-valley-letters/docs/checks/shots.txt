@@ -1,0 +1,8 @@
+loaded []
+53 pictures, desktop and phone
+[28, 'meeting', 125.875, True]
+[29, 'fold', 130.875, True]
+[0, 'source', 3, True]
+[0, 'source', 3.9032999999999998, True]
+[50, 'cat', 222.375, True]
+Timing, pause, resume, return and free camera OK
