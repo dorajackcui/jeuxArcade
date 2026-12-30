@@ -30,7 +30,7 @@
     #rill + a img { object-fit: contain; background: #c2ddc5; }
     #rewind + a img { object-fit: contain; background: #030408; }
     #pop + a img { object-position: center; }
-    #everything-die + a img { object-fit: contain; padding: 20px; background: #eaf2ed; }
+    #everything-die + a img { height: auto; }
     #lanting + a img { height: auto; }
     #cash + a img { object-fit: contain; background: #17151e; }
     @media (max-width: 400px) { .alley-entry { grid-template-columns: 1fr 1fr; } .alley-entry span { padding: 8px; } }
@@ -40,14 +40,17 @@
 <body>
   <main>
     <header><h1>jeux arcade</h1></header>
-    <section aria-labelledby="everything-die"><h2 id="everything-die">14 · 万物皆可掷 Everything is a Die</h2>
-      <a class="alley-entry" href="14-everything-is-a-die/dist/index.html">
-        <img src="14-everything-is-a-die/dist/dice.svg" width="146" height="146" alt="橙色骰子">
-        <span><small>从一对杯筊开始<br>24 种选项，八掷挑战 86 分</small><b>开始投掷</b></span>
+    <section aria-labelledby="everything-die"><h2 id="everything-die">14 · Dice Everything · 补一杆</h2>
+      <a class="alley-entry" href="14-everything-is-a-die/aftershot/index.html">
+        <img src="14-everything-is-a-die/aftershot/docs/preview.png" width="1440" height="900" alt="星星、筹码和二十面骰停在蓝色球台上">
+        <span><small>每轮只有一次补杆机会<br>选出手牌，挑战十二轮</small><b>开始投掷</b></span>
       </a>
       <div class="choices">
-        <a class="pi-action" href="14-everything-is-a-die/README.md">运行说明</a>
-        <a class="pi-action" href="14-everything-is-a-die/src/cards.mjs">发牌与计分</a>
+        <a class="pi-action" href="14-everything-is-a-die/aftershot/studio/index.html">设计台</a>
+        <a class="pi-action" href="14-everything-is-a-die/aftershot/design/guide.md">设计手册</a>
+        <a class="pi-action" href="14-everything-is-a-die/aftershot/README.md">运行说明</a>
+        <a class="pi-action" href="14-everything-is-a-die/dist/index.html">初版 · 万物皆可掷</a>
+        <a class="pi-action" href="14-everything-is-a-die/src/cards.mjs">初版发牌与计分</a>
       </div>
     </section>
     <section aria-labelledby="lanting"><h2 id="lanting">13 · 岚汀系列</h2>

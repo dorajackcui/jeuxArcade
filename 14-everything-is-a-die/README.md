@@ -1,4 +1,12 @@
-# 万物皆可掷 · Everything is a Die
+# Dice Everything
+
+## 补一杆 · Aftershot 7.1
+
+[**游戏与设计台**](aftershot/) · [本地试玩](aftershot/index.html) · [本地设计台](aftershot/studio/index.html) · [设计手册](aftershot/design/guide.md) · [实验复现](aftershot/design/reproduce.md)
+
+新版本独立保存在 `aftershot/`。下载后进入这个子目录运行 `node app/serve.mjs`，无需安装依赖即可试玩。当前目录下的 `dist/`、`src/` 和构建命令保留了八掷初版。
+
+## 初版 · 万物皆可掷 · Everything is a Die
 
 [线上试玩](https://everything-is-a-die.dorajackcui.chatgpt.site/) · [本地入口](dist/index.html) · [发牌与计分](src/cards.mjs) · [物理模拟](src/sim.mjs)
 

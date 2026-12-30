@@ -1,0 +1,17 @@
+{
+  "name":"dice-everything-aftershot",
+  "private":true,"version":"7.1.0","type":"module",
+  "description":"Dice Everything · Aftershot / 桌面物理构筑与可复验设计实验",
+  "scripts":{
+    "build":"node app/build.cjs",
+    "start":"node app/serve.mjs",
+    "inspect":"node experiments/inspect.mjs",
+    "test":"node tests/rules.mjs && node tests/bench.mjs",
+    "study":"node experiments/unpack.mjs && node experiments/report.mjs runs-private/archive && node experiments/iteration.mjs runs-private/archive && node experiments/tables.mjs",
+    "reproduce":"node experiments/reproduce.mjs",
+    "batch":"node experiments/batch.mjs",
+    "verify":"node tests/audit.mjs && node experiments/records.mjs audit"
+  },
+  "dependencies":{"@dimforge/rapier3d-compat":"0.19.0","three":"0.180.0"},
+  "devDependencies":{"esbuild":"0.25.10"}
+}

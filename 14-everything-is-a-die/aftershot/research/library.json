@@ -1,0 +1,4851 @@
+[
+  {
+    "type": "die",
+    "id": "four",
+    "code": "D01",
+    "title": "四面骰",
+    "shape": "d4",
+    "rank": 0,
+    "links": [
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "起分",
+    "n": 0,
+    "rule": "读最高顶点，1 至 4 分。",
+    "ops": [],
+    "range": null,
+    "description": "读最高顶点，1 至 4 分。"
+  },
+  {
+    "type": "die",
+    "id": "six",
+    "code": "D02",
+    "title": "六面骰",
+    "shape": "d6",
+    "rank": 0,
+    "links": [
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "顶",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "起分",
+    "n": 0,
+    "rule": "顶面几点就得几分。",
+    "ops": [],
+    "range": null,
+    "description": "顶面几点就得几分。"
+  },
+  {
+    "type": "die",
+    "id": "eight",
+    "code": "D03",
+    "title": "八面骰",
+    "shape": "d8",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "顶",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "起分",
+    "n": 10,
+    "rule": "掷出 8，自身 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "self",
+        "when": "max",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "掷出 8，自身 +10。"
+  },
+  {
+    "type": "die",
+    "id": "ten",
+    "code": "D04",
+    "title": "十面骰",
+    "shape": "d10",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "等",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "顶",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "起分",
+    "n": 8,
+    "rule": "在手里等过一投，自身 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "self",
+        "when": "held",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "在手里等过一投，自身 +8。"
+  },
+  {
+    "type": "die",
+    "id": "twelve",
+    "code": "D05",
+    "title": "十二面骰",
+    "shape": "d12",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "顶",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "边",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "碰过桌边，自身 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "self",
+        "when": "wall",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "碰过桌边，自身 ×2。"
+  },
+  {
+    "type": "die",
+    "id": "twenty",
+    "code": "D06",
+    "title": "二十面骰",
+    "shape": "d20",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "顶",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "时",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "分配",
+    "n": 5,
+    "rule": "面值至少 10，其他件各 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "other",
+        "when": "double",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "面值至少 10，其他件各 +5。"
+  },
+  {
+    "type": "die",
+    "id": "ramp",
+    "code": "D07",
+    "title": "斜骰",
+    "shape": "skew",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "分配",
+    "n": 4,
+    "rule": "自己是偶数时，所有偶数各 +@。0 算偶数。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "even",
+        "when": "even",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "自己是偶数时，所有偶数各 +4。0 算偶数。"
+  },
+  {
+    "type": "die",
+    "id": "sun",
+    "code": "D08",
+    "title": "日月币",
+    "shape": "moon",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "对",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "与自己同奇偶的其他件各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "parity",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "与自己同奇偶的其他件各 ×2。"
+  },
+  {
+    "type": "die",
+    "id": "cash",
+    "code": "D09",
+    "title": "铜钱",
+    "shape": "coin",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "心",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "分配",
+    "n": 6,
+    "rule": "自己为 0 点时，近邻各 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "near",
+        "when": "zero",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "自己为 0 点时，近邻各 +6。"
+  },
+  {
+    "type": "die",
+    "id": "cap",
+    "code": "D10",
+    "title": "瓶盖",
+    "shape": "cap",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "边",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "成长",
+    "n": 3,
+    "rule": "碰边，永久 +@。",
+    "ops": [
+      {
+        "op": "grow",
+        "to": "self",
+        "when": "wall",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "碰边，永久 +3。"
+  },
+  {
+    "type": "die",
+    "id": "nut",
+    "code": "D11",
+    "title": "螺母",
+    "shape": "nut",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "边",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "杆",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 3,
+    "rule": "同时碰边和碰到别件，自身 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "self",
+        "when": "both",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "同时碰边和碰到别件，自身 ×3。"
+  },
+  {
+    "type": "die",
+    "id": "ball",
+    "code": "D12",
+    "title": "橡胶球",
+    "shape": "ball",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "杆",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "边",
+        "out": true,
+        "in": true
+      }
+    ],
+    "role": "起分",
+    "n": 2,
+    "rule": "每撞到一件不同物品，自身 +@。碰边再 ×2。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "self",
+        "when": "yes",
+        "scale": "contacts",
+        "n": null
+      },
+      {
+        "op": "mul",
+        "to": "self",
+        "when": "wall",
+        "scale": "one",
+        "n": 2
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每撞到一件不同物品，自身 +2。碰边再 ×2。"
+  },
+  {
+    "type": "die",
+    "id": "mag",
+    "code": "D13",
+    "title": "马蹄磁铁",
+    "shape": "magnet",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "铁",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "心",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "杆",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "改局",
+    "n": 3,
+    "rule": "初掷吸引金属。撞到的金属各 ×@。",
+    "ops": [
+      {
+        "op": "pull",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      },
+      {
+        "op": "mul",
+        "to": "metalTouch",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "初掷吸引金属。撞到的金属各 ×3。"
+  },
+  {
+    "type": "die",
+    "id": "pad",
+    "code": "D14",
+    "title": "海绵",
+    "shape": "sponge",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "心",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "成长",
+    "n": 1,
+    "rule": "每件近邻永久 +@。",
+    "ops": [
+      {
+        "op": "grow",
+        "to": "near",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每件近邻永久 +1。"
+  },
+  {
+    "type": "die",
+    "id": "wedge",
+    "code": "D15",
+    "title": "木楔",
+    "shape": "wedge",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "心",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "杆",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "全盘",
+    "n": 3,
+    "rule": "自身 +4。停稳时托住别件或叠在上面，全台 ×@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": 4
+      },
+      {
+        "op": "team",
+        "to": "all",
+        "when": "piled",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "自身 +4。停稳时托住别件或叠在上面，全台 ×3。"
+  },
+  {
+    "type": "die",
+    "id": "tile",
+    "code": "D16",
+    "title": "骨牌",
+    "shape": "domino",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "对",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "顶",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "分配",
+    "n": 6,
+    "rule": "有别件与它同点时，同点组各 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "group",
+        "when": "paired",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "有别件与它同点时，同点组各 +6。"
+  },
+  {
+    "type": "die",
+    "id": "cell",
+    "code": "D17",
+    "title": "干电池",
+    "shape": "cell",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "电",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "分配",
+    "n": 6,
+    "rule": "每第 2 次投出，放电。全台每件 +@。",
+    "ops": [
+      {
+        "op": "charge",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": 2
+      },
+      {
+        "op": "add",
+        "to": "all",
+        "when": "fired",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每第 2 次投出，放电。全台每件 +6。"
+  },
+  {
+    "type": "die",
+    "id": "bowling",
+    "code": "D18",
+    "title": "保龄球瓶",
+    "shape": "pin",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "杆",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "分配",
+    "n": 6,
+    "rule": "自己参与连碰且倒下，连碰各件 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "struck",
+        "when": "fallen",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "自己参与连碰且倒下，连碰各件 +6。"
+  },
+  {
+    "type": "die",
+    "id": "star",
+    "code": "D19",
+    "title": "五角星",
+    "shape": "star",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "群",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 2,
+    "rule": "本投至少 5 个不同品种，全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "diverse",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "本投至少 5 个不同品种，全台 ×2。"
+  },
+  {
+    "type": "die",
+    "id": "cup",
+    "code": "D20",
+    "title": "杯筊",
+    "shape": "cup",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "群",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "时",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 2,
+    "rule": "一平一凸为圣筊，全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "holy",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "一平一凸为圣筊，全台 ×2。"
+  },
+  {
+    "type": "die",
+    "id": "sticks",
+    "code": "D21",
+    "title": "掷柶棒",
+    "shape": "stick",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "杆",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "心",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "起分",
+    "n": 3,
+    "rule": "四根占一格。每撞到一件不同物品，自身 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "self",
+        "when": "yes",
+        "scale": "contacts",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "四根占一格。每撞到一件不同物品，自身 +3。"
+  },
+  {
+    "type": "die",
+    "id": "twins",
+    "code": "D22",
+    "title": "双生小猪",
+    "shape": "pig",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "顶",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "放大",
+    "n": 3,
+    "rule": "两只的分相加。姿态相同，自身 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "self",
+        "when": "twins",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "两只的分相加。姿态相同，自身 ×3。"
+  },
+  {
+    "type": "die",
+    "id": "lot",
+    "code": "D23",
+    "title": "三面签",
+    "shape": "slip",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "时",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "顶",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "蓄势",
+    "n": 2,
+    "rule": "下投首件加这支签的面值 ×@。",
+    "ops": [
+      {
+        "op": "nextAdd",
+        "to": "lead",
+        "when": "yes",
+        "scale": "face",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "下投首件加这支签的面值 ×2。"
+  },
+  {
+    "type": "die",
+    "id": "bone",
+    "code": "D24",
+    "title": "羊拐骨",
+    "shape": "bone",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "对",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "成长",
+    "n": 3,
+    "rule": "有别件与它同点，自身永久 +@。",
+    "ops": [
+      {
+        "op": "grow",
+        "to": "self",
+        "when": "paired",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "有别件与它同点，自身永久 +3。"
+  },
+  {
+    "type": "die",
+    "id": "plate",
+    "code": "D25",
+    "title": "点心碟",
+    "shape": "plate",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "心",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "分配",
+    "n": 2,
+    "rule": "每件近邻加本件面值 ×@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "near",
+        "when": "yes",
+        "scale": "face",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每件近邻加本件面值 ×2。"
+  },
+  {
+    "type": "die",
+    "id": "pencil",
+    "code": "D26",
+    "title": "铅笔",
+    "shape": "pencil",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "心",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "杆",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "笔尖前方半个平面内的其他件各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "forward",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "笔尖前方半个平面内的其他件各 ×2。"
+  },
+  {
+    "type": "die",
+    "id": "banana",
+    "code": "D27",
+    "title": "香蕉",
+    "shape": "banana",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "等",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "杆",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "等过一投，撞过的其他件各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "touch",
+        "when": "held",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "等过一投，撞过的其他件各 ×2。"
+  },
+  {
+    "type": "die",
+    "id": "top",
+    "code": "D28",
+    "title": "陀螺",
+    "shape": "top",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "时",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "等",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "蓄势",
+    "n": 3,
+    "rule": "下投首件 ×@。跨轮失效。",
+    "ops": [
+      {
+        "op": "nextMul",
+        "to": "lead",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "下投首件 ×3。跨轮失效。"
+  },
+  {
+    "type": "die",
+    "id": "duck",
+    "code": "D29",
+    "title": "小黄鸭",
+    "shape": "duck",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "小",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "放大",
+    "n": 3,
+    "rule": "所有面值 1 的物件各 ×@，包括自己。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "ones",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "所有面值 1 的物件各 ×3，包括自己。"
+  },
+  {
+    "type": "die",
+    "id": "brick",
+    "code": "D30",
+    "title": "积木",
+    "shape": "block",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "小",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "分配",
+    "n": 4,
+    "rule": "所有 0、1、2 点各 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "low",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "所有 0、1、2 点各 +4。"
+  },
+  {
+    "type": "die",
+    "id": "tube",
+    "code": "D31",
+    "title": "半截牙膏",
+    "shape": "paste",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "群",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "钱",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "其他件各 ×@。塞入 2 枚空壳，本轮补手优先抽。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "other",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      },
+      {
+        "op": "debt",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": 2
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "其他件各 ×2。塞入 2 枚空壳，本轮补手优先抽。"
+  },
+  {
+    "type": "die",
+    "id": "boom",
+    "code": "D32",
+    "title": "回旋镖",
+    "shape": "boom",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "边",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "养",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "等",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "调度",
+    "n": 3,
+    "rule": "碰边，自身 ×@ 并直接返手。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "self",
+        "when": "wall",
+        "scale": "one",
+        "n": null
+      },
+      {
+        "op": "return",
+        "to": "self",
+        "when": "wall",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "碰边，自身 ×3 并直接返手。"
+  },
+  {
+    "type": "die",
+    "id": "cueball",
+    "code": "D33",
+    "title": "母球",
+    "shape": "ball",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "杆",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "把它当出杆点，参与连碰的其他件各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "struckOther",
+        "when": "shooter",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "把它当出杆点，参与连碰的其他件各 ×2。"
+  },
+  {
+    "type": "die",
+    "id": "pocket",
+    "code": "D34",
+    "title": "落袋球",
+    "shape": "ball",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "杆",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "边",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "钱",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "经营",
+    "n": 2,
+    "rule": "碰边且参与连碰，结算拿 @ 枚筹码。每投一次。",
+    "ops": [
+      {
+        "op": "cash",
+        "to": "self",
+        "when": "bankedHit",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      4
+    ],
+    "description": "碰边且参与连碰，结算拿 2 枚筹码。每投一次。"
+  },
+  {
+    "type": "die",
+    "id": "knock",
+    "code": "D35",
+    "title": "不倒翁",
+    "shape": "pin",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "杆",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "成长",
+    "n": 5,
+    "rule": "参与连碰永久 +@。最终站立时自身 ×3。",
+    "ops": [
+      {
+        "op": "grow",
+        "to": "self",
+        "when": "hit",
+        "scale": "one",
+        "n": null
+      },
+      {
+        "op": "mul",
+        "to": "self",
+        "when": "standing",
+        "scale": "one",
+        "n": 3
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "参与连碰永久 +5。最终站立时自身 ×3。"
+  },
+  {
+    "type": "die",
+    "id": "chalk",
+    "code": "D36",
+    "title": "蓝巧粉",
+    "shape": "block",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "杆",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "心",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "分配",
+    "n": 4,
+    "rule": "出杆时，首击件每撞过一件物品 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "shooter",
+        "when": "usedCue",
+        "scale": "targetContacts",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "出杆时，首击件每撞过一件物品 +4。"
+  },
+  {
+    "type": "die",
+    "id": "crown",
+    "code": "D37",
+    "title": "王冠星",
+    "shape": "star",
+    "rank": 4,
+    "links": [
+      {
+        "tag": "杆",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "群",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 4,
+    "rule": "连碰达到 4 件，全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "chain4",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "连碰达到 4 件，全台 ×4。"
+  },
+  {
+    "type": "die",
+    "id": "boot",
+    "code": "D38",
+    "title": "闪电靴",
+    "shape": "boom",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "边",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "时",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "蓄势",
+    "n": 4,
+    "rule": "每有一件碰边，下投每件 +@。",
+    "ops": [
+      {
+        "op": "nextEach",
+        "to": "all",
+        "when": "yes",
+        "scale": "banks",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每有一件碰边，下投每件 +4。"
+  },
+  {
+    "type": "die",
+    "id": "railDie",
+    "code": "D39",
+    "title": "贴库骰",
+    "shape": "d6",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "边",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "分配",
+    "n": 4,
+    "rule": "碰过桌边的每件 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "bank",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "碰过桌边的每件 +4。"
+  },
+  {
+    "type": "die",
+    "id": "strip",
+    "code": "D40",
+    "title": "斑马球",
+    "shape": "ball",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "边",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "杆",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "接收",
+    "n": 1,
+    "rule": "把其他碰边件的本地得分各收 @ 份。原件照常得分。",
+    "ops": [
+      {
+        "op": "collect",
+        "to": "bankOther",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      4
+    ],
+    "description": "把其他碰边件的本地得分各收 1 份。原件照常得分。"
+  },
+  {
+    "type": "die",
+    "id": "band",
+    "code": "D41",
+    "title": "弹力圈",
+    "shape": "nut",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "边",
+        "out": true,
+        "in": true
+      }
+    ],
+    "role": "改局",
+    "n": 2,
+    "rule": "本投提高桌边回弹。所有碰边的金属 ×@。",
+    "ops": [
+      {
+        "op": "bounce",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      },
+      {
+        "op": "mul",
+        "to": "metalBank",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "本投提高桌边回弹。所有碰边的金属 ×2。"
+  },
+  {
+    "type": "die",
+    "id": "saucer",
+    "code": "D42",
+    "title": "金边碟",
+    "shape": "plate",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "心",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "边",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "自己碰边时，近邻各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "near",
+        "when": "wall",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "自己碰边时，近邻各 ×2。"
+  },
+  {
+    "type": "die",
+    "id": "axis",
+    "code": "D43",
+    "title": "圆心陀螺",
+    "shape": "top",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "心",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "分配",
+    "n": 7,
+    "rule": "停在中圈的每件 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "middle",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "停在中圈的每件 +7。"
+  },
+  {
+    "type": "die",
+    "id": "island",
+    "code": "D44",
+    "title": "孤岛骰",
+    "shape": "d12",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "顶",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "心",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 4,
+    "rule": "停稳后没有近邻，自身 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "self",
+        "when": "alone",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "停稳后没有近邻，自身 ×4。"
+  },
+  {
+    "type": "die",
+    "id": "honey",
+    "code": "D45",
+    "title": "蜂蜜罐",
+    "shape": "cell",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "心",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "分配",
+    "n": 5,
+    "rule": "每件近邻中的低点物，给所有近邻各 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "near",
+        "when": "yes",
+        "scale": "lowNear",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每件近邻中的低点物，给所有近邻各 +5。"
+  },
+  {
+    "type": "die",
+    "id": "spoon",
+    "code": "D46",
+    "title": "汤匙签",
+    "shape": "slip",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "心",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "接收",
+    "n": 1,
+    "rule": "把低点近邻的本地得分各收 @ 份。",
+    "ops": [
+      {
+        "op": "collect",
+        "to": "nearbyLow",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      4
+    ],
+    "description": "把低点近邻的本地得分各收 1 份。"
+  },
+  {
+    "type": "die",
+    "id": "button",
+    "code": "D47",
+    "title": "纽扣",
+    "shape": "cap",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "小",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "成长",
+    "n": 2,
+    "rule": "本次面值至多 2，自身永久 +@。",
+    "ops": [
+      {
+        "op": "grow",
+        "to": "self",
+        "when": "low",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "本次面值至多 2，自身永久 +2。"
+  },
+  {
+    "type": "die",
+    "id": "snow",
+    "code": "D48",
+    "title": "雪团",
+    "shape": "ball",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "对",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "成长",
+    "n": 2,
+    "rule": "每有一件与自己同点的其他件，自身永久 +@。",
+    "ops": [
+      {
+        "op": "grow",
+        "to": "self",
+        "when": "yes",
+        "scale": "matches",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每有一件与自己同点的其他件，自身永久 +2。"
+  },
+  {
+    "type": "die",
+    "id": "code",
+    "code": "D49",
+    "title": "暗号牌",
+    "shape": "domino",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "对",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "本投中所有找到同点搭档的件各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "paired",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "本投中所有找到同点搭档的件各 ×2。"
+  },
+  {
+    "type": "die",
+    "id": "tally",
+    "code": "D50",
+    "title": "记号笔",
+    "shape": "pencil",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "成长",
+    "n": 2,
+    "rule": "与本件同点的其他件，各永久 +@。",
+    "ops": [
+      {
+        "op": "grow",
+        "to": "matches",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "与本件同点的其他件，各永久 +2。"
+  },
+  {
+    "type": "die",
+    "id": "tower",
+    "code": "D51",
+    "title": "灯塔骰",
+    "shape": "d8",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "顶",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "小",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "分配",
+    "n": 1,
+    "rule": "所有低点物加上本件面值的 @ 倍。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "low",
+        "when": "yes",
+        "scale": "face",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "所有低点物加上本件面值的 1 倍。"
+  },
+  {
+    "type": "die",
+    "id": "summit",
+    "code": "D52",
+    "title": "登峰骰",
+    "shape": "d10",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "顶",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "成长",
+    "n": 7,
+    "rule": "掷出最高面，自身永久 +@。",
+    "ops": [
+      {
+        "op": "grow",
+        "to": "self",
+        "when": "max",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "掷出最高面，自身永久 +7。"
+  },
+  {
+    "type": "die",
+    "id": "scepter",
+    "code": "D53",
+    "title": "权杖签",
+    "shape": "slip",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "顶",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "时",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 3,
+    "rule": "面值最高的那一件 ×@。并列选出手最早的。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "peak",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "面值最高的那一件 ×3。并列选出手最早的。"
+  },
+  {
+    "type": "die",
+    "id": "split",
+    "code": "D54",
+    "title": "裂纹骰",
+    "shape": "d20",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "顶",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "钱",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "全盘",
+    "n": 2,
+    "rule": "全台 ×@。面值低于 6 时结算后碎裂，至少保留 5 件正式物。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      },
+      {
+        "op": "break",
+        "to": "self",
+        "when": "below6",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "全台 ×2。面值低于 6 时结算后碎裂，至少保留 5 件正式物。"
+  },
+  {
+    "type": "die",
+    "id": "capacitor",
+    "code": "D55",
+    "title": "蓄电帽",
+    "shape": "cap",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "电",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "蓄势",
+    "n": 3,
+    "rule": "每第 3 次投出放电，下一投全台 ×@。",
+    "ops": [
+      {
+        "op": "charge",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": 3
+      },
+      {
+        "op": "nextTeam",
+        "to": "all",
+        "when": "fired",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "每第 3 次投出放电，下一投全台 ×3。"
+  },
+  {
+    "type": "die",
+    "id": "coil",
+    "code": "D56",
+    "title": "感应线圈",
+    "shape": "nut",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "铁",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "电",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "调度",
+    "n": 1,
+    "rule": "本次其他所有充能件多蓄 @ 格。",
+    "ops": [
+      {
+        "op": "fuel",
+        "to": "other",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      4
+    ],
+    "description": "本次其他所有充能件多蓄 1 格。"
+  },
+  {
+    "type": "die",
+    "id": "comet",
+    "code": "D57",
+    "title": "彗星",
+    "shape": "star",
+    "rank": 4,
+    "links": [
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "电",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "群",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 5,
+    "rule": "每第 3 次投出放电，本投全台 ×@。",
+    "ops": [
+      {
+        "op": "charge",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": 3
+      },
+      {
+        "op": "team",
+        "to": "all",
+        "when": "fired",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "每第 3 次投出放电，本投全台 ×5。"
+  },
+  {
+    "type": "die",
+    "id": "old",
+    "code": "D58",
+    "title": "老方骰",
+    "shape": "d6",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "成长",
+    "n": 1,
+    "rule": "每次投出，永久 +@。",
+    "ops": [
+      {
+        "op": "grow",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每次投出，永久 +1。"
+  },
+  {
+    "type": "die",
+    "id": "sprout",
+    "code": "D59",
+    "title": "发芽豆",
+    "shape": "bone",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "等",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "成长",
+    "n": 4,
+    "rule": "在手里等过一投，永久 +@。",
+    "ops": [
+      {
+        "op": "grow",
+        "to": "self",
+        "when": "held",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "在手里等过一投，永久 +4。"
+  },
+  {
+    "type": "die",
+    "id": "cask",
+    "code": "D60",
+    "title": "储蓄罐",
+    "shape": "pig",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "等",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "钱",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "经营",
+    "n": 2,
+    "rule": "在手里等过一投，结算拿 @ 枚筹码。",
+    "ops": [
+      {
+        "op": "cash",
+        "to": "self",
+        "when": "held",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      4
+    ],
+    "description": "在手里等过一投，结算拿 2 枚筹码。"
+  },
+  {
+    "type": "die",
+    "id": "weight",
+    "code": "D61",
+    "title": "压舱块",
+    "shape": "block",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "等",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "养",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 3,
+    "rule": "本轮第二次或更多次投出，自身 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "self",
+        "when": "again",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "本轮第二次或更多次投出，自身 ×3。"
+  },
+  {
+    "type": "die",
+    "id": "spool",
+    "code": "D62",
+    "title": "绕线陀螺",
+    "shape": "top",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "等",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "时",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "群",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "调度",
+    "n": 3,
+    "rule": "下投在补手后额外抽 @ 件。",
+    "ops": [
+      {
+        "op": "nextDraw",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      5
+    ],
+    "description": "下投在补手后额外抽 3 件。"
+  },
+  {
+    "type": "die",
+    "id": "dawn",
+    "code": "D63",
+    "title": "晨星",
+    "shape": "star",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "时",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "全盘",
+    "n": 3,
+    "rule": "本轮第一投，全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "first",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "本轮第一投，全台 ×3。"
+  },
+  {
+    "type": "die",
+    "id": "clock",
+    "code": "D64",
+    "title": "怀表",
+    "shape": "moon",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "等",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "时",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "放大",
+    "n": 3,
+    "rule": "等过一投的其他件各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "agedOther",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "等过一投的其他件各 ×3。"
+  },
+  {
+    "type": "die",
+    "id": "pouch",
+    "code": "D65",
+    "title": "口袋筊",
+    "shape": "cup",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "群",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "生成",
+    "n": 1,
+    "rule": "同投额外生成 @ 颗临时四面骰，不占出手位。",
+    "ops": [
+      {
+        "op": "spawn",
+        "to": "four",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      2
+    ],
+    "description": "同投额外生成 1 颗临时四面骰，不占出手位。"
+  },
+  {
+    "type": "die",
+    "id": "box",
+    "code": "D66",
+    "title": "小猪扭蛋",
+    "shape": "pig",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "群",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "养",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "生成",
+    "n": 1,
+    "rule": "额外投出 @ 个首选件的临时复制品，继承刻分。",
+    "ops": [
+      {
+        "op": "spawn",
+        "to": "first",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      2
+    ],
+    "description": "额外投出 1 个首选件的临时复制品，继承刻分。"
+  },
+  {
+    "type": "die",
+    "id": "wheel",
+    "code": "D67",
+    "title": "齿轮帽",
+    "shape": "cap",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "群",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "分配",
+    "n": 3,
+    "rule": "每有一件临时件或空壳，每件金属 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "metal",
+        "when": "yes",
+        "scale": "ghosts",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每有一件临时件或空壳，每件金属 +3。"
+  },
+  {
+    "type": "die",
+    "id": "tax",
+    "code": "D68",
+    "title": "零钱筒",
+    "shape": "cell",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "钱",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "起分",
+    "n": 2,
+    "rule": "每有 1 枚筹码，自身 +@，最多计 12 枚。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "self",
+        "when": "yes",
+        "scale": "wallet",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每有 1 枚筹码，自身 +2，最多计 12 枚。"
+  },
+  {
+    "type": "die",
+    "id": "feast",
+    "code": "D69",
+    "title": "万花筒",
+    "shape": "d20",
+    "rank": 4,
+    "links": [
+      {
+        "tag": "群",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "养",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "接收",
+    "n": 1,
+    "rule": "袋中至少 18 件，收所有其他件的本地得分各 @ 份。",
+    "ops": [
+      {
+        "op": "collect",
+        "to": "other",
+        "when": "fat",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      4
+    ],
+    "description": "袋中至少 18 件，收所有其他件的本地得分各 1 份。"
+  },
+  {
+    "type": "ring",
+    "id": "felt",
+    "code": "R01",
+    "title": "台呢戒",
+    "shape": "ripple",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "杆",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "分配",
+    "n": 5,
+    "rule": "连碰成员各 +@，包括首击件。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "struck",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "连碰成员各 +5，包括首击件。"
+  },
+  {
+    "type": "ring",
+    "id": "cueRing",
+    "code": "R02",
+    "title": "撞针戒",
+    "shape": "arrow",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "杆",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "养",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 3,
+    "rule": "首击件 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "shooter",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "首击件 ×3。"
+  },
+  {
+    "type": "ring",
+    "id": "loop",
+    "code": "R03",
+    "title": "回力戒",
+    "shape": "orbit",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "杆",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "边",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "追记",
+    "n": 1,
+    "rule": "连碰中撞过边的成员，最终收入各再记 @ 次。",
+    "ops": [
+      {
+        "op": "repeat",
+        "to": "chainBank",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      2
+    ],
+    "description": "连碰中撞过边的成员，最终收入各再记 1 次。"
+  },
+  {
+    "type": "ring",
+    "id": "spare",
+    "code": "R04",
+    "title": "双杆戒",
+    "shape": "cross",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "杆",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "时",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "调度",
+    "n": 1,
+    "rule": "每轮起始有 @ 次额外出杆。",
+    "ops": [
+      {
+        "op": "stockCue",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      2
+    ],
+    "description": "每轮起始有 1 次额外出杆。"
+  },
+  {
+    "type": "ring",
+    "id": "breakRing",
+    "code": "R05",
+    "title": "开球戒",
+    "shape": "target",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "杆",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "群",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 2,
+    "rule": "连碰达到 3 件，全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "chain3",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "连碰达到 3 件，全台 ×2。"
+  },
+  {
+    "type": "ring",
+    "id": "cushion",
+    "code": "R06",
+    "title": "弹簧戒",
+    "shape": "zig",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "边",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "杆",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "改局",
+    "n": 4,
+    "rule": "提高桌边回弹，所有碰边件 +@。",
+    "ops": [
+      {
+        "op": "bounce",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      },
+      {
+        "op": "add",
+        "to": "bank",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "提高桌边回弹，所有碰边件 +4。"
+  },
+  {
+    "type": "ring",
+    "id": "rail",
+    "code": "R07",
+    "title": "边线戒",
+    "shape": "corner",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "边",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "碰边者各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "bank",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "碰边者各 ×2。"
+  },
+  {
+    "type": "ring",
+    "id": "brake",
+    "code": "R08",
+    "title": "泊车戒",
+    "shape": "brake",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "心",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "边",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "分配",
+    "n": 5,
+    "rule": "没碰过边的件各 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "noBank",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "没碰过边的件各 +5。"
+  },
+  {
+    "type": "ring",
+    "id": "fog",
+    "code": "R09",
+    "title": "雾灯戒",
+    "shape": "sun",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "心",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "分配",
+    "n": 6,
+    "rule": "本投停在中圈的每件 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "middle",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "本投停在中圈的每件 +6。"
+  },
+  {
+    "type": "ring",
+    "id": "reef",
+    "code": "R10",
+    "title": "珊瑚戒",
+    "shape": "cluster",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "心",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "群",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "至少有两个近邻的件各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "crowded",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "至少有两个近邻的件各 ×2。"
+  },
+  {
+    "type": "ring",
+    "id": "pyramid",
+    "code": "R11",
+    "title": "塔顶戒",
+    "shape": "tower",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "心",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "群",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 2,
+    "rule": "停稳后任意一件叠在另一件上，全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "stacked",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "停稳后任意一件叠在另一件上，全台 ×2。"
+  },
+  {
+    "type": "ring",
+    "id": "magnetRing",
+    "code": "R12",
+    "title": "极性戒",
+    "shape": "mag",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "铁",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "心",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "改局",
+    "n": 2,
+    "rule": "若有磁铁，初掷吸力加倍。碰到其他金属的金属各 ×@。",
+    "ops": [
+      {
+        "op": "field",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      },
+      {
+        "op": "mul",
+        "to": "alloy",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "若有磁铁，初掷吸力加倍。碰到其他金属的金属各 ×2。"
+  },
+  {
+    "type": "ring",
+    "id": "weld",
+    "code": "R13",
+    "title": "焊点戒",
+    "shape": "forge",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "铁",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "成长",
+    "n": 2,
+    "rule": "金属本投碰到其他件，各永久 +@。",
+    "ops": [
+      {
+        "op": "grow",
+        "to": "impactMetal",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "金属本投碰到其他件，各永久 +2。"
+  },
+  {
+    "type": "ring",
+    "id": "load",
+    "code": "R14",
+    "title": "配重戒",
+    "shape": "weight",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "铁",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "群",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 3,
+    "rule": "本投有至少 3 件金属，全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "metals3",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "本投有至少 3 件金属，全台 ×3。"
+  },
+  {
+    "type": "ring",
+    "id": "coal",
+    "code": "R15",
+    "title": "煤屑戒",
+    "shape": "dot",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "小",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "分配",
+    "n": 5,
+    "rule": "面值 0、1、2 的件各 +@。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "low",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "面值 0、1、2 的件各 +5。"
+  },
+  {
+    "type": "ring",
+    "id": "dawnRing",
+    "code": "R16",
+    "title": "新月戒",
+    "shape": "moon",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "小",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "对",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "奇数面各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "odd",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "奇数面各 ×2。"
+  },
+  {
+    "type": "ring",
+    "id": "noon",
+    "code": "R17",
+    "title": "日轮戒",
+    "shape": "sun",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "小",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "对",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "偶数面各 ×@，包括 0。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "even",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "偶数面各 ×2，包括 0。"
+  },
+  {
+    "type": "ring",
+    "id": "zeroRing",
+    "code": "R18",
+    "title": "回收戒",
+    "shape": "orbit",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "小",
+        "out": true,
+        "in": true
+      },
+      {
+        "tag": "铁",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "群",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "生成",
+    "n": 12,
+    "rule": "每投多一枚临时空壳。所有 0 点件各 +@。",
+    "ops": [
+      {
+        "op": "spawn",
+        "to": "shell",
+        "when": "yes",
+        "scale": "one",
+        "n": 1
+      },
+      {
+        "op": "add",
+        "to": "zero",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每投多一枚临时空壳。所有 0 点件各 +12。"
+  },
+  {
+    "type": "ring",
+    "id": "match",
+    "code": "R19",
+    "title": "连号戒",
+    "shape": "pair",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "对",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "找到同点搭档的件各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "paired",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "找到同点搭档的件各 ×2。"
+  },
+  {
+    "type": "ring",
+    "id": "unison",
+    "code": "R20",
+    "title": "合唱戒",
+    "shape": "note",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "对",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 3,
+    "rule": "同一面值至少 3 件，全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "triplet",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "同一面值至少 3 件，全台 ×3。"
+  },
+  {
+    "type": "ring",
+    "id": "deck",
+    "code": "R21",
+    "title": "散花戒",
+    "shape": "star",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "群",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "对",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 2,
+    "rule": "至少 4 件且面值互不相同，全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "distinct",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "至少 4 件且面值互不相同，全台 ×2。"
+  },
+  {
+    "type": "ring",
+    "id": "peak",
+    "code": "R22",
+    "title": "山巅戒",
+    "shape": "hill",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "顶",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "面值至少 6 的件各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "big",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "面值至少 6 的件各 ×2。"
+  },
+  {
+    "type": "ring",
+    "id": "peakRing",
+    "code": "R23",
+    "title": "头灯戒",
+    "shape": "crown",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "顶",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "追记",
+    "n": 1,
+    "rule": "掷出自身最大面的件，最终收入各再记 @ 次。",
+    "ops": [
+      {
+        "op": "repeat",
+        "to": "max",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      2
+    ],
+    "description": "掷出自身最大面的件，最终收入各再记 1 次。"
+  },
+  {
+    "type": "ring",
+    "id": "seed",
+    "code": "R24",
+    "title": "种子戒",
+    "shape": "seed",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "时",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "成长",
+    "n": 2,
+    "rule": "每投首件永久 +@。",
+    "ops": [
+      {
+        "op": "grow",
+        "to": "lead",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每投首件永久 +2。"
+  },
+  {
+    "type": "ring",
+    "id": "wood",
+    "code": "R25",
+    "title": "年轮戒",
+    "shape": "rings",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "养",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "已获至少 4 永久加分的件 ×@，包括刚获得的。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "engraved",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "已获至少 4 永久加分的件 ×2，包括刚获得的。"
+  },
+  {
+    "type": "ring",
+    "id": "returnRing",
+    "code": "R26",
+    "title": "旧友戒",
+    "shape": "clock",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "养",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "等",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 3,
+    "rule": "本轮此前投过的同一实例各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "returned",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "本轮此前投过的同一实例各 ×3。"
+  },
+  {
+    "type": "ring",
+    "id": "hold",
+    "code": "R27",
+    "title": "琥珀戒",
+    "shape": "hour",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "等",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "放大",
+    "n": 2,
+    "rule": "留在手里等过的件各 ×@。",
+    "ops": [
+      {
+        "op": "mul",
+        "to": "aged",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "留在手里等过的件各 ×2。"
+  },
+  {
+    "type": "ring",
+    "id": "glove",
+    "code": "R28",
+    "title": "手套戒",
+    "shape": "hand",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "等",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "群",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "调度",
+    "n": 3,
+    "rule": "常规补手目标增加 @ 件。",
+    "ops": [
+      {
+        "op": "stockHand",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      5
+    ],
+    "description": "常规补手目标增加 3 件。"
+  },
+  {
+    "type": "ring",
+    "id": "delay",
+    "code": "R29",
+    "title": "发条戒",
+    "shape": "clock",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "等",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "时",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "分配",
+    "n": 4,
+    "rule": "每等一投，出手时 +@，最多计算 3 投。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "aged",
+        "when": "yes",
+        "scale": "age",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每等一投，出手时 +4，最多计算 3 投。"
+  },
+  {
+    "type": "ring",
+    "id": "dynamo",
+    "code": "R30",
+    "title": "电机戒",
+    "shape": "bolt",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "电",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "调度",
+    "n": 1,
+    "rule": "充能件每次出手多蓄 @ 格。",
+    "ops": [
+      {
+        "op": "fuel",
+        "to": "all",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      4
+    ],
+    "description": "充能件每次出手多蓄 1 格。"
+  },
+  {
+    "type": "ring",
+    "id": "light",
+    "code": "R31",
+    "title": "闪光戒",
+    "shape": "star",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "电",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 3,
+    "rule": "有物件放电时，全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "discharge",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "有物件放电时，全台 ×3。"
+  },
+  {
+    "type": "ring",
+    "id": "arc",
+    "code": "R32",
+    "title": "电弧戒",
+    "shape": "zig",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "电",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "铁",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "分配",
+    "n": 7,
+    "rule": "所有金属和充能件各 +@，双身份只给一次。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "conductive",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "所有金属和充能件各 +7，双身份只给一次。"
+  },
+  {
+    "type": "ring",
+    "id": "stage",
+    "code": "R33",
+    "title": "剧场戒",
+    "shape": "sun",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "时",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 3,
+    "rule": "本轮首投全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "first",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "本轮首投全台 ×3。"
+  },
+  {
+    "type": "ring",
+    "id": "last",
+    "code": "R34",
+    "title": "终场戒",
+    "shape": "hour",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "时",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "等",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 4,
+    "rule": "本轮最后一投全台 ×@。提前离场无效。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "last",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "本轮最后一投全台 ×4。提前离场无效。"
+  },
+  {
+    "type": "ring",
+    "id": "pulse",
+    "code": "R35",
+    "title": "节拍戒",
+    "shape": "note",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "时",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "等",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "蓄势",
+    "n": 2,
+    "rule": "主动出手不超过 3 件，下投全台 ×@。",
+    "ops": [
+      {
+        "op": "nextTeam",
+        "to": "all",
+        "when": "short",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "主动出手不超过 3 件，下投全台 ×2。"
+  },
+  {
+    "type": "ring",
+    "id": "vane",
+    "code": "R36",
+    "title": "风向戒",
+    "shape": "arrow",
+    "rank": 4,
+    "links": [
+      {
+        "tag": "时",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "养",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "追记",
+    "n": 1,
+    "rule": "每投首件的最终收入再记 @ 次。",
+    "ops": [
+      {
+        "op": "repeat",
+        "to": "lead",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      2
+    ],
+    "description": "每投首件的最终收入再记 1 次。"
+  },
+  {
+    "type": "ring",
+    "id": "gem",
+    "code": "R37",
+    "title": "碎晶戒",
+    "shape": "gem",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "群",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "小",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "分配",
+    "n": 8,
+    "rule": "临时件和空壳各 +@，双身份只给一次。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "spare",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "临时件和空壳各 +8，双身份只给一次。"
+  },
+  {
+    "type": "ring",
+    "id": "swarm",
+    "code": "R38",
+    "title": "蜂群戒",
+    "shape": "cluster",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "群",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 3,
+    "rule": "本投连临时件在内达到 6 件，全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "six",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "本投连临时件在内达到 6 件，全台 ×3。"
+  },
+  {
+    "type": "ring",
+    "id": "duet",
+    "code": "R39",
+    "title": "双生戒",
+    "shape": "pair",
+    "rank": 4,
+    "links": [
+      {
+        "tag": "群",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "时",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "生成",
+    "n": 1,
+    "rule": "每轮首投多 @ 件首选件的临时复制品。",
+    "ops": [
+      {
+        "op": "spawn",
+        "to": "first",
+        "when": "first",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      2
+    ],
+    "description": "每轮首投多 1 件首选件的临时复制品。"
+  },
+  {
+    "type": "ring",
+    "id": "cache",
+    "code": "R40",
+    "title": "大袋戒",
+    "shape": "pouch",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "钱",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "群",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 2,
+    "rule": "袋内有至少 17 件，全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "bigBag",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "袋内有至少 17 件，全台 ×2。"
+  },
+  {
+    "type": "ring",
+    "id": "mint",
+    "code": "R41",
+    "title": "铸币戒",
+    "shape": "coin",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "钱",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "时",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "经营",
+    "n": 2,
+    "rule": "每轮第一投结算获得 @ 枚筹码。",
+    "ops": [
+      {
+        "op": "cash",
+        "to": "self",
+        "when": "first",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      4
+    ],
+    "description": "每轮第一投结算获得 2 枚筹码。"
+  },
+  {
+    "type": "ring",
+    "id": "pawn",
+    "code": "R42",
+    "title": "典当戒",
+    "shape": "gem",
+    "rank": 2,
+    "links": [
+      {
+        "tag": "钱",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "分配",
+    "n": 2,
+    "rule": "每有 3 枚筹码，每件 +@，最多计 5 组。",
+    "ops": [
+      {
+        "op": "add",
+        "to": "all",
+        "when": "yes",
+        "scale": "triples",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每有 3 枚筹码，每件 +2，最多计 5 组。"
+  },
+  {
+    "type": "ring",
+    "id": "aisle",
+    "code": "R43",
+    "title": "橱窗戒",
+    "shape": "ticket",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "钱",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "群",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "经营",
+    "n": 1,
+    "rule": "每店首次刷新减 @ 枚筹码，最低 0。",
+    "ops": [
+      {
+        "op": "discount",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每店首次刷新减 1 枚筹码，最低 0。"
+  },
+  {
+    "type": "ring",
+    "id": "tailor",
+    "code": "R44",
+    "title": "裁缝戒",
+    "shape": "cross",
+    "rank": 3,
+    "links": [
+      {
+        "tag": "钱",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "成长",
+    "n": 1,
+    "rule": "每投末位的主动出手件永久增加 @ × 已移除数，最多算 6 件。",
+    "ops": [
+      {
+        "op": "grow",
+        "to": "tail",
+        "when": "yes",
+        "scale": "cuts",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "每投末位的主动出手件永久增加 1 × 已移除数，最多算 6 件。"
+  },
+  {
+    "type": "ring",
+    "id": "prize",
+    "code": "R45",
+    "title": "奖杯戒",
+    "shape": "crown",
+    "rank": 4,
+    "links": [
+      {
+        "tag": "钱",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "杆",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "时",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "全盘",
+    "n": 3,
+    "rule": "之前的投掷已达到本轮目标，本投全台 ×@。",
+    "ops": [
+      {
+        "op": "team",
+        "to": "all",
+        "when": "over",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "description": "之前的投掷已达到本轮目标，本投全台 ×3。"
+  },
+  {
+    "type": "card",
+    "id": "draw",
+    "code": "C01",
+    "title": "再摸一把",
+    "shape": "card",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "等",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "群",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "调度",
+    "n": 4,
+    "rule": "现在额外抽至多 @ 件，超出补手目标也能留手。",
+    "ops": [
+      {
+        "op": "draw",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      5
+    ],
+    "description": "现在额外抽至多 4 件，超出补手目标也能留手。"
+  },
+  {
+    "type": "card",
+    "id": "paint",
+    "code": "C02",
+    "title": "刷漆",
+    "shape": "card",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "等",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "小",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "分配",
+    "n": 6,
+    "rule": "当前手里的每件本投 +@。后抽的不补。",
+    "ops": [
+      {
+        "op": "paint",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "当前手里的每件本投 +6。后抽的不补。"
+  },
+  {
+    "type": "card",
+    "id": "etch",
+    "code": "C03",
+    "title": "刻字",
+    "shape": "card",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "养",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "时",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "成长",
+    "n": 6,
+    "rule": "现在选中的首件永久 +@，立即生效。",
+    "ops": [
+      {
+        "op": "etch",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "现在选中的首件永久 +6，立即生效。"
+  },
+  {
+    "type": "card",
+    "id": "copy",
+    "code": "C04",
+    "title": "翻模",
+    "shape": "card",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "群",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "生成",
+    "n": 1,
+    "rule": "复制当前首件 @ 次。本投独立落地，之后消失。",
+    "ops": [
+      {
+        "op": "copy",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      2
+    ],
+    "description": "复制当前首件 1 次。本投独立落地，之后消失。"
+  },
+  {
+    "type": "card",
+    "id": "slot",
+    "code": "C05",
+    "title": "多一格",
+    "shape": "card",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "群",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "等",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "调度",
+    "n": 1,
+    "rule": "本投主动出手位增加 @ 格。",
+    "ops": [
+      {
+        "op": "slot",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      2
+    ],
+    "description": "本投主动出手位增加 1 格。"
+  },
+  {
+    "type": "card",
+    "id": "battery",
+    "code": "C06",
+    "title": "快充",
+    "shape": "card",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "电",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "时",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "调度",
+    "n": 2,
+    "rule": "本投充能件各额外蓄 @ 格。",
+    "ops": [
+      {
+        "op": "boost",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      4
+    ],
+    "description": "本投充能件各额外蓄 2 格。"
+  },
+  {
+    "type": "card",
+    "id": "flip",
+    "code": "C07",
+    "title": "反重力",
+    "shape": "card",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "边",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "心",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "改局",
+    "n": 5,
+    "rule": "初掷中途重力向上 0.39 秒。翻落后，碰过边的各 +@。",
+    "ops": [
+      {
+        "op": "pulse",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "初掷中途重力向上 0.39 秒。翻落后，碰过边的各 +5。"
+  },
+  {
+    "type": "card",
+    "id": "wax",
+    "code": "C08",
+    "title": "打蜡",
+    "shape": "card",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "边",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "杆",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "改局",
+    "n": 4,
+    "rule": "本投桌面摩擦降低，碰过边的各 +@。",
+    "ops": [
+      {
+        "op": "slick",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      20
+    ],
+    "description": "本投桌面摩擦降低，碰过边的各 +4。"
+  },
+  {
+    "type": "card",
+    "id": "extra",
+    "code": "C09",
+    "title": "加杆券",
+    "shape": "card",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "杆",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "时",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "调度",
+    "n": 1,
+    "rule": "本轮增加 @ 次出杆机会。每投最多打一杆。",
+    "ops": [
+      {
+        "op": "extraCue",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      2
+    ],
+    "description": "本轮增加 1 次出杆机会。每投最多打一杆。"
+  },
+  {
+    "type": "card",
+    "id": "power",
+    "code": "C10",
+    "title": "重锤杆",
+    "shape": "card",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "杆",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "边",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "改局",
+    "n": 15,
+    "rule": "本次出杆速度改为 @，向上分速改为 4，可能翻面。",
+    "ops": [
+      {
+        "op": "power",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      6,
+      18
+    ],
+    "description": "本次出杆速度改为 15，向上分速改为 4，可能翻面。"
+  },
+  {
+    "type": "card",
+    "id": "net",
+    "code": "C11",
+    "title": "安全网",
+    "shape": "card",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "杆",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "顶",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "改局",
+    "n": 0,
+    "rule": "出杆后若总分变低，恢复出杆前的整份结算。球杆和卡照常消耗。",
+    "ops": [
+      {
+        "op": "save",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": null,
+    "description": "出杆后若总分变低，恢复出杆前的整份结算。球杆和卡照常消耗。"
+  },
+  {
+    "type": "card",
+    "id": "mark",
+    "code": "C12",
+    "title": "封顶贴",
+    "shape": "card",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "顶",
+        "out": true,
+        "in": false
+      },
+      {
+        "tag": "对",
+        "out": true,
+        "in": false
+      }
+    ],
+    "role": "改局",
+    "n": 0,
+    "rule": "把首选件的计分面值固定为自身最大面，不改变实际姿势。",
+    "ops": [
+      {
+        "op": "max",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": null,
+    "description": "把首选件的计分面值固定为自身最大面，不改变实际姿势。"
+  },
+  {
+    "type": "card",
+    "id": "echo",
+    "code": "C13",
+    "title": "再响一次",
+    "shape": "card",
+    "rank": 1,
+    "links": [
+      {
+        "tag": "杆",
+        "out": false,
+        "in": true
+      },
+      {
+        "tag": "时",
+        "out": false,
+        "in": true
+      }
+    ],
+    "role": "追记",
+    "n": 1,
+    "rule": "出杆后，连碰成员的最终收入各再记 @ 次。",
+    "ops": [
+      {
+        "op": "echo",
+        "to": "self",
+        "when": "yes",
+        "scale": "one",
+        "n": null
+      }
+    ],
+    "range": [
+      1,
+      2
+    ],
+    "description": "出杆后，连碰成员的最终收入各再记 1 次。"
+  }
+]

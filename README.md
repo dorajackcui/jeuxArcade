@@ -2,7 +2,19 @@
 
 jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试一个玩法，看看它能不能让人想再来一局。
 
-## 14 · 万物皆可掷 Everything is a Die
+## 14 · Dice Everything
+
+### 补一杆 · Aftershot 7.1
+
+<a href="14-everything-is-a-die/aftershot/"><img width="49%" src="14-everything-is-a-die/aftershot/docs/preview.png" alt="补杆后的结算画面"></a> <a href="14-everything-is-a-die/aftershot/design/guide.md"><img width="49%" src="14-everything-is-a-die/aftershot/docs/studio.png" alt="设计台里固定一手，只换一张消耗卡"></a>
+
+从八件手牌里选出最多五件。等它们停稳，再决定要不要用掉这一轮唯一的补杆机会。12 轮、69 种投掷物、45 枚戒指、13 张消耗卡。设计台可以接手样局，也可以用同一批种子比较两种设计。
+
+[**源码和本地运行**](14-everything-is-a-die/aftershot/) · [设计手册](14-everything-is-a-die/aftershot/design/guide.md) · [物件表](14-everything-is-a-die/aftershot/research/catalogue-release.csv) · [实验索引](14-everything-is-a-die/aftershot/research/manifest.csv)
+
+[在线试玩](https://dice-everything-aftershot.dorajackcui.chatgpt.site/) · [在线设计台](https://dice-everything-aftershot.dorajackcui.chatgpt.site/studio/)（两个 Site 入口均需权限）
+
+### 初版 · 万物皆可掷 Everything is a Die
 
 <a href="14-everything-is-a-die/"><img src="14-everything-is-a-die/dist/dice.svg" width="76" alt="橙色骰子"></a>
 
