@@ -24,11 +24,11 @@ jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试�
 
 | 学习对象 | 研究入口 | 可以复核的记录 |
 | --- | --- | --- |
-| 幸运房东 · Luck be a Landlord | [43 种普通符号](12-symbol-lab/reference/common43/guide.md) · [概率与租金](12-symbol-lab/reference/probability/) | [100 局首租实验](12-symbol-lab/reference/first-rent/) |
+| 幸运房东 · Luck be a Landlord | [10 局实机拆解](12-symbol-lab/reference/actual.md) · [43 种普通符号](12-symbol-lab/reference/common43/guide.md) · [概率与租金](12-symbol-lab/reference/probability/) | [801 转](12-symbol-lab/playtest/data/spins.csv) · [100 局首租实验](12-symbol-lab/reference/first-rent/) |
 | 小丑牌 · Balatro | [从首店到通关](12-symbol-lab/balatro-dice-a-million/evidence/Balatro.md) · [150 张小丑与其他效果](12-symbol-lab/balatro-dice-a-million/evidence/Balatro-catalog.csv) | [800 个首店](12-symbol-lab/balatro-dice-a-million/evidence/first800.csv) |
-| 一掷百万 · Dice A Million | [投掷与商店](12-symbol-lab/balatro-dice-a-million/evidence/DiceAMillion.md) · [骰子、戒指与卡牌](12-symbol-lab/balatro-dice-a-million/evidence/DiceAMillion-catalog.csv) | [逐图观察](12-symbol-lab/balatro-dice-a-million/evidence/DiceAMillion-runs.csv) |
+| 一掷百万 · Dice A Million | [白掌与红掌的构筑拆解](12-symbol-lab/dice-a-million/) · [127 件职责与用量](12-symbol-lab/dice-a-million/items.csv) | [174 投](12-symbol-lab/playtest/data/throws.csv) · [得分复算](12-symbol-lab/dice-a-million/accounting.md) |
 
-[**研究总目录**](12-symbol-lab/) · [小丑牌与一掷百万交互手册、数据及复算方法](12-symbol-lab/balatro-dice-a-million/) · [幸运房东设计与数据总览](12-symbol-lab/reference/)
+[**研究总目录**](12-symbol-lab/) · [12 局交互回放与核对方法](12-symbol-lab/playtest/) · [小丑牌与一掷百万录像研究](12-symbol-lab/balatro-dice-a-million/) · [幸运房东数据总览](12-symbol-lab/reference/)
 
 ## 11 · 点钞机 K-100
 

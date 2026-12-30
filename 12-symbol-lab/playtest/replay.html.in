@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>构筑从哪一手开始？｜12 局实机档案</title>
+<style>
+:root{--paper:#f6f4ee;--ink:#182a2e;--dim:#58666a;--line:#d4d9d2;--dark:#173d3e;--clay:#b43c1a;--orange:#f5a45f;--blue:#2856a1;--moss:#166352;--serif:"Iowan Old Style",Georgia,"Songti SC","Noto Serif CJK SC",serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.7 system-ui,"PingFang SC","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased}button,a,select,input{font:inherit;color:inherit}a{text-decoration-thickness:1px;text-underline-offset:4px}button,select{cursor:pointer;border:1px solid var(--line);background:transparent;border-radius:6px;padding:6px 12px}button,input,select{touch-action:manipulation}button:hover:not(:disabled),a:hover{color:var(--clay);border-color:currentColor}button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d88123;outline-offset:2px}button:disabled{opacity:.28;cursor:default}button.on,.primary{color:white;background:var(--ink);border-color:var(--ink)}.on:hover:not(:disabled),.primary:hover:not(:disabled){background:var(--clay);color:white}h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);line-height:1.32;letter-spacing:-.03em}h1{font-size:clamp(25px,3vw,39px)}h2{font-size:23px}h3{font-size:16px}small,.sm{font-size:13px;color:var(--dim)}strong{font-weight:650}b{font-weight:700}.mono,.num{font-family:var(--mono);font-weight:500;font-variant-numeric:tabular-nums}.num{font-weight:700}header{border-bottom:1px solid var(--line);background:#fbfaf7}header>div,main,footer{max-width:1260px;margin:auto;padding-inline:32px}header>div,nav,.row,.tabs,.kline,.wrap{display:flex;align-items:center;gap:10px}.row,.kline,header>div{justify-content:space-between}.wrap{flex-wrap:wrap}.row>*{min-width:0}header>div{min-height:71px}.logo{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-weight:800;font-size:18px;white-space:nowrap}.logo svg{width:37px}.logo small{display:block;font:10px var(--mono);letter-spacing:.2em;color:var(--moss)}nav{gap:3px}nav a{text-decoration:none;padding:7px 13px;font-size:14px;border-radius:6px;white-space:nowrap}nav a.current{background:#e5ece5;color:#0d584d;font-weight:700}.tag,.eyebrow{font:bold 11px/1.4 var(--mono);letter-spacing:.12em;color:var(--moss)}.tag{display:inline-block;padding:3px 7px;background:#e2ede7;border-radius:4px;letter-spacing:.03em}.tag.warm{color:#963a12;background:#f8e7d7}.tag.gray{color:var(--dim);background:#edeee8}.eyebrow{margin-bottom:9px}.intro{display:flex;align-items:end;justify-content:space-between;gap:20px;padding:28px 0 20px}.intro p{margin-top:5px;color:var(--dim)}.navigator{display:flex;align-items:center;flex-wrap:wrap;gap:8px;justify-content:flex-end;flex-shrink:0}.navigator *{font-size:14px;min-height:38px;background:#fffdf9}.navigator .arrow{font-size:18px;line-height:1;width:38px;padding:0}.timeline{padding:12px 16px 9px;background:#fcfbf7;border:1px solid var(--line);border-radius:10px;margin-bottom:18px}.timeline .strip{display:flex;align-items:stretch;gap:2px;position:relative;margin-top:4px}.bar{border:0;flex:1;min-width:0;height:47px;padding:0;display:flex;align-items:end;border-radius:0;background:linear-gradient(transparent 47%,#e4e7e0 47% 49%,transparent 49%)}.bar.start{box-shadow:-1px 0 #e1e2da}.bar i{width:100%;display:block;background:#b4c9c2;border-radius:2px 2px 0 0}.bar.annotated i{background:#508178}.bar.sel i,.bar:hover:not(:disabled) i{background:#cb5226}.bar.sel{background:#f7e2ce}.bar.sel:after{content:'';position:absolute;bottom:-4px;height:3px;width:inherit;min-width:5px;background:#cb5226}.timehint{font:12px var(--mono);color:var(--moss)}.markers{display:flex;font-size:11px;color:var(--dim);padding-top:7px}.markers a{border-left:1px solid var(--line);text-decoration:none;padding-left:4px}.markers .hot{color:var(--clay);font-weight:bold}.timeline .sm{font-size:12px}.split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(350px,1fr);gap:22px;align-items:start}.split>*,.columns>*{min-width:0}.field{background:var(--dark);border-radius:14px;color:#f8f7ef;position:relative;padding:21px 24px;overflow:hidden;box-shadow:0 2px 0 #182c2e19}.field small,.field .hint{color:#bfd5cb;font-size:12px}.field .eyebrow{color:#b2d6c6}.field .tag{color:#ffcc97;background:#2c5351}.field .eyebrow{margin:0}.field button{color:inherit;border-color:#54716d}.field button:hover:not(:disabled){color:#ffcd96}.field h2{font-size:20px}.machine{margin:19px 0 12px;display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:9px}.die{line-height:1.4;text-align:left;padding:9px 10px;position:relative;min-height:88px;border-radius:8px;background:#214545;transition:transform .15s}.die.selected{color:var(--ink);background:#fbf6e9;border-color:#fbf6e9}.die.selected:hover:not(:disabled){color:var(--clay);border-color:var(--orange)}.die:hover{transform:translateY(-2px)}.die.activeDie{outline:2px solid var(--orange);outline-offset:2px}.die em,.die .dn{display:block;font-size:14px;font-style:normal;font-weight:700;margin-top:4px}.die em{margin-top:1px;font:11px var(--mono);color:inherit;opacity:.8}.die .row{gap:2px}.die svg{width:31px;height:31px}.die .flag{font-size:11px;padding:3px 5px;border-radius:4px;background:#123535;color:#c4d9d3}.die.selected .flag{background:#f5ddc8;color:#983811}.die .plus{font:600 12px var(--mono);color:#b54717}.field .detail{min-height:67px;border-radius:7px;padding:11px 13px;background:#123233;line-height:1.65;font-size:13px;color:#e5efe6}.field .detail b{color:#ffcb98}.field .detail a,.field a{color:#ffcf9f;white-space:nowrap}.field .flexline{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline;margin-top:10px;padding-top:10px;border-top:1px solid #ffffff23}.flexline label{color:#bfd5cb;font-size:12px;min-width:48px}.flexline button{padding:2px 7px;border-radius:5px;font-size:12px}.flexline .blocked{text-decoration:line-through;opacity:.6}.flexline .used{color:#ffcb98;border-color:#cc8b51}.field .smallnote{font-size:12px;color:#b5d0c6;line-height:1.6;margin-top:7px}.board{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.slot{min-height:75px;position:relative;display:grid;align-content:center;padding:5px 3px;border-radius:7px;line-height:1.35;background:#204947}.slot span{font-size:13px;text-wrap:balance}.slot b{font-family:var(--serif);font-size:24px}.slot.ismax{background:#eeaf74;color:#2c271f}.slot.ismax:hover:not(:disabled){color:#642019}.slot.activeDie{outline:2px solid #ffd090;outline-offset:1px}.slot.activeDie.ismax{outline-color:#fff7e9}.slot .mark{display:inline;color:#ffc790;font-size:12px}.slot.ismax .mark{color:#5a2d0c}.slot.blank{color:#94b3a7;border:1px dashed #4b6961;background:transparent}.slot .co{font:10px var(--mono);position:absolute;left:5px;top:5px;opacity:.55}.toggle button{padding:3px 8px;font-size:12px}.toggle .on{color:#163d3e;border-color:#efe9d6;background:#f6efdc}.toggle .on:hover:not(:disabled){background:#ffe2bf;color:#162d2a}.account{border:1px solid var(--line);border-radius:12px;background:#fffefa;overflow:hidden}.number{line-height:1.2;font-size:clamp(30px,3.4vw,47px);font-weight:bold;font-family:var(--serif);letter-spacing:-.035em}.padded{padding:20px 22px}.money{display:flex;align-items:end;justify-content:space-between;gap:12px}.money>div+div{text-align:right}.money small{display:block}.meter{display:flex;overflow:hidden;border-radius:2px;background:#e8e9e3;height:7px;margin:13px 0 7px}.meter i:first-child{background:var(--moss)}.meter i+ i{background:#d67532}.led{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px}.led>span:before{content:'';display:inline-block;height:8px;width:8px;background:var(--moss);margin-right:6px;border-radius:50%}.led>span+span:before{background:#d67532}.account table,.table{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}.account td,.table td,.table th{padding:6px 0;text-align:right;border-top:1px solid #e5e5de;font-variant-numeric:tabular-nums}.account td:first-child,.table td:first-child,.table th:first-child{text-align:left;color:var(--dim)}.table th{font-size:12px}.case{padding:18px 22px 20px;background:#fbeddc;border-top:1px solid #eddbc6}.case h2{font-size:21px;margin:6px 0 10px}.case p{font-size:14px}.case .eyebrow{color:#963a12}.equation{line-height:1.6;color:#903510;font-weight:700;padding:9px 0;overflow-wrap:anywhere}.question{border-top:1px solid #dbcbba;margin-top:3px;padding-top:9px;font-size:13px;color:#765233}.section{margin-top:17px;padding:17px 20px;background:#fffefa;border-radius:10px;border:1px solid var(--line);overflow-wrap:anywhere}.section p{margin-top:7px}.section h3+small{display:block}.section p+p{padding-top:9px;border-top:1px solid #ebebe6}.section h2{font-size:21px}.section .line{margin-top:12px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}.offer{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:8px 0;font-size:13px}.offer span,.offer a,.pill{padding:3px 8px;border-radius:5px;background:#edece5;text-decoration:none;display:inline-block}.offer .pick{color:#fafff6;background:#176251}.offer .decision{color:#a23e13;background:#fbeddc}.pills{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}.caseNav{margin-top:28px;border-top:1px solid var(--line);padding:22px 0}.caseList{display:grid;grid-template-columns:repeat(auto-fit,minmax(227px,1fr));gap:8px;margin-top:13px}.caseList a,.linkcard{display:block;text-decoration:none;padding:12px 15px;border:1px solid var(--line);border-radius:9px;background:#fcfbf8}.caseList a.current{border-color:var(--moss);background:#e6eee7}.caseList strong{display:block;font-size:14px}.caseList small{font-size:12px;font-family:var(--mono)}.tagline{font-size:12px;font-weight:600;color:var(--clay)}summary{cursor:pointer;font-weight:600;line-height:1.6}details[open] summary{margin-bottom:8px}.legend{font-size:13px;color:var(--dim);margin-block:10px}.arith{font:700 19px var(--mono);color:var(--clay)}.sliderline{display:flex;align-items:center;gap:12px}.sliderline input{flex:1;min-width:50px;accent-color:var(--moss)}.lab{border-radius:10px;background:#e5ece5;padding:17px;margin-top:16px}.lab label{display:flex;align-items:center;gap:6px;font-size:14px}.lab input{accent-color:var(--moss)}.lab>p{font-size:14px;margin-top:6px}.lab .eqbox{font:700 13px/1.6 var(--mono);color:var(--moss);padding-top:7px}.lab .row{flex-wrap:wrap}.catalog{display:grid;grid-template-columns:minmax(292px,1fr) minmax(0,1.8fr);gap:20px;align-items:start}.catalog .section{margin:0}.catalog .section+.section{margin-top:16px}.search{width:100%;border:1px solid var(--line);padding:10px 12px;border-radius:6px}.results{max-height:60vh;overflow:auto;margin-top:10px;border-block:1px solid var(--line)}.results a{padding:9px 6px;border-bottom:1px solid #e9e9df;display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;font-size:14px}.results a.current{background:#e4ede5;color:var(--moss)}.findrow select{max-width:100%;font-size:13px;flex:1}.caps{display:flex;flex-wrap:wrap;gap:6px}.profile h2{font-size:29px;margin-bottom:10px}.profile h2 small{font-size:15px;font-weight:400}.profile p{font-size:15px}.keyvals{display:grid;grid-template-columns:96px 1fr;font-size:14px;gap:12px 14px;margin-top:16px}.keyvals dt{color:var(--dim)}.keyvals dd{margin:0}.columns{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:16px}.explain p{max-width:72ch}.notice{padding-left:12px;border-left:3px solid #bc632f;margin-top:8px}.chapter{display:grid;grid-template-columns:1.15fr 1fr 1fr 1fr;gap:8px;margin:18px 0;font-size:14px}.chapter>span{padding:8px;background:#ecf0e9;border-radius:6px}.chapter b{font-size:20px;font-family:var(--mono);display:block}.scroller{max-height:330px;overflow-y:auto}footer{padding-block:16px 40px;font-size:12px;color:var(--dim);border-top:1px solid var(--line);margin-top:24px}.negative{color:var(--clay)}.yes{color:var(--moss)}.tabhint{font-size:12px;color:var(--dim)}#now{scroll-margin-top:8px}#app:empty:before{content:"正在展开本地档案…";display:block;padding:80px 0;font-size:20px;color:var(--dim)}a.jump{color:var(--clay);font-size:13px}.hintselect{font-size:13px}kbd{font-family:inherit;border:1px solid var(--line);padding:0 4px;border-radius:4px}
+@media(max-width:970px){header>div,main,footer{padding-inline:20px}.split{grid-template-columns:minmax(0,1.25fr) minmax(315px,1fr);gap:14px}.intro{align-items:start;flex-direction:column;gap:12px}.navigator{justify-content:flex-start}.field{padding:17px}.field .die{padding:8px}.field .die .dn{font-size:12px}.field .board{gap:5px}.slot span{font-size:11px}.machine{gap:6px}.padded,.case{padding:16px}.logo{font-size:16px}nav a{font-size:13px;padding:7px 9px}}
+@media(max-width:760px){header>div{flex-wrap:wrap;gap:9px;padding-block:13px 8px}nav{width:100%;overflow-x:auto}nav a{flex:1;text-align:center;padding:7px 6px}.split,.columns,.catalog{grid-template-columns:1fr}.results{max-height:220px}.intro{padding-block:17px 13px}.intro p{font-size:13px}.timeline{padding:10px;margin-bottom:12px}.field{padding:16px}.machine{margin:14px 0}.timeline .strip{gap:1px}.bar{height:33px}.field h2{font-size:18px}.field .die .dn{font-size:14px}.board .slot span{font-size:13px}.navigator{gap:5px;max-width:100%}.navigator *{font-size:13px;padding:5px 7px}.navigator .arrow{width:33px}.money .number{font-size:37px}.slot{min-height:68px}.leftcol{display:contents}.rightcol{display:contents}.field{order:1}.account{order:2}.split .lab{order:3}.split .section{order:4;margin-top:0}.caseList{grid-template-columns:1fr 1fr}.caseList a{padding:9px}.caseList strong{font-size:13px}.caseNav{padding-top:16px}.caseNav h2{font-size:20px}.keyvals{grid-template-columns:82px 1fr}.hintselect{font-size:12px}.markers a{font-size:10px;padding-left:2px}}
+@media(max-width:520px){header>div,main,footer{padding-inline:12px}.navigator select{max-width:126px}.navigator .arrow{width:31px}nav a{font-size:12px;padding:7px 4px}.field{padding:14px}.field .die{padding:7px 5px;min-height:75px}.die svg{width:25px;height:25px}.field .die .dn{font-size:12px}.die .flag{font-size:10px;padding:2px 3px}.die em{font-size:10px}.field .slot span{font-size:11px}.slot .co{display:none}.slot b{font-size:19px}.slot{min-height:63px}.field .board{gap:4px}.section{padding:14px}.intro h1{font-size:25px}.timeline .sm{font-size:11px}.timehint{font-size:11px}.tabhint{display:none}.chapter{gap:3px}.chapter span{font-size:11px;padding:5px}.chapter b{font-size:16px}.money{flex-wrap:wrap}.field .eyebrow{font-size:10px}.field .detail{font-size:12px}.caseList{gap:6px}.btncopy{display:none}.meter{margin-top:9px}.case h2{font-size:19px}.section .tag{max-width:100%}.navigator .casepick{width:100%;max-width:100%}.wrap.tight{gap:5px}}
+</style>
+</head>
+<body>
+<header><div>
+<a class="logo" href="#D02.03.3" aria-label="档案首页"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="8" stroke="#183b39" stroke-width="2.4"/><circle cx="12" cy="12" r="3.7" fill="#1b6d58"/><circle cx="28" cy="28" r="3.7" fill="#1b6d58"/><path d="M10 29L29 10" stroke="#c6572d" stroke-width="3"/><path d="M21 10H29V18" stroke="#c6572d" stroke-width="3"/></svg><span>构筑研究室<small>FIELD NOTES　12</small></span></a>
+<nav id="nav"><a href="#D02.03.3" data-page="D">Dice A Million</a><a href="#L02-046" data-page="L">幸运房东</a><a href="#book-D31" data-page="book">查物品</a><a href="#compare" data-page="compare">对照实验</a></nav>
+</div></header>
+<main id="app" aria-live="polite"></main>
+<footer><b>实机研究 · 样本 12 局</b>　《幸运房东》Linux 1.2.24　·　《Dice A Million》Windows Demo 0.321.1<br>原版运行，脚本辅助输入和记录。重排后的数据只呈现可核对的部分。场外所得单列，未记录的面值不补猜。离线使用，无外部请求。</footer>
+<script>
+'use strict';
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const n=x=>Number(x).toLocaleString('en-US'),pad=x=>String(x).padStart(2,'0'),pc=x=>(100*x).toFixed(1)+'%',clean=s=>String(s||'').split(/[ (#]/)[0],esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const label=(s,style='')=>'<span class="tag '+style+'">'+s+'</span>', opt=(v,t,on=false)=>'<option value="'+v+'" '+(on?'selected':'')+'>'+t+'</option>';
+const jump=(key,txt,cl='jump')=>'<a class="'+cl+'" href="#'+key+'">'+txt+'</a>',ind=(id,key)=>$('#'+id).onchange=e=>{location.hash=e.target.value},line=(a,b)=>'<tr><td>'+a+'</td><td>'+b+'</td></tr>';
+const day=s=>s<7?'第一幕':s<13?'第二幕':'第三幕';
+const extra={empty:'空格',dud:'废物',hollow:'空心',paperpaper:'便签',reroll:'重掷',skip:'跳过',matryoshka_doll_2:'套娃 2',matryoshka_doll_3:'套娃 3',matryoshka_doll_4:'套娃 4',matryoshka_doll_5:'套娃 5'};
+const gearNames={adoption_papers:'领养证明',bag_of_holding:'次元袋',barrel_o_dwarves:'矮人桶',birdhouse:'鸟舍',black_cat:'黑猫',blue_suits:'蓝色花色',booster_pack:'补充包',bowling_ball:'保龄球',capsule_machine:'胶囊机',cardboard_box:'纸箱',checkered_flag:'方格旗',chicken_coop:'鸡舍',cleaning_rag:'抹布',clear_sky:'晴空',coffee:'咖啡',coin_on_a_string:'系线硬币',comfy_pillow:'舒适枕头',compost_heap:'堆肥',conveyor_belt:'传送带',copycat:'模仿猫',credit_card:'信用卡',cursed_katana:'诅咒武士刀',dark_humor:'黑色幽默',devils_deal:'恶魔交易',dwarven_anvil:'矮人铁砧',egg_carton:'蛋盒',fertilizer:'肥料',fifth_ace:'第五张 A',fish_bowl:'鱼缸',flush:'同花',four_leaf_clover:'四叶草',frozen_pizza:'冷冻披萨',fruit_basket:'果篮',frying_pan:'煎锅',golden_carrot:'金胡萝卜',goldilocks:'金发姑娘',grave_robber:'盗墓者',guillotine:'断头台',happy_hour:'欢乐时光',holy_water:'圣水',horseshoe:'马蹄铁',jackolantern:'南瓜灯',kyle_the_kernite:'凯尔',lefty_the_rabbit:'兔子莱弗蒂',lemon:'柠檬',lint_roller:'粘毛滚筒',lockpick:'开锁器',looting_glove:'掠夺手套',lucky_carrot:'幸运胡萝卜',lucky_cat:'招财猫',lucky_dice:'幸运骰子',lucky_seven:'幸运七',lunchbox:'午餐盒',maxwell_the_bear:'熊麦克斯韦',mining_pick:'矿镐',mobius_strip:'莫比乌斯带',ninja_and_mouse:'忍者和老鼠',nori_the_rabbit:'兔子诺里',oil_can:'油壶',oswald_the_monkey:'猴子奥斯瓦尔德',piggy_bank:'存钱罐',pizza_the_cat:'猫咪披萨',pool_ball:'台球',protractor:'量角器',quigley_the_wolf:'狼奎格利',quiver:'箭筒',red_suits:'红色花色',ricky_the_banana:'香蕉里奇',ritual_candle:'仪式蜡烛',rusty_gear:'生锈齿轮',shattered_mirror:'碎镜',shedding_season:'换毛季',shrine:'神龛',sunglasses:'太阳镜',swear_jar:'脏话罐',symbol_bomb_big:'大符号炸弹',symbol_bomb_quantum:'量子符号炸弹',symbol_bomb_small:'小符号炸弹',symbol_bomb_very_big:'超大符号炸弹',tax_evasion:'避税',time_machine:'时光机',treasure_map:'藏宝图',triple_coins:'三倍硬币',turtle_and_rabbit:'龟兔赛跑',undertaker:'殡葬师',void_portal:'虚空传送门',wanted_poster:'通缉令',watering_can:'洒水壶',x_ray_machine:'X 光机',zaroffs_contract:'扎罗夫的合同'};
+const colors={blue:'蓝',black:'黑',brown:'棕',gray:'灰',cyan:'青',lime:'青柠',white:'白',green:'绿',pink:'粉',yellow:'黄',red:'红',purple:'紫'};
+function gear(x){let v=clean(x),u=v.replace('_essence','');return (gearNames[u]||(u.endsWith('pepper')?colors[u.split('_')[0]]+'辣椒':u))+(u===v?'':'精华')}
+const seals={loyalty:'忠诚',laconism:'简洁',echo:'回响',eternal:'永恒',perennial:'常青',wealth:'富贵',negative:'负片'};
+let db,dRows=[],lRows=[],itemBy={},symBy={},commonBy={},opBy={},caseBy={},index={},saved={},active,keys=[],catType='',catRole='',catFind='',lowSupply='',boardPhase=0;
+function title(k){return caseBy[k]?.title||k}
+function dName(v,t='D'){return itemBy[t+clean(v)]?.名称||extra[clean(v)]||v}
+function lName(v){let id=clean(v);return symBy[id]?.名称||extra[id]||gear(id)||id}
+function scope(k){return k[0]==='D'?'D':k[0]==='L'?'L':k.startsWith('book')?'book':'compare'}
+function change(k){if(location.hash==='#'+k){render()}else location.hash=k}
+function intro(h,sm,nav='',pre='实机档案 / REPLAY'){return '<div class="intro"><div><div class="eyebrow">'+pre+'</div><h1>'+h+'</h1><p>'+sm+'</p></div>'+nav+'</div>'}
+function navCtl(k,group,mode){
+ const isD=mode==='D',idx=group.indexOf(k),ord=index[k],which=k.slice(0,3);
+ const series=isD?db.dice.map(x=>opt(x.stages[0].turns[0].key,x.run+' · '+x.palm,x.run===which)):db.runs.map(x=>opt(x.id+'-001',x.id+' · 第 '+x.floor+' 层',x.id===which));
+ const picks=isD?ord.r.stages.map(a=>opt(a.turns[0].key,'第 '+a.battle+' 战'+(a.boss?' · 首领':''),a.key===ord.a.key)):group.map((g,i)=>opt(g,'第 '+(i+1)+' 转',g===k));
+ return '<div class="navigator"><select id="which" aria-label="场次">'+series.join('')+'</select><select id="step" aria-label="跳转">'+picks.join('')+'</select><button class="arrow" title="上一步" id="back" aria-label="上一步" '+(!idx?'disabled':'')+'>←</button><button class="arrow" title="下一步" id="forward" aria-label="下一步" '+(idx===group.length-1?'disabled':'')+'>→</button></div>'
+}
+function timeline(k,group,isD){
+ const get=g=>isD?index[g].t.gain:index[g].gross;
+ const v=group.map(get),max=Math.max(...v,1),marks=[],bars=group.map((g,i)=>{
+ let item=index[g],no=isD?item.a.battle:item.period,first=!i||(isD?item.t.throw===1:index[group[i-1]].period!==no);
+ if(first)marks.push({key:g,num:no,count:0});
+ marks.at(-1).count++;
+ const y=Math.round((isD?Math.log(1+get(g))/Math.log(1+max):get(g)/max)*100);
+ return '<button class="bar '+(g===k?'sel ':'')+(caseBy[g]?'annotated ':'')+(first?'start':'')+'" data-go="'+g+'" aria-label="'+g+' 收入 '+n(get(g))+'" title="'+g+' · '+n(get(g))+'"><i style="height:'+Math.max(y,5)+'%"></i></button>'
+ }).join('');
+ let a=marks.map((m,i)=>'<a href="#'+m.key+'" style="flex:'+m.count+'" class="'+((isD?index[k].a.battle:index[k].period)===m.num?'hot':'')+'">'+(m.num===13&&!isD?'战':m.num)+'</a>').join('');
+ return '<div class="timeline"><div class="row"><span class="sm">'+(isD?'每投实收 · 对数高度 / 按战':'每转毛收入 · 线性高度 / 按租期')+'</span><span class="timehint" id="hint">'+k+'　+'+n(get(k))+'</span></div><div class="strip">'+bars+'</div><div class="markers">'+a+'</div></div>'
+}
+function bindNav(k,group,page){
+ active=k;keys=group;saved[page]=k;
+ ind('which');ind('step');
+ $('#back').onclick=()=>change(group[group.indexOf(k)-1]);$('#forward').onclick=()=>change(group[group.indexOf(k)+1]);
+ const txt=$('#hint').textContent;
+ $$('.bar').forEach(b=>{b.onclick=()=>change(b.dataset.go);b.onmouseenter=()=>$('#hint').textContent=b.title;b.onmouseleave=()=>$('#hint').textContent=txt});
+}
+function note(k){let a=caseBy[k];return a?'<div class="case"><div class="eyebrow">'+a.level+'　/　'+a.id+'</div><h2>'+a.title+'</h2><p>'+a.observation+'</p><div class="equation">'+a.equation+'</div><div class="question">'+a.question+'</div></div>':''}
+function caseNav(k){
+ let c=db.cases.filter(x=>x.id[0]===k[0]),local=c.filter(x=>x.id.slice(0,3)===k.slice(0,3)),next=c.find(x=>x.id>k)||c[0];
+ return '<div class="caseNav"><div class="row"><h2>选一手细看</h2>'+jump(next.id,'下个案例 →')+'</div><div class="caseList">'+c.map(x=>jump(x.id,'<small>'+x.id+'　'+x.level+'</small><strong>'+x.title+'</strong>',x.id===k?'current':'')).join('')+'</div></div>'
+}
+function income(a,x,y,ls,rs,extra,k){
+ let p=x+y>0?Math.max(0,Math.min(100,100*x/(x+y))):0;
+ return '<section class="account"><div class="padded"><div class="money"><div><small>'+a+'</small><div class="number">'+n(x+y)+'</div></div><div><small>结算前 → 结算后</small><b class="mono">'+n(index[k].t?.open??index[k].open)+' → '+n(index[k].t?.close??index[k].close)+'</b></div></div><div class="meter"><i style="width:'+p+'%"></i><i style="width:'+(x+y>0?100-p:0)+'%"></i></div><div class="led"><span>'+ls+'　'+n(x)+'</span><span>'+rs+'　'+n(y)+'</span></div><table>'+extra+'</table></div>'+note(k)+'</section>'
+}
+function detailSection(h,s){return '<section class="section"><h3>'+h+'</h3>'+s+'</section>'}
+function single(name,kind='D',cl=''){
+ let def=itemBy[kind+clean(name)];return '<button class="'+cl+'" data-unit="'+(def?.编号||'other')+'" data-ref="'+esc(name)+'" title="'+esc(def?.英文||name)+'">'+dName(name,kind)+'</button>'
+}
+function symbol(s){
+ const z=clean(s),a={d7:'M16 2 28 9 30 22 16 30 4 24 2 11Z',diamond:'M3 12 9 5H23L29 12 16 29Z',iron:'M10 3H22L29 10V22L22 29H10L3 22V10Z',d4:'M16 2 30 28H2Z',pyramid:'M16 2 30 24 16 30 2 24Z',d100:'M16 2 26 6 30 16 26 26 16 30 6 26 2 16 6 6Z'};
+ const center={d7:'7',iron:'Fe',coin:'2',magnetic:'',sudoku:'9',d100:'%',d8:'8',d20:'20',mega:'×',pyramid:'4',mimic:'?',hollow:'0',delayed:'½',fortune:'6',cupid:'♡',pinata:'$',d4:'4',d3:'3',mirror:'↔',bottlecap:'2'};
+ let shape=['coin','bottlecap','hollow'].includes(z)?'<circle cx="16" cy="16" r="13"/><circle cx="16" cy="16" r="10" opacity=".4"/>':z==='magnetic'?'<path d="M5 4h7v14a4 4 0 008 0V4h7v14a11 11 0 01-22 0z M5 11h7m8 0h7"/>':a[z]?'<path d="'+a[z]+'"/>':'<rect x="3" y="3" width="26" height="26" rx="5"/>';
+ return '<svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7">'+shape+'<text x="16" y="'+(z==='d4'?23:20)+'" font-size="12" font-family="monospace" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">'+(center[z]??dName(s)[0])+'</text></svg>'
+}
+
+function dice(k){
+ const {r,a,t}=index[k],group=dRows.filter(x=>x.startsWith(r.run)),seq=a.turns,b=a.battle,c=t.tray.length;
+ const head=intro((caseBy[k]||{}).title||r.palm+' · 第 '+b+' 战第 '+t.throw+' 投',r.palm+'　/　'+day(b)+' · 第 '+b+' 战　/　第 '+t.throw+' 投，共 '+seq.length+' 投'+(a.boss?'　/　'+a.boss:''),navCtl(k,group,'D'),'Dice A Million　/　'+k);
+ const tray=t.tray.map((v,i)=>{
+  const pick=t.pick.includes(i+1),extra=t.add[v],seal=t.seals[v],id=v.split('#')[1];
+  return '<button data-ref="'+v+'" data-unit="'+(itemBy['D'+clean(v)]?.编号||'other')+'" class="die '+(pick?'selected':'')+'" aria-pressed="'+pick+'" title="'+(pick?'已投':'未投')+' '+(itemBy['D'+clean(v)]?.英文||v)+'"><span class="row">'+symbol(v)+'<span class="flag">'+(pick?'投':'留')+' '+(i+1)+'</span></span><span class="dn">'+dName(v)+'</span><em>'+(id?'#'+id:'序 '+(i+1))+' '+(seal?seals[seal]||seal:'')+(extra?' +'+extra:'')+'</em></button>'
+ }).join('');
+ const field='<section class="field"><div class="row"><div><div class="eyebrow">THE HAND　/　出手前</div><h2>'+c+' 件里投 '+t.cast.length+' 件</h2></div><small>永久袋 '+t.stock+'　抽堆 '+(t.pile??'—')+'　弃堆 '+(t.discard??'—')+'</small></div><div class="machine" style="--n:'+(c<9?4: c>=13&&innerWidth>=1000?5:4)+'">'+tray+'</div><div class="detail" id="detail"></div><div class="flexline"><label>戒指 '+a.rings.length+'</label>'+(a.rings.map(v=>single(v,'R',a.blocked.includes(v)?'blocked':'')).join('')||'<small>尚未拿到</small>')+'</div><div class="flexline"><label>消耗卡</label>'+(t.cards.map((v,i)=>single(v,'C',t.spent.filter(w=>w===v).length>t.cards.slice(0,i).filter(w=>w===v).length?'used':'')).join('')||'<small>没有持牌</small>')+'</div>'+(t.floor.length?'<div class="flexline"><label>场上</label>'+t.floor.map(v=>single(v)).join('')+'</div>':'')+'<div class="smallnote">浅色为实际出手。投／留旁是候选序号，图标表示品种而非面值。# 是局内编号。橙字卡本投消耗，划线戒指暂禁。点任一件查看。</div></section>';
+ const nc=group[group.indexOf(k)+1],next=nc?index[nc]:null;
+ let outgoing='<p>选中第 '+t.pick.slice().sort((a,b)=>a-b).join('、')+' 位。'+(t.extraHands===null||!next||a!==next.a?'本战结束。':'未投 '+t.left.length+' 件。另有 '+t.extraHands.length+' 件回手或加入。下一次补手与用卡后共 '+next.t.tray.length+' 件。')+'</p>';
+ if(t.extraHands?.length)outgoing+='<p class="sm">回手或新加入　'+t.extraHands.map(v=>dName(v)+' #'+v.split('#')[1]).join('、')+'</p>';
+ if(t.throw===1)outgoing+='<p>开战时 '+a.entry.length+' 件，空心 '+a.hollow+' 件。'+a.mode+'</p>';
+ if(t.spent.length)outgoing+='<p>本投用掉 '+t.spent.map(v=>dName(v,'C')).join('、')+'。按记录槽位列出，实际先后见案例。</p>';
+ if(next&&next.a===a)outgoing+='<p>'+jump(nc,'查下一投的 '+next.t.tray.length+' 个候选 →')+'</p>';
+ const plan=detailSection('这次出手留下了什么',outgoing+'<details style="margin-top:10px" class="sm"><summary>查看出手时的计划</summary><p>'+esc(t.intent)+'</p><p>计划记录保留当时的判断，可能认错物品。请以选中编号及结算结果为准。'+(t.source==='states'?'本手有本地状态记录。':'这一战据操作笔记和画面重建，缺具体实例号。')+'</p></details>');
+ const tail='<div class="section"><h3>第 '+b+' 战结账</h3><p>'+a.mode+'</p><p class="num">'+n(a.open)+' + '+n(a.gain)+' − '+n(a.goal)+' = '+n(a.afterPay)+'</p><small>开场余额 + 全战投掷 − 目标'+(a.chest?'。另收宝箱 '+n(a.chest):'')+'</small><p>'+a.after+'</p><p class="sm">地图余额 '+n(a.mapCash)+'。'+(a.nextOpen!==null?'下战从 '+n(a.nextOpen)+' 开始，关间差额可能包含地图支出、出售或清空。':'末战之后进入独立结尾。')+'</p><details><summary>查看库存前后</summary><p class="sm">开战 '+a.entry.length+' 件　'+bag(a.entry)+'</p><p class="sm">地图 '+a.exit.length+' 件　'+bag(a.exit)+'</p></details></div>';
+ const final=detailSection('最终一投 · 单独看','<p>'+r.endBag+' 件一齐落下，含 '+r.endHollow+' 颗空心。独立收尾只得 <strong>'+r.final+' / 1,000,000</strong>，画面显示 “VICTORY…?”。</p><p class="sm">18 战累计记录 '+n(r.total)+'，含宝箱。峰值 '+n(r.peak)+'。未把结尾计入通常回合，也没有据此认定正式版通关。</p>');
+ const right=income('本投实际增加',t.main,t.extra,'主记录','额外对象',line('目标余额',n(a.goal))+line('距离达标',t.close>=a.goal?'<b class="yes">已达到</b>':n(a.goal-t.close))+line('本战第一次达到目标',!a.first?'开场已够':'第 '+a.first+' 投')+line('累计记录 · 含此前宝箱',n(t.cumulative)),k);
+ const links='<div class="section"><div class="row"><h3>本战每一投</h3><small>点序号跳转</small></div><table class="table"><thead><tr><th>投</th><th>候选</th><th>实投</th><th>耗卡</th><th>实收</th></tr></thead>'+seq.map(v=>'<tr class="'+(v===t?'negative':'')+'"><td>'+jump(v.key,'#'+v.throw)+'</td><td>'+v.tray.length+'</td><td>'+v.cast.length+'</td><td>'+v.spent.length+'</td><td>'+n(v.gain)+'</td></tr>').join('')+'</table></div>';
+ $('#app').innerHTML=head+timeline(k,group,true)+'<div class="split" id="now"><div class="leftcol">'+field+plan+links+'</div><aside class="rightcol">'+right+(k==='D02.03.3'?magnetLab():'')+tail+(b===18?final:'')+'</aside></div>'+caseNav(k);
+ bindNav(k,group,'D');
+ $$('.field [data-unit]').forEach(btn=>btn.onclick=()=>{
+   $$('.field [data-unit]').forEach(u=>u.classList.toggle('activeDie',btn===u));
+   let x=itemBy[btn.dataset.unit],ref=btn.dataset.ref;
+   $('#detail').innerHTML=x?'<b>'+x.名称+' · '+x.英文+'</b>　'+x.效果摘要+' '+jump('book-'+x.编号,'查职责 →',''):(clean(ref)==='hollow'?'<b>空心</b>　0 点，投完走摧毁分支。能凑同点，可以承接附加值，也能养大拟态戒指。':'<b>便签</b>　此前的纸质骰子留在场上的对象，顶面为 0，给很近的对象 +5。');
+ });
+ let z=k==='D02.03.3'?$('.die[data-ref^="magnetic"]'):$('.die.selected');z?.click();bindLab();
+}
+function bag(arr){let freq={};arr.forEach(x=>{let s=dName(x);freq[s]=(freq[s]||0)+1});return Object.entries(freq).sort((a,b)=>b[1]-a[1]).map(([s,c])=>s+(c>1?' ×'+c:'')).join('、')}
+function land(k){
+ const x=index[k],rid=k.slice(0,3),run=db.runs.find(x=>x.id===rid),group=lRows.filter(id=>id.startsWith(rid)),j=group.indexOf(k),due=db.rents.find(d=>d.id===k),choices=opBy[k]||[];
+ const rec=db.rents.filter(d=>d.id.startsWith(rid)); const period=rec.find(d=>+d.period===x.period);
+ let header=intro(title(k)===k?'第 '+(j+1)+' 转，进账 '+n(x.gross):title(k),'第 '+x.floor+' 层　/　'+(x.period===13?'房东战':'第 '+x.period+' 期')+'　/　第 '+(j+1)+' 转，共 '+group.length+' 转',navCtl(k,group,'L'),'Luck be a Landlord　/　'+k);
+ const bi=caseBy[k]?.cell;
+ let focus=bi!==undefined&&bi!==''?+bi:x.values.indexOf(Math.max(...x.values));
+ function squares(){
+ return (boardPhase?x.final:x.initial).map((v,i)=>{
+ const suf=String(v).match(/\(([^)]+)\)/)?.[1],ar={E:'→',W:'←',N:'↑',S:'↓',NW:'↖',NE:'↗',SW:'↙',SE:'↘'};
+ return '<button data-i="'+i+'" title="'+esc(x.initial[i]+' → '+x.final[i])+'" class="slot '+(x.values[i]===Math.max(...x.values)?'ismax':v==='empty'&&!x.values[i]?'blank':'')+'"><span>'+lName(v)+(suf?'<span class="mark"> '+(ar[suf]||suf)+'</span>':'')+'</span><b>'+(v==='empty'&&x.values[i]===0?'·':n(x.values[i]))+'</b></button>'
+ }).join('')
+ }
+ const field='<section class="field"><div class="row"><div><div class="eyebrow">20 CELLS　/　收入按格</div><h2>旋转时有 '+x.faces+' 个符号</h2></div><div class="toggle"><button id="before">触发前</button> <button id="after">触发后</button></div></div><div class="machine board" id="cells"></div><div class="detail" id="detail"></div><div class="smallnote">数字固定为这一格整转的收入。切换触发前后，看符号如何更替。空格也可能在此前已经收钱。</div>'+(x.adds?.length?'<div class="flexline"><label>转内新增</label><span class="sm" style="color:white">'+x.adds.map(lName).join('、')+'</span></div>':'')+(x.seed?.length?'<div class="flexline"><label>种子长出</label>'+x.seed.map(lName).join('、')+'</div>':'')+(x.fruit?'<div class="flexline"><label>永久增长顺序</label>'+x.fruit.map(([p,u,d],i)=>'<button data-slot="'+p+'">'+(i+1)+' '+lName(u)+(d?' · 当转长出':'')+'</button>').join('')+'</div>':'')+'</section>';
+ const inc=income('这一转毛收入',x.symbols,x.items,'符号','道具',line('旋转费','−1')+line('本转净收入',n(x.gross-1))+(x.between?line('上次转后至本次开始前',(x.between>=0?'+':'')+n(x.between)):'')+(period?line('本期目标',n(period.due))+line('本期还可旋转',Math.max(0,Number(period.id.slice(4))-j-1)+' 次'):'')+(due?line('交租窗口另有收入',n(due.nonspin))+line(due.result==='paid'?'支付后余额':'还差','<b class="'+(due.result==='paid'?'yes':'negative')+'">'+n(Math.abs(+due.margin))+'</b>'):''),k);
+ const offers=detailSection('这一转之后的选择',choices.length?'<small>按出现顺序。绿色是实际拿取，转后选择不能改刚结束的收入。</small>'+choices.map((q,j)=>{
+  let opts=q.choices.split(' ').map((v,i)=>{
+   let content='<span class="'+(v===q.decision?'pick':'')+'" title="'+esc(v)+'">'+(q.kind==='symbol'?lName(v):gear(v))+'</span>';
+   return symBy[v]?jump('book-'+v,content,'optlink').replace('class="optlink"','class="optlink" style="padding:0"'):content
+   }).join('');
+  return '<div class="offer"><small>'+(q.kind==='item'?'道具':'符号')+' '+q.offer+'</small>'+opts+(q.pos?'':'<span class="decision">'+extra[q.decision]+'</span>')+'</div>'
+ }).join('')+(choices[0].source==='note'?'<small>开头七转据当时笔记和结果补录。</small>':''):'<p>这次结算后没有记录到选取窗口。</p>');
+ const items=x.gear.length?detailSection('本转持有的道具','<div class="pills" style="margin-top:10px">'+x.gear.map((v,i)=>'<span title="'+esc(v)+'" class="pill">'+gear(v)+(x.gearValue[i]?' +'+x.gearValue[i]:'')+'</span>').join('')+'</div><p class="legend">这里的 + 数只记道具格自己给的钱。倍率和生产产生的收益可以在符号格。</p>'):'';
+ const bills=detailSection('各期余额怎样变化','<div class="scroller"><table class="table"><tr><th>到期转</th><th>期初</th><th>应付</th><th>付前</th><th>余缺</th></tr>'+rec.map(d=>'<tr class="'+(+d.period===x.period?'negative':'')+'"><td>'+jump(d.id,'#'+Number(d.id.slice(4)))+'</td><td>'+d.start+'</td><td>'+d.due+'</td><td>'+n(+d.before+ +d.nonspin)+'</td><td>'+n(d.margin)+'</td></tr>').join('')+'</table></div><p class="sm">全局 '+run.shown+' 屏符号中，拿 '+run.taken+'，跳 '+run.skipped+'，重掷 '+run.rerolled+'。'+(rid==='L10'?'末租后另有 8 转房东战。':'')+'</p>');
+ $('#app').innerHTML=header+timeline(k,group,false)+'<div class="split" id="now"><div class="leftcol">'+field+offers+items+'</div><aside class="rightcol">'+inc+(rid==='L08'?fruitLab(k):'')+bills+'</aside></div>'+caseNav(k);
+ bindNav(k,group,'L');
+ function spot(i){
+  focus=i;$$('.slot').forEach(u=>u.classList.toggle('activeDie',+u.dataset.i===i));
+  const s=clean(x.initial[i]),z=symBy[s],extras=(x.effects||[]).filter(a=>a[0]===i).map(([,h,a,b])=>'给'+lName(h)+' '+({p:'永久 +',x:'×','+':'+'}[a]||'')+b).join('，');
+  $('#detail').innerHTML='<b>第 '+(Math.floor(i/5)+1)+' 行第 '+(i%5+1)+' 格　'+lName(x.initial[i])+' → '+lName(x.final[i])+'　计入 '+x.values[i]+'</b><br>'+(extras?'相关记录　'+extras+'<br>':'')+(z?z.摘要+' '+jump('book-'+s,'查符号 →',''):'本格没有常规符号说明。')
+ }
+ function draw(){ $('#before').classList.toggle('on',!boardPhase);$('#after').classList.toggle('on',!!boardPhase);$('#cells').innerHTML=squares();$$('.slot').forEach(u=>u.onclick=()=>spot(+u.dataset.i));spot(focus) }
+ $('#before').onclick=()=>{boardPhase=0;draw()};$('#after').onclick=()=>{boardPhase=1;draw()};$$('[data-slot]').forEach(u=>u.onclick=()=>spot(+u.dataset.slot));draw();
+}
+function fruitLab(k){
+ let xs=db.land.filter(x=>x.id.startsWith('L08')),sum=0,c=0;
+ let bars=xs.map(x=>{sum+=(x.fruit||[]).length;if(x.id===k)c=sum;return '<button class="bar '+(x.id===k?'sel':x.fruit?'annotated':'')+'" data-fr="'+x.id+'" title="'+x.id+'　累计 +'+sum+'" aria-label="'+x.id+' 第八局水果夫人累计 '+sum+'"><i style="height:'+Math.max(2,sum/62*100)+'%"></i></button>'}).join('');
+ return '<div class="section"><h3>水果夫人 · 此时永久 +'+c+'</h3><div class="timeline" style="padding:0;border:0;margin-top:8px"><div class="strip" style="gap:1px">'+bars+'</div></div><p class="sm">10 次直接拿整果，最终 +62。点柱形查看每转。浅色部分是没有新增的转。</p><p>'+['025','029','074','090'].map(x=>jump('L08-'+x,'第 '+Number(x)+' 转')).join('　')+'</p></div>'
+}
+function magnetLab(){
+ return '<div class="lab"><div class="row"><h3>拿掉一个条件</h3>'+label('固定面值推演','gray')+'</div><p>保持这投的 3、3、5、1、1 与位置关系，单独关闭一条规则。关闭的骰子仍提供原面。</p><div class="wrap" style="margin:9px 0">'+['D7 互相覆盖','硬币翻倍','铁制同点'].map((s,i)=>'<label><input type="checkbox" class="mix" checked>'+s+'</label>').join('')+'</div><div class="sliderline"><label for="aura">双 D7 覆盖</label><input id="aura" type="range" min="0" max="3" value="3"><b id="hits"></b></div><small>依次覆盖磁铁、硬币、铁制。这里固定接触顺序。</small><div class="eqbox" id="breakdown"></div><div class="row"><div class="arith" id="score"></div><button id="resetlab">还原实投</button></div></div>'
+}
+function bindLab(){
+ if(!$('#aura'))return;
+ function upd(){
+ const m=+$('#aura').value,[both,coin,iron]=$$('.mix').map(v=>v.checked),p=coin?2:1,r=iron?3:1;
+ const s=[(m?11:3)*p,(both?8:3)*p,(both?8:5)*p,(m>1?9:1)*p*r,(m>2?9:1)*p*r];
+ $('#hits').textContent=m+'/3';$('#breakdown').textContent=s.join(' + ');$('#score').textContent='= '+s.reduce((a,b)=>a+b,0)+' 分'
+ }
+ $$('.mix,#aura').forEach(x=>x.oninput=upd);$('#resetlab').onclick=()=>{$$('.mix').forEach(x=>x.checked=true);$('#aura').value=3;upd()};upd()
+}
+
+
+function bookPage(k) {
+ const code=k.slice(5),sym=symBy[code],u=sym||itemBy[code]||itemBy.D31,c=commonBy[code],type=sym?'符号':u.类型;
+ if(!catType)catType=type;
+ if(type!==catType&&catType!=='全部'){catType=type;catRole='';catFind=''}
+ const items=db.items.concat(db.symbols.map(s=>({编号:s.ID,类型:'符号',名称:s.名称,英文:s.ID,稀有度:s.基础稀有度,效果摘要:s.摘要,'主责（归纳）':s.本文职责,'机制家族（归纳）':s.原始分组})));
+ let keys=sym?db.offers.filter(b=>b.decision===code).map(b=>b.id):dRows.filter(key=>{const {a,t}=index[key];return type==='骰子'?t.cast.map(clean).includes(u.识别名):type==='戒指'?a.rings.includes(u.识别名)&&t.throw===1:t.spent.includes(u.识别名)});
+ function dlist(pairs){return '<dl class="keyvals">'+pairs.filter(a=>a[1]&&a[1]!=='—').map(([a,b])=>'<dt>'+a+'</dt><dd>'+b+'</dd>').join('')+'</dl>'}
+ const where=keys.length?'<p class="sm">点击编号看实际记录。'+(sym?'只列直接选入，不含起手和生产。':u.样本口径+'。同投多件只留一个跳转。')+'</p><div class="pills" style="margin-top:10px">'+keys.map(v=>jump(v,v,'pill')).join('')+'</div>':'<p>本批没有对应的'+({符号:'直接拿取',骰子:'手选出手',戒指:'开场持有',卡片:'战内消耗'}[type])+'记录。规则来自包体，不能由此推断总出现率。</p>';
+ const counts=sym?'':'<table class="table"><thead><tr><th>'+type+'</th><th>一幕</th><th>二幕</th><th>三幕</th><th>合计</th></tr></thead><tbody>'+db.dice.map(r=>'<tr><td>'+r.palm+'</td>'+[1,2,3].map(h=>'<td>'+u[r.run+'_幕'+h]+'</td>').join('')+'<td>'+u[r.run+'_合计']+'</td></tr>').join('')+'</tbody></table>';
+ const small=sym?u.摘要:u.效果摘要;
+ let text='<section class="section profile"><div class="eyebrow">'+(sym?'幸运房东 · '+code:'Dice A Million · '+u.编号)+'</div><h2>'+u.名称+' <small>'+(sym?u.基础稀有度:u.英文)+'</small></h2><div class="caps">'+(sym?label('底值 '+u.基础币)+label(u.本文职责,'gray'):label(u.稀有度==='卡片无此档'?'消耗卡':u.稀有度)+label(u['主责（归纳）'],'warm')+label(u['机制家族（归纳）'],'gray'))+'</div><p><b>'+small+'</b></p>';
+ if(!sym)text+=dlist([['面表',u.面表],['读取',u.读取],['写入',u.写入],['有效期',u.有效期],['解锁',u.解锁条件],['设计问题',u.设计问题],['前期',u.前期],['中期',u.中期],['后期',u.后期],['限制与反例',u.限制或反例],['相关路径',u['路径与职责（归纳）']],['可以对照',u.可对照物品],['镀金变化',u.镀金变动或待核项],['普通奖励',type==='骰子'?'普通三选一出现率，在列明的条件下初始 '+u['初始普通骰奖励三选一见到']+'，全开 '+u['全开普通骰奖励三选一见到']:''],['包体位置',u.包体定位]]);
+ else {
+ const salias=v=>v.split(' ').filter(Boolean).map(id=>symBy[id]?jump('book-'+id,lName(id),'jump'):id).join('、');
+ text+=dlist([['身份组',u.原始分组],['它会找',salias(u.它点到谁)],['谁会找它',salias(u.谁点到它)],['首要用途',c?.首要用途],['开局',c?.早期用法],['衔接',c?.跨档衔接],['设计解读',c?.设计解读],['脚本行号',u['默认 Slot Icon 行号']]])
+ }
+ text+='</section>'+detailSection('实际使用记录',counts+where);
+ const roles=['',...new Set(db.items.map(x=>x['主责（归纳）']))],list=['全部','骰子','戒指','卡片','符号'];
+ const left='<div class="section"><div class="row"><h3>索引</h3><small id="cnt"></small></div><input type="search" id="find" class="search" placeholder="输入名称、ID 或效果，如同点" value="'+esc(catFind)+'" aria-label="搜索物品"><div class="wrap findrow" style="margin:9px 0"><select id="types" aria-label="物品类型">'+list.map(v=>opt(v,v,catType===v)).join('')+'</select><select id="roles" aria-label="主要职责">'+roles.map(v=>opt(v,v||'全部职责',catRole===v)).join('')+'</select></div><div class="results" id="results"></div><p class="sm">翻阅对应的规则、设计目的、成长关系与实机位置。符号组与职责分别来自程序和研究标注。</p></div>';
+ $('#app').innerHTML=intro('从一个物品追到一局','69 颗骰子、45 枚戒指、13 张卡片与 145 种常规符号。','','INDEX　/　272 ENTRIES')+'<div class="catalog">'+left+'<div>'+text+'</div></div>';
+ function filter(){
+ const found=items.filter(it=>(catType==='全部'||catType===it.类型)&&(!catRole||catRole===it['主责（归纳）'])&&(!catFind||[it.编号,it.名称,it.英文,it.识别名,it.效果摘要,it['机制家族（归纳）'],it['路径与职责（归纳）']].join(' ').toLowerCase().includes(catFind.toLowerCase())));
+ $('#cnt').textContent=found.length+' 项';$('#results').innerHTML=found.map(it=>jump('book-'+it.编号,'<span>'+it.名称+'</span><small>'+it.编号+'</small>',code===it.编号?'current':'')).join('')||'<p class="legend">没有匹配项。可以清空关键词或切换类别。</p>';
+ }
+ $('#find').oninput=e=>{catFind=e.target.value.trim();filter()};$('#types').onchange=e=>{catType=e.target.value;catRole='';$('#roles').value='';filter()};$('#roles').onchange=e=>{catRole=e.target.value;filter()};filter();
+ const sel=$('#results .current');if(sel)$('#results').scrollTop=Math.max(0,sel.offsetTop-$('#results a').offsetTop-90);
+}
+function compare(){
+ $('#app').innerHTML=intro('哪一层改变了构筑？','左边翻实机，右边改一个条件。所有推演都保留了适用范围。','','LAB　/　固定条件对照')+
+ '<div class="columns"><section class="section"><h2>《幸运房东》</h2><p>先结算已有盘面，再选择未来库存。道具和符号能在本转继续造出新对象。</p><div class="chapter"><span><b>10</b>实机局</span><span><b>801</b>转</span><span><b>973</b>符号屏</span><span><b>325</b>次跳过</span></div>'+jump('L08-074','三格怎样长出七点？')+'　'+jump('L06-044','一次失败如何积累？')+
+ '<div class="lab"><h3>卡池变大，旧路线被稀释多少？</h3><p>假定开局四屏各见三个普通符号。同屏不重复，屏间独立。每个目标都能单独接上当前路线。</p><div class="sliderline"><label for="total">普通池</label><input id="total" type="range" min="43" max="86" value="43"><b id="tv"></b></div><div class="sliderline"><label for="want">能接上的种类</label><input id="want" type="range" min="1" max="17" value="3"><b id="wv"></b></div><div class="arith" id="prob"></div><small id="probHint"></small></div></section>'+
+ '<section class="section"><h2>《Dice A Million》</h2><p>先拿候选，再选择出手和保留。成倍增长还取决于先后、可供计数的对象以及实际覆盖。</p><div class="chapter"><span><b>2</b>实机局</span><span><b>174</b>投</span><span><b>71</b>投有额外分</span><span><b>19</b>投用卡</span></div>'+jump('D02.15.3','为什么要等第 16 件？')+'　'+jump('D02.03.3','看原来的 162 分')+magnetLab()+'</section></div>'+
+ '<div class="columns"><section class="section explain"><h2>一件新物品要问什么</h2><p><b>候选。</b> 进入商店和进入本投候选是两个过程。一件物品开局能见，不代表能凑齐搭档。</p><p><b>对象。</b> 写清楚谁读取点数、谁读取加值、谁读取位置。'+jump('D02.02.1','7 加 6 也不算 8 面')+'。</p><p><b>时点。</b> 记下用掉一个出手机会后，收益落在本投、下投，还是下一战。'+jump('D02.16.3','镜子差的最后一格')+'。</p><p><b>回收。</b> 先计算峰值，再计算它制造的下一手。'+jump('D02.18.1','元制造的 35 个空心')+'。</p></section>'+
+ '<section class="section explain"><h2>怎么看这些证据</h2><p>'+label('实机')+' 原版游戏运行、画面、只读状态与当时笔记。输入脚本辅助，房东有预设偏好。两次骰局没有为刷结果重开。</p><p>'+label('复算')+' 把已读到的面值、倍率和触发分项重新相加。标为“反推”的案例可以精确对账，但分解未必唯一。</p><p>'+label('包体')+' Linux 1.2.24 场景脚本与 Windows Demo 0.321.1 字节码。REA 辅助识别，GameMaker 另用 UndertaleModTool。'+jump('book-D30','查看物品定位')+'。</p><p>'+label('解释','warm')+' 物品职责和成长路线由研究者归纳。两局足以验证事件，无法估计胜率或玩家偏好。</p></section></div>'+
+ '<section class="section"><h2>十一条可交叉的构筑路径</h2><p class="legend">这是研究用的归类。一件物品能同时连接多条路径。点击展开，读每个阶段能换掉什么。</p>'+db.paths.map(q=>'<details style="border-top:1px solid var(--line);padding:12px 0"><summary>'+q.路径+'　'+label(q.性质,'gray')+'</summary><p>'+q.要解决的问题+'</p>'+['前期','中期','后期'].map(h=>'<p><b>'+h+'　'+q[h+'举例']+'</b>　'+q[h+'关系']+'</p>').join('')+'<p>'+q.边界+' '+q.替代+'</p><p class="legend">'+q['本批对应片段（不代表整条成型）'].replace(/D0\d\.\d{2}\.\d/g,m=>jump(m,m))+'</p></details>').join('')+'</section>'+
+ '<section class="section"><details><summary>事件定位表 · 对照物品中的英文缩写</summary>'+db.locators.map(v=>'<p><b>'+v.定位符+'　'+v['事件或函数']+'</b>　'+v.说明+'</p>').join('')+'</details></section>';
+ function upd(){const t=+$('#total').value,w=+$('#want').value;let miss=(a,b)=>[0,1,2].reduce((p,i)=>p*(a-b-i)/(a-i),1)**4;$('#tv').textContent=t;$('#wv').textContent=w;$('#prob').textContent='至少一次 '+pc(1-miss(t,w));$('#probHint').textContent='与 43 种里 3 种可用相比，改变 '+((miss(43,3)-miss(t,w))*100).toFixed(1)+' 个百分点。若只等一个指定 ID，出现率是 '+pc(1-miss(t,1))+'。'}
+ $('#total').oninput=$('#want').oninput=upd;upd();bindLab()
+}
+function render(){
+ let k=location.hash.slice(1)||'D02.03.3',pg=scope(k);
+ if((pg==='D'||pg==='L')&&!index[k]){k='D02.03.3';pg='D'}
+ let prev=scope(active||'');active=k;keys=[];
+ if(pg==='D')dice(k);else if(pg==='L')land(k);else if(pg==='book')bookPage(k);else compare();
+ $$('nav a').forEach(a=>{a.classList.toggle('current',a.dataset.page===pg);if(saved[a.dataset.page])a.href='#'+saved[a.dataset.page]});
+ $$('[data-fr]').forEach(u=>u.onclick=()=>change(u.dataset.fr));
+ if(prev!==pg||window.scrollY>320)window.scrollTo({top:0,behavior:'instant'});
+ document.title=(caseBy[k]?.title||'实机档案')+' · 构筑研究室'
+}
+async function init(){
+ const zipped=Uint8Array.from(atob('__EMBEDDED__'),c=>c.charCodeAt(0));
+ db=await new Response(new Blob([zipped]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+ db.dice.forEach(r=>r.stages.forEach(a=>a.turns.forEach(t=>{dRows.push(t.key);index[t.key]={t,a,r}})));
+ db.land.forEach(x=>{lRows.push(x.id);index[x.id]=x});
+ db.items.forEach(x=>{itemBy[x.编号]=x;itemBy[x.编号[0]+x.识别名]=x});
+ db.symbols.forEach(x=>symBy[x.ID]=x);db.common.forEach(x=>commonBy[x.ID]=x);
+ db.offers.forEach(x=>(opBy[x.id]??=[]).push(x));db.cases.sort((a,b)=>a.id.localeCompare(b.id));db.cases.forEach(x=>caseBy[x.id]=x);
+ window.addEventListener('hashchange',render);
+ window.addEventListener('keydown',e=>{if(!keys.length||e.altKey||e.ctrlKey||e.metaKey||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;let d=({ArrowLeft:-1,ArrowRight:1})[e.key];if(d&&keys[keys.indexOf(active)+d]){e.preventDefault();change(keys[keys.indexOf(active)+d])}});
+ render()
+}
+init().catch(e=>{$('#app').innerHTML='<p class="section">请在支持 DecompressionStream 的较新版本 Chrome、Edge、Firefox 或 Safari 中打开。'+esc(e.message)+'</p>';console.error(e)});
+</script>
+</body>
+</html>

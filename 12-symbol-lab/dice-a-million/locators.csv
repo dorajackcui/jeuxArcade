@@ -1,0 +1,41 @@
+﻿定位符,事件或函数,说明
+DL,obj_dicelist · Create,69 个主表条目。2402–2447 补充长面表、图案面与充能字段。2448–2476 为附魔。2497 有五个成员的经典序列。
+RL,obj_ringlist · Create,45 个戒指条目与初始可用列表，另有隐藏状态。
+CL,obj_cardlist · Create,13 个普通主表条目，另有两个隐藏条目。
+D,scr_dice_functions,1–1036 骰效果。1037–1259 骰价与随机选择。1260–1355 戒价。1356–2155 戒指。2156–2277 戒指选择。2446–2494 清理。2574–2807 取面。3006–3021 在场计数。3260–3464 全局、局部、加值与追加。3513–3549 充能。
+C,scr_card_functions,1–479 卡片分支。501–545 加卡且保留最后一格。547–595 价格、随机选择和地图教学排除。
+E,scr_achievement_functions,48–79 默认解锁。按解锁说明是否为空判断。
+I,obj_ach_control · Create,13–530 余额、同点、出手、充能、袋与角色条件。若是挑战模式，条件另受限制。
+T,obj_deckctrl · Create,17 卡槽。83–129 开档引导。131–268 补牌。535–591 模仿、留手和排序。691–952 戒指、骰、首领与印章。1131–1203 投数和上限。1261 起重置与前一投存档。
+S,obj_dice · Step,54–65 隐藏。343–345 退出。379–384 冰的力度。504–639 加值、充能、休眠、回收和销毁。658–666 逐颗合并。888–902 商店删除。968–977 消费。
+H,scr_deck_functions,1–61 抽堆、弃堆回填与补手目标。之后的 old 函数未当作主通路。
+A,obj_area · Step,14–92 设定不同半径、边界与首领影响。122 起只对实际碰撞对象执行。146 起有梦魔、吸血、羞羞和丘比特的专门分支。
+B,obj_area · Create,5、22–35 默认线性尺度 1，普通光环乘 1.5。
+F,obj_dice_fire · Step,33–61 将留场对象在后续投掷中作为追加实体生成，本关结束后清理。
+Y,obj_area_rays · Step,34–70 铅笔沿检测区逐个命中，排除自身。
+P,scr_pack_functions,1–23 包权重。25–112 看当前袋决定印章组。133–152 升级倍率和铂金附加。
+U,obj_roundreward · Create,26–87 常规三选一候选和奖励类型。126 起幸运戒的刷新数。
+O,obj_shop · Create,8、18 货架大小与卡片修正。41–68 特殊奖励、第三关戒指、首领金印与集邮覆盖。
+W,obj_ring · Step,133–154 戒指供分与结婚上下限。208–211 安慰奖重置。
+J,obj_dice_particle · Create,1 标题背景抽取。
+K,obj_dice_particle · Step,43–76 点击标题页飘过的回响骰会触发解锁。
+L,BigLesser,1–25 第三个参数为真时，小于或等于都成立。与 D1826–1863 合看运动手环。
+Z,BigDiv,常规数字默认路径向上取整。大数分支不作相同假设。
+M,obj_card_shop · Step,15–22 支付与解锁折扣戒的价格门槛。其他货架购买有各自分支。
+Q,obj_settings · Create,66 有显式质数表。
+V,obj_event · Create,67–112 批升级事件先找至少五个同类。经典序列按下一位替换，其他情形另抽。119 起是另一类交易。
+G,scr_shop_functions,5–51 店铺入口。56–113 普通层五格，卡概率和上限。首领层特别货架。
+N,obj_runctrl · Create,9 选择数为 3。21–69 初始 1–6、7 以上和 0 共八档印章。
+X,obj_charlist · Create,1–30 白掌初始数量、重掷卡、5 投、5 个出手位和 8 个候选位。
+YB,obj_shop_cardpack_card · Create,1–70 混合包和独立骰、卡、戒、附魔骰分支。普通骰包与战后普通三选一的权重不同。
+ZB,obj_packlist · Create,1–41 八种包的基础权重。天然为零的档不按正常出现计算。
+ZR,obj_roundreward · Step,152–179 加入奖励、戒指最多十枚、银与金印的 0.2 与 0.5。
+SR,obj_shop_removedice · Create,28–31 移除价格的折扣因子。
+SS,obj_shop_reroll_shop · Create,23–28 刷新价格的折扣因子。
+SB,obj_shop_reroll_booster · Create,1–7 幸运戒的奖励刷新次数。
+EX,obj_dice_extra · Step,132–147 额外分进累计，216–220 合并。
+TIME,obj_dice_delayed_controller · Step,1–9 加入隐藏个体。DL2192–2221 面表六个零。
+MAP,scr_map_functions,252–259 根据首领调整目标。
+BOSS,obj_bosslist · Create,38–43、106–112 贪婪与隐士的目标系数。
+DOOR,obj_rollbutton · Step,63–92 独立结尾入口。
+MUL,BigMul,普通数字路径相乘前对两个数向下取整。
