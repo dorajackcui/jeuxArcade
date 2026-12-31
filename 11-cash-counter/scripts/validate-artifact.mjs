@@ -41,6 +41,7 @@ for(const path of ['/','/?view=cat','/?view=counter']){
   assert.equal(page.status,200);
   const body=await page.text();
   assert(body.includes('id="machine"')&&body.includes('id="allNotes"')&&body.includes('id="recentNotes"'));
+  assert(body.includes('id="year"')&&body.includes('id="asof"'));
   assert(body.includes('id="turn"')&&body.includes('id="turnView"'));
   const stage=body.slice(body.indexOf('class="counter-body"'),body.indexOf('id="bundles"'));
   for(const key of ['press','rewind','countSpeed','skipCount']){

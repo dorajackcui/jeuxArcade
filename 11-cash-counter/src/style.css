@@ -81,9 +81,12 @@ h2{font-size:1.1rem;font-weight:670;letter-spacing:.04em}
 #close{margin:-8px -11px -8px 0;color:var(--gray)}
 #close:hover{color:var(--ink);background:#0001}
 #infoDemo{margin:8px 0;color:#945721;font-size:.875rem}
-.book-period{margin-top:22px;color:var(--gray);font-size:.9rem}
+.book-period{margin:16px 0 18px;color:var(--ink);font-size:.9rem;flex-wrap:wrap;gap:4px 12px;border-bottom:1px solid var(--rule);padding-bottom:5px}
+.metric-name{color:var(--gray);font-size:.875rem;margin-bottom:2px}
+.month-picker select:disabled{opacity:1;color:inherit;-webkit-text-fill-color:currentColor;padding-right:0}
+.month-picker select:disabled+svg{display:none}
 .month-picker{position:relative;display:flex;align-items:center}
-.month-picker svg{width:15px;height:15px;position:absolute;right:0}
+.month-picker svg{pointer-events:none;width:15px;height:15px;position:absolute;right:0}
 select{appearance:none;min-height:38px;padding:0 20px 0 0}
 option{background:#f8f6f1;color:#24221f}
 #gross{font-size:clamp(1.5rem,7.6vw,2.18rem);letter-spacing:-.05em;font-weight:600;line-height:1.27;overflow-wrap:anywhere}

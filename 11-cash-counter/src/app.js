@@ -1,4 +1,4 @@
-import {decode,cumulative,amount,integer,label,ZERO} from './ledger.js';
+import {decode,cumulative,amount,integer,label,ZERO,ledgerYears,periodPoints} from './ledger.js';
 import {counter} from './counter.js';
 const $ = id=>document.getElementById(id);
 const read = key=>{ try { return localStorage.getItem(key); } catch { return null; } };
@@ -80,22 +80,31 @@ window.addEventListener('storage',e=>{if(e.key===key&&e.newValue)location.reload
 async function init(){
   const machine=counter(notice);
   const {rows,date,prior,demo}=await load();
-  const points=cumulative(rows),picker=$('asof');
-  const latest=points.at(-1)||ZERO;
-  let hidden=read('vault.hidden')==='yes',selected=latest;
+  const picker=$('asof'),year=$('year');
+  const years=ledgerYears(rows);
+  let points=[],selected=ZERO,hidden=read('vault.hidden')==='yes';
   $('demo').hidden=$('infoDemo').hidden=!demo;
   if(demo)$('open').hidden=true;
-  $('source').textContent=date?'更新于 '+date.replaceAll('-','.'):'';
-  for(let i=points.length-1;i>=0;i--){
-    const option=document.createElement('option');
-    option.value=i;option.textContent='截至 '+label(points[i].month);
-    picker.append(option);
+  $('source').textContent=date?'上次同步 '+date.replaceAll('-','.'):'';
+  function option(menu,value,label){
+    const el=document.createElement('option');
+    el.value=value;el.textContent=label;menu.append(el);
   }
-  if(!points.length){
-    const option=document.createElement('option');
-    option.textContent='暂无项目';picker.append(option);
+  option(year,'','全部年份');
+  for(const key of years)option(year,key,key==='0000'?'未分年':key+' 年');
+  function setYear(){
+    points=periodPoints(rows,year.value);
+    picker.replaceChildren();
+    for(let i=points.length-1;i>=0;i--){
+      const month=points[i].month;
+      const text=month==='000000'?'未分月':year.value?Number(month.slice(4))+' 月':label(month);
+      option(picker,i,month==='000000'?text:'截至 '+text);
+    }
+    if(!points.length)option(picker,'','暂无已交付项目');
+    picker.disabled=points.length<=1;
+    select(points.at(-1)||ZERO);
   }
-  picker.disabled=points.length<=1;
+  year.onchange=setYear;
   function ledger(){
     const value=n=>hidden?'••••••':'¥'+amount(n);
     $('gross').textContent=value(selected.total);
@@ -108,9 +117,9 @@ async function init(){
   function select(point){
     selected=point;
     ledger();
-    machine.setPeriod(point,points,hidden);
+    machine.setPeriod(point,points,hidden,year.value);
   }
-  picker.onchange=()=>select(points[+picker.value]||latest);
+  picker.onchange=()=>select(points[+picker.value]||ZERO);
   $('sheet').onclick=()=>{
     machine.pause();
     $('book').showModal();
@@ -125,9 +134,9 @@ async function init(){
     ledger();machine.mask(hidden);
   };
   $('audio').onclick=machine.toggleAudio;
-  select(latest);
+  setYear();
   $('sheet').disabled=$('hide').disabled=false;
   const old=prior&&cumulative(prior).at(-1);
-  if(old&&latest.total>old.total&&!hidden)notice('新增 ¥'+amount(latest.total-old.total)+'　·　累计 '+integer(latest.count)+' 个项目');
+  if(old&&selected.total>old.total&&!hidden)notice('新增 ¥'+amount(selected.total-old.total)+'　·　累计 '+integer(selected.count)+' 个项目');
 }
 init();

@@ -72,11 +72,12 @@ export function drawPanel(c,number,notes,status,hidden=false){
 
 // The ledger can end at a past month. "Last month" is the
 // calendar month before that endpoint, even across a gap or a new year.
-export function recentPlan(points,point){
+export function recentPlan(points,point,year=''){
   const endMonth=point?.month;
   if(!endMonth||endMonth==='000000')return null;
   const y=Number(endMonth.slice(0,4)),m=Number(endMonth.slice(4));
-  const since=m===1?(y-1)+'12':String(y)+String(m-1).padStart(2,'0');
+  const previous=m===1?(y-1)+'12':String(y)+String(m-1).padStart(2,'0');
+  const since=year&&previous<year+'01'?year+'01':previous;
   const prior=points.findLast(row=>row.month<since);
   // Subtract raw ledger units first. No earlier notes or fractions enter
   // the new count, and only the selected interval gets rounded to cents.

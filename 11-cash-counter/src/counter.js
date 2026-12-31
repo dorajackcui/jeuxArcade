@@ -218,9 +218,9 @@ export function counter(notify){
   drawPanel(screen,'0.00','0','ready');
   audioUI();
   return {
-    setPeriod(point,points,masked){
+    setPeriod(point,points,masked,year){
       privateMode=masked;
-      lastMonth=recentPlan(points,point);
+      lastMonth=recentPlan(points,point,year);
       if(!lastMonth)short=false;
       full=cashPlan(point.total);
       reset();

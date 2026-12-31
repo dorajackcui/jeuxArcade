@@ -44,3 +44,17 @@ export const amount = n => {
   return (n < 0 && cents ? '−' : '') + integer(Math.floor(cents/100)) + '.' + String(cents % 100).padStart(2,'0');
 };
 export const label = m => !m || m === '000000' ? '未分月' : m.slice(0,4)+'年'+ Number(m.slice(-2))+'月';
+
+// The sheet offers the current and coming year even before a delivery.
+// Keep both visible on the counter as well as every year in the handoff.
+export function ledgerYears(rows,now=new Date()){
+  const current=Number(new Intl.DateTimeFormat('en-US',{year:'numeric',timeZone:'Asia/Shanghai'}).format(now));
+  const years=new Set([String(current),String(current+1)]);
+  for(const row of rows)years.add(row.month.slice(0,4));
+  return [...years].sort().reverse();
+}
+
+// Start from raw months, so January never inherits a previous year's balance.
+export function periodPoints(rows,year=''){
+  return cumulative(year?rows.filter(row=>row.month.slice(0,4)===year):rows);
+}
