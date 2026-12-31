@@ -1,0 +1,8429 @@
+{
+  "game": "Dice Everything",
+  "version": 7,
+  "seed": 31216,
+  "phase": "won",
+  "score": "780891",
+  "peak": "760320",
+  "events": [
+    [
+      1,
+      "cast",
+      [
+        1,
+        3,
+        5,
+        6,
+        8
+      ],
+      "21"
+    ],
+    [
+      1,
+      "cast",
+      [
+        13,
+        12,
+        2,
+        4,
+        7
+      ],
+      "17"
+    ],
+    [
+      1,
+      "cast",
+      [
+        12,
+        13,
+        8,
+        10,
+        11
+      ],
+      "17"
+    ],
+    [
+      1,
+      "collect",
+      0
+    ],
+    [
+      1,
+      "rotate"
+    ],
+    [
+      1,
+      "pick",
+      0,
+      null,
+      "P23"
+    ],
+    [
+      1,
+      "remove",
+      1,
+      "P00"
+    ],
+    [
+      1,
+      "pick",
+      2,
+      null,
+      "T11"
+    ],
+    [
+      2,
+      "cast",
+      [
+        5,
+        6,
+        7,
+        11,
+        9
+      ],
+      "13"
+    ],
+    [
+      2,
+      "cast",
+      [
+        3,
+        13,
+        12,
+        8,
+        2
+      ],
+      "31"
+    ],
+    [
+      2,
+      "cast",
+      [
+        5,
+        12,
+        6,
+        10,
+        4
+      ],
+      "15"
+    ],
+    [
+      2,
+      "cast",
+      [
+        3,
+        8,
+        13,
+        2,
+        11
+      ],
+      "28"
+    ],
+    [
+      2,
+      "collect",
+      0
+    ],
+    [
+      2,
+      "pick",
+      0,
+      null,
+      "P23"
+    ],
+    [
+      2,
+      "pick",
+      2,
+      null,
+      "L32"
+    ],
+    [
+      3,
+      "cast",
+      [
+        13,
+        7,
+        3,
+        6,
+        14
+      ],
+      "21"
+    ],
+    [
+      3,
+      "cast",
+      [
+        4,
+        9,
+        6,
+        3,
+        12
+      ],
+      "13"
+    ],
+    [
+      3,
+      "cast",
+      [
+        1,
+        4,
+        14,
+        7,
+        13
+      ],
+      "75"
+    ],
+    [
+      3,
+      "cast",
+      [
+        4,
+        9,
+        3,
+        6,
+        14
+      ],
+      "21"
+    ],
+    [
+      3,
+      "collect",
+      0
+    ],
+    [
+      3,
+      "pick",
+      1,
+      null,
+      "P61"
+    ],
+    [
+      3,
+      "remove",
+      3,
+      "P00"
+    ],
+    [
+      3,
+      "pick",
+      2,
+      null,
+      "T06"
+    ],
+    [
+      4,
+      "cast",
+      [
+        1,
+        4,
+        3,
+        5,
+        13
+      ],
+      "14"
+    ],
+    [
+      4,
+      "card",
+      0,
+      null,
+      [],
+      "T11"
+    ],
+    [
+      4,
+      "card",
+      0,
+      null,
+      [],
+      "T06"
+    ],
+    [
+      4,
+      "cast",
+      [
+        2,
+        4,
+        12,
+        6,
+        8
+      ],
+      "123"
+    ],
+    [
+      4,
+      "cast",
+      [
+        1,
+        5,
+        3,
+        12,
+        6
+      ],
+      "34"
+    ],
+    [
+      4,
+      "collect",
+      4
+    ],
+    [
+      4,
+      "pick",
+      0,
+      null,
+      "P56"
+    ],
+    [
+      4,
+      "pick",
+      1,
+      null,
+      "T02"
+    ],
+    [
+      5,
+      "cast",
+      [
+        3,
+        11,
+        12,
+        8,
+        10
+      ],
+      "12"
+    ],
+    [
+      5,
+      "cast",
+      [
+        5,
+        13,
+        14,
+        6,
+        9
+      ],
+      "23"
+    ],
+    [
+      5,
+      "card",
+      0,
+      null,
+      [],
+      "T02"
+    ],
+    [
+      5,
+      "cast",
+      [
+        1,
+        2,
+        3,
+        10,
+        11
+      ],
+      "93"
+    ],
+    [
+      5,
+      "cast",
+      [
+        2,
+        7,
+        6,
+        14,
+        5
+      ],
+      "28"
+    ],
+    [
+      5,
+      "collect",
+      0
+    ],
+    [
+      5,
+      "pick",
+      1,
+      null,
+      "P62"
+    ],
+    [
+      5,
+      "pick",
+      2,
+      null,
+      "L22"
+    ],
+    [
+      6,
+      "cast",
+      [
+        12,
+        11,
+        9,
+        13,
+        6
+      ],
+      "31"
+    ],
+    [
+      6,
+      "cast",
+      [
+        1,
+        4,
+        3,
+        2,
+        12
+      ],
+      "34"
+    ],
+    [
+      6,
+      "cast",
+      [
+        13,
+        9,
+        11,
+        14,
+        10
+      ],
+      "35"
+    ],
+    [
+      6,
+      "cast",
+      [
+        1,
+        4,
+        3,
+        2,
+        5
+      ],
+      "720"
+    ],
+    [
+      6,
+      "collect",
+      0
+    ],
+    [
+      6,
+      "remove",
+      14,
+      "P01"
+    ],
+    [
+      6,
+      "pick",
+      0,
+      null,
+      "P64"
+    ],
+    [
+      6,
+      "pick",
+      1,
+      null,
+      "T02"
+    ],
+    [
+      7,
+      "cast",
+      [
+        5,
+        13,
+        14,
+        4,
+        3
+      ],
+      "132"
+    ],
+    [
+      7,
+      "cast",
+      [
+        1,
+        15,
+        7,
+        10,
+        12
+      ],
+      "31"
+    ],
+    [
+      7,
+      "cast",
+      [
+        2,
+        5,
+        4,
+        14,
+        3
+      ],
+      "126"
+    ],
+    [
+      7,
+      "cast",
+      [
+        1,
+        8,
+        11,
+        9,
+        13
+      ],
+      "28"
+    ],
+    [
+      7,
+      "collect",
+      0
+    ],
+    [
+      7,
+      "pick",
+      0,
+      null,
+      "P35"
+    ],
+    [
+      7,
+      "pick",
+      1,
+      null,
+      "T03"
+    ],
+    [
+      8,
+      "cast",
+      [
+        5,
+        11,
+        13,
+        3,
+        16
+      ],
+      "41"
+    ],
+    [
+      8,
+      "card",
+      0,
+      null,
+      [],
+      "T02"
+    ],
+    [
+      8,
+      "cast",
+      [
+        1,
+        2,
+        6,
+        4,
+        14
+      ],
+      "6975"
+    ],
+    [
+      8,
+      "cast",
+      [
+        1,
+        15,
+        13,
+        14,
+        12
+      ],
+      "33"
+    ],
+    [
+      8,
+      "cast",
+      [
+        3,
+        6,
+        5,
+        4,
+        11
+      ],
+      "42"
+    ],
+    [
+      8,
+      "collect",
+      0
+    ],
+    [
+      8,
+      "remove",
+      14,
+      "P00"
+    ],
+    [
+      8,
+      "rotate"
+    ],
+    [
+      8,
+      "pick",
+      0,
+      null,
+      "P42"
+    ],
+    [
+      8,
+      "rotate"
+    ],
+    [
+      8,
+      "pick",
+      2,
+      null,
+      "L42"
+    ],
+    [
+      9,
+      "cast",
+      [
+        1,
+        2,
+        6,
+        12,
+        15
+      ],
+      "90"
+    ],
+    [
+      9,
+      "cast",
+      [
+        3,
+        16,
+        13,
+        9,
+        14
+      ],
+      "99"
+    ],
+    [
+      9,
+      "cast",
+      [
+        4,
+        7,
+        5,
+        6,
+        1
+      ],
+      "392"
+    ],
+    [
+      9,
+      "cast",
+      [
+        7,
+        6,
+        1,
+        2,
+        15
+      ],
+      "275"
+    ],
+    [
+      9,
+      "collect",
+      0
+    ],
+    [
+      9,
+      "remove",
+      13,
+      "P00"
+    ],
+    [
+      9,
+      "pick",
+      0,
+      null,
+      "P67"
+    ],
+    [
+      9,
+      "pick",
+      2,
+      null,
+      "T08"
+    ],
+    [
+      10,
+      "cast",
+      [
+        2,
+        5,
+        8,
+        7,
+        13
+      ],
+      "88"
+    ],
+    [
+      10,
+      "cast",
+      [
+        1,
+        6,
+        8,
+        5,
+        3
+      ],
+      "4176"
+    ],
+    [
+      10,
+      "cast",
+      [
+        2,
+        7,
+        16,
+        11,
+        4
+      ],
+      "168"
+    ],
+    [
+      10,
+      "collect",
+      1
+    ],
+    [
+      10,
+      "remove",
+      13,
+      "P01"
+    ],
+    [
+      10,
+      "pick",
+      0,
+      null,
+      "P29"
+    ],
+    [
+      10,
+      "pick",
+      0,
+      null,
+      "T05"
+    ],
+    [
+      11,
+      "cast",
+      [
+        6,
+        9,
+        3,
+        8,
+        4
+      ],
+      "112"
+    ],
+    [
+      11,
+      "cast",
+      [
+        5,
+        12,
+        11,
+        16,
+        14
+      ],
+      "108"
+    ],
+    [
+      11,
+      "cast",
+      [
+        6,
+        9,
+        1,
+        2,
+        7
+      ],
+      "3328"
+    ],
+    [
+      11,
+      "collect",
+      2
+    ],
+    [
+      11,
+      "remove",
+      12,
+      "P01"
+    ],
+    [
+      11,
+      "pick",
+      1,
+      null,
+      "P56"
+    ],
+    [
+      11,
+      "pick",
+      0,
+      null,
+      "L21"
+    ],
+    [
+      12,
+      "cast",
+      [
+        10,
+        12,
+        13,
+        5,
+        6
+      ],
+      "72"
+    ],
+    [
+      12,
+      "cast",
+      [
+        1,
+        2,
+        3,
+        9,
+        4
+      ],
+      "2688"
+    ],
+    [
+      12,
+      "cast",
+      [
+        7,
+        10,
+        4,
+        5,
+        14
+      ],
+      "148"
+    ],
+    [
+      12,
+      "card",
+      1,
+      null,
+      [],
+      "T08"
+    ],
+    [
+      12,
+      "cast",
+      [
+        2,
+        3,
+        8,
+        11,
+        1
+      ],
+      "760320"
+    ],
+    [
+      12,
+      "collect",
+      0
+    ]
+  ],
+  "chosen": [],
+  "history": [
+    {
+      "n": 1,
+      "goal": "30",
+      "carry": "0",
+      "earned": "55",
+      "total": "55",
+      "passed": true,
+      "turns": [
+        {
+          "turn": 1,
+          "base": "21",
+          "score": "21",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P01",
+              "u": 1,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 1
+            },
+            {
+              "k": "P07",
+              "u": 3,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 10,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P07",
+                  "+10"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 11
+            },
+            {
+              "k": "P01",
+              "u": 5,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 1
+            },
+            {
+              "k": "P01",
+              "u": 6,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P01",
+              "u": 8,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 2
+            }
+          ],
+          "used": [],
+          "prior": 0,
+          "order": [
+            1,
+            3,
+            5,
+            6,
+            8
+          ],
+          "fresh": [
+            10,
+            11,
+            13,
+            12,
+            9
+          ]
+        },
+        {
+          "turn": 2,
+          "base": "17",
+          "score": "17",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P01",
+              "u": 13,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 2
+            },
+            {
+              "k": "P01",
+              "u": 12,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P00",
+              "u": 2,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P00",
+              "u": 4,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P00",
+              "u": 7,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            }
+          ],
+          "used": [],
+          "prior": 0,
+          "order": [
+            13,
+            12,
+            2,
+            4,
+            7
+          ],
+          "fresh": [
+            12,
+            13,
+            8,
+            7,
+            4
+          ]
+        },
+        {
+          "turn": 3,
+          "base": "17",
+          "score": "17",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P01",
+              "u": 12,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P01",
+              "u": 13,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            },
+            {
+              "k": "P01",
+              "u": 8,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            },
+            {
+              "k": "P00",
+              "u": 10,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 2
+            },
+            {
+              "k": "P00",
+              "u": 11,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 1
+            }
+          ],
+          "used": [],
+          "prior": 0,
+          "order": [
+            12,
+            13,
+            8,
+            10,
+            11
+          ],
+          "fresh": []
+        }
+      ],
+      "spares": 0,
+      "held": null,
+      "rewards": [
+        {
+          "type": 0,
+          "options": [
+            "P23",
+            "P15",
+            "P35"
+          ],
+          "pick": "P23",
+          "exchanged": null
+        },
+        {
+          "type": 3,
+          "options": [
+            "T03",
+            "T05",
+            "T11"
+          ],
+          "pick": "T11",
+          "exchanged": null
+        }
+      ],
+      "fees": "23",
+      "next": "2",
+      "gear": [],
+      "removed": "P00"
+    },
+    {
+      "n": 2,
+      "goal": "55",
+      "carry": "2",
+      "earned": "87",
+      "total": "89",
+      "passed": true,
+      "turns": [
+        {
+          "turn": 1,
+          "base": "13",
+          "score": "13",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P01",
+              "u": 5,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P01",
+              "u": 6,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 1
+            },
+            {
+              "k": "P00",
+              "u": 7,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            },
+            {
+              "k": "P00",
+              "u": 11,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            },
+            {
+              "k": "P00",
+              "u": 9,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 2
+            }
+          ],
+          "used": [],
+          "prior": 0,
+          "order": [
+            5,
+            6,
+            7,
+            11,
+            9
+          ],
+          "fresh": [
+            10,
+            3,
+            8,
+            4,
+            2
+          ]
+        },
+        {
+          "turn": 2,
+          "base": "31",
+          "score": "31",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P07",
+              "u": 3,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 10,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P07",
+                  "+10"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 12
+            },
+            {
+              "k": "P01",
+              "u": 13,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P01",
+              "u": 12,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 2
+            },
+            {
+              "k": "P01",
+              "u": 8,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P01",
+              "u": 2,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            }
+          ],
+          "used": [],
+          "prior": 0,
+          "order": [
+            3,
+            13,
+            12,
+            8,
+            2
+          ],
+          "fresh": [
+            5,
+            12,
+            11,
+            6,
+            7
+          ]
+        },
+        {
+          "turn": 3,
+          "base": "15",
+          "score": "15",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P01",
+              "u": 5,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 1
+            },
+            {
+              "k": "P01",
+              "u": 12,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            },
+            {
+              "k": "P01",
+              "u": 6,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P00",
+              "u": 10,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P00",
+              "u": 4,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 1
+            }
+          ],
+          "used": [],
+          "prior": 0,
+          "order": [
+            5,
+            12,
+            6,
+            10,
+            4
+          ],
+          "fresh": [
+            8,
+            3,
+            9,
+            13,
+            2
+          ]
+        },
+        {
+          "turn": 4,
+          "base": "28",
+          "score": "28",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P07",
+              "u": 3,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 10,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P07",
+                  "+10"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 12
+            },
+            {
+              "k": "P01",
+              "u": 8,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            },
+            {
+              "k": "P01",
+              "u": 13,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P01",
+              "u": 2,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            },
+            {
+              "k": "P00",
+              "u": 11,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 2
+            }
+          ],
+          "used": [],
+          "prior": 0,
+          "order": [
+            3,
+            8,
+            13,
+            2,
+            11
+          ],
+          "fresh": []
+        }
+      ],
+      "spares": 0,
+      "held": null,
+      "rewards": [
+        {
+          "type": 0,
+          "options": [
+            "P23",
+            "P19",
+            "P47"
+          ],
+          "pick": "P23",
+          "exchanged": null
+        },
+        {
+          "type": 2,
+          "options": [
+            "L36",
+            "L25",
+            "L32"
+          ],
+          "pick": "L32",
+          "exchanged": null
+        }
+      ],
+      "fees": "0",
+      "next": "28",
+      "gear": []
+    },
+    {
+      "n": 3,
+      "goal": "85",
+      "carry": "28",
+      "earned": "130",
+      "total": "158",
+      "passed": true,
+      "turns": [
+        {
+          "turn": 1,
+          "base": "21",
+          "score": "21",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P01",
+              "u": 13,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            },
+            {
+              "k": "P01",
+              "u": 7,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P01",
+              "u": 3,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            },
+            {
+              "k": "P01",
+              "u": 6,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P01",
+              "u": 14,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            }
+          ],
+          "used": [],
+          "prior": 0,
+          "order": [
+            13,
+            7,
+            3,
+            6,
+            14
+          ],
+          "fresh": [
+            4,
+            11,
+            5,
+            6,
+            3
+          ]
+        },
+        {
+          "turn": 2,
+          "base": "13",
+          "score": "13",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P07",
+              "u": 4,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 1
+            },
+            {
+              "k": "P01",
+              "u": 9,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P01",
+              "u": 6,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            },
+            {
+              "k": "P01",
+              "u": 3,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 2
+            },
+            {
+              "k": "P00",
+              "u": 12,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            }
+          ],
+          "used": [],
+          "prior": 0,
+          "order": [
+            4,
+            9,
+            6,
+            3,
+            12
+          ],
+          "fresh": [
+            14,
+            7,
+            13,
+            4,
+            12
+          ]
+        },
+        {
+          "turn": 3,
+          "base": "25",
+          "score": "75",
+          "mult": "3",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "P23",
+              3
+            ]
+          ],
+          "log": [
+            [
+              "P23",
+              "旧灯泡 碎了"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 1,
+          "up": 0,
+          "table": [
+            {
+              "k": "P23",
+              "u": 1,
+              "v": 0,
+              "raw": 0,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "旧灯泡",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": true,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 0
+            },
+            {
+              "k": "P07",
+              "u": 4,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 10,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P07",
+                  "+10"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 12
+            },
+            {
+              "k": "P01",
+              "u": 14,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P01",
+              "u": 7,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            },
+            {
+              "k": "P01",
+              "u": 13,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 2
+            }
+          ],
+          "used": [],
+          "prior": 0,
+          "order": [
+            1,
+            4,
+            14,
+            7,
+            13
+          ],
+          "fresh": [
+            9,
+            3,
+            6,
+            4,
+            14
+          ]
+        },
+        {
+          "turn": 4,
+          "base": "21",
+          "score": "21",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P07",
+              "u": 4,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 10,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P07",
+                  "+10"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 11
+            },
+            {
+              "k": "P01",
+              "u": 9,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P01",
+              "u": 3,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 2
+            },
+            {
+              "k": "P01",
+              "u": 6,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            },
+            {
+              "k": "P01",
+              "u": 14,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 1
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            4,
+            9,
+            3,
+            6,
+            14
+          ],
+          "fresh": []
+        }
+      ],
+      "spares": 0,
+      "held": null,
+      "rewards": [
+        {
+          "type": 1,
+          "options": [
+            "P03",
+            "P61",
+            "P36"
+          ],
+          "pick": "P61",
+          "exchanged": null
+        },
+        {
+          "type": 3,
+          "options": [
+            "T02",
+            "T12",
+            "T06"
+          ],
+          "pick": "T06",
+          "exchanged": null
+        }
+      ],
+      "fees": "43",
+      "next": "30",
+      "gear": [
+        "L32"
+      ],
+      "removed": "P00"
+    },
+    {
+      "n": 4,
+      "goal": "125",
+      "carry": "30",
+      "earned": "171",
+      "total": "201",
+      "passed": true,
+      "turns": [
+        {
+          "turn": 1,
+          "base": "14",
+          "score": "14",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 现有 1/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P61",
+              "u": 1,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            },
+            {
+              "k": "P07",
+              "u": 4,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 1
+            },
+            {
+              "k": "P01",
+              "u": 3,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 2
+            },
+            {
+              "k": "P01",
+              "u": 5,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P01",
+              "u": 13,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            1,
+            4,
+            3,
+            5,
+            13
+          ],
+          "fresh": [
+            2,
+            9,
+            4,
+            5,
+            3
+          ]
+        },
+        {
+          "turn": 2,
+          "base": "41",
+          "score": "123",
+          "mult": "3",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "P23",
+              3
+            ]
+          ],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P23",
+              "u": 2,
+              "v": 0,
+              "raw": 0,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "旧灯泡",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 4,
+              "local": 4
+            },
+            {
+              "k": "P07",
+              "u": 4,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 10,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P07",
+                  "+10"
+                ]
+              ],
+              "copy": false,
+              "ink": 4,
+              "local": 16
+            },
+            {
+              "k": "P01",
+              "u": 12,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 4,
+              "local": 8
+            },
+            {
+              "k": "P01",
+              "u": 6,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 4,
+              "local": 7
+            },
+            {
+              "k": "P01",
+              "u": 8,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 4,
+              "local": 6
+            }
+          ],
+          "used": [
+            "T11",
+            "T06"
+          ],
+          "prior": 1,
+          "order": [
+            2,
+            4,
+            12,
+            6,
+            8
+          ],
+          "fresh": [
+            13,
+            1,
+            12,
+            6,
+            2
+          ]
+        },
+        {
+          "turn": 3,
+          "base": "34",
+          "score": "34",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 现有 2/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P61",
+              "u": 1,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            },
+            {
+              "k": "P01",
+              "u": 5,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 4,
+              "local": 9
+            },
+            {
+              "k": "P01",
+              "u": 3,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 4,
+              "local": 10
+            },
+            {
+              "k": "P01",
+              "u": 12,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 4,
+              "local": 7
+            },
+            {
+              "k": "P01",
+              "u": 6,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 4,
+              "local": 5
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            1,
+            5,
+            3,
+            12,
+            6
+          ],
+          "fresh": [
+            4,
+            8,
+            5,
+            6,
+            3
+          ]
+        }
+      ],
+      "spares": 1,
+      "held": {
+        "k": "P07",
+        "ink": 4,
+        "charge": 0
+      },
+      "rewards": [
+        {
+          "type": 0,
+          "options": [
+            "P56",
+            "P33",
+            "P26"
+          ],
+          "pick": "P56",
+          "exchanged": null
+        },
+        {
+          "type": 3,
+          "options": [
+            "T05",
+            "T02",
+            "T03"
+          ],
+          "pick": "T02",
+          "exchanged": null
+        }
+      ],
+      "fees": "0",
+      "next": "53",
+      "gear": [
+        "L32"
+      ]
+    },
+    {
+      "n": 5,
+      "goal": "160",
+      "carry": "53",
+      "earned": "156",
+      "total": "209",
+      "passed": true,
+      "turns": [
+        {
+          "turn": 1,
+          "base": "12",
+          "score": "12",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 现有 3/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P61",
+              "u": 3,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            },
+            {
+              "k": "P00",
+              "u": 11,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P00",
+              "u": 12,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 2
+            },
+            {
+              "k": "P00",
+              "u": 8,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 2
+            },
+            {
+              "k": "P00",
+              "u": 10,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 1
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            3,
+            11,
+            12,
+            8,
+            10
+          ],
+          "fresh": [
+            6,
+            9,
+            7,
+            10,
+            11
+          ]
+        },
+        {
+          "turn": 2,
+          "base": "23",
+          "score": "23",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P01",
+              "u": 5,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            },
+            {
+              "k": "P01",
+              "u": 13,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            },
+            {
+              "k": "P01",
+              "u": 14,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P01",
+              "u": 6,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P01",
+              "u": 9,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            5,
+            13,
+            14,
+            6,
+            9
+          ],
+          "fresh": [
+            8,
+            12,
+            3,
+            6,
+            14
+          ]
+        },
+        {
+          "turn": 3,
+          "base": "31",
+          "score": "93",
+          "mult": "3",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "P56",
+              3
+            ]
+          ],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 释放，投后放空"
+            ],
+            [
+              "P61",
+              "弹簧相机 现有 0/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P56",
+              "u": 1,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "杯筊",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "T02",
+                  "定为 3"
+                ],
+                [
+                  "P61",
+                  "再计 1 次"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P07",
+              "u": 2,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ]
+              ],
+              "copy": false,
+              "ink": 4,
+              "local": 10
+            },
+            {
+              "k": "P61",
+              "u": 3,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": true,
+              "tags": [
+                [
+                  "T02",
+                  "定为 3"
+                ],
+                [
+                  "P61",
+                  "满格释放"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 3
+            },
+            {
+              "k": "P00",
+              "u": 10,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "T02",
+                  "定为 3"
+                ],
+                [
+                  "P61",
+                  "再计 1 次"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P00",
+              "u": 11,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "T02",
+                  "定为 3"
+                ],
+                [
+                  "P61",
+                  "再计 1 次"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            }
+          ],
+          "used": [
+            "T02"
+          ],
+          "prior": 1,
+          "order": [
+            1,
+            2,
+            3,
+            10,
+            11
+          ],
+          "fresh": [
+            5,
+            13,
+            9,
+            11,
+            2
+          ]
+        },
+        {
+          "turn": 4,
+          "base": "28",
+          "score": "28",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P07",
+              "u": 2,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 10,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P07",
+                  "+10"
+                ]
+              ],
+              "copy": false,
+              "ink": 4,
+              "local": 16
+            },
+            {
+              "k": "P01",
+              "u": 7,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 1
+            },
+            {
+              "k": "P01",
+              "u": 6,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 2
+            },
+            {
+              "k": "P01",
+              "u": 14,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            },
+            {
+              "k": "P01",
+              "u": 5,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            2,
+            7,
+            6,
+            14,
+            5
+          ],
+          "fresh": []
+        }
+      ],
+      "spares": 0,
+      "held": null,
+      "rewards": [
+        {
+          "type": 0,
+          "options": [
+            "P33",
+            "P62",
+            "P38"
+          ],
+          "pick": "P62",
+          "exchanged": null
+        },
+        {
+          "type": 2,
+          "options": [
+            "L25",
+            "L11",
+            "L22"
+          ],
+          "pick": "L22",
+          "exchanged": null
+        }
+      ],
+      "fees": "0",
+      "next": "49",
+      "gear": [
+        "L32"
+      ]
+    },
+    {
+      "n": 6,
+      "goal": "230",
+      "carry": "49",
+      "earned": "820",
+      "total": "869",
+      "passed": true,
+      "turns": [
+        {
+          "turn": 1,
+          "base": "31",
+          "score": "31",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P00",
+              "u": 12,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P00",
+              "u": 11,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P00",
+              "u": 9,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P00",
+              "u": 13,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P01",
+              "u": 6,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            12,
+            11,
+            9,
+            13,
+            6
+          ],
+          "fresh": [
+            3,
+            4,
+            15,
+            2,
+            12
+          ]
+        },
+        {
+          "turn": 2,
+          "base": "34",
+          "score": "34",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 现有 2/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P62",
+              "u": 1,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "上弦钥匙",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P61",
+              "u": 4,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P07",
+              "u": 3,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P56",
+              "u": 2,
+              "v": 9,
+              "raw": 9,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "杯筊",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 9
+            },
+            {
+              "k": "P00",
+              "u": 12,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            1,
+            4,
+            3,
+            2,
+            12
+          ],
+          "fresh": [
+            13,
+            6,
+            9,
+            11,
+            2
+          ]
+        },
+        {
+          "turn": 3,
+          "base": "35",
+          "score": "35",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P00",
+              "u": 13,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P00",
+              "u": 9,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P00",
+              "u": 11,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P01",
+              "u": 14,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            },
+            {
+              "k": "P01",
+              "u": 10,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            13,
+            9,
+            11,
+            14,
+            10
+          ],
+          "fresh": [
+            3,
+            1,
+            12,
+            4,
+            9
+          ]
+        },
+        {
+          "turn": 4,
+          "base": "80",
+          "score": "720",
+          "mult": "9",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "P56",
+              3
+            ],
+            [
+              "P23",
+              3
+            ]
+          ],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 释放，投后放空"
+            ],
+            [
+              "P61",
+              "弹簧相机 现有 0/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P62",
+              "u": 1,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "上弦钥匙",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 12
+            },
+            {
+              "k": "P61",
+              "u": 4,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": true,
+              "tags": [
+                [
+                  "P61",
+                  "满格释放"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P07",
+              "u": 3,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 15,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "P07",
+                  "+10"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 32
+            },
+            {
+              "k": "P56",
+              "u": 2,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "杯筊",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 16
+            },
+            {
+              "k": "P23",
+              "u": 5,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "旧灯泡",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 12
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            1,
+            4,
+            3,
+            2,
+            5
+          ],
+          "fresh": []
+        }
+      ],
+      "spares": 0,
+      "held": null,
+      "rewards": [
+        {
+          "type": 1,
+          "options": [
+            "P64",
+            "P52",
+            "P04"
+          ],
+          "pick": "P64",
+          "exchanged": null
+        },
+        {
+          "type": 3,
+          "options": [
+            "T00",
+            "T02",
+            "T03"
+          ],
+          "pick": "T02",
+          "exchanged": null
+        }
+      ],
+      "fees": "115",
+      "next": "103",
+      "gear": [
+        "L32",
+        "L22"
+      ],
+      "removed": "P01"
+    },
+    {
+      "n": 7,
+      "goal": "310",
+      "carry": "103",
+      "earned": "317",
+      "total": "420",
+      "passed": true,
+      "turns": [
+        {
+          "turn": 1,
+          "base": "44",
+          "score": "132",
+          "mult": "3",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "P56",
+              3
+            ]
+          ],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 现有 1/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P61",
+              "u": 5,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P00",
+              "u": 13,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P00",
+              "u": 14,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P07",
+              "u": 4,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 15,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P07",
+                  "+10"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 16
+            },
+            {
+              "k": "P56",
+              "u": 3,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "杯筊",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            5,
+            13,
+            14,
+            4,
+            3
+          ],
+          "fresh": [
+            10,
+            2,
+            12,
+            6,
+            14
+          ]
+        },
+        {
+          "turn": 2,
+          "base": "31",
+          "score": "31",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P64",
+              "u": 1,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "天平砝码",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P01",
+              "u": 15,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P01",
+              "u": 7,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            },
+            {
+              "k": "P00",
+              "u": 10,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P00",
+              "u": 12,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            1,
+            15,
+            7,
+            10,
+            12
+          ],
+          "fresh": [
+            5,
+            4,
+            3,
+            13,
+            15
+          ]
+        },
+        {
+          "turn": 3,
+          "base": "42",
+          "score": "126",
+          "mult": "3",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "P56",
+              3
+            ]
+          ],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 现有 3/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P62",
+              "u": 2,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "上弦钥匙",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P61",
+              "u": 5,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P07",
+              "u": 4,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 15,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P07",
+                  "+10"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 16
+            },
+            {
+              "k": "P00",
+              "u": 14,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P56",
+              "u": 3,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "杯筊",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            2,
+            5,
+            4,
+            14,
+            3
+          ],
+          "fresh": [
+            1,
+            7,
+            12,
+            10,
+            4
+          ]
+        },
+        {
+          "turn": 4,
+          "base": "28",
+          "score": "28",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P64",
+              "u": 1,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "天平砝码",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P01",
+              "u": 8,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P01",
+              "u": 11,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            },
+            {
+              "k": "P01",
+              "u": 9,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P00",
+              "u": 13,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            1,
+            8,
+            11,
+            9,
+            13
+          ],
+          "fresh": []
+        }
+      ],
+      "spares": 0,
+      "held": null,
+      "rewards": [
+        {
+          "type": 0,
+          "options": [
+            "P35",
+            "P31",
+            "P26"
+          ],
+          "pick": "P35",
+          "exchanged": null
+        },
+        {
+          "type": 3,
+          "options": [
+            "T07",
+            "T03",
+            "T12"
+          ],
+          "pick": "T03",
+          "exchanged": null
+        }
+      ],
+      "fees": "0",
+      "next": "110",
+      "gear": [
+        "L32",
+        "L22"
+      ]
+    },
+    {
+      "n": 8,
+      "goal": "420",
+      "carry": "110",
+      "earned": "7091",
+      "total": "7201",
+      "passed": true,
+      "turns": [
+        {
+          "turn": 1,
+          "base": "41",
+          "score": "41",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P07",
+              "u": 5,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 15,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P07",
+                  "+10"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 16
+            },
+            {
+              "k": "P00",
+              "u": 11,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P00",
+              "u": 13,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P62",
+              "u": 3,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "上弦钥匙",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P01",
+              "u": 16,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            5,
+            11,
+            13,
+            3,
+            16
+          ],
+          "fresh": [
+            14,
+            7,
+            15,
+            4,
+            10
+          ]
+        },
+        {
+          "turn": 2,
+          "base": "93",
+          "score": "6975",
+          "mult": "75",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "P64",
+              25
+            ],
+            [
+              "P56",
+              3
+            ]
+          ],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 释放，投后放空"
+            ],
+            [
+              "P61",
+              "弹簧相机 现有 0/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P35",
+              "u": 1,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "记分铅笔",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "T02",
+                  "定为 3"
+                ],
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 16
+            },
+            {
+              "k": "P64",
+              "u": 2,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "天平砝码",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "T02",
+                  "定为 3"
+                ],
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 22
+            },
+            {
+              "k": "P61",
+              "u": 6,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": true,
+              "tags": [
+                [
+                  "T02",
+                  "定为 3"
+                ],
+                [
+                  "P61",
+                  "满格释放"
+                ],
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 11
+            },
+            {
+              "k": "P56",
+              "u": 4,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "杯筊",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "T02",
+                  "定为 3"
+                ],
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 22
+            },
+            {
+              "k": "P00",
+              "u": 14,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "T02",
+                  "定为 3"
+                ],
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 22
+            }
+          ],
+          "used": [
+            "T02"
+          ],
+          "prior": 1,
+          "order": [
+            1,
+            2,
+            6,
+            4,
+            14
+          ],
+          "fresh": [
+            13,
+            2,
+            11,
+            1,
+            14
+          ]
+        },
+        {
+          "turn": 3,
+          "base": "33",
+          "score": "33",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P35",
+              "u": 1,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "记分铅笔",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P00",
+              "u": 15,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P00",
+              "u": 13,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 11
+            },
+            {
+              "k": "P00",
+              "u": 14,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 3,
+              "local": 7
+            },
+            {
+              "k": "P01",
+              "u": 12,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            1,
+            15,
+            13,
+            14,
+            12
+          ],
+          "fresh": [
+            4,
+            6,
+            16,
+            5,
+            3
+          ]
+        },
+        {
+          "turn": 4,
+          "base": "42",
+          "score": "42",
+          "mult": "1",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 现有 2/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P62",
+              "u": 3,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "上弦钥匙",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P61",
+              "u": 6,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 11
+            },
+            {
+              "k": "P07",
+              "u": 5,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P56",
+              "u": 4,
+              "v": 9,
+              "raw": 9,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "杯筊",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 3,
+              "local": 12
+            },
+            {
+              "k": "P00",
+              "u": 11,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            3,
+            6,
+            5,
+            4,
+            11
+          ],
+          "fresh": []
+        }
+      ],
+      "spares": 0,
+      "held": null,
+      "rewards": [
+        {
+          "type": 0,
+          "options": [
+            "P42",
+            "P22",
+            "P17"
+          ],
+          "pick": "P42",
+          "exchanged": null
+        },
+        {
+          "type": 2,
+          "options": [
+            "L10",
+            "L00",
+            "L42"
+          ],
+          "pick": "L42",
+          "exchanged": null
+        }
+      ],
+      "fees": "420",
+      "next": "186",
+      "gear": [
+        "L32",
+        "L22"
+      ],
+      "removed": "P00"
+    },
+    {
+      "n": 9,
+      "goal": "560",
+      "carry": "186",
+      "earned": "856",
+      "total": "1042",
+      "passed": true,
+      "turns": [
+        {
+          "turn": 1,
+          "base": "45",
+          "score": "90",
+          "mult": "2",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "L42",
+              2
+            ]
+          ],
+          "log": [
+            [
+              "准备",
+              "下一投多看 1 件"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P42",
+              "u": 1,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "拉链包",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 9
+            },
+            {
+              "k": "P35",
+              "u": 2,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "记分铅笔",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P07",
+              "u": 6,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 15,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "P07",
+                  "+10"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 19
+            },
+            {
+              "k": "P00",
+              "u": 12,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P00",
+              "u": 15,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            1,
+            2,
+            6,
+            12,
+            15
+          ],
+          "fresh": [
+            9,
+            10,
+            5,
+            11,
+            8,
+            15
+          ]
+        },
+        {
+          "turn": 2,
+          "base": "33",
+          "score": "99",
+          "mult": "3",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "L42",
+              3
+            ]
+          ],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P64",
+              "u": 3,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "天平砝码",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P01",
+              "u": 16,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P01",
+              "u": 13,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P01",
+              "u": 9,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P00",
+              "u": 14,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            3,
+            16,
+            13,
+            9,
+            14
+          ],
+          "fresh": [
+            6,
+            1,
+            2,
+            12
+          ]
+        },
+        {
+          "turn": 3,
+          "base": "98",
+          "score": "392",
+          "mult": "4",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "L42",
+              4
+            ]
+          ],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 释放，投后放空"
+            ],
+            [
+              "P61",
+              "弹簧相机 现有 0/3 格"
+            ],
+            [
+              "准备",
+              "下一投多看 1 件"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P62",
+              "u": 4,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "上弦钥匙",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 14
+            },
+            {
+              "k": "P61",
+              "u": 7,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": true,
+              "tags": [
+                [
+                  "P61",
+                  "满格释放"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P56",
+              "u": 5,
+              "v": 9,
+              "raw": 9,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "杯筊",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 18
+            },
+            {
+              "k": "P07",
+              "u": 6,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 15,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "P07",
+                  "+10"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 40
+            },
+            {
+              "k": "P42",
+              "u": 1,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "拉链包",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 18
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            4,
+            7,
+            5,
+            6,
+            1
+          ],
+          "fresh": [
+            1,
+            7,
+            13,
+            3,
+            16,
+            6
+          ]
+        },
+        {
+          "turn": 4,
+          "base": "55",
+          "score": "275",
+          "mult": "5",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "L42",
+              5
+            ]
+          ],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 现有 1/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P61",
+              "u": 7,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P07",
+              "u": 6,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 15,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "P07",
+                  "+10"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 6,
+              "local": 22
+            },
+            {
+              "k": "P42",
+              "u": 1,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "拉链包",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 6,
+              "local": 12
+            },
+            {
+              "k": "P35",
+              "u": 2,
+              "v": 5,
+              "raw": 5,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "记分铅笔",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 5
+            },
+            {
+              "k": "P00",
+              "u": 15,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            7,
+            6,
+            1,
+            2,
+            15
+          ],
+          "fresh": []
+        }
+      ],
+      "spares": 0,
+      "held": null,
+      "rewards": [
+        {
+          "type": 1,
+          "options": [
+            "P67",
+            "P41",
+            "P61"
+          ],
+          "pick": "P67",
+          "exchanged": null
+        },
+        {
+          "type": 3,
+          "options": [
+            "T06",
+            "T00",
+            "T08"
+          ],
+          "pick": "T08",
+          "exchanged": null
+        }
+      ],
+      "fees": "280",
+      "next": "202",
+      "gear": [
+        "L32",
+        "L22",
+        "L42"
+      ],
+      "removed": "P00"
+    },
+    {
+      "n": 10,
+      "goal": "780",
+      "carry": "202",
+      "earned": "4432",
+      "total": "4634",
+      "passed": true,
+      "turns": [
+        {
+          "turn": 1,
+          "base": "44",
+          "score": "88",
+          "mult": "2",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "L42",
+              2
+            ]
+          ],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 现有 3/3 格"
+            ],
+            [
+              "准备",
+              "下一投多看 3 件"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P42",
+              "u": 2,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "拉链包",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P62",
+              "u": 5,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "上弦钥匙",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P61",
+              "u": 8,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P07",
+              "u": 7,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 15,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P07",
+                  "+10"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 17
+            },
+            {
+              "k": "P00",
+              "u": 13,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            2,
+            5,
+            8,
+            7,
+            13
+          ],
+          "fresh": [
+            14,
+            15,
+            3,
+            12,
+            4,
+            5,
+            8,
+            2
+          ]
+        },
+        {
+          "turn": 2,
+          "base": "58",
+          "score": "4176",
+          "mult": "72",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "P67",
+              8
+            ],
+            [
+              "P56",
+              3
+            ],
+            [
+              "L42",
+              3
+            ]
+          ],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 释放，投后放空"
+            ],
+            [
+              "P61",
+              "弹簧相机 现有 0/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P67",
+              "u": 1,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "万花筒",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P56",
+              "u": 6,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "杯筊",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 16
+            },
+            {
+              "k": "P61",
+              "u": 8,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": true,
+              "tags": [
+                [
+                  "P61",
+                  "满格释放"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P62",
+              "u": 5,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "上弦钥匙",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 18
+            },
+            {
+              "k": "P35",
+              "u": 3,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "记分铅笔",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            1,
+            6,
+            8,
+            5,
+            3
+          ],
+          "fresh": [
+            13,
+            7
+          ]
+        },
+        {
+          "turn": 3,
+          "base": "42",
+          "score": "168",
+          "mult": "4",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "L42",
+              4
+            ]
+          ],
+          "log": [
+            [
+              "准备",
+              "下一投多看 1 件"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P42",
+              "u": 2,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "拉链包",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P07",
+              "u": 7,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 15,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P07",
+                  "+10"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 17
+            },
+            {
+              "k": "P01",
+              "u": 16,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P01",
+              "u": 11,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P64",
+              "u": 4,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "天平砝码",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            2,
+            7,
+            16,
+            11,
+            4
+          ],
+          "fresh": [
+            3,
+            6,
+            7,
+            11,
+            4,
+            1
+          ]
+        }
+      ],
+      "spares": 1,
+      "held": {
+        "k": "P67",
+        "ink": 0,
+        "charge": 0
+      },
+      "rewards": [
+        {
+          "type": 0,
+          "options": [
+            "P29",
+            "P17",
+            "P05"
+          ],
+          "pick": "P29",
+          "exchanged": null
+        },
+        {
+          "type": 3,
+          "options": [
+            "T05",
+            "T04",
+            "T06"
+          ],
+          "pick": "T05",
+          "exchanged": null
+        }
+      ],
+      "fees": "390",
+      "next": "350",
+      "gear": [
+        "L32",
+        "L22",
+        "L42"
+      ],
+      "removed": "P01"
+    },
+    {
+      "n": 11,
+      "goal": "1050",
+      "carry": "350",
+      "earned": "3548",
+      "total": "3898",
+      "passed": true,
+      "turns": [
+        {
+          "turn": 1,
+          "base": "56",
+          "score": "112",
+          "mult": "2",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "L42",
+              2
+            ]
+          ],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 现有 2/3 格"
+            ],
+            [
+              "准备",
+              "下一投多看 2 件"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P62",
+              "u": 6,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "上弦钥匙",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 10
+            },
+            {
+              "k": "P61",
+              "u": 9,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P42",
+              "u": 3,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "拉链包",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 10
+            },
+            {
+              "k": "P07",
+              "u": 8,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 15,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "P07",
+                  "+10"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 20
+            },
+            {
+              "k": "P35",
+              "u": 4,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "记分铅笔",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            6,
+            9,
+            3,
+            8,
+            4
+          ],
+          "fresh": [
+            11,
+            16,
+            15,
+            13,
+            5,
+            6,
+            3
+          ]
+        },
+        {
+          "turn": 2,
+          "base": "36",
+          "score": "108",
+          "mult": "3",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "L42",
+              3
+            ]
+          ],
+          "log": [],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P64",
+              "u": 5,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "天平砝码",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P01",
+              "u": 12,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P01",
+              "u": 11,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P01",
+              "u": 16,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P00",
+              "u": 14,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            5,
+            12,
+            11,
+            16,
+            14
+          ],
+          "fresh": [
+            9,
+            4,
+            8
+          ]
+        },
+        {
+          "turn": 3,
+          "base": "52",
+          "score": "3328",
+          "mult": "64",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "P67",
+              16
+            ],
+            [
+              "L42",
+              4
+            ]
+          ],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 释放，投后放空"
+            ],
+            [
+              "P61",
+              "弹簧相机 现有 0/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 1,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P62",
+              "u": 6,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "上弦钥匙",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 18
+            },
+            {
+              "k": "P61",
+              "u": 9,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": true,
+              "tags": [
+                [
+                  "P61",
+                  "满格释放"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P29",
+              "u": 1,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "豌豆荚",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 12
+            },
+            {
+              "k": "P67",
+              "u": 2,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "万花筒",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P56",
+              "u": 7,
+              "v": 0,
+              "raw": 0,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "杯筊",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 2,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P61",
+                  "再计 1 次"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 0
+            },
+            {
+              "k": "P29",
+              "u": -1,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": true,
+              "nm": "豆子",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            6,
+            9,
+            1,
+            2,
+            7
+          ],
+          "fresh": [
+            12,
+            6,
+            16,
+            14,
+            2
+          ]
+        }
+      ],
+      "spares": 1,
+      "held": {
+        "k": "P67",
+        "ink": 0,
+        "charge": 0
+      },
+      "rewards": [
+        {
+          "type": 0,
+          "options": [
+            "P47",
+            "P56",
+            "P14"
+          ],
+          "pick": "P56",
+          "exchanged": null
+        },
+        {
+          "type": 2,
+          "options": [
+            "L21",
+            "L20",
+            "L18"
+          ],
+          "pick": "L21",
+          "exchanged": null
+        }
+      ],
+      "fees": "525",
+      "next": "633",
+      "gear": [
+        "L32",
+        "L22",
+        "L42"
+      ],
+      "removed": "P01"
+    },
+    {
+      "n": 12,
+      "goal": "1900",
+      "carry": "633",
+      "earned": "763228",
+      "total": "763861",
+      "passed": true,
+      "turns": [
+        {
+          "turn": 1,
+          "base": "36",
+          "score": "72",
+          "mult": "2",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "L42",
+              2
+            ]
+          ],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 现有 1/3 格"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P61",
+              "u": 10,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P01",
+              "u": 12,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P01",
+              "u": 13,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "六面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P35",
+              "u": 5,
+              "v": 4,
+              "raw": 4,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "记分铅笔",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 4
+            },
+            {
+              "k": "P64",
+              "u": 6,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "天平砝码",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 9
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            10,
+            12,
+            13,
+            5,
+            6
+          ],
+          "fresh": [
+            3,
+            9,
+            7,
+            4,
+            16
+          ]
+        },
+        {
+          "turn": 2,
+          "base": "56",
+          "score": "2688",
+          "mult": "48",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "P67",
+              16
+            ],
+            [
+              "L42",
+              3
+            ]
+          ],
+          "log": [
+            [
+              "准备",
+              "下一投多看 2 件"
+            ]
+          ],
+          "trash": 0,
+          "added": 3,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P56",
+              "u": 1,
+              "v": 0,
+              "raw": 0,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "杯筊",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 0
+            },
+            {
+              "k": "P67",
+              "u": 2,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "万花筒",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P29",
+              "u": 3,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "豌豆荚",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P07",
+              "u": 9,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "铜钱",
+              "plus": 15,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P07",
+                  "+10"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 17
+            },
+            {
+              "k": "P42",
+              "u": 4,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "拉链包",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P29",
+              "u": -1,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": true,
+              "nm": "豆子",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P29",
+              "u": -2,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": true,
+              "nm": "豆子",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P29",
+              "u": -3,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": true,
+              "nm": "豆子",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            1,
+            2,
+            3,
+            9,
+            4
+          ],
+          "fresh": [
+            1,
+            13,
+            10,
+            2,
+            5,
+            12,
+            4
+          ]
+        },
+        {
+          "turn": 3,
+          "base": "37",
+          "score": "148",
+          "mult": "4",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "L42",
+              4
+            ]
+          ],
+          "log": [
+            [
+              "P61",
+              "弹簧相机 现有 3/3 格"
+            ],
+            [
+              "准备",
+              "下一投多看 2 件"
+            ]
+          ],
+          "trash": 0,
+          "added": 0,
+          "broken": 0,
+          "up": 0,
+          "table": [
+            {
+              "k": "P62",
+              "u": 7,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "上弦钥匙",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P61",
+              "u": 10,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "弹簧相机",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P42",
+              "u": 4,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "拉链包",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P35",
+              "u": 5,
+              "v": 6,
+              "raw": 6,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "记分铅笔",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P00",
+              "u": 14,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "四面骰",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "P35",
+                  "写入 +3"
+                ],
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 3,
+              "local": 9
+            }
+          ],
+          "used": [],
+          "prior": 1,
+          "order": [
+            7,
+            10,
+            4,
+            5,
+            14
+          ],
+          "fresh": [
+            3,
+            9,
+            6,
+            5,
+            10
+          ]
+        },
+        {
+          "turn": 4,
+          "base": "44",
+          "score": "760320",
+          "mult": "17280",
+          "prev": "0",
+          "paid": 5,
+          "flat": [],
+          "baseplus": 0,
+          "mod": [
+            [
+              "P67",
+              32
+            ],
+            [
+              "P23",
+              3
+            ],
+            [
+              "P56",
+              3
+            ],
+            [
+              "T08",
+              4
+            ],
+            [
+              "L42",
+              5
+            ],
+            [
+              "L21",
+              3
+            ]
+          ],
+          "log": [
+            [
+              "P23",
+              "旧灯泡 碎了"
+            ]
+          ],
+          "trash": 0,
+          "added": 2,
+          "broken": 1,
+          "up": 0,
+          "table": [
+            {
+              "k": "P67",
+              "u": 2,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "万花筒",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P29",
+              "u": 3,
+              "v": 2,
+              "raw": 2,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "豌豆荚",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 7
+            },
+            {
+              "k": "P56",
+              "u": 8,
+              "v": 9,
+              "raw": 9,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "杯筊",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 9
+            },
+            {
+              "k": "P23",
+              "u": 11,
+              "v": 0,
+              "raw": 0,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "旧灯泡",
+              "plus": 0,
+              "factor": 1,
+              "repeat": 1,
+              "split": true,
+              "ret": false,
+              "release": false,
+              "tags": [],
+              "copy": false,
+              "ink": 0,
+              "local": 0
+            },
+            {
+              "k": "P56",
+              "u": 1,
+              "v": 3,
+              "raw": 3,
+              "rawUp": false,
+              "up": false,
+              "extra": false,
+              "nm": "杯筊",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 8
+            },
+            {
+              "k": "P29",
+              "u": -1,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": true,
+              "nm": "豆子",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            },
+            {
+              "k": "P29",
+              "u": -2,
+              "v": 1,
+              "raw": 1,
+              "rawUp": false,
+              "up": false,
+              "extra": true,
+              "nm": "豆子",
+              "plus": 5,
+              "factor": 1,
+              "repeat": 1,
+              "split": false,
+              "ret": false,
+              "release": false,
+              "tags": [
+                [
+                  "L22",
+                  "+5"
+                ]
+              ],
+              "copy": false,
+              "ink": 0,
+              "local": 6
+            }
+          ],
+          "used": [
+            "T08"
+          ],
+          "prior": 1,
+          "order": [
+            2,
+            3,
+            8,
+            11,
+            1
+          ],
+          "fresh": []
+        }
+      ],
+      "spares": 0,
+      "held": null,
+      "rewards": [],
+      "fees": "0",
+      "next": "0",
+      "gear": [
+        "L32",
+        "L22",
+        "L42",
+        "L21"
+      ]
+    }
+  ],
+  "live": []
+}

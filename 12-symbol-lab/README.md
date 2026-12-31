@@ -10,6 +10,8 @@
 | Dice A Million | [两局重写 · 为什么有时只投三颗](dice-a-million/) · [36 场战斗](playtest/data/battles.csv) · [174 投](playtest/data/throws.csv) | [69 骰、45 戒、13 卡](dice-a-million/items.csv) · [11 条路径](dice-a-million/paths.csv) · [抽取概率](dice-a-million/rates.csv) · [从 11 分算到 36 亿](dice-a-million/accounting.md) |
 | 小丑牌 | [首店的闪示卡如何留到决战](balatro-dice-a-million/evidence/Balatro.md) · [两局逐手记录与复算](balatro-dice-a-million/) | [800 个首店](balatro-dice-a-million/evidence/first800.csv) · [第 2 至 18 轮持有](balatro-dice-a-million/evidence/tempo18.csv) · [效果表](balatro-dice-a-million/evidence/Balatro-catalog.csv) |
 
+**[另一组实机对照 · 两局白掌与两局《五个位置》](../14-everything-is-a-die/playtests/paired-31216/)**　两名 AI 试玩者各先玩一局 Dice A Million，独立写下感受，再玩同一局号的原创网页。新增 240 投单独存档，不并入上表的 174 投。
+
 ## 设计问题一　同样增加候选，谁在控制结果？
 
 房东 L09-037 这一屏看见 30 个符号，可以拿一个，最早下一转出现。骰子 D02.15.3 留了十个，普通补一个，卡再补五个，当场用掉第十六位的魔方，下一投无需再补。两个动作都叫“多给选择”，对供应和时点的影响完全不同。设计时把能看到、能拿、能投入当前结算、之后是否保留分成四列。

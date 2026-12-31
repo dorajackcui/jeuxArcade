@@ -1,0 +1,5 @@
+# Keep the archived hashes and the CSV download identical on all platforms.
+* -text
+*.csv whitespace=cr-at-eol
+# Field notes retain the original line endings and trailing lines.
+*/notes/*.md whitespace=-blank-at-eof

@@ -1,0 +1,157 @@
+﻿试玩者,战,地图节点,投次,投前剩余投数,库存件数,投前可见记录,实际投出,已持戒指,禁用记录,投前卡槽,投前余额,本投增量,支付前余额,单投字段,另计金箱,累计含金箱,记录时刻UTC
+甲,1,1,1,3,15,d3×6 d4×2,d3×3 d4×2,,,,0,13,13,13,0,13,2026-12-31T08:42:45Z
+甲,1,1,2,2,15,d3×5 d4×3,d3×2 d4×3,,,,13,14,27,14,0,27,2026-12-31T08:44:15Z
+甲,1,1,3,1,15,d3×6 d4×2,d3×3 d4×2,,,,27,15,42,15,0,42,2026-12-31T08:48:20Z
+甲,2,2,1,4,18,d3×4 d4×2 jacks bottle,d3 d4×2 jacks bottle,,,,11,39,50,21,0,81,2026-12-31T08:51:46Z
+甲,2,2,2,3,18,d3×6 d4×2,d4×2 d3×3,,,,50,14,64,14,0,95,2026-12-31T08:53:29Z
+甲,2,2,3,2,18,d3×6 d4 pyramid,d3×3 d4 pyramid,,,,64,7,71,7,0,102,2026-12-31T08:55:14Z
+甲,2,2,4,1,18,d3×7 d4×3 jacks bottle,d4×3 jacks bottle,,,,71,19,90,9,0,121,2026-12-31T09:01:40Z
+甲,3,3,1,5,23,d4×2 d3×3 pyramid coin jacks,d4×2 d3×2 pyramid,,,power,5,9,14,9,0,130,2026-12-31T09:05:01Z
+甲,3,3,2,4,23,d3×4 coin jacks bottle×2 d4,coin jacks bottle×2 d4,,,,14,154,168,87,0,284,2026-12-31T09:07:35Z
+甲,3,3,3,3,23,d3×5 odd pig d4,d3×4 pig,,,,168,39,207,39,0,323,2026-12-31T09:09:38Z
+甲,3,3,4,2,23,odd d3×4 d4×2 luckyblock,d3×3 d4×2,,,,207,13,220,13,0,336,2026-12-31T09:11:12Z
+甲,3,3,5,1,23,odd luckyblock d3×3 bottle pig d4,luckyblock d3×2 bottle pig,,,,220,53,273,33,0,389,2026-12-31T09:19:01Z
+甲,4,5,1,5,25,d3×3 bottle d4 coin pig luckyblock,d3 bottle coin pig luckyblock,glamour developer cell,,,99,6624,6723,3520,0,7013,2026-12-31T09:27:06Z
+甲,4,5,2,4,25,d3×5 d4×2 pyramid,d3×4 pyramid,developer cell glamour,,,6723,25,6748,25,0,7038,2026-12-31T09:29:08Z
+甲,4,5,3,3,25,d4×3 d3×4 bottle jacks,d4×3 d3×2,cell glamour developer,,,6748,28,6776,28,0,7066,2026-12-31T09:30:53Z
+甲,4,5,4,2,25,d3×3 bottle jacks d4 coin odd,d3 bottle jacks coin odd,glamour developer cell,,,6776,508,7284,64,0,7574,2026-12-31T09:33:14Z
+甲,4,5,5,1,25,d3×4 d4×2 gold coin,d3×3 gold coin,developer cell glamour,,,7284,56,7340,56,0,7630,2026-12-31T09:44:31Z
+甲,5,6,1,5,27,d4×3 luckyblock d3×2 odd coin,luckyblock d3×2 odd coin,cell glamour developer,,chooseface clone,6795,296,7091,296,0,7926,2026-12-31T09:51:51Z
+甲,5,6,2,4,27,d4×3 d3×4 bottle,d4×3 d3×2,glamour developer cell,,chooseface clone,7091,41,7132,41,0,7967,2026-12-31T09:53:42Z
+甲,5,6,3,3,27,d3×2 bottle jacks pig mirror sudoku pyramid,d3×2 pig mirror pyramid,developer cell glamour,,chooseface clone,7132,9,7141,9,0,7976,2026-12-31T09:55:38Z
+甲,5,6,4,2,27,bottle×3 jacks sudoku d3×4 gold,bottle×3 jacks sudoku gold,cell glamour developer,,,7141,30495,37636,6745,0,38471,2026-12-31T10:00:26Z
+甲,5,6,5,1,27,d3×5 d4 coin iron,d3×3 coin iron,glamour developer cell,,,37636,41,37677,41,0,38512,2026-12-31T10:25:06Z
+甲,6,7,1,5,20,mirror odd sudoku×2 gold bottle d3 pinata iron,sudoku×2 bottle pinata iron,developer cell glamour,,,0,22560,22560,22560,0,61072,2026-12-31T10:33:01Z
+甲,6,7,2,4,26,mirror odd gold d3 bottle sudoku coin luckyblock,mirror gold bottle sudoku coin luckyblock,cell glamour developer,,,22560,680,23240,680,0,61752,2026-12-31T10:36:18Z
+甲,6,7,3,3,26,odd d3×3 pig bottlecap×2 pyramid,odd d3×2 pig pyramid,glamour developer cell,,,23240,13,23253,13,0,61765,2026-12-31T10:38:20Z
+甲,6,7,4,2,26,bottlecap×7 d3×2 jacks coin pyramid,bottlecap×3 jacks coin,developer cell glamour,,,23253,40,23293,40,0,61805,2026-12-31T10:40:27Z
+甲,6,7,5,1,26,d3×2 bottlecap×5 pyramid,bottlecap×5,cell glamour developer,,,23293,40,23333,40,0,61845,2026-12-31T10:46:38Z
+甲,7,8,1,6,27,jacks sudoku bottlecap×2 mirror pyramid bottle coin,jacks sudoku bottlecap bottle coin,glamour developer cell calm prime fish,,,0,135600,135600,22200,0,197445,2026-12-31T10:51:13Z
+甲,7,8,2,5,27,mirror pyramid×2 bottlecap×2 d3×2 gold,mirror pyramid×2 d3×2,developer cell calm prime fish glamour,,,135600,42,135642,42,0,197487,2026-12-31T10:53:51Z
+甲,7,8,3,4,27,bottlecap×4 gold×2 sudoku odd luckyblock d3 iron,bottlecap gold×2 sudoku luckyblock iron,cell calm prime fish glamour developer,,,135642,359,136001,359,0,197846,2026-12-31T10:56:31Z
+甲,7,8,4,3,27,bottlecap×3 odd d3×2 pig coin,bottlecap×2 odd pig coin,calm prime fish glamour developer cell,,,136001,309,136310,309,0,198155,2026-12-31T10:58:48Z
+甲,7,8,5,2,27,bottlecap×4 d3×2 odd coin,bottlecap d3×2 odd coin,prime fish glamour developer cell calm,,,136310,143,136453,143,0,198298,2026-12-31T11:01:01Z
+甲,7,8,6,1,27,bottlecap×4 pyramid d3 sudoku bottle,bottlecap×4 sudoku bottle,fish glamour developer cell calm prime,,,136453,23344,159797,6544,0,221642,2026-12-31T11:10:04Z
+甲,8,9,1,6,32,coin×2 sudoku pyramid bottlecap glass d3×2,coin×2 sudoku bottlecap glass,glamour developer cell calm prime fish,,mult clone chooseface,145433,1288,146721,1288,0,222930,2026-12-31T11:20:31Z
+甲,8,9,2,5,32,pyramid×2 d3×2 coin bottlecap bottle odd,pyramid×2 d3×2 odd,developer cell calm prime fish glamour,,mult clone chooseface,146721,70,146791,70,0,223000,2026-12-31T11:22:50Z
+甲,8,9,3,4,32,coin bottlecap×3 bottle×3 pig d3 luckyblock glass iron gold sudoku jacks,coin bottle×3 glass sudoku,cell calm prime fish glamour developer,,,146791,782002,928793,61408,0,1005002,2026-12-31T11:28:19Z
+甲,8,9,4,3,32,bottlecap×3 pig d3 luckyblock iron gold jacks,bottlecap pig iron gold jacks,calm prime fish glamour developer cell,,,928793,321,929114,321,0,1005323,2026-12-31T11:31:15Z
+甲,8,9,5,2,32,d3×2 luckyblock bottlecap×4 coin,d3 luckyblock bottlecap×2 coin,prime fish glamour developer cell calm,,,929114,382,929496,382,0,1005705,2026-12-31T11:33:32Z
+甲,8,9,6,1,32,d3 bottlecap×4 incubus gold mirror,d3 bottlecap×3 incubus,fish glamour developer cell calm prime,,,929496,32,929528,32,0,1005737,2026-12-31T11:43:11Z
+甲,9,10,1,6,31,bottlecap×2 glass sudoku gold×2 luckyblock pyramid,bottlecap glass sudoku gold×2 luckyblock,glamour developer cell calm prime fish bandage,,power,907288,4573,911861,4573,0,1010310,2026-12-31T11:48:17Z
+甲,9,10,2,5,31,bottlecap×3 pyramid sudoku mirror d3 iron,bottlecap pyramid mirror d3 iron,developer cell calm prime fish bandage glamour,,power,911861,167,912028,167,0,1010477,2026-12-31T11:50:46Z
+甲,9,10,3,4,31,sudoku bottlecap×3 jacks pig pyramid d3 bottle pinata,bottlecap×2 pig pyramid d3,cell calm prime fish bandage glamour developer,,power,912028,82,912110,82,0,1010559,2026-12-31T11:53:13Z
+甲,9,10,4,3,31,sudoku bottlecap×2 jacks bottle pinata coin×2 incubus odd,bottlecap×2 incubus odd,calm prime fish bandage glamour developer cell,,power,912110,53,912163,53,0,1010612,2026-12-31T11:55:35Z
+甲,9,10,5,2,29,sudoku jacks bottle×2 pinata coin×2 glass,sudoku bottle×2 pinata glass,prime fish bandage glamour developer cell calm,,,912163,12952,925115,2912,0,1023564,2026-12-31T11:59:28Z
+甲,9,10,6,1,28,jacks coin×3 d3×2 bottle bottlecap,jacks coin×3 bottle,fish bandage glamour developer cell calm prime,,,925115,949,926064,899,0,1024513,2026-12-31T12:11:28Z
+甲,10,12,1,6,27,glass ivory bottlecap×2 jacks iron incubus coin,glass ivory jacks iron coin,bandage glamour developer cell calm prime fish odd,,mult,860349,2370,862719,2266,0,1026883,2026-12-31T12:23:47Z
+甲,10,12,2,5,27,bottlecap×3 incubus mirror luckyblock gold bottle,bottlecap×3 incubus,glamour developer cell calm prime fish bandage odd,,mult,862719,86,862805,86,0,1026969,2026-12-31T12:26:16Z
+甲,10,12,3,4,25,mirror luckyblock gold bottle glass d3 sudoku bottlecap,mirror gold bottle glass sudoku,developer cell calm prime fish bandage glamour odd,,,862805,179224,1042029,59520,0,1206193,2026-12-31T12:32:04Z
+甲,10,12,4,3,25,luckyblock d3×2 bottlecap bottle pyramid sudoku pig,luckyblock bottlecap bottle pyramid sudoku pig,cell calm prime fish bandage glamour developer odd,,,1042029,38997,1081026,9765,0,1245190,2026-12-31T12:35:40Z
+甲,10,12,5,2,25,d3×3 coin×3 pyramid bottlecap×2 luckyblock,d3 coin×3 luckyblock,calm prime fish bandage glamour developer cell odd,,,1081026,763,1081789,763,0,1245953,2026-12-31T12:38:31Z
+甲,10,12,6,1,25,d3×2 pyramid bottlecap×2 sudoku bottle glass,d3 bottlecap sudoku bottle glass,prime fish bandage glamour developer cell calm odd,,,1081789,242320,1324109,24880,0,1488273,2026-12-31T12:47:57Z
+甲,11,13,1,6,25,coin×2 bottle×2 sudoku pinata d3 bottlecap,bottle×2 sudoku pinata coin,fish bandage glamour developer cell calm prime odd rigid,,,1292279,321951,1614230,296487,0,1810224,2026-12-31T13:01:06Z
+甲,11,13,2,5,38,coin×2 d3 bottlecap×4 sudoku,coin×2 d3 bottlecap×2 sudoku,fish bandage glamour developer cell calm prime rigid odd,,,1614230,1516,1615746,1516,0,1811740,2026-12-31T13:04:02Z
+甲,11,13,3,4,38,bottlecap×5 coin jacks pyramid,coin jacks bottlecap×3 pyramid,fish bandage glamour developer cell calm prime rigid odd,,,1615746,605,1616351,568,0,1812345,2026-12-31T13:07:12Z
+甲,11,13,4,3,38,bottlecap×5 d3 pyramid luckyblock gold coin glass,gold coin bottlecap×2 glass,fish bandage glamour developer cell calm prime rigid odd,,,1616351,1341,1617692,1341,0,1813686,2026-12-31T13:10:00Z
+甲,11,13,5,2,38,bottlecap×4 d3 pyramid luckyblock iron,bottlecap×2 pyramid luckyblock iron,fish bandage glamour developer cell calm prime rigid odd,,,1617692,472,1618164,472,0,1814158,2026-12-31T13:12:50Z
+甲,11,13,6,1,38,bottlecap×8 d3 pig ivory mirror,pig bottlecap×2 ivory mirror,fish bandage glamour developer cell calm prime rigid odd,,,1618164,236,1618400,236,0,1814394,2026-12-31T13:30:52Z
+甲,12,14,1,6,38,bottlecap×4 bottle×2 pyramid×2,bottlecap×2 bottle×2 pyramid×2,fish bandage glamour developer cell calm prime rigid odd,,,0,684685,684685,324328,0,2499079,2026-12-31T13:41:22Z
+甲,12,14,2,5,38,bottlecap×6 sudoku jacks mirror coin×2 glass pig iron luckyblock,bottlecap×5,fish bandage glamour developer cell calm prime rigid odd,,,684685,311,684996,308,0,2499390,2026-12-31T13:45:10Z
+甲,12,14,3,4,38,sudoku jacks mirror coin×2 bottlecap glass pig iron luckyblock,sudoku mirror coin×2 glass pig,fish bandage glamour developer cell calm prime rigid odd,,,684996,1554,686550,1536,0,2500944,2026-12-31T13:49:27Z
+甲,12,14,4,3,38,jacks bottlecap×3 iron luckyblock gold ivory,jacks bottlecap×2 iron gold,fish bandage glamour developer cell calm prime rigid odd,,,686550,18,686568,0,0,2500962,2026-12-31T13:53:11Z
+甲,12,14,5,2,38,luckyblock bottlecap×5 ivory coin,luckyblock bottlecap×2 ivory coin,fish bandage glamour developer cell calm prime rigid odd,,,686568,60,686628,0,0,2501022,2026-12-31T13:56:50Z
+甲,12,14,6,1,38,bottlecap×5 sudoku×2 glass,bottlecap×3 sudoku×2 glass,fish bandage glamour developer cell calm prime rigid odd,,,686628,90,686718,0,0,2501112,2026-12-31T14:05:52Z
+甲,13,15,1,6,40,bottlecap×3 glass coin pyramid pig mirror,glass coin pyramid pig mirror,fish bandage glamour developer cell calm prime rigid odd equals,,,0,2932,2932,2932,0,2504044,2026-12-31T14:11:17Z
+甲,13,15,2,5,40,bottlecap×5 coin×2 rubik luckyblock,bottlecap×5,fish bandage glamour developer cell calm prime rigid equals odd,,,2932,135,3067,135,0,2504179,2026-12-31T14:13:42Z
+甲,13,15,3,4,40,coin×2 rubik×2 luckyblock bottle×2 bottlecap,coin×2 luckyblock bottlecap,fish bandage glamour developer cell calm prime rigid equals odd,,,3067,1164,4231,1164,0,2505343,2026-12-31T14:16:54Z
+甲,13,15,4,3,40,rubik×2 bottle×2 jacks incubus bottlecap×2,jacks incubus bottlecap×2,fish bandage glamour developer cell calm prime rigid equals odd,,,4231,143,4374,135,0,2505486,2026-12-31T14:20:07Z
+甲,13,15,5,2,39,rubik×2 bottle×2 ivory bottlecap×2 sudoku,ivory bottlecap×2,fish bandage glamour developer cell calm prime rigid equals odd,,,4374,230,4604,230,0,2505716,2026-12-31T14:24:05Z
+乙,1,1,1,3,15,d3×5 d4×3,d3×2 d4×3,,,,0,6,6,6,0,6,2026-12-31T08:43:07Z
+乙,1,1,2,2,15,d3×6 d4×2,d4×2 d3×3,,,,6,8,14,8,0,14,2026-12-31T08:44:38Z
+乙,1,1,3,1,15,d3×6 d4×2,d3×3 d4×2,,,,14,7,21,7,0,21,2026-12-31T08:47:54Z
+乙,2,2,1,4,17,d3×4 joined d4×3,d3 joined d4×3,,,,0,42,42,42,0,63,2026-12-31T08:51:18Z
+乙,2,2,2,3,17,d3×7 d4,d4 d3×4,,,,42,11,53,11,0,74,2026-12-31T08:52:59Z
+乙,2,2,3,2,17,d3×6 d4 d7,d3×3 d4 d7,,,,53,26,79,26,0,100,2026-12-31T08:55:03Z
+乙,2,2,4,1,17,d3×5 d4×2 joined,d3×2 d4×2 joined,,,,79,9,88,9,0,109,2026-12-31T09:04:06Z
+乙,3,3,1,5,19,d4 d3×4 joined delayed psycho,d3×4 delayed,area,,mult,1,6,7,6,0,115,2026-12-31T09:08:09Z
+乙,3,3,2,4,19,d4×2 joined psycho d3×3 d7,d4×2 joined psycho d7,area,,,7,516,523,516,0,631,2026-12-31T09:10:56Z
+乙,3,3,3,3,19,d3×4 coin d4×3,d3×3 coin d4,area,,,523,26,549,26,0,657,2026-12-31T09:13:02Z
+乙,3,3,4,2,19,d4×2 d3×5 psycho,d3×5,area,,,549,12,561,12,0,669,2026-12-31T09:14:37Z
+乙,3,3,5,1,19,d4×3 psycho d7 joined d3×2,d4×2 psycho d7 joined,area,,,561,213,774,213,0,882,2026-12-31T09:25:12Z
+乙,4,5,1,5,19,coin joined d4×3 gold decimal d3,coin joined gold decimal d4,area glamour,,mult,497,1936,2433,1936,0,2818,2026-12-31T09:33:08Z
+乙,4,5,2,4,19,d4×3 d3×3 d7 delayed,d3×3 d4 delayed,glamour area,,mult,2433,12,2445,12,0,2830,2026-12-31T09:35:30Z
+乙,4,5,3,3,19,d4×3 d7 d3×3 psycho,d4×3 d7 psycho,area glamour,,mult,2445,88,2533,88,0,2918,2026-12-31T09:37:44Z
+乙,4,5,4,2,19,d3×4 glass joined d4 gold,d3×4 d4,glamour area,,mult,2533,28,2561,28,0,2946,2026-12-31T09:39:21Z
+乙,4,5,5,1,19,glass joined gold d4×2 d3 delayed decimal,glass joined gold d4 decimal,area glamour,,mult,2561,478,3039,478,0,3424,2026-12-31T09:50:27Z
+乙,5,6,1,5,18,delayed psycho coin gold d4×3 d3,psycho coin gold d4×2,glamour area,,mult reroll chooseface,2496,308,2804,308,0,3732,2026-12-31T09:59:06Z
+乙,5,6,2,4,18,delayed d4 d3×2 joined d7 decimal glass,delayed d4 d3×2,area glamour,,mult reroll chooseface,2804,6,2810,6,0,3738,2026-12-31T10:00:54Z
+乙,5,6,3,3,18,joined d7 decimal glass d3×2 d4×2,joined d7 decimal glass d4,glamour area,,mult reroll chooseface,2810,248,3058,248,0,3986,2026-12-31T10:03:12Z
+乙,5,6,4,2,18,d3×3 d4×3 sudoku psycho,d3×3 d4×2,area glamour,,mult reroll chooseface,3058,13,3071,13,0,3999,2026-12-31T10:04:50Z
+乙,5,6,5,1,18,sudoku d4×3 psycho gold joined delayed,sudoku gold joined d4×2,glamour area,,mult reroll,3071,560,3631,560,0,4559,2026-12-31T10:19:26Z
+乙,6,7,1,5,19,d4×3 psycho coin×2 glass gold×2,psycho coin×2 glass gold×2,area glamour,glamour,chooseface,0,760,760,760,0,5319,2026-12-31T10:26:21Z
+乙,6,7,2,4,19,d4×4 coin decimal d7 sudoku,d4×4 d7,glamour area,glamour,chooseface,760,59,819,59,0,5378,2026-12-31T10:28:11Z
+乙,6,7,3,3,19,coin decimal sudoku d3 joined unbalanced bottle d4,coin decimal sudoku joined bottle,area glamour,glamour,,819,5100,5919,2400,0,10478,2026-12-31T10:31:20Z
+乙,6,7,4,2,19,d3 unbalanced d4×2 matrioshka joined coin decimal,d3 unbalanced d4×2 matrioshka,glamour area,area,,5919,14,5933,14,0,10492,2026-12-31T10:33:24Z
+乙,6,7,5,1,19,joined coin decimal d4×3 sudoku glass,joined coin decimal d4 sudoku glass,area glamour,glamour,,5933,476,6409,476,0,10968,2026-12-31T10:39:28Z
+乙,7,8,1,5,21,decimal d4×3 coin×2 glass gold,decimal coin×2 glass gold d4,glamour area square wedding platinum,,,0,22016,22016,22016,0,32984,2026-12-31T10:43:55Z
+乙,7,8,2,4,20,d4×2 mirror sudoku d7 coin joined psycho,d4 mirror d7 joined psycho,area square wedding platinum glamour,,,22016,74,22090,74,0,33058,2026-12-31T10:46:49Z
+乙,7,8,3,3,20,d4×3 sudoku coin decimal unbalanced bottle,sudoku coin decimal unbalanced bottle,square wedding platinum glamour area,,,22090,188,22278,188,0,33246,2026-12-31T10:48:54Z
+乙,7,8,4,2,34,d4×3 bottlecap×5,bottlecap×5,wedding platinum glamour area square,,,22278,18,22296,18,0,33264,2026-12-31T10:51:44Z
+乙,7,8,5,1,34,d4×3 bottlecap×4 d3,d4×3 d3 bottlecap,platinum glamour area square wedding,,,22296,23,22319,23,0,33287,2026-12-31T11:02:40Z
+乙,8,9,1,5,33,bottlecap×4 d4 coin matrioshka psycho,bottlecap d4 coin matrioshka psycho,glamour area square wedding platinum,,draw,12794,192,12986,192,0,33479,2026-12-31T11:11:07Z
+乙,8,9,2,4,33,bottlecap×5 sudoku d4×2,bottlecap×4 sudoku,area square wedding platinum glamour,,draw,12986,29,13015,29,0,33508,2026-12-31T11:13:01Z
+乙,8,9,3,3,33,d4×2 bottlecap×3 mirror gold d3,bottlecap×3 mirror d3,square wedding platinum glamour area,,draw,13015,28,13043,28,0,33536,2026-12-31T11:15:11Z
+乙,8,9,4,2,33,d4×2 gold bottlecap coin×2 unbalanced decimal,d4×2 bottlecap unbalanced,wedding platinum glamour area square,,draw,13043,27,13070,27,0,33563,2026-12-31T11:17:03Z
+乙,8,9,5,1,33,gold coin×2 decimal bottlecap×3 d4,gold coin×2 decimal bottlecap×2,platinum glamour area square wedding,,draw,13070,1107,14177,1107,1147,35817,2026-12-31T11:24:31Z
+乙,9,10,1,5,35,bottlecap×2 decimal coin×2 mirror gold d4,bottlecap decimal coin×2 mirror gold,glamour area square wedding platinum,,draw chooseface mult,12287,4584,16871,4584,0,40401,2026-12-31T11:33:40Z
+乙,9,10,2,4,35,bottlecap×4 d4 coin matrioshka d3,bottlecap×4 matrioshka,area square wedding platinum glamour,,draw chooseface mult,16871,44,16915,44,0,40445,2026-12-31T11:35:32Z
+乙,9,10,3,3,35,d4×2 coin d3 bottlecap×3 d7,d3 d4 bottlecap×3,square wedding platinum glamour area,,draw chooseface mult,16915,44,16959,44,0,40489,2026-12-31T11:37:31Z
+乙,9,10,4,2,35,d4×2 coin d7 joined bottlecap×2 decimal,d4×2 bottlecap×2,wedding platinum glamour area square,,draw chooseface mult,16959,39,16998,39,0,40528,2026-12-31T11:39:22Z
+乙,9,10,5,1,35,coin d7 joined×2 decimal d4 pyramid bottlecap,coin d7 joined×2 decimal,platinum glamour area square wedding,,draw chooseface mult,16998,244,17242,244,0,40772,2026-12-31T11:44:14Z
+乙,10,12,1,5,37,iron coin×2 bottlecap×2 unbalanced d4 sudoku,iron coin×2 unbalanced bottlecap sudoku,glamour area square wedding platinum noble,,draw mult,13938,4376,18314,4376,0,45148,2026-12-31T11:52:25Z
+乙,10,12,2,4,37,bottlecap×3 d4×2 pyramid decimal d7,bottlecap×3 d4×2 pyramid,area square wedding platinum noble glamour,,draw mult,18314,64,18378,64,0,45212,2026-12-31T11:54:51Z
+乙,10,12,3,3,37,decimal×2 d7 bottlecap×6 gold joined×2 matrioshka d4×2 jacks,bottlecap×3 matrioshka decimal jacks,square wedding platinum noble glamour area,,draw mult,18378,153,18531,153,0,45365,2026-12-31T11:57:14Z
+乙,10,12,4,2,37,decimal d7 bottlecap×3 gold joined×2 d4×2,bottlecap×3 d4×2,wedding platinum noble glamour area square,,draw mult,18531,65,18596,65,0,45430,2026-12-31T11:59:03Z
+乙,10,12,5,1,37,decimal d7 gold joined×2 mirror d3 pyramid,decimal d7 gold joined×2 mirror,platinum noble glamour area square wedding,,draw mult,18596,212,18808,212,0,45642,2026-12-31T12:05:57Z
+乙,11,13,1,5,39,mirror coin×2 bottlecap d3 d4 decimal sudoku,coin×2 bottlecap d3 decimal sudoku,noble glamour area square wedding platinum developer,,draw mult,11205,2361,13566,2361,0,48003,2026-12-31T12:14:04Z
+乙,11,13,2,4,39,mirror d4×2 jacks bottlecap decimal joined×2,d4×2 jacks bottlecap,glamour area square wedding platinum developer noble,,draw mult,13566,101,13667,101,0,48104,2026-12-31T12:16:08Z
+乙,11,13,3,3,39,mirror decimal joined×2 pyramid bottlecap×2 d7,pyramid bottlecap×2,area square wedding platinum developer noble glamour,,draw mult,13667,105,13772,105,0,48209,2026-12-31T12:18:09Z
+乙,11,13,4,2,39,mirror decimal joined×2 d7 psycho iron bottlecap×3,iron bottlecap×3,square wedding platinum developer noble glamour area,,draw mult,13772,118,13890,118,0,48327,2026-12-31T12:20:19Z
+乙,11,13,5,1,39,mirror decimal joined×2 d7 psycho d4 unbalanced,decimal joined×2 d7 psycho unbalanced,wedding platinum developer noble glamour area square,,draw mult,13890,327,14217,327,5956,54610,2026-12-31T12:30:39Z
+乙,12,14,1,5,38,gold joined d3 bottlecap×4 pyramid coin d4×2 iron unbalanced,joined,platinum developer noble glamour area square wedding cursed,,mult,0,1920,1920,1920,0,56530,2026-12-31T12:37:54Z
+乙,12,14,2,4,38,gold d3 bottlecap×4 pyramid coin d4×2 iron unbalanced,bottlecap×4 pyramid,developer noble glamour area square wedding platinum cursed,,mult,1920,308,2228,308,0,56838,2026-12-31T12:40:33Z
+乙,12,14,3,3,38,gold d3 coin×2 d4×3 iron unbalanced d7 psycho bottlecap×2,coin×2 iron unbalanced bottlecap×2,noble glamour area square wedding platinum developer cursed,,,2228,10215,12443,10215,0,67053,2026-12-31T12:45:00Z
+乙,12,14,4,2,38,gold d3 d4×3 d7 psycho,gold d3 d4 d7 psycho,glamour area square wedding platinum developer noble cursed,,,12443,4728,17171,4728,0,71781,2026-12-31T12:48:03Z
+乙,12,14,5,1,38,d4×2 joined matrioshka,d4×2 joined matrioshka,area square wedding platinum developer noble glamour cursed,,,17171,579,17750,579,0,72360,2026-12-31T12:53:58Z
+乙,13,15,1,5,40,d4 gold bottlecap×2 d7 matrioshka unbalanced sudoku,d4 gold d7 matrioshka unbalanced sudoku,square wedding platinum developer noble glamour area cursed,,reward,0,10985,10985,10985,0,83345,2026-12-31T12:59:10Z
+乙,13,15,2,4,40,bottlecap×4 mirror iron casino decimal,bottlecap×4 iron casino,wedding platinum developer noble glamour area square cursed,,reward,10985,401,11386,401,0,83746,2026-12-31T13:01:48Z
+乙,13,15,3,3,40,mirror decimal bottlecap×3 coin incubus d7,bottlecap×3 incubus,platinum developer noble glamour area square wedding cursed,,reward,11386,270,11656,270,0,84016,2026-12-31T13:04:31Z
+乙,13,15,4,2,38,mirror decimal coin×2 d7 bottlecap×3,bottlecap×3,developer noble glamour area square wedding platinum cursed,,reward,11656,150,11806,150,0,84166,2026-12-31T13:06:52Z
+乙,13,15,5,1,38,mirror decimal coin×2 d7 d4×2 joined,mirror decimal coin×2 d7 joined,noble glamour area square wedding platinum developer cursed,,reward,11806,107615,119421,102647,0,191781,2026-12-31T13:17:19Z
+乙,14,16,1,5,44,jacks bottlecap joined decimal d7 unbalanced gold coin,jacks joined decimal d7 gold coin,glamour area square wedding platinum developer noble cursed,,reward,82567,29853,112420,29733,0,221634,2026-12-31T13:23:45Z
+乙,14,16,2,4,44,bottlecap×4 unbalanced matrioshka d4×2,bottlecap×4 d4×2,area square wedding platinum developer noble glamour cursed,,reward,112420,1085,113505,1085,0,222719,2026-12-31T13:26:09Z
+乙,14,16,3,3,44,unbalanced matrioshka bottlecap×2 casino iron porcelain magnetic,unbalanced matrioshka bottlecap×2 casino iron,square wedding platinum developer noble glamour area cursed,,reward,113505,1051,114556,1051,0,223770,2026-12-31T13:28:49Z
+乙,14,16,4,2,44,porcelain magnetic d7 coin pyramid d4 bottlecap×2,pyramid d4 bottlecap×2,wedding platinum developer noble glamour area square cursed,,reward,114556,384,114940,384,0,224154,2026-12-31T13:31:15Z
+乙,14,16,5,1,44,porcelain magnetic d7 coin d3 vampire decimal incubus bottlecap glass,porcelain magnetic d7 coin decimal bottlecap glass,platinum developer noble glamour area square wedding cursed,,reward,114940,60457,175397,60457,0,284611,2026-12-31T13:39:33Z
+乙,15,17,1,5,45,sudoku jacks bottlecap×4 unbalanced porcelain delayed d4×2 coin×2,sudoku jacks bottlecap×2 unbalanced coin×2,developer noble glamour area square wedding platinum cursed rigid,,,119989,12956,132945,12956,0,297567,2026-12-31T13:47:37Z
+乙,15,17,2,4,45,porcelain delayed bottlecap×3 d4×2 incubus,bottlecap×3 d4×2 incubus,developer noble glamour area square wedding platinum rigid cursed,,,132945,1879,134824,1879,0,299446,2026-12-31T13:51:04Z
+乙,15,17,3,3,44,porcelain delayed bottlecap×3 psycho coin gold,delayed bottlecap×3,developer noble glamour area square wedding platinum rigid cursed,,,134824,236,135060,236,0,299682,2026-12-31T13:53:46Z
+乙,15,17,4,2,44,porcelain psycho coin gold decimal glass magnetic d4,porcelain coin gold decimal glass magnetic,developer noble glamour area square wedding platinum rigid cursed,,,135060,217720,352780,217720,0,517402,2026-12-31T13:56:57Z
+乙,15,17,5,1,43,psycho d4 bottlecap pyramid d7 coin d3 decimal,psycho d4 bottlecap d7 coin decimal,developer noble glamour area square wedding platinum rigid cursed,,,352780,7741,360521,7741,0,525143,2026-12-31T14:07:24Z
+乙,16,19,1,5,47,gold glass multidiv bottlecap×2 d4×2 delayed decimal iron coin sudoku magnetic,gold glass multidiv decimal iron coin,developer noble glamour area square wedding platinum rigid cursed hoarder,,reroll,279963,475456,755419,475456,0,1000599,2026-12-31T14:20:43Z
+乙,16,19,2,4,47,bottlecap×5 d4×2 delayed sudoku magnetic coin×2 decimal,bottlecap×3 d4×2 delayed,developer noble glamour area square wedding platinum rigid hoarder cursed,,reroll,755419,912,756331,912,0,1001511,2026-12-31T14:24:18Z
+乙,16,19,3,3,47,sudoku magnetic coin×2 decimal bottlecap×2 joined mirror iron vampire casino psycho,sudoku coin×2 decimal iron vampire,developer noble glamour area square wedding platinum rigid hoarder cursed,,reroll,756331,157440,913771,157440,0,1158951,2026-12-31T14:28:20Z
+乙,16,19,4,2,47,magnetic bottlecap×3 joined mirror casino psycho coin pyramid porcelain incubus delayed,magnetic bottlecap×2 mirror pyramid delayed,developer noble glamour area square wedding platinum rigid hoarder cursed,,reroll,913771,1687,915458,1687,0,1160638,2026-12-31T14:31:51Z
+乙,16,19,5,1,47,joined×2 casino psycho coin×2 porcelain incubus bottlecap×5 d7×2 d4 pyramid bottle matrioshka d3 glass,joined×2 psycho coin×2 d7 glass,developer noble glamour area square wedding platinum rigid hoarder cursed,,reroll,915458,73704,989162,73704,0,1234342,2026-12-31T14:47:54Z
+乙,17,20,1,5,47,gold bottlecap×4 vampire coin×2 pyramid×2 porcelain decimal joined,gold vampire coin×2 decimal joined,developer noble glamour area square wedding platinum rigid hoarder cursed,,invert,672240,4000,676240,4000,0,1238342,2026-12-31T14:54:13Z
+乙,17,20,2,4,47,bottlecap×6 pyramid×2 porcelain sudoku glass joined coin,bottlecap×4 pyramid×2,developer noble glamour area square wedding platinum rigid hoarder cursed,,invert,676240,1171,677411,1171,0,1239513,2026-12-31T14:56:42Z
+乙,17,20,3,3,47,porcelain sudoku glass bottlecap×4 joined coin×3 d3 mirror casino iron bottle d7 unbalanced diamond multidiv matrioshka,sudoku coin×3 iron unbalanced multidiv,developer noble glamour area square wedding platinum rigid hoarder cursed,,invert,677411,129562,806973,129562,0,1369075,2026-12-31T15:01:42Z
+乙,17,20,4,2,47,porcelain glass bottlecap×4 joined d3 mirror casino bottle d7 diamond matrioshka,bottlecap×4 d3 casino,developer noble glamour area square wedding platinum rigid hoarder cursed,,invert,806973,2048,809021,2048,0,1371123,2026-12-31T15:03:46Z
+乙,17,20,5,1,47,porcelain glass joined mirror bottle d7×2 diamond matrioshka iron gold bottlecap incubus,joined mirror d7×2 iron gold,developer noble glamour area square wedding platinum rigid hoarder cursed,,,809521,17873,827394,17873,0,1388996,2026-12-31T15:16:33Z
+乙,18,21,1,5,51,bottlecap×5 matrioshka incubus porcelain joined×2 multidiv luckyblock coin,matrioshka porcelain joined×2 multidiv luckyblock coin,developer noble glamour area square wedding platinum rigid hoarder cursed,,extraroll clone,0,0,0,0,0,1388996,2026-12-31T15:24:15Z
+乙,18,21,2,5,50,bottlecap×7 incubus d3 gold vampire decimal d7,bottlecap×5 incubus,developer noble glamour area square wedding platinum rigid hoarder cursed,,clone,0,1202,1202,1202,0,1390198,2026-12-31T15:27:33Z
+乙,18,21,3,4,47,d3 bottlecap×2 gold vampire decimal d7 casino mega×2 cosmos diamond delayed,d3 bottlecap×2 d7 casino delayed,developer noble glamour area square wedding platinum rigid hoarder cursed,,clone,1202,1000,2202,1000,0,1391198,2026-12-31T15:30:06Z
+乙,18,21,4,3,47,gold vampire decimal×2 mega×2 cosmos diamond×2 bottlecap×2 pyramid iron bottle,gold decimal×2 mega×2 diamond,developer noble glamour area square wedding platinum rigid hoarder cursed,,,2202,2941504,2943706,2941504,0,4332702,2026-12-31T15:34:24Z
+乙,18,21,5,2,54,vampire cosmos diamond bottlecap×3 pyramid×2 iron bottle hollow sudoku psycho,bottlecap×3 pyramid×2 hollow,developer noble glamour area square wedding platinum rigid hoarder cursed,,,2943706,1055,2944761,1055,0,4333757,2026-12-31T15:37:12Z
+乙,18,21,6,1,53,vampire cosmos diamond iron×2 bottle sudoku psycho coin×3 hollow×4 unbalanced glass d7 gold magnetic d4 mirror jacks,cosmos iron×2 unbalanced gold mirror,developer noble glamour area square wedding platinum rigid hoarder cursed,,,2944761,44717,2989478,44717,0,4378474,2026-12-31T15:41:48Z

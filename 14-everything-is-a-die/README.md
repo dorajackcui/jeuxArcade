@@ -1,5 +1,11 @@
 # Dice Everything
 
+## 五个位置 · v7 实机试玩档案
+
+[两人先玩 Dice A Million，再玩同一局号的《五个位置》](playtests/paired-31216/) · [八页图文对照](playtests/paired-31216/paired.pdf) · [第五件换相机还是杯筊？](playtests/paired-31216/fifth.md)
+
+四局共 240 投。可查当时的手牌、选项、原话和结算截图。这个目录保存试玩研究，下面的《补一杆》是另一套玩法。
+
 ## 补一杆 · Aftershot 7.1
 
 [**游戏与设计台**](aftershot/) · [本地试玩](aftershot/index.html) · [本地设计台](aftershot/studio/index.html) · [设计手册](aftershot/design/guide.md) · [实验复现](aftershot/design/reproduce.md)
