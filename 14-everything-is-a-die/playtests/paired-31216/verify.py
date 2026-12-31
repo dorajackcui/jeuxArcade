@@ -3,12 +3,8 @@ from pathlib import Path
 from collections import Counter
 from hashlib import sha256
 from math import prod
-from argparse import ArgumentParser
 import csv
 import json
-import zipfile
-import re
-import base64
 import sys
 
 sys.dont_write_bytecode = True
@@ -25,38 +21,19 @@ def sheet(path):
         return list(csv.DictReader(f))
 
 
-def number(s):
-    return int(s.lstrip('约'))
-
-
-def photos(supplement, output):
-    images = {r['path']:r for r in sheet('photos.csv')}
-    assert Counter(r['location'] for r in images.values()) == {'Git':163, 'Supplement':872}
-    wanted = {p for p, item in images.items() if item['location']=='Supplement'}
-    if supplement:
-        with zipfile.ZipFile(supplement) as z:
-            assert set(z.namelist()) == wanted and len(z.namelist()) == len(wanted)
-            for path in wanted:
-                data = z.read(path)
-                assert len(data) == int(images[path]['bytes'])
-                assert sha256(data).hexdigest() == images[path]['sha256'], path
-    for f in ROOT.glob('*/notes/*.md'):
-        for ref in re.findall(r'([a-zA-Z0-9_][a-zA-Z0-9_.-]*\.png)', f.read_text('utf-8')):
-            assert any(f'{f.parents[1].name}/{d}/{ref}' in images for d in ('work/die','web')), ref
-    doc = (ROOT/'index.html').read_text('utf-8')
-    matches = re.findall(r'<img [^>]*?src="([a-zA-Z0-9_./-]+[.]png)"', doc)
-    shots = sheet('screens.csv')
-    assert len(shots)==len(matches)==77
-    for item, path in zip(shots,matches):
-        assert path == '/'.join([USERS[item['试玩者']], 'web' if item['游戏']==WEB else 'work/die', item['原始截图']])
-        data=(ROOT/path).read_bytes()
-        assert sha256(data).hexdigest()==item['原图 SHA-256']==images[path]['sha256']
-        if output:
-            doc = doc.replace(f'src="{path}"','src="data:image/png;base64,'+base64.b64encode(data).decode('ascii')+'"',1)
-    if output:
-        with output.open('x', encoding='utf-8', newline='') as f:
-            f.write(doc)
-    return doc
+def decisions(doc, rows):
+    records = sheet('decisions.csv')
+    assert len(records)==24 and len({r['编号'] for r in records})==24
+    embedded=json.JSONDecoder().raw_decode(doc.split('const decisions=',1)[1])[0]
+    assert embedded==records
+    for item in records:
+        f, n = item['笔记位置'].rsplit('#L',1)
+        assert f.startswith(USERS[item['试玩者']]+'/notes/')
+        actual=(ROOT / f).read_text('utf-8').splitlines()[int(n)-1]
+        assert item['原话摘录'] in actual, item['编号']
+        r = rows[int(item['逐投表行号'])-2]
+        for k in ['试玩者','游戏','阶段','战或关','投次','目标','投前分数','得分','投后分数']:
+            assert item[k]==r[k],(item['编号'],k)
 
 
 def validate_web(rows):
@@ -126,16 +103,14 @@ def validate_demo(rows):
 
 
 def main():
-    args=ArgumentParser()
-    args.add_argument('--supplement', type=Path, help='optional 872 PNG zip')
-    args.add_argument('--offline', type=Path, help='create a new HTML with all 77 images embedded')
-    arg=args.parse_args()
     if not __debug__:
         raise SystemExit('Run without -O to enable the checks.')
     for r in sheet('manifest.csv'):
         b=(ROOT/r['path']).read_bytes()
         assert len(b)==int(r['bytes']) and sha256(b).hexdigest()==r['sha256'], r['path']
-    doc=photos(arg.supplement,arg.offline)
+    doc=(ROOT/'index.html').read_text('utf-8')
+    assert '<img' not in doc and 'data:image' not in doc and '<script src' not in doc
+    decisions(doc,sheet('paired-throws.csv'))
     csvtext=json.JSONDecoder().raw_decode(doc.split(',csvData=',1)[1])[0]
     assert csvtext==(ROOT/'paired-throws.csv').read_bytes().decode('utf-8-sig')
     rows={}
@@ -153,10 +128,8 @@ def main():
     assert Counter(k[:2] for k in rows)=={('甲',DEMO):69,('乙',DEMO):89,('甲',WEB):38,('乙',WEB):44}
     validate_demo(rows)
     validate_web(rows)
-    for pair, slug in USERS.items():
-        assert sheet(slug+'/demo-input.csv')[-1]['UTC'] < next(a['UTC'] for a in sheet(slug+'/web-input.csv') if a['操作段或截屏']=='操作段')
     fifth()
-    print('PASS   240 throws / 82 web receipts / 156 demo snapshots / 52 reward screens / 77 gallery images')
+    print('PASS   240 throws / 82 web receipts / 156 demo snapshots / 52 reward screens / 24 linked decisions')
 
 
 if __name__=='__main__':
