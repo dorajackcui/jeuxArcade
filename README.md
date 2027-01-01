@@ -2,6 +2,14 @@
 
 jeux arcade 是一组可以在浏览器里玩的小游戏。每个原型只试一个玩法，看看它能不能让人想再来一局。
 
+## 16 · 狐火夜局 · 归灯
+
+<a href="16-foxfire/"><img width="49%" src="16-foxfire/docs/preview.webp" alt="长明殿里，狐仙面前的五张签有一张露出了凶字"></a> <a href="16-foxfire/index.html"><img width="49%" src="16-foxfire/docs/map.webp" alt="从朱门到长明殿，五处灯火连成一条山路"></a>
+
+两端都是凶签，送哪张都能让对面少一盏灯。可你拿走左边这张，藏在它后面的两张吉签就归谁了？沿山路过五关，或在十二道残局里试一试。第 2、5、9 题用同一排签，换一条规则，第一手就可能反过来。
+
+[**游戏与运行说明**](16-foxfire/) · [单文件离线版](16-foxfire/index.html) · [互动玩法对照](16-foxfire/comparison.html) · [相似作品调研](16-foxfire/docs/comparison.md) · [策略与测试](16-foxfire/docs/verification.md)
+
 ## 14 · Dice Everything
 
 ### 补一杆 · Aftershot 7.1
