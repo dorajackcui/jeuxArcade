@@ -98,13 +98,13 @@ export function embers(canvas,getPrefs) {
   }
   function tick(now) {
     frame = 0;
-    if (getPrefs().reduce || document.hidden) {
+    if (getPrefs().reduce || document.hidden || document.querySelector('dialog[open]')) {
       context.clearRect(0,0,w,h);
       last=0;
       return;
     }
     request();
-    if (now-last<28) return;
+    if (now-last<(glows.length ? 29 : 48)) return;
     const dt=Math.min(.08,(now-last)/1e3);
     last=now;
     context.clearRect(0,0,w,h);

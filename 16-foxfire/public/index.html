@@ -3,65 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#100d0c">
-  <meta name="description" content="翻签前，选一端，决定把签交给谁。与四位守关人隔桌斗签，踏上五关山路，解十二残局，每天一局新挑战。">
-  <title>狐火夜局 · 归灯</title>
+  <meta name="theme-color" content="#0b1824">
+  <meta name="application-name" content="狐火夜局 3.0">
+  <meta name="description" content="记住吉凶，从两端取牌。自己留，还是送给狐狸？">
+  <title>狐火夜局</title>
   <link rel="icon" href="assets/mark.svg">
-  <link rel="preload" as="image" href="assets/art/shrine.webp" media="(min-aspect-ratio: 7/10)">
-  <link rel="preload" as="image" href="assets/art/portrait.webp" media="(max-aspect-ratio: 7/10)">
   <link rel="preload" as="font" type="font/woff2" href="assets/font/brush.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="assets/font/song.woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="table" id="app" aria-label="狐火夜局">
-    <div class="scape" aria-hidden="true">
-      <div class="painting">
-        <i class="candle candle-l"></i><i class="candle candle-r"></i>
-        <i class="eye eye-l"></i><i class="eye eye-r"></i>
-      </div>
-      <div class="shade"></div>
+  <main id="app" aria-label="狐火夜局" data-turn="you">
+    <div id="scene" aria-hidden="true"></div>
+    <div class="signature" aria-label="狐火夜局"><span>狐火夜局</span><i>印</i></div>
+    <div id="wheels">
+      <button data-act="sound" id="audio" aria-label="静音"></button>
+      <button data-act="menu" id="menu" aria-label="菜单"></button>
     </div>
-    <canvas id="sparks" aria-hidden="true"></canvas>
-    <header class="topbar">
-      <div class="brand">
-        <h1>狐火夜局</h1><i class="seal" aria-hidden="true">异闻</i>
-        <div id="round" class="round"></div>
-      </div>
-      <nav aria-label="游戏选项">
-        <button id="atlas" data-act="atlas" aria-label="山行、残局、今日签局与藏册" title="山行 · 残局 · 今日 · 藏册"><i data-icon="trail"></i><span>山行</span></button>
-        <button id="rules" data-act="rules" aria-label="玩法说明" title="玩法说明"><i data-icon="book"></i><span>玩法</span></button>
-        <button id="history" data-act="history" aria-label="对局记录" title="对局记录"><i data-icon="scroll"></i></button>
-        <button id="audio" data-act="sound" aria-label="静音"><i data-icon="sound"></i></button>
-        <button id="prefs" data-act="prefs" aria-label="设置" title="设置"><i data-icon="settings"></i></button>
-      </nav>
-    </header>
-    <section class="meter human" id="human" aria-label="你的命灯"></section>
-    <section class="meter spirit" id="spirit" aria-label="狐仙的命灯"></section>
-    <section class="scene-state" aria-live="polite" aria-atomic="true">
-      <div id="turn" class="turn"></div>
-      <div id="stock" class="stock"></div>
-    </section>
-    <section class="cards" id="cards" aria-label="签阵，可选最左或最右一张"></section>
-    <section class="tools own" id="own" aria-label="你的法器"></section>
-    <section class="tools rival" id="rival" aria-label="狐仙的法器"></section>
-    <div id="message" class="message" aria-live="polite"></div>
-    <div class="actions" id="actions">
-      <button id="keep" data-act="keep" class="choice jade" aria-label="留给自己">
-        <i data-icon="palm"></i><span class="label">留给自己<small id="keep-help"></small></span>
-      </button>
-      <button id="give" data-act="give" class="choice red" aria-label="交给狐仙">
-        <i data-icon="fox"></i><span class="label"><span id="rival-label">交给狐仙</span><small id="give-help"></small></span>
-      </button>
+    <div id="progress"></div>
+    <div id="gamescore"></div>
+    <div id="rival" class="rack" aria-label="狐狸的道具"></div>
+    <div id="spirit" class="meter" aria-label="狐狸的灯"></div>
+    <div id="human" class="meter" aria-label="你的灯"></div>
+    <div id="cards" role="group" aria-label="选左端或右端的牌"></div>
+    <div id="tally" hidden></div>
+    <div id="lesson" role="status"></div>
+    <div id="own" class="rack" aria-label="你的道具"></div>
+    <div id="actions">
+      <button class="choice" id="keep" data-act="keep" aria-label="留给自己"></button>
+      <button class="choice" id="give" data-act="give" aria-label="送给狐狸"></button>
     </div>
-    <div class="footnote" id="foot"><button id="purpose" data-act="detail">点满自己的六盏命灯，或熄灭狐仙的全部命灯</button>
-      <button id="hint" data-act="hint" hidden>提示</button><button id="undo" data-act="undo" hidden>悔一步</button></div>
-    <div id="tool-info" hidden></div>
-    <div id="notice" role="status" aria-live="polite" hidden></div>
+    <div id="puzzle-controls" hidden>
+      <button id="hint" data-act="hint" aria-label="提示"></button>
+      <button id="undo" data-act="undo" aria-label="悔一步"></button>
+    </div>
+    <svg id="trail" aria-hidden="true" stroke-linecap="round"></svg>
+    <i id="coach" hidden aria-hidden="true"></i>
+    <div id="lens" hidden></div>
+    <div id="notice" aria-live="polite" hidden></div>
     <div class="effects" id="effects" aria-hidden="true"></div>
+    <canvas id="sparks" aria-hidden="true"></canvas>
+    <div class="reader" role="status" id="readout" aria-live="polite"></div>
   </main>
   <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
-  <noscript>请启用 JavaScript 后入局。</noscript>
+  <noscript>请启用 JavaScript 后再玩。</noscript>
   <script src="app.js"></script>
 </body>
 </html>

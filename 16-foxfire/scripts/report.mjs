@@ -7,7 +7,7 @@ process.chdir(fileURLToPath(new URL('../',import.meta.url)));
 const demo=`<section id="compare" aria-label="切换取签规则的对照实验">
   <h2>同一排签，先送哪端？</h2>
   <div class="pack" role="group" aria-label="选择一条规则">
-    <button data-rule="0">常阵 · 题二</button><button data-rule="1">回澜 · 题五</button><button data-rule="2">封霜 · 题九</button>
+    <button data-rule="0">普通 · 题二</button><button data-rule="1">移牌 · 题五</button><button data-rule="2">封边 · 题九</button>
   </div>
   <p id="policy"></p>
   <div class="info"><span>你　<b id="your-lamps">3</b></span><span id="stage">出手之前</span><span>对手　<b id="their-lamps">3</b></span></div>
@@ -36,10 +36,7 @@ for(const name of ['comparison','screening','research','verification']){
   if(name==='screening')html=html.replace('<h2',search+'<h2');
   replace(name,html);
 }
-for(const [name,path] of [['brush','font/brush.woff2'],['landscape','art/path.webp'],['faces','art/faces.webp']]){
-  const mime=path.endsWith('woff2')?'font/woff2':'image/webp';
-  replace(name,'data:'+mime+';base64,'+(await readFile('public/assets/'+path)).toString('base64'));
-}
+replace('brush','data:font/woff2;base64,'+(await readFile('public/assets/font/brush.woff2')).toString('base64'));
 const license=await readFile('public/assets/font/MaShanZheng-OFL.txt','utf8');
 template=template.replace('</head>','<!-- '+license.replaceAll('--','—')+' -->\n</head>');
 await mkdir('dist',{recursive:true});

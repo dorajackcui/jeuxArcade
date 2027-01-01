@@ -1,7 +1,7 @@
 // Pull a physical end sign to either player. The normal two-click route stays
 // available for precise play, keyboard controls and assistive technologies.
 import { YOU, FOX } from './game.js';
-import { $, names } from './display.js';
+import { $ } from './display.js';
 
 export function enableDrag({ free, paired, select, act, audio, hint, reduce }) {
   const table=$('app'), cards=$('cards');
@@ -12,6 +12,11 @@ export function enableDrag({ free, paired, select, act, audio, hint, reduce }) {
   const targetAt=(x,y)=>{
     for(const side of [YOU,FOX]) {
       if(hit(lane(side).getBoundingClientRect(),x,y,6) || hit(meter(side).getBoundingClientRect(),x,y,9)) return side;
+    }
+    const row=cards.getBoundingClientRect();
+    if(x>0&&x<innerWidth&&y>0&&y<innerHeight){
+      if(y<row.top-6)return FOX;
+      if(y>row.bottom+6)return YOU;
     }
     return null;
   };
@@ -58,14 +63,14 @@ export function enableDrag({ free, paired, select, act, audio, hint, reduce }) {
       drag.ghost=ghost;
       tile.classList.add('lifted');
       table.classList.add('dragging');
-      hint('拖至一方的命灯或下方按钮，松手交签');
+      hint('');
     }
     const target=targetAt(e.clientX,e.clientY);
     if(drag.target!==target) {
       drag.target=target;
       highlight(YOU,target===YOU);highlight(FOX,target===FOX);
-      if(target===null)hint('移回桌面即可取消');
-      else{audio.play('tap',.52,1.08);hint('松手交给'+(target===YOU?'自己':names[target]));}
+      if(target===null)hint('');
+      else{audio.play('tap',.52,1.08);hint('');}
     }
     const tilt=reduce()?0:Math.max(-10,Math.min(10,dx*.035));
     drag.ghost.style.transform='translate('+dx+'px,'+dy+'px) rotate('+tilt+'deg) scale('+(reduce()?1:1.07)+')';

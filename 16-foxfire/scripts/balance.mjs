@@ -1,27 +1,27 @@
-import { newMatch, observe, takeAction, proceed, randomFrom, chances, usable, ends, edgeIndex } from '../src/game.js';
+import { newMatch, observe, takeAction, proceed, randomFrom, chances, usable, availableEnds, edgeIndex } from '../src/game.js';
 import { choose } from '../src/ai.js';
 
 function pick(view, policy, rng) {
   const actor = view.turn;
-  const end = rng() < 0.5 || view.cards.length === 1 ? 'left' : 'right';
+  const legal=availableEnds(view);
+  const end=legal[Math.floor(rng()*legal.length)];
   const base = { type: 'draw', end, target: actor };
   if (policy === 'self') return base;
   if (policy === 'send') return {...base,target:1-actor};
   if (policy === 'random') return {...base,target: rng()<0.5 ? 0 : 1};
   if (policy === 'odds' || policy === 'tools') {
     const p = chances(view);
-    for (const side of ends(view.cards)) {
+    for (const side of legal) {
       const prob = p[edgeIndex(p,side)];
       if (prob === 1 || prob === 0) return {...base,end:side,target:prob === 1 ? actor : 1-actor};
     }
     if (policy==='tools') {
       if (usable(view,'mirror',end)) return {type:'mirror',end};
-      if (usable(view,'fan',end) && view.cards.some(Boolean)) {
-        const side = view.cards[1] ? 'left':'right';
-        return {type:'fan',end:side};
+      for(const side of legal) {
+        if(usable(view,'fan',side) && view.cards.at(side==='left'?1:-2))return {type:'fan',end:side};
       }
     }
-    return {...base,target:p[0] >= .5 ? actor : 1-actor};
+    return {...base,target:p[edgeIndex(p,end)] >= .5 ? actor : 1-actor};
   }
   return choose(view, policy, rng);
 }

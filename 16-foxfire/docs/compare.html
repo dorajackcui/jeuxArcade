@@ -11,7 +11,7 @@
 *{box-sizing:border-box}body{margin:0}
 a{color:var(--jade);text-underline-offset:.24em;text-decoration-color:#45876b88;overflow-wrap:anywhere}a:hover{color:var(--red);text-decoration-color:currentColor}
 .wrap{width:min(1040px,91vw);margin:auto}header{color:#fff4da}
-header{background-color:#211711;background-image:linear-gradient(90deg,#130c08ed,#140e0a9e 41%,transparent 91%),url('@landscape@');background-position:center 53%;background-size:cover}
+header{background:radial-gradient(circle at 85% 27%,#ffedb6 0 33px,#f3ac56 34px 36px,#ee7d4714 36px,transparent 110px),linear-gradient(122deg,#120c13,#342033 50%,#7e352b)}
 header .wrap{padding:3.7em 0 4.3em}
 .eyebrow{letter-spacing:.18em;color:var(--gold);font-size:.92rem}h1,h2,h3{line-height:1.35;text-wrap:balance}
 header h1{margin:.3em 0 .24em;font:400 clamp(44px,5.3vw,76px)/1.08 var(--brush);text-shadow:0 4px 18px #1508028f;letter-spacing:.065em}
@@ -50,8 +50,8 @@ footer{text-align:center;background:#251a12;color:#cbb79a;padding:1.2em;font-siz
 .info b{font-size:1.24em}
 #stage{color:var(--gold)}
 #row{height:clamp(98px,17vw,158px);gap:clamp(5px,1.2vw,15px)}
-.piece{display:block;width:clamp(34px,10vw,88px);aspect-ratio:2/3;background:url('@faces@') left top/200% 100%;box-shadow:0 5px 14px #0009;border-radius:5%;position:relative}
-.down{background-position:right top}
+.library{position:absolute;width:1px;height:1px;pointer-events:none}.piece{display:block;width:clamp(34px,10vw,88px);aspect-ratio:128/196;position:relative;filter:drop-shadow(0 5px 6px #0007)}
+.piece svg{width:100%;display:block}
 .piece em{font:1rem/1.2 var(--brush);padding:.1em .36em;border:1px solid #99d5db;background:#102a40;color:#cbf9ff;position:absolute;right:-.24em;top:-.08em}
 #action{min-height:2em}#compare .actions button{background:#3d2518;min-width:7.1em}
 #compare .actions button[aria-pressed=true]{background:#80351d;border-color:#ffbf7c}
@@ -84,6 +84,6 @@ footer{text-align:center;background:#251a12;color:#cbb79a;padding:1.2em;font-siz
 <article id="research">@research@</article>
 <article id="verification">@verification@</article>
 </main>
-<footer>狐火夜局 · 归灯　 /　公开玩法资料对照　 /　2027.01.01</footer>
+<footer>狐火夜局　 /　公开玩法资料对照　 /　2027.01.01</footer>
 <script>@script@</script>
 </body></html>

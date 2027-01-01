@@ -1,7 +1,10 @@
 const paths = {
-  crane:'<g stroke-width="1.5"><path d="m2 6 7 1c1-4 7-5 9-1 3 6-7 7-4 11 1 2 5 2 8 1l-4 3c-6 1-11-2-10-7 .4-2 3-4 5-5L9 9Z"/><circle cx="13" cy="6.8" r=".7" fill="currentColor"/></g>',
-  stag:'<g stroke-width="1.55"><path d="M9 10Q2 9 3 2m3 7L2 7m5 1L6 3m9 7q7-1 6-8m-3 7 4-2m-5 1 1-5M9 11l3-1 3 1 5-1-3 4-3 7-2 1-2-1-3-7-3-4ZM9 14l1 1m5-1-1 1m-3 4h2"/></g>',
-  raven:'<g stroke-width="1.5"><path d="m2 12 5-4c0-6 10-7 12 0l1 7 2 5-5-2 1 3-7-2c-4-1-5-4-5-8Z"/><path d="m6 11 4-1-3-2m5-1 4 1-2 1Zm-3 6 3 3m1-3 2 2"/></g>',
+  menu:'<path d="M4 5h16M2 12h20M4 19h16" stroke-width="2.5"/>',
+  sun:'<circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/>',
+  bolt:'<path d="M13 1L4 14h7l-1 9 10-14h-8z"/>',
+  hand:'<path d="M8 11V4a2 2 0 0 1 4 0v5c1-2 4-2 4 0 2-1 3-1 4 1l2 2-1 7-3 3h-8l-6-8a2 2 0 0 1 3-2l1 1z" fill="currentColor" stroke="#492721"/>',
+  up:'<path d="M1 18 12 6 23 18 12 13Z" fill="currentColor" stroke="none"/>',
+  down:'<path d="M1 6 12 18 23 6 12 11Z" fill="currentColor" stroke="none"/>',
   trail:'<path d="m2 18 6-10 3.2 4.7L15.5 5 22 18H2Zm10-7 3.5 1 2.5-2M6 12l2 .7 1.8-1M5 21h14"/><circle cx="5" cy="5" r="2"/>',
   lamp:'<path d="M9 3h6m-5-2v3m4-3v3M7 5q-8 6 0 13h10q8-7 0-13ZM11 5C7 9 7 14 11 18m2-13c4 4 4 9 0 13M8 20h8m-4 0v3"/>',
   frost:'<path d="M12 2v20M3 7l18 10M3 17 21 7M8 4l4 3 4-3M8 20l4-3 4 3M3 11l4-1-1-5M18 19l-1-5 4-1M6 19l1-5-4-1M21 11l-4-1 1-5"/>',
@@ -27,4 +30,3 @@ const paths = {
 };
 export const icon = name => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || ''}</svg>`;
 export const flourish = (reverse=false) => `<svg aria-hidden="true" class="flourish${reverse?' reverse':''}" viewBox="0 0 110 22" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M1 11h91m-19 0 8-6 8 6-8 6-8-6M53 11c11 0 15-10 26-8-5 0-8 5-9 8 1 3 4 8 9 8-11 2-15-8-26-8Zm39 0 7-7 7 7-7 7z"/><path d="M94 11l5-3 5 3-5 3z" stroke="none" fill="currentColor"/></svg>`;
-export const sprite = (name, extra='') => `<i class="sprite ${name} ${extra}" aria-hidden="true"></i>`;

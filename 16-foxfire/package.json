@@ -1,6 +1,6 @@
 {
   "name": "foxfire-duel",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
   "type": "module",
   "description": "狐火夜局 · 单人推理桌游",
@@ -16,7 +16,7 @@
     "test:journey": "node tests/journey.cjs",
     "report": "node scripts/report.mjs",
     "test:report": "node tests/report.cjs",
-    "balance:road": "node scripts/road-balance.mjs"
+    "balance:rounds": "node scripts/rounds.mjs"
   },
   "devDependencies": {
     "esbuild": "^0.28.2",

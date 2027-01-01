@@ -3,6 +3,10 @@ import { observe,takeAction } from '../src/game.js';
 import { puzzleAt } from '../src/puzzles.js';
 import { rules } from '../src/road.js';
 
+import { tileFace, engravings } from '../src/tokens.js';
+import { golden, svg } from '../src/drawing.js';
+
+document.body.insertAdjacentHTML('afterbegin',svg('0 0 1 1','<defs>'+golden()+engravings()+'</defs>','library'));
 const $=id=>document.getElementById(id);
 const starting=[1,4,8].map(puzzleAt);
 let index=0, side='', step=0, states=[];
@@ -23,7 +27,7 @@ function render() {
   $('policy').textContent=rules[s.rule].short;
   $('row').innerHTML=s.tiles.map((c,i)=>{
     const frost=s.lock && (s.lock==='left'?i===0:i===s.tiles.length-1);
-    return '<span role="img" class="piece '+(c.sign>0?'up':'down')+'" aria-label="'+(c.sign>0?'吉':'凶')+(frost?'，已封':'')+'">'+(frost?'<em>封</em>':'')+'</span>';
+    return '<span role="img" class="piece '+(c.sign>0?'up':'down')+'" aria-label="'+(c.sign>0?'吉':'凶')+(frost?'，已封':'')+'">'+tileFace(c.sign)+(frost?'<em>封</em>':'')+'</span>';
   }).join('') || '<strong>终阵已尽</strong>';
   $('your-lamps').textContent=s.lamps[0];
   $('their-lamps').textContent=s.lamps[1];

@@ -1,12 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { YOU, FOX, GREEN, RED, LIMIT, MAX_DEALS, TABLE_SIZE, newMatch, takeAction, observe, usable, proceed, chances, outcome, randomFrom } from '../src/game.js';
+import {held,newBag} from '../src/items.js';
 import { choose, doubleChances } from '../src/ai.js';
 
 function fixture(cards, opts = {}) {
   const start = newMatch(randomFrom(15));
   const tiles = cards.map((v, i) => ({ id: String(i), sign:v, open:false, seen:[false,false] }));
-  return { ...start, tiles, green: cards.filter(x => x === GREEN).length, ...opts };
+  return { ...start, items:[0,1].map(()=>newBag(["mirror","fan","bell"],0,Math.random)), tiles, green: cards.filter(x => x === GREEN).length, ...opts };
 }
 const play = (s, target, double=false, end='left') => takeAction(s, {type:'draw',target,double,end});
 const use = (s, type, end='left') => takeAction(s, {type,end});
@@ -15,16 +16,16 @@ test('one public clue, one concealed sequence, two accessible ends', () => {
   const rng = randomFrom(0);
   const s = newMatch(rng);
   assert.deepEqual(s.lamps, [3,3]);
-  assert.equal(s.green, 2);
-  assert.equal(s.tiles.length, 5);
+  assert.equal(s.green, 4);
+  assert.equal(s.tiles.length, 7);
   assert.equal(s.tiles.filter(x=>x.open).length, 1);
-  assert.equal(s.tiles[1].open, true);
+  assert.ok(s.tiles[1].open||s.tiles.at(-2).open);
   assert.deepEqual(observe(s, YOU).cards, observe(s, FOX).cards);
   assert.equal(play(s, YOU,false,'middle'),s);
   assert.equal(play(s, 2),s);
   const after = play(s, FOX, false, 'right');
-  assert.deepEqual(after.tiles, s.tiles.slice(0,4));
-  assert.equal(s.tiles.length,5);
+  assert.deepEqual(after.tiles, s.tiles.slice(0,-1));
+  assert.equal(s.tiles.length,7);
   assert.deepEqual(after.last.signs, [s.tiles.at(-1).sign]);
 });
 
@@ -58,18 +59,18 @@ test('private mirror knowledge follows the tile and is absent from the rival vie
   assert.deepEqual(observe(sent,FOX).cards,[0,0,0,0]);
 });
 
-test('conservation gives certainties; mirror cannot be wasted, nor can it see through an opponent', () => {
+test('conservation gives certainties; mirror availability never discloses a deducible last sign', () => {
   const s = fixture([RED, GREEN, RED]);
   s.tiles[1].open = true;
   assert.deepEqual(chances(observe(s,YOU)), [0,1,0]);
-  assert.equal(use(s,'mirror'),s);
+  assert.notEqual(use(s,'mirror'),s);
   const moved = use(s,'fan','right');
   assert.equal(moved.tiles[0].id,'2');
   assert.equal(moved.tiles[2].open,true);
   const single = fixture([GREEN]);
   assert.equal(use(single,'fan'),single);
   assert.equal(play(single,YOU,true),single);
-  assert.equal(use(single,'mirror'),single);
+  assert.notEqual(use(single,'mirror'),single);
 });
 
 test('bell consumes opposite ends once, with no transient loss or extra turn', () => {
@@ -132,7 +133,7 @@ test('last batch uses lamp difference and checks boundaries first', () => {
   assert.equal(double.winner,FOX);
 });
 
-test('round loss gets next opening, all items reset, and two victories finish the match', () => {
+test('round loss gets next opening, only the loser carries items, and two victories finish the match', () => {
   const s = play(fixture([GREEN], {lamps:[5,3]}),YOU);
   assert.equal(s.phase,'round');
   assert.equal(play(s,FOX),s);
@@ -141,7 +142,9 @@ test('round loss gets next opening, all items reset, and two victories finish th
   assert.equal(next.round,2);
   assert.deepEqual(next.lamps,[3,3]);
   assert.deepEqual(next.wins,[1,0]);
-  assert.ok(next.items.every(inv=>Object.values(inv).every(Boolean)));
+  assert.equal(held(next.items[0]).length,2);
+  assert.equal(held(next.items[1]).length,5);
+  assert.deepEqual(next.carry[1],held(s.items[1]));
   const finish = play(fixture([RED],{round:2,wins:next.wins,lamps:[3,1]}),FOX);
   assert.equal(finish.phase,'match');
   assert.equal(finish.winner,YOU);
@@ -173,7 +176,7 @@ test('seeded matches terminate legally, keep hidden information consistent and n
     const random=randomFrom(seed);
     let state=newMatch(random), guard=0;
     while (state.phase!=='match') {
-      assert.ok(guard++ < 3*(TABLE_SIZE*MAX_DEALS+4+MAX_DEALS));
+      assert.ok(guard++ < 3*(TABLE_SIZE*MAX_DEALS+7+MAX_DEALS));
       assert.ok(state.deal<=MAX_DEALS && state.round<=3);
       assert.equal(state.green,state.tiles.filter(t=>t.sign===GREEN).length);
       if(state.reason==='dawn') assert.notEqual(...state.lamps);

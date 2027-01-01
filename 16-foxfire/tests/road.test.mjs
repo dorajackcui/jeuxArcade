@@ -5,30 +5,38 @@ import { solve, choose } from '../src/ai.js';
 import { chapters } from '../src/road.js';
 import { puzzles, puzzleAt, undoProblem, hintFor, decisionFork } from '../src/puzzles.js';
 import { replaySteps } from '../src/replay.js';
-import { forecast } from '../src/forecast.js';
+import { held, newBag } from '../src/items.js';
 import { readProfile, scored, createGame, dayKey, dailyIndex, gameKey, readGames, putSlot, validGame, opponentMove } from '../src/session.js';
 const copy=x=>JSON.parse(JSON.stringify(x));
 const play=(s,end='left',target=0,double=false)=>takeAction(s,{type:'draw',end,target,double});
 const use=(s,type,end='left')=>takeAction(s,{type,end});
 const ids=s=>s.tiles.map(t=>t.id.at(-1)).join('');
 
-test('gate introduces the fan without a possible drawn game',()=>{
+test('two lessons, one fox, no tools before lesson II and only one batch each',()=>{
+  assert.equal(chapters.length,2);
   for(let i=0;i<64;i++){
     const s=encounter('road',0,i);
-    assert.equal(s.tiles[1].open,true);
-    assert.equal(s.tiles[1].sign,1);
-    assert.equal((s.lamps[0]+s.lamps[1])%2,0);
-    const n=play(use(s,'fan'));
-    assert.equal(n.chain,true);assert.equal(n.lamps[0],5);
+    assert.equal(s.host,'fox');
+    assert.deepEqual(s.items.map(held),[[],[]]);assert.equal(use(s,'fan'),s);
+    assert.deepEqual(observe(s,0).cards,[1,0,0,0,-1]);
+    const two=play(play(s),'right',1);
+    assert.equal(two.turn,1);assert.deepEqual(two.lamps,[4,2]);
+    const t=encounter('road',1,i);
+    assert.equal(t.host,s.host);
+    assert.equal(held(t.items[0]).length,3);assert.ok(t.items[0].mirror);
+    assert.notEqual(use(t,'mirror'),t);
+    for(const first of [s,t]){
+      let a=first;
+      while(a.phase==='play')a=play(a);
+      assert.equal(a.phase,'match');assert.equal(a.deal,1);
+      assert.equal(scored(readProfile(),a).road[a.index],true);
+    }
   }
 });
-test('gate conditional shuffle matches the 25 percent forecast at every unknown position',()=>{
-  const green=[0,0,0,0,0];
-  const N=12000;
-  for(let seed=1;seed<=N;seed++)encounter('road',0,seed).tiles.forEach((c,k)=>green[k]+=Number(c.sign>0));
-  assert.equal(green[1],N);
-  for(const i of [0,2,3,4])assert.ok(Math.abs(green[i]/N-.25)<.02,'position '+i+': '+green[i]);
-});
+function variation(rule,spark=-1){
+  const v=encounter('road',1,726);
+  return {...v,rule,spark,items:[0,1].map(()=>newBag(['mirror','fan','bell'],0,Math.random))};
+}
 test('equal puzzle layouts can demand opposite end choices depending on the rule',()=>{
   const [a,b,c]=[1,4,8].map(puzzleAt);
   for(const p of [b,c]){
@@ -40,7 +48,7 @@ test('equal puzzle layouts can demand opposite end choices depending on the rule
     ['1,1,-1,-1','1,-1,-1,1','1,1,-1,-1']);
 });
 test('tide moves the new adjacent sign, mirrors are private, pairs do not shift',()=>{
-  const s=encounter('road',1,432);
+  const s=variation('tide');
   assert.equal(ids(play(s)),'2341');
   assert.equal(ids(play(s,'right')),'3012');
   assert.equal(ids(play(s,'right',1,true)),'123');
@@ -51,12 +59,11 @@ test('tide moves the new adjacent sign, mirrors are private, pairs do not shift'
   assert.equal(b.items[0].mirror,false);
 });
 test('wick travels with sign and passes initiative back after second hand',()=>{
-  for(const i of [2,4]){
-    const s=encounter('road',i,726);
+  for(const i of ['spark','summit']){
+    const s=variation(i,3);
     const end=s.spark===1?'left':'right';
     const f=use(s,'fan',end);
     assert.ok(litWick(f,end));assert.ok(litWick(observe(f,0),end));
-    assert.match(forecast(observe(f,0),end,false)[1],/可再抽/);
     const n=play(f,end,1);
     assert.equal(n.chain,true);assert.equal(n.turn,0);
     assert.equal(n.spark,-1);
@@ -66,7 +73,7 @@ test('wick travels with sign and passes initiative back after second hand',()=>{
   }
 });
 test('frost restricts moves and private tools and permits a bell to take both ends',()=>{
-  let s=play(encounter('road',3,559));
+  let s=play(variation('frost'));
   assert.equal(s.lock,'left');assert.deepEqual(availableEnds(s),['right']);
   assert.equal(usable(observe(s,s.turn),'fan','left'),false);
   assert.equal(use(s,'mirror','left'),s);assert.equal(use(s,'fan','left'),s);
@@ -76,12 +83,12 @@ test('frost restricts moves and private tools and permits a bell to take both en
   s=play(s,'left',0);assert.equal(s.lock,'left');
   s=play(s,'right',1);assert.equal(s.lock,null);
 });
-test('every story rule replays actual cards, chain, lamps, frost and wick after each committed action',()=>{
+test('every lesson replays actual cards, chain, lamps, frost and wick after each committed action',()=>{
   for(let i=0;i<chapters.length;i++)for(let seed=0;seed<32;seed++){
     let s=encounter('road',i,seed), rng=randomFrom(seed);
     const frames=[];
     for(let guard=0;s.phase!=='match';guard++){
-      assert.ok(guard<22);
+      assert.ok(guard<32);
       assert.ok(validGame(copy(s)));
       if(s.phase==='empty'){s=proceed(copy(s)); continue;}
       const v=observe(s,s.turn);
@@ -203,9 +210,9 @@ test('classic save migration, independent slots, earned progress and new day',()
   const classic=newMatch(randomFrom(33));
   let {slots,state,end}=readGames({state:classic,end:'right'});
   assert.equal(end,'right');assert.deepEqual(state,classic);
-  const a=play(encounter('road',3,8));
+  const a=play(encounter('road',1,8));
   slots=putSlot(slots,a,'left');
-  assert.equal(slots[gameKey(a)].end,'right');
+  assert.equal(slots[gameKey(a)].end,'left');
   const daily=createGame('day',0,'2027-03-02');
   slots=putSlot(slots,daily);
   slots=putSlot(slots,createGame('day',0,'2027-03-03'));

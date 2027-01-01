@@ -13,7 +13,7 @@ const positions=[
   ['萤火照影','spark','+-+--','35','f/',3,'灯芯藏在凶签上。移走挡路的那张，它就能帮你连动。'],
   ['风铃夜话','spark','--+-+','13','fb/f',3,'用扇先把灯芯推到手边，再算双签能否一举点两灯。'],
   ['寒枝','frost','-++--','33','/',-1,'想让对手取右端，就先在左边结霜。'],
-  ['余音破冰','frost','+-+--','22','b/',-1,'自留吉签后左端会被封。合欢铃能一次取走两端。'],
+  ['余音破冰','frost','+-+--','22','b/',-1,'自留吉签后左端会被封。双铃能一次取走两端。'],
   ['檐下雪','frost','++-+-','35','f/',-1,'第一手之后将被迫换端。把一张凶签移到另一端，留作连动时的礼物。'],
   ['一灯归山','summit','+---+','13','fb/f',3,'移走右吉，露出灯芯凶。回澜之后，两端能否同时送出？']
 ];
@@ -21,7 +21,7 @@ const positions=[
 export const puzzles=positions.map(([name,rule,signs,counts,tools,spark,clue])=>({
   name,rule,layout:[...signs].map(s=>s==='+'?1:-1),lamps:[...counts].map(Number),
   gear:tools.split('/'),spark,clue,
-  host:({tide:'crane',spark:'stag',frost:'raven'})[rule] || 'fox'
+  host:'fox'
 }));
 
 // Shown only on request after finishing. These explain *why* the
@@ -48,8 +48,8 @@ export function hintFor(state,showMove=false) {
   const {winner,move}=solve(observe(state,YOU));
   if (winner!==YOU)return '对手已能保证获胜。可以悔一步，换个顺序。';
   const side=move.end==='left'?'左':'右';
-  if(move.type==='fan')return '先选'+side+'签，使用流风扇。';
-  const take=move.double?'用合欢铃取两端':'取'+side+'签';
+  if(move.type==='fan')return '先选'+side+'签，使用折扇。';
+  const take=move.double?'用双铃取两端':'取'+side+'签';
   return take+'，'+(move.target===YOU?'留给自己。':'交给对方。');
 }
 
